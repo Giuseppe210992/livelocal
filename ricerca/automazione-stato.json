@@ -938,7 +938,7 @@
    "falliti": 0
   },
   "https://www.comune.bitonto.ba.it/it/eventi": {
-   "ultima": "2026-11-27",
+   "ultima": "2026-11-29",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -950,39 +950,39 @@
    "falliti": 0
   },
   "https://www.comune.bresso.mi.it/it/eventi": {
-   "ultima": "2026-11-27",
-   "eventi": 4,
-   "esito": "ok: 5 proposti, 4 superano il controllo",
+   "ultima": "2026-11-29",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.buccinasco.mi.it/it/eventi": {
-   "ultima": "2026-11-27",
+   "ultima": "2026-11-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "non letta: HTTP 500",
+   "falliti": 1
   },
   "https://www.comune.bustoarsizio.va.it/it/eventi": {
-   "ultima": "2026-11-27",
-   "eventi": 2,
-   "esito": "ok: 3 proposti, 2 superano il controllo",
+   "ultima": "2026-11-29",
+   "eventi": 4,
+   "esito": "ok: 4 proposti, 4 superano il controllo",
    "falliti": 0
   },
   "https://comune.cameri.no.it/vivere-il-comune/eventi": {
-   "ultima": "2026-11-27",
+   "ultima": "2026-11-29",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.cerreto-guidi.fi.it/it/eventi": {
-   "ultima": "2026-11-27",
+   "ultima": "2026-11-29",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.cuneo.it/vivere-il-comune/eventi": {
-   "ultima": "2026-11-27",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "ultima": "2026-11-29",
+   "eventi": 8,
+   "esito": "ok: 8 proposti, 8 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.firenze.it/vivere-il-comune/eventi": {
@@ -992,16 +992,16 @@
    "falliti": 0
   },
   "https://www.comune.castelgoffredo.mn.it/it/events": {
-   "ultima": "2026-11-27",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-11-29",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.desio.mb.it/it/eventi": {
-   "ultima": "2026-11-27",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-11-29",
+   "eventi": 0,
+   "esito": "errore: modello non raggiungibile o troppo occupato",
+   "falliti": 1
   },
   "https://www.comune.massalombarda.ra.it/Vivere-il-comune/Eventi": {
    "ultima": "2026-11-26",
@@ -1016,10 +1016,10 @@
    "falliti": 1
   },
   "https://comune.fiumicino.rm.it/it/eventi": {
-   "ultima": "2026-11-27",
+   "ultima": "2026-11-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello non raggiungibile o troppo occupato",
+   "falliti": 1
   },
   "https://www.comune.monteargentario.gr.it/it-it/vivere-il-comune/eventi": {
    "ultima": "2026-11-28",
@@ -1028,15 +1028,15 @@
    "falliti": 0
   },
   "https://www.comune.mantova.it/it/eventi": {
-   "ultima": "2026-11-27",
-   "eventi": 0,
-   "esito": "errore: Unexpected non-whitespace character after JSON at position 801 (line 16 column 4)",
-   "falliti": 1
+   "ultima": "2026-11-29",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "falliti": 0
   },
   "https://comune.mondovi.cn.it/eventi": {
-   "ultima": "2026-11-27",
-   "eventi": 1,
-   "esito": "ok: 2 proposti, 1 superano il controllo",
+   "ultima": "2026-11-29",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.montopoli.pi.it/eventi": {
@@ -1046,7 +1046,7 @@
    "falliti": 4
   },
   "https://www.comune.montegrottoterme.pd.it/eventi": {
-   "ultima": "2026-11-27",
+   "ultima": "2026-11-29",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
