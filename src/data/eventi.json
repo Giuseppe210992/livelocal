@@ -417864,5 +417864,115 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visioni-corte-15-proiezioni-cinema-teatro-ariston-gaeta-2026-12-09",
+    "titolo": "Visioni Corte 15: proiezioni al Cinema Teatro Ariston",
+    "categoria": "conferenza",
+    "inizio": "2026-12-09",
+    "fine": "2026-12-11",
+    "luogo": "Cinema Teatro Ariston",
+    "comune": "059009",
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Tre giornate di proiezioni della quindicesima edizione di Visioni Corte International Short Film Festival, intitolata «Il filo dei sogni». Ingresso gratuito; il programma completo sarà pubblicato a breve.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "organizzatore": "Visioni Corte Film Festival",
+    "stato": "pubblicato",
+    "fonti": [
+      {
+        "nome": "Visioni Corte Film Festival su Instagram",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgS8PeFt3Ve/",
+        "consultata": "2026-11-28"
+      }
+    ],
+    "inserito": "2026-11-28",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "visioni-corte-15-cerimonia-di-premiazione-club-nautico-gaeta-2026-12-12",
+    "titolo": "Visioni Corte 15: cerimonia di premiazione al Club Nautico",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-12",
+    "luogo": "Club Nautico Gaeta",
+    "comune": "059009",
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di premiazione della quindicesima edizione di Visioni Corte International Short Film Festival. Ingresso gratuito; l'orario sarà comunicato con il programma.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "organizzatore": "Visioni Corte Film Festival",
+    "stato": "pubblicato",
+    "fonti": [
+      {
+        "nome": "Visioni Corte Film Festival su Instagram",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgS8PeFt3Ve/",
+        "consultata": "2026-11-28"
+      }
+    ],
+    "inserito": "2026-11-28",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "amministratori-sotto-tiro-rapporto-avviso-pubblico-palazzo-trissino-vicenza-2026-12-04",
+    "titolo": "Presentazione del rapporto «Amministratori sotto tiro» di Avviso Pubblico",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04T17:00",
+    "luogo": "Sala Stucchi, Palazzo Trissino",
+    "comune": "024116",
+    "lat": 45.54483,
+    "lon": 11.55399,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro sulle minacce e le intimidazioni agli amministratori locali, con i dati del rapporto di Avviso Pubblico e le testimonianze di due amministratori, nel progetto del Comune di Vicenza per la cultura della legalità. Aperto alla cittadinanza.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "organizzatore": "Comune di Vicenza",
+    "stato": "pubblicato",
+    "fonti": [
+      {
+        "nome": "Comune di Vicenza su Instagram",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DgR1EEqpPP9/",
+        "consultata": "2026-11-28"
+      }
+    ],
+    "inserito": "2026-11-28",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "fermo-magica-pista-di-ghiaccio-piazza-del-popolo-fermo-2026-11-28",
+    "titolo": "«Fermo Magica»: pista di ghiaccio in Piazza del Popolo",
+    "categoria": "sport",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-10",
+    "luogo": "Piazza del Popolo",
+    "comune": "109006",
+    "lat": 43.1608,
+    "lon": 13.71686,
+    "coordinateApprossimate": true,
+    "descrizione": "La pista di ghiaccio tra il tunnel di luci e le renne luminose dà il via al Natale di Fermo. Fino al 20 dicembre: feriali 13-23, festivi e prefestivi 10.30-13 e 15-23; dal 21 dicembre al 10 gennaio: tutti i giorni 10.30-13 e 15-23. A cura dell'associazione Sportis Life.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "organizzatore": "Associazione Sportis Life",
+    "stato": "pubblicato",
+    "fonti": [
+      {
+        "nome": "Visit Fermo su Instagram",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DgShxwmND1-/",
+        "consultata": "2026-11-28"
+      }
+    ],
+    "inserito": "2026-11-28",
+    "inseritoDa": "ia"
   }
 ]
