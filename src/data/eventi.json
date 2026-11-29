@@ -427320,5 +427320,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "convegno-progetto-fabidea-fagiolo-di-lamon-centro-giovani-amo-lamon",
+    "titolo": "Convegno Progetto Fabidea sul Fagiolo di Lamon IGP",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04T17:30",
+    "fine": null,
+    "luogo": "Sala Teatro, Centro Giovani «AMO»",
+    "indirizzo": "Lamon",
+    "cap": null,
+    "comune": "025026",
+    "frazione": null,
+    "lat": 46.05824,
+    "lon": 11.72351,
+    "coordinateApprossimate": true,
+    "descrizione": "Convegno del Consorzio del Fagiolo di Lamon sul futuro del prodotto: andamento climatico 2026, selezione massale, varietà storiche e adattamento al clima, con ricercatori delle Università di Udine e Padova. Chiude un rinfresco.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Consorzio del Fagiolo di Lamon della Vallata Bellunese IGP",
+    "fonti": [
+      {
+        "nome": "Comune di Lamon (Instagram)",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DgHbvDopQck/",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-mare-di-nicoletta-costa-museo-archeologia-del-mare-caorle",
+    "titolo": "Il mare di Nicoletta Costa – mostra di illustrazioni per l'infanzia",
+    "categoria": "mostra",
+    "inizio": "2026-11-29T15:00",
+    "fine": "2027-04-04T18:00",
+    "luogo": "Museo di Archeologia del Mare",
+    "indirizzo": "via Strada Nuova 80, Caorle",
+    "cap": null,
+    "comune": "027005",
+    "frazione": null,
+    "lat": 45.63963,
+    "lon": 12.87008,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di opere originali dell'illustratrice Nicoletta Costa, con la Martina Stella di Mare del progetto con Marevivo. Inaugurazione il 29 novembre alle 15:00 (ingresso gratuito), laboratorio per bambini alle 16:00 su prenotazione. Aperta venerdì, sabato e domenica 10-18, chiusa a Natale e Capodanno; compresa nel biglietto del museo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Direzione Musei Veneto",
+    "fonti": [
+      {
+        "nome": "Comune di Caorle (Instagram)",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DgHedCXJal9/",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "ia"
   }
 ]
