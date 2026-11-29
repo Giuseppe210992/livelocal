@@ -432125,5 +432125,72 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-29",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "rimini-ice-village-e-presepe-di-sabbia-rimini",
+    "titolo": "Rimini Ice Village e Presepe di Sabbia",
+    "categoria": "mercatino",
+    "inizio": "2026-11-28",
+    "fine": null,
+    "luogo": "Piazzale Boscovich e spiaggia libera",
+    "indirizzo": "Rimini",
+    "cap": null,
+    "comune": "099014",
+    "frazione": null,
+    "lat": 44.03879,
+    "lon": 12.53052,
+    "coordinateApprossimate": true,
+    "descrizione": "Pista di pattinaggio coperta, mercatini e ristoro in piazzale Boscovich, più il Presepe di Sabbia sulla spiaggia libera, dedicato al tema «The Wall of Life – Il Muro della Vita». Fino al 3 dicembre si vedono gli scultori al lavoro. Pista 9 €; Presepe 4 € adulti, 2 € fino a 14 anni, gratis sotto i 120 cm.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 4
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Rimini",
+    "fonti": [
+      {
+        "nome": "Comune di Rimini (Instagram)",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DgPGDwxDjKs/",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "open-day-casa-di-comunita-ospitaletto",
+    "titolo": "Open Day alla Casa di Comunità",
+    "categoria": "conferenza",
+    "inizio": "2026-12-03T08:30",
+    "fine": "2026-12-03T18:30",
+    "luogo": "Casa di Comunità",
+    "indirizzo": "Ospitaletto",
+    "cap": null,
+    "comune": "017127",
+    "frazione": null,
+    "lat": 45.55145,
+    "lon": 10.07495,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione dei servizi della Casa di Comunità, con incontri tematici e percorsi della salute, promossa dall'Amministrazione comunale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Ospitaletto",
+    "fonti": [
+      {
+        "nome": "Comune di Ospitaletto (Instagram)",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DgPaqCSJXwf/",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "ia"
   }
 ]
