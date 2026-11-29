@@ -430204,5 +430204,1825 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-29",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "passeggiata-patrimoniale-la-tamerice-racconta-dal-rio-al-mare-riccione-29-11",
+    "titolo": "Passeggiata patrimoniale \"La Tamerice racconta: dal Rio al mare\"",
+    "categoria": "visita-guidata",
+    "inizio": "2026-11-29T14:00",
+    "fine": null,
+    "luogo": "Spiaggia 23",
+    "indirizzo": "Riccione",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento con \"I giardini raccontano\": passeggiata tra natura e storia accompagnata da attori, botanici ed archeologi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Riccione",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.riccione.rn.it/it/eventi",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "riccione-christmas-village-mercatino-di-natale-riccione",
+    "titolo": "Riccione Christmas Village (Mercatino di Natale)",
+    "categoria": "mercatino",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-10",
+    "luogo": "Piazzale Ceccarini",
+    "indirizzo": "P.le Ceccarini, 11",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di Natale con casette in legno, artigianato, sapori delle feste, musica e animazione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Riccione",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.riccione.rn.it/it/eventi/riccione-christmas-village-mercatino-di-natale",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lungomare-ice-park-pista-di-pattinaggio-sul-ghiaccio-riccione",
+    "titolo": "Lungomare Ice Park (Pista di pattinaggio sul ghiaccio)",
+    "categoria": "sport",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-24",
+    "luogo": "Piazzale Roma",
+    "indirizzo": "Piazzale Roma",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Pista di pattinaggio sul ghiaccio in piazzale Roma e sul lungomare, con inaugurazione ufficiale, musica e lezioni.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 12
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Riccione",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.riccione.rn.it/it/eventi/lungomare-ice-park-pista-di-pattinaggio-sul-ghiaccio",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "chambea-dance-world-camp-2026-spettacoli-di-street-dance-riccione",
+    "titolo": "Chambea Dance World Camp 2026: spettacoli di street dance",
+    "categoria": "teatro",
+    "inizio": "2026-12-06T15:00",
+    "fine": "2026-12-06T18:00",
+    "luogo": "Palazzo del Turismo",
+    "indirizzo": "Riccione",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacoli gratuiti di street dance organizzati nell'ambito del Camp internazionale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Riccione",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.riccione.rn.it/it/eventi",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "danza-in-fascia-christmas-flash-edition-riccione",
+    "titolo": "Danza in Fascia® – Christmas Flash Edition",
+    "categoria": "teatro",
+    "inizio": "2026-12-12T16:00",
+    "fine": "2026-12-12T18:30",
+    "luogo": "Palazzo del Turismo",
+    "indirizzo": "Piazzale Ceccarini 11",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento benefico per La Prima Coccola con lezioni di Danza in Fascia e esibizione finale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione La Prima Coccola",
+    "fonti": [
+      {
+        "nome": "Comune di Riccione",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.riccione.rn.it/it/eventi/danza-in-fascia-christmas-flash-edition",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "diventare-affidatario-rimini",
+    "titolo": "Diventare affidatario",
+    "categoria": "conferenza",
+    "inizio": "2026-11-12T18:30",
+    "fine": "2026-12-10T19:30",
+    "luogo": "Piazza Cavour 27",
+    "indirizzo": "Piazza Cavour 27",
+    "cap": null,
+    "comune": "099014",
+    "frazione": null,
+    "lat": 44.03879,
+    "lon": 12.53052,
+    "coordinateApprossimate": true,
+    "descrizione": "Corso di formazione promosso dal Comune di Rimini in collaborazione con il Distretto di Rimini e i Comuni limitrofi, dedicato a chi desidera avvicinarsi all'affido familiare. Il ciclo prevede momenti di riflessione, informazioni giuridiche e condivisione con la rete territoriale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Rimini",
+    "fonti": [
+      {
+        "nome": "Comune di Rimini",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rimini.it/vivere-il-comune/eventi/diventare-affidatario",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tra-schermi-e-relazioni-coltivare-la-presenza-nell-era-digitale-rimini",
+    "titolo": "\"Tra schermi e relazioni - Coltivare la presenza nell’era digitale\"",
+    "categoria": "conferenza",
+    "inizio": "2026-12-09T20:30",
+    "fine": null,
+    "luogo": "Scuola Primaria \"Gianni Rodari\" del Circolo Didattico 6",
+    "indirizzo": "via Quintino Quagliati 9",
+    "cap": null,
+    "comune": "099014",
+    "frazione": null,
+    "lat": 44.03879,
+    "lon": 12.53052,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di approfondimento del percorso Educare Verbo Plurale dedicata al rapporto tra schermi e bambini e all'importanza della relazione con l'adulto. Intervengono due psicologhe e psicoterapeute per offrire spunti a genitori e educatori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Centro per le Famiglie",
+    "fonti": [
+      {
+        "nome": "Comune di Rimini",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rimini.it/vivere-il-comune/eventi/tra-schermi-e-relazioni-coltivare-la-presenza-nellera-digitale",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-soglia-dell-umano-rosa",
+    "titolo": "La soglia dell'umano",
+    "categoria": "conferenza",
+    "inizio": "2026-12-05T10:00",
+    "fine": "2026-12-05T12:30",
+    "luogo": "Palazzo Cecchin",
+    "indirizzo": "Piazza card. Baggio già Piazza Duomo, 36027 Rosà VI",
+    "cap": null,
+    "comune": "024087",
+    "frazione": null,
+    "lat": 45.71731,
+    "lon": 11.75124,
+    "coordinateApprossimate": true,
+    "descrizione": "Dialogo pubblico con il Vescovo di Vicenza Giuliano Brugnotto sulla Magnifica Humanitas, moderato dal giornalista Alessandro Comina. Incontro di confronto e riflessione aperto a tutti sulla soglia dell'umano.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Rosà",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rosa.vi.it/it/eventi/la-soglia-dell-umano",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "accensione-albero-di-natale-2026-rovato",
+    "titolo": "Accensione albero di Natale 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-06T17:00",
+    "fine": null,
+    "luogo": "Piazza Cavour",
+    "indirizzo": "Piazza Cavour",
+    "cap": null,
+    "comune": "017166",
+    "frazione": null,
+    "lat": 45.54554,
+    "lon": 10.0106,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento pubblico per l'accensione dell'albero di Natale del Comune di Rovato. La cerimonia si terrà in Piazza Cavour alla presenza dei cittadini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Rovato",
+    "fonti": [
+      {
+        "nome": "Comune di Rovato",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rovato.bs.it/vivere-il-comune/eventi/eventi-sociali",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-santa-lucia-rovato",
+    "titolo": "Concerto di Santa Lucia",
+    "categoria": "concerto",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Rovato",
+    "indirizzo": "Rovato",
+    "cap": null,
+    "comune": "017166",
+    "frazione": null,
+    "lat": 45.54554,
+    "lon": 10.0106,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in onore di Santa Lucia, organizzato dal Comitato festa patronale di S. Rocco in collaborazione con l'Associazione musicale Luigi Pezzana e la banda città di Rovato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comitato festa patronale di S. Rocco, Associazione musicale Luigi Pezzana",
+    "fonti": [
+      {
+        "nome": "Comune di Rovato",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rovato.bs.it/vivere-il-comune/eventi/eventi-sociali",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "parole-in-musica-rovato",
+    "titolo": "Parole in musica",
+    "categoria": "concerto",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Biblioteca",
+    "indirizzo": "Rovato",
+    "cap": null,
+    "comune": "017166",
+    "frazione": null,
+    "lat": 45.54554,
+    "lon": 10.0106,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna 2026 che unisce letture e musica in biblioteca. Una serie di incontri dedicati all'ascolto e alla lettura.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Rovato",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rovato.bs.it/vivere-il-comune/eventi/eventi-sociali",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-mike-bongiorno-l-uomo-il-mito-sanremo",
+    "titolo": "Mostra \"Mike Bongiorno, l'uomo, il mito\"",
+    "categoria": "mostra",
+    "inizio": "2026-11-25",
+    "fine": "2026-12-18",
+    "luogo": "Teatro Ariston",
+    "indirizzo": "Via Giacomo Matteotti, 212",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata a Mike Bongiorno che racconta la vita e la carriera del conduttore televisivo italiano, visibile al Teatro Ariston.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/mostra-mike-bongiorno-l-uomo-il-mito",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "regata-meeting-internazionale-del-mediterraneo-sanremo",
+    "titolo": "Regata \"Meeting Internazionale del Mediterraneo\"",
+    "categoria": "sport",
+    "inizio": "2026-12-04",
+    "fine": "2026-12-06",
+    "luogo": "Spazio acqueo di Sanremo",
+    "indirizzo": "Sanremo",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Regata velica internazionale che si svolge nello specchio acqueo di Sanremo, organizzata dallo Yacht Club Sanremo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Yacht Club Sanremo",
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/regata-meeting-internazionale-del-mediterraneo-yacht-club-sanremo",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gust-arte-a-natale-fiera-mercato-di-prodotti-tipici-sanremo",
+    "titolo": "Gust'Arte a Natale – Fiera mercato di prodotti tipici",
+    "categoria": "mercatino",
+    "inizio": "2026-12-04",
+    "fine": "2026-12-08",
+    "luogo": "Solettone di Piazza Colombo",
+    "indirizzo": "Piazza Cristoforo Colombo, 23",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Fiera mercato di prodotti tipici e artigianato gastronomico del territorio, allestita sul Solettone di Piazza Colombo per le feste.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/gust-arte-a-natale-fiera-mercato-di-prodotti-tipici",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ix-sanremo-marathon-sanremo",
+    "titolo": "IX Sanremo Marathon",
+    "categoria": "sport",
+    "inizio": "2026-12-05",
+    "fine": "2026-12-06",
+    "luogo": "Pista ciclopedonale e Campo di Atletica Leggera",
+    "indirizzo": "Sanremo",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Nona edizione della Sanremo Marathon, evento sportivo che si disputa sulla pista ciclopedonale e al Campo di Atletica Leggera.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comitato Organizzatore",
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/ix-sanremo-marathon",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "inaugurazione-di-sanremo-christmas-vibes-sanremo",
+    "titolo": "Inaugurazione di Sanremo Christmas Vibes",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-06T17:30",
+    "fine": "2026-12-06T20:30",
+    "luogo": "Piazza Borea d'Olmo",
+    "indirizzo": "P.za Borea D'Olmo",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia di apertura delle luci natalizie di Sanremo, con intrattenimento musicale, coro gospel e accensione del videomapping.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/inaugurazione-di-sanremo-christmas-vibes",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pista-di-pattinaggio-su-ghiaccio-sanremo",
+    "titolo": "Pista di pattinaggio su ghiaccio",
+    "categoria": "sport",
+    "inizio": "2026-12-06",
+    "fine": "2027-01-06",
+    "luogo": "Solettone di Piazza Colombo",
+    "indirizzo": "Piazza Cristoforo Colombo, 23",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Pista di pattinaggio sul ghiaccio aperta durante le festività natalizie sul Solettone di Piazza Colombo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/pista-di-pattinaggio-su-ghiaccio",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "scenografie-artistiche-luminose-videomapping-sanremo",
+    "titolo": "Scenografie artistiche luminose – Videomapping",
+    "categoria": "mostra",
+    "inizio": "2026-12-06",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Borea d'Olmo",
+    "indirizzo": "P.za Borea D'Olmo",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Installazione luminosa permanente con videomapping che trasforma la piazza in un percorso visivo per le feste.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/scenografie-artistiche-luminose-videomapping-in-piazza-borea-d-olmo",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luna-park-sanremo",
+    "titolo": "Luna Park",
+    "categoria": "bambini",
+    "inizio": "2026-12-06",
+    "fine": "2027-01-13",
+    "luogo": "Piazzale Carlo Dapporto e Pian di Nave",
+    "indirizzo": "Piazzale Pian di Nave",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Parcheggio giochi con giostre, luci e animazioni pensati per il divertimento della famiglia durante il periodo natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/luna-park",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "peter-pan-il-musical-sanremo",
+    "titolo": "Peter Pan – Il Musical",
+    "categoria": "teatro",
+    "inizio": "2026-12-07T17:00",
+    "fine": "2026-12-07T19:00",
+    "luogo": "Teatro Ariston",
+    "indirizzo": "Via Giacomo Matteotti, 212",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per grandi e piccoli basato sulla storia di Peter Pan, con musica dal vivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/peter-pan-il-musical",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "parata-luminosa-carillon-vivente-sanremo",
+    "titolo": "Parata luminosa \"Carillon vivente\"",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-07T18:00",
+    "fine": "2026-12-07T20:00",
+    "luogo": "Centro cittadino",
+    "indirizzo": "Sanremo",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Parata itinerante a tema natalizio organizzata dall'Associazione Le Muse Novae che attraversa le vie del centro storico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Le Muse Novae",
+    "fonti": [
+      {
+        "nome": "Comune di Sanremo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanremo.im.it/it/eventi/parata-luminosa-carillon-vivente",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "contrasti-spoleto",
+    "titolo": "Contrasti",
+    "categoria": "mostra",
+    "inizio": "2026-11-29T17:00",
+    "fine": "2026-11-29T19:00",
+    "luogo": "Botanical Garden di Palazzo Mauri",
+    "indirizzo": "Via Brignone, 14",
+    "cap": null,
+    "comune": "054051",
+    "frazione": null,
+    "lat": 42.73743,
+    "lon": 12.70796,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione dell'antologia di racconti \"Contrasti\" dell'Associazione Teude. L'evento include la lettura pubblica dei racconti con temi vari come gialli, mystery e fantascienza, con la partecipazione di tredici autori. La copertina è opera di Milda Ramsaite.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Teude",
+    "fonti": [
+      {
+        "nome": "Comune di Spoleto",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.spoleto.pg.it/it/eventi/contrasti",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-le-immagini-della-fantasia-43-tolmezzo",
+    "titolo": "Mostra “Le immagini della fantasia 43”",
+    "categoria": "mostra",
+    "inizio": "2026-11-21",
+    "fine": "2027-02-21",
+    "luogo": "Palazzo Frisacco",
+    "indirizzo": "Tolmezzo",
+    "cap": null,
+    "comune": "030121",
+    "frazione": null,
+    "lat": 46.42498,
+    "lon": 13.03638,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata al mondo dell'illustrazione, parte della 43ª edizione della rassegna. Esposizione visitabile fino al 21 febbraio 2027 presso la sede storica del Palazzo Frisacco a Tolmezzo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Tolmezzo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.tolmezzo.ud.it/eventi",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-libro-viaggiare-in-scala-di-romano-vecchiet-tolmezzo",
+    "titolo": "Presentazione libro “Viaggiare in scala” di Romano Vecchiet",
+    "categoria": "conferenza",
+    "inizio": "2026-12-01T17:30",
+    "fine": "2026-12-01T18:30",
+    "luogo": "Biblioteca civica “Adriana Pittoni”",
+    "indirizzo": "Via Renato Del Din, 3",
+    "cap": null,
+    "comune": "030121",
+    "frazione": null,
+    "lat": 46.42498,
+    "lon": 13.03638,
+    "coordinateApprossimate": true,
+    "descrizione": "L'autore Romano Vecchiet presenta il libro \"Viaggiare in scala. Piccoli treni, grandi passioni\", dialogando con Pierpaolo Lupieri. L'incontro si concentra sul modellismo ferroviario e include l'esposizione di un diorama della ferrovia Carnia-Villa Santina.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca civica “Adriana Pittoni”",
+    "fonti": [
+      {
+        "nome": "Comune di Tolmezzo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.tolmezzo.ud.it/vivere-il-comune/eventi/viaggiare-in-scala-martedi-1-dicembre-la-presentazione-del-libro-di-romano-vecchiet",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-teatrale-bestiario-idrico-di-marco-paolini-tolmezzo",
+    "titolo": "Spettacolo teatrale “Bestiario idrico” di Marco Paolini",
+    "categoria": "teatro",
+    "inizio": "2026-12-03T20:45",
+    "fine": null,
+    "luogo": "Teatro Candoni",
+    "indirizzo": "Tolmezzo",
+    "cap": null,
+    "comune": "030121",
+    "frazione": null,
+    "lat": 46.42498,
+    "lon": 13.03638,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Marco Paolini intitolato “Bestiario idrico”, che celebra i 70 anni di storia del Consorzio BIM Tagliamento. L'appuntamento è fissato per giovedì 3 dicembre alle ore 20.45.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Consorzio BIM Tagliamento",
+    "fonti": [
+      {
+        "nome": "Comune di Tolmezzo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.tolmezzo.ud.it/eventi",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-magia-delle-luci-uno-spettacolo-itinerante-tra-le-vie-del-centro-treviglio",
+    "titolo": "La magia delle luci: uno spettacolo itinerante tra le vie del centro",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-29T16:30",
+    "fine": "2026-11-29T18:00",
+    "luogo": "Piazza Garibaldi",
+    "indirizzo": "Piazza Giuseppe Garibaldi, 7, 24047 Treviglio BG, Italia",
+    "cap": null,
+    "comune": "016219",
+    "frazione": null,
+    "lat": 45.53062,
+    "lon": 9.59444,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo itinerante con trampolieri luminosi, acrobazie e animazione natalizia. Il corteo parte da Piazza Garibaldi per raggiungere Piazza Cameroni, con accensione dell'installazione luminosa e distribuzione di cioccolata calda.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Treviglio e Distretto del Commercio",
+    "fonti": [
+      {
+        "nome": "Comune di Treviglio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviglio.bg.it/it/eventi/la-magia-delle-luci-uno-spettacolo-itinerante-tra-le-vie-del-centro",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "donne-al-sicuro-conosci-previeni-difenditi-treviglio",
+    "titolo": "Donne al sicuro. Conosci, previeni, difenditi",
+    "categoria": "conferenza",
+    "inizio": "2026-12-02T18:00",
+    "fine": "2026-12-02T19:30",
+    "luogo": "Spazio Hub",
+    "indirizzo": "Piazza Giuseppe Garibaldi, 7, 24047 Treviglio BG, Italia",
+    "cap": null,
+    "comune": "016219",
+    "frazione": null,
+    "lat": 45.53062,
+    "lon": 9.59444,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro a cura dell'associazione IPTS dedicato alla prevenzione e alla difesa personale. L'evento è parte del calendario delle iniziative contro la violenza sulle donne promosso dal Comune.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "IPTS – International Police Training System",
+    "fonti": [
+      {
+        "nome": "Comune di Treviglio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviglio.bg.it/it/eventi/25-novembre-programma-degli-eventi-e-lancio-del-cortometraggio-3-76-733008-733010-733012-733014-733016-733017-733021-733024-733026",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "convegno-di-studi-zenaliis-da-treviglio-il-cinquecentenario-1526-2026-treviglio",
+    "titolo": "Convegno di studi Zenaliis da Treviglio Il cinquecentenario 1526-2026",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04",
+    "fine": null,
+    "luogo": "Museo Civico Ernesto e Teresa della Torre",
+    "indirizzo": "Treviglio",
+    "cap": null,
+    "comune": "016219",
+    "frazione": null,
+    "lat": 45.53062,
+    "lon": 9.59444,
+    "coordinateApprossimate": true,
+    "descrizione": "Convegno scientifico dedicato al cinquecentenario della morte di Bernardo Zenale, pittore e architetto trevigliese. Saranno approfonditi i temi della sua produzione artistica e architettonica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico Ernesto e Teresa della Torre",
+    "fonti": [
+      {
+        "nome": "Comune di Treviglio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviglio.bg.it/it/eventi/convegno-di-studi-zenaliis-da-treviglio-il-cinquecentenario-1526-2026",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "performance-i-racconti-del-luna-park-delle-meraviglie-treviolo",
+    "titolo": "Performance \"I racconti del Luna Park delle Meraviglie\"",
+    "categoria": "bambini",
+    "inizio": "2026-12-03T09:00",
+    "fine": "2026-12-03T10:30",
+    "luogo": "Biblioteca di Treviolo",
+    "indirizzo": "Viale Papa Giovanni XXIII, 34",
+    "cap": null,
+    "comune": "016220",
+    "frazione": null,
+    "lat": 45.67095,
+    "lon": 9.60703,
+    "coordinateApprossimate": true,
+    "descrizione": "Letture ad alta voce per bambini dai 4 agli 8 anni con storie kamishibai di Antonio Catalano, una storia tessile e i giochi \"La tovaglia narrante\" e \"Attaccar bottone\". Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca di Treviolo",
+    "fonti": [
+      {
+        "nome": "Comune di Treviolo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviolo.bg.it/it/eventi/performance-bibliotecari-per-un-giorno-699466-699801-702365-735845",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "letture-ad-alta-voce-per-bambini-treviolo",
+    "titolo": "Letture ad alta voce per bambini",
+    "categoria": "bambini",
+    "inizio": "2026-12-05T10:30",
+    "fine": "2026-12-05T11:15",
+    "luogo": "Biblioteca di Treviolo",
+    "indirizzo": "Viale Papa Giovanni XXIII, 34",
+    "cap": null,
+    "comune": "016220",
+    "frazione": null,
+    "lat": 45.67095,
+    "lon": 9.60703,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa \"Letture in Libertà\" a cura del Circolo dei Narratori, dedicata a bambini di età compresa tra i 2 e i 5 anni. L'evento si svolge in biblioteca con ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo dei Narratori",
+    "fonti": [
+      {
+        "nome": "Comune di Treviolo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviolo.bg.it/it/eventi/performance-bibliotecari-per-un-giorno-699466-699801-702365",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "conferenza-stampa-presentazione-concerto-di-capodanno-treviolo",
+    "titolo": "Conferenza stampa presentazione concerto di Capodanno",
+    "categoria": "conferenza",
+    "inizio": "2026-12-05T11:00",
+    "fine": "2026-12-05T12:00",
+    "luogo": "Biblioteca di Treviolo",
+    "indirizzo": "Viale Papa Giovanni XXIII, 34",
+    "cap": null,
+    "comune": "016220",
+    "frazione": null,
+    "lat": 45.67095,
+    "lon": 9.60703,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione in anteprima del programma del concerto di Capodanno con l'intervista alla musicista e cantante Giovanna Baviera. Aperta al pubblico adulto con ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca di Treviolo",
+    "fonti": [
+      {
+        "nome": "Comune di Treviolo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviolo.bg.it/it/eventi/performance-bibliotecari-per-un-giorno-699466-699801-702365-735851",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gaming-in-biblioteca-domenica-con-noi-treviolo",
+    "titolo": "Gaming in biblioteca - Domenica con noi",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T14:00",
+    "fine": "2026-12-06T18:30",
+    "luogo": "Biblioteca di Treviolo",
+    "indirizzo": "Viale Papa Giovanni XXIII, 34",
+    "cap": null,
+    "comune": "016220",
+    "frazione": null,
+    "lat": 45.67095,
+    "lon": 9.60703,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio dedicato al divertimento e all'apprendimento con giochi da tavolo per tutti i partecipanti. La biblioteca rimane aperta al pubblico durante l'evento con ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca di Treviolo",
+    "fonti": [
+      {
+        "nome": "Comune di Treviolo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviolo.bg.it/it/eventi/performance-bibliotecari-per-un-giorno-699466-699801-701792-702360-704037-720544-728637",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "artoteca-in-biblioteca-treviolo",
+    "titolo": "Artoteca in biblioteca",
+    "categoria": "mostra",
+    "inizio": "2026-12-12T09:00",
+    "fine": "2026-12-19T18:30",
+    "luogo": "Biblioteca di Treviolo",
+    "indirizzo": "Viale Papa Giovanni XXIII, 34",
+    "cap": null,
+    "comune": "016220",
+    "frazione": null,
+    "lat": 45.67095,
+    "lon": 9.60703,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di quadri aperta al pubblico. L'iniziativa consente di prendere in prestito un quadro della collezione della biblioteca negli orari di apertura, in vista delle festività natalizie. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca di Treviolo",
+    "fonti": [
+      {
+        "nome": "Comune di Treviolo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviolo.bg.it/it/eventi/performance-bibliotecari-per-un-giorno-699466-699801-701792-702360-704037-720544-735855",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "laboratorio-giocare-e-costruire-giocattoli-treviolo",
+    "titolo": "Laboratorio \"Giocare e costruire giocattoli\"",
+    "categoria": "bambini",
+    "inizio": "2026-12-30T15:30",
+    "fine": "2026-12-30T17:00",
+    "luogo": "Biblioteca di Treviolo",
+    "indirizzo": "Viale Papa Giovanni XXIII, 34",
+    "cap": null,
+    "comune": "016220",
+    "frazione": null,
+    "lat": 45.67095,
+    "lon": 9.60703,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio creativo per bambini di varie età, da svolgersi accompagnati da un genitore o dai nonni. L'attività è a cura dello staff del Circolo del giocattolo, sezione dell'associazione Il Cerchio di gesso. Su prenotazione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Cerchio di gesso",
+    "fonti": [
+      {
+        "nome": "Comune di Treviolo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviolo.bg.it/it/eventi/performance-bibliotecari-per-un-giorno-699466-699801-701792-702360-704037-720544-735855-735858",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-il-natale-accendiamo-la-pace-trezzo-sull-adda",
+    "titolo": "Aspettando il Natale...Accendiamo la Pace!",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-06",
+    "luogo": "Trezzo sull'Adda e Concesa",
+    "indirizzo": "Trezzo sull'Adda",
+    "cap": null,
+    "comune": "015221",
+    "frazione": null,
+    "lat": 45.60899,
+    "lon": 9.50551,
+    "coordinateApprossimate": true,
+    "descrizione": "Il programma prevede laboratori, mercatini e concerti organizzati insieme alle realtà del territorio per animare le festività natalizie. L'iniziativa si estende a tutta la cittadinanza con appuntamenti pensati per tutte le età.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Trezzo sull'Adda",
+    "fonti": [
+      {
+        "nome": "Comune di Trezzo sull'Adda",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.trezzosulladda.mi.it/vivere-il-comune/eventi/aspettando-il-nataleaccendiamo-la-pace",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "valdobook-valdobbiadene",
+    "titolo": "ValdoBook",
+    "categoria": "bambini",
+    "inizio": "2026-12-05T10:00",
+    "fine": "2026-12-05T11:00",
+    "luogo": "Palazzo Celestino Piva",
+    "indirizzo": "Via Piva, 53",
+    "cap": null,
+    "comune": "026087",
+    "frazione": null,
+    "lat": 45.91285,
+    "lon": 12.01611,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro del gruppo di lettura in biblioteca destinato a ragazze e ragazzi dagli 11 ai 14 anni. I partecipanti si ritrovano per discutere dei libri letti, scambiarsi consigli e scoprire nuove storie, coordinati dai bibliotecari.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca",
+    "fonti": [
+      {
+        "nome": "Comune di Valdobbiadene",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.valdobbiadene.tv.it/vivere-il-comune/eventi/valdobook-2-copy-copy",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-bolle-dei-bulli-valmontone",
+    "titolo": "Le bolle dei bulli",
+    "categoria": "bambini",
+    "inizio": "2026-11-30T10:30",
+    "fine": "2026-11-30T13:00",
+    "luogo": "Istitito Comprensivo \"Cardinale Oreste Giorgi\"",
+    "indirizzo": "Via Gramsci",
+    "cap": null,
+    "comune": "058110",
+    "frazione": null,
+    "lat": 41.77015,
+    "lon": 12.9174,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa educativa presso la scuola con un processo penale simulato interpretato da alunni di classi terze. Include un approfondimento istituzionale con un tavolo di relatori per promuovere ascolto, empatia e non violenza.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Valmontone",
+        "tipo": "ufficiale",
+        "url": "https://comune.valmontone.rm.it/evento/le-bolle-dei-bulli",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatini-di-natale-della-croce-verde-viadana-viadana",
+    "titolo": "Mercatini di Natale della Croce Verde Viadana",
+    "categoria": "mercatino",
+    "inizio": "2026-11-29T10:00",
+    "fine": "2026-11-29T18:00",
+    "luogo": "Sede Croce Verde Viadana",
+    "indirizzo": "Via Grazzi Soncini",
+    "cap": null,
+    "comune": "020066",
+    "frazione": null,
+    "lat": 44.9766,
+    "lon": 10.58228,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino natalizio con stand di artigianato, hobbistica, buon cibo e vin brulé. L'evento si svolge in due fasce orarie: mattina e pomeriggio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Croce Verde Viadana",
+    "fonti": [
+      {
+        "nome": "Comune di Viadana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.viadana.mn.it/eventi",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-eletto-sguardo-viareggio",
+    "titolo": "L’eletto sguardo",
+    "categoria": "mostra",
+    "inizio": "2026-10-11T11:00",
+    "fine": "2027-04-04T19:30",
+    "luogo": "Villa Museo Paolina Bonaparte",
+    "indirizzo": "Via Machiavelli, 2 - 55049 Viareggio (LU)",
+    "cap": null,
+    "comune": "046033",
+    "frazione": null,
+    "lat": 43.85437,
+    "lon": 10.26739,
+    "coordinateApprossimate": true,
+    "descrizione": "Un percorso espositivo che attraversa le esperienze più significative dell'arte italiana del XX secolo, accogliendo 63 opere di 36 artisti della Collezione Giovanni Pieraccini, dalla Scuola Romana alle ricerche del secondo dopoguerra.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 3
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Viareggio",
+    "fonti": [
+      {
+        "nome": "Comune di Viareggio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.viareggio.lu.it/eventi/CLT-L--eletto-sguardo.html",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-libro-il-piccolo-mondo-di-landis-centallo",
+    "titolo": "Presentazione del libro Il piccolo mondo di Landis",
+    "categoria": "conferenza",
+    "inizio": "2026-12-09T20:45",
+    "fine": null,
+    "luogo": "Sala della Mappa",
+    "indirizzo": "Via Maria Isoardo, 30",
+    "cap": null,
+    "comune": "004061",
+    "frazione": null,
+    "lat": 44.48826,
+    "lon": 7.59287,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro di Laura Dalmasso dal titolo Il piccolo mondo di Landis, un appuntamento culturale aperto al pubblico presso la Sala della Mappa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Centallo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.centallo.cn.it/Eventi",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "goldoni-a-palla-ceriano-laghetto",
+    "titolo": "Goldoni a palla",
+    "categoria": "teatro",
+    "inizio": "2026-11-30T21:00",
+    "fine": null,
+    "luogo": "Sala Consiliare",
+    "indirizzo": "Piazza Lombardia",
+    "cap": null,
+    "comune": "108018",
+    "frazione": null,
+    "lat": 45.62964,
+    "lon": 9.08126,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale tratto da Gli innamorati di Carlo Goldoni, di e con Davide Lorenzo Palla, arricchito da musiche originali e costumi curati per l'occasione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ceriano Laghetto",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ceriano-laghetto.mb.it/tipi_evento/spettacolo-teatrale",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-natale-ceriano-laghetto",
+    "titolo": "Aspettando Natale",
+    "categoria": "mercatino",
+    "inizio": "2026-12-13T10:00",
+    "fine": null,
+    "luogo": "Piazza Diaz, Piazza Lombardia, Via Cadorna, Via Carducci",
+    "indirizzo": "Ceriano Laghetto",
+    "cap": null,
+    "comune": "108018",
+    "frazione": null,
+    "lat": 45.62964,
+    "lon": 9.08126,
+    "coordinateApprossimate": true,
+    "descrizione": "XVII edizione della manifestazione natalizia con mercatini, trenino per le vie del paese, punti ristoro al coperto, mostra fotografica e intrattenimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ceriano Laghetto",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ceriano-laghetto.mb.it/vivere-il-comune/eventi/aspettando-natale-3",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "zuppa-di-sasso-ceriano-laghetto",
+    "titolo": "Zuppa di sasso",
+    "categoria": "bambini",
+    "inizio": "2026-12-12T16:00",
+    "fine": null,
+    "luogo": "Biblioteca Comunale",
+    "indirizzo": "Ceriano Laghetto",
+    "cap": null,
+    "comune": "108018",
+    "frazione": null,
+    "lat": 45.62964,
+    "lon": 9.08126,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di lettura, condivisione e creatività con laboratorio per bambini, organizzato in collaborazione con la Biblioteca Comunale e merenda finale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Caritas Parrocchiale di Ceriano Laghetto",
+    "fonti": [
+      {
+        "nome": "Comune di Ceriano Laghetto",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ceriano-laghetto.mb.it/vivere-il-comune/eventi/zuppa-di-sasso",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nel-paese-di-babbo-natale-ceriano-laghetto",
+    "titolo": "Nel paese di Babbo Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-10T16:30",
+    "fine": null,
+    "luogo": "Biblioteca Comunale",
+    "indirizzo": "Ceriano Laghetto",
+    "cap": null,
+    "comune": "108018",
+    "frazione": null,
+    "lat": 45.62964,
+    "lon": 9.08126,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività di gioco-yoga e laboratorio creativo rivolta a genitori e bambini dai due anni in su, con obbligo di iscrizione e abbigliamento comodo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Nido Famiglia Cresciamo Insieme",
+    "fonti": [
+      {
+        "nome": "Comune di Ceriano Laghetto",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ceriano-laghetto.mb.it/vivere-il-comune/eventi/nel-paese-di-babbo-natale",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lavori-di-natale-ceriano-laghetto",
+    "titolo": "Lavori di Natale",
+    "categoria": "mostra",
+    "inizio": "2026-12-08",
+    "fine": null,
+    "luogo": "Centro Civico Dal Pozzo",
+    "indirizzo": "via Carso 35",
+    "cap": null,
+    "comune": "108018",
+    "frazione": null,
+    "lat": 45.62964,
+    "lon": 9.08126,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione di lavori artigianali a tema natalizio realizzati da Elvia e Anna, ospitata presso il centro civico della frazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ceriano Laghetto",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ceriano-laghetto.mb.it/vivere-il-comune/eventi/lavori-di-natale-2",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nati-per-leggere-lettura-in-biblioteca-per-bambini-3-6-anni-cisano-bergamasco",
+    "titolo": "Nati per leggere - lettura in biblioteca per bambini 3-6 anni",
+    "categoria": "bambini",
+    "inizio": "2026-12-19T14:30",
+    "fine": null,
+    "luogo": "Biblioteca",
+    "indirizzo": "Cisano Bergamasco",
+    "cap": null,
+    "comune": "016074",
+    "frazione": null,
+    "lat": 45.74868,
+    "lon": 9.46702,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura dedicata ai bambini dai 3 ai 6 anni organizzata presso la biblioteca comunale, seguita da una merenda in compagnia per tutti i partecipanti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Servizio Cultura e Biblioteca",
+    "fonti": [
+      {
+        "nome": "Comune di Cisano Bergamasco",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cisano.bg.it/vivere-il-comune/eventi/nati-per-leggere-lettura-biblioteca-per-bambini-3-6-anni",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gruppo-di-lettura-cisano-bergamasco",
+    "titolo": "Gruppo di lettura",
+    "categoria": "conferenza",
+    "inizio": "2026-12-16T20:30",
+    "fine": null,
+    "luogo": "Biblioteca comunale",
+    "indirizzo": "Cisano Bergamasco",
+    "cap": null,
+    "comune": "016074",
+    "frazione": null,
+    "lat": 45.74868,
+    "lon": 9.46702,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro del gruppo di lettura aperto a tutta la cittadinanza per discutere e condividere opinioni sull'opera intitolata I giorni di vetro di Nicoletta Verna.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Servizio Cultura e Biblioteca",
+    "fonti": [
+      {
+        "nome": "Comune di Cisano Bergamasco",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cisano.bg.it/vivere-il-comune/eventi/gruppo-di-lettura-4",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-piazza-ciserano",
+    "titolo": "Natale in Piazza",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08T09:00",
+    "fine": "2026-12-08T18:00",
+    "luogo": "Piazza Giovanni XXIII",
+    "indirizzo": "Piazza Giovanni XXIII",
+    "cap": null,
+    "comune": "016075",
+    "frazione": null,
+    "lat": 45.58543,
+    "lon": 9.59608,
+    "coordinateApprossimate": true,
+    "descrizione": "Una giornata di festa e condivisione per celebrare l'atmosfera natalizia con bancarelle, animazione, spettacoli circensi, l'accensione dell'albero e momenti conviviali per tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ciserano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ciserano.bg.it/vivere-il-comune/eventi/natale-piazza-1",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiera-di-san-nicolo-cividate-al-piano",
+    "titolo": "Fiera di San Nicolò",
+    "categoria": "mercatino",
+    "inizio": "2026-12-06T10:00",
+    "fine": "2026-12-06T18:00",
+    "luogo": "Centro Storico",
+    "indirizzo": "Cividate al Piano",
+    "cap": null,
+    "comune": "016076",
+    "frazione": null,
+    "lat": 45.54524,
+    "lon": 9.82985,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale fiera organizzata nell'ambito della rassegna del bando Lombardia Style e inserita nel palinsesto di Eco-Sistema Cultura per valorizzare il territorio e la comunità locale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione Comunale",
+    "fonti": [
+      {
+        "nome": "Comune di Cividate al Piano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cividatealpiano.bg.it/vivere-il-comune/eventi/fiera-di-san-nicolo-bando-regione-lombardia-style",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-fantasy-e-consegna-borse-di-studio-cividate-al-piano",
+    "titolo": "Concerto Fantasy e consegna borse di studio",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T20:45",
+    "fine": null,
+    "luogo": "Sala della Comunità",
+    "indirizzo": "Cividate al Piano",
+    "cap": null,
+    "comune": "016076",
+    "frazione": null,
+    "lat": 45.54524,
+    "lon": 9.82985,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale eseguito dal corpo bandistico locale, accompagnato dalla cerimonia ufficiale di consegna delle borse di studio dedicate al merito scolastico degli studenti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Corpo Bandistico San Nicolò",
+    "fonti": [
+      {
+        "nome": "Comune di Cividate al Piano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cividatealpiano.bg.it/vivere-il-comune/eventi/concerto-fantasy-cura-del-corpo-bandistico-san-nicolo-e-consegna-borse-di-studio-2025-2026",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gita-a-marostica-e-asiago-cividate-al-piano",
+    "titolo": "Gita a Marostica e Asiago",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-13",
+    "fine": null,
+    "luogo": "Pro Loco",
+    "indirizzo": "Cividate al Piano",
+    "cap": null,
+    "comune": "016076",
+    "frazione": null,
+    "lat": 45.54524,
+    "lon": 9.82985,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione turistica giornaliera aperta alla cittadinanza per visitare le località di Marostica e Asiago, organizzata in collaborazione con l'ente locale.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 36
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione Comunale",
+    "fonti": [
+      {
+        "nome": "Comune di Cividate al Piano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cividatealpiano.bg.it/vivere-il-comune/eventi/gita-marostica-e-asiago-13-dicembre-2026",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gita-a-la-spezia-e-porto-venere-cividate-al-piano",
+    "titolo": "Gita a La Spezia e Porto Venere",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-27",
+    "fine": null,
+    "luogo": "Pro Loco",
+    "indirizzo": "Cividate al Piano",
+    "cap": null,
+    "comune": "016076",
+    "frazione": null,
+    "lat": 45.54524,
+    "lon": 9.82985,
+    "coordinateApprossimate": true,
+    "descrizione": "Viaggio turistico di un giorno alla scoperta delle bellezze paesaggistiche di La Spezia e Porto Venere, con iscrizioni aperte presso la sede associativa.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 40
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione Comunale",
+    "fonti": [
+      {
+        "nome": "Comune di Cividate al Piano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cividatealpiano.bg.it/vivere-il-comune/eventi/gita-la-spezia-e-porto-venere-27-dicembre-2026",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "torna-il-castello-di-natale-a-costigliole-d-asti-per-la-sua-3-edizione-costigliole-d-asti",
+    "titolo": "Torna \"Il Castello di Natale\" a Costigliole d'Asti per la sua 3ª edizione",
+    "categoria": "mostra",
+    "inizio": "2026-12-05T10:00",
+    "fine": "2026-12-08T19:00",
+    "luogo": "Castello di Costigliole d'Asti",
+    "indirizzo": "Costigliole d'Asti",
+    "cap": null,
+    "comune": "005050",
+    "frazione": null,
+    "lat": 44.78513,
+    "lon": 8.17772,
+    "coordinateApprossimate": true,
+    "descrizione": "La 3ª edizione de \"Il Castello di Natale\" animerà le sale e gli spazi storici del Castello con un'atmosfera festiva. Ingresso libero con orario continuato dalle 10:00 alle 19:00.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Costigliole d'Asti",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.costigliole.at.it/Eventi",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gita-sulla-neve-a-cervinia-san-colombano-al-lambro",
+    "titolo": "Gita sulla neve a Cervinia",
+    "categoria": "sport",
+    "inizio": "2026-11-25",
+    "fine": "2026-12-02",
+    "luogo": "Scuola Secondaria di primo grado",
+    "indirizzo": "Via Ottavio Steffenini, 96",
+    "cap": null,
+    "comune": "015191",
+    "frazione": null,
+    "lat": 45.17884,
+    "lon": 9.48793,
+    "coordinateApprossimate": true,
+    "descrizione": "Gita in montagna a Cervinia per sciare, organizzata da San Colombano Young e Oratorio. Include pullman per il trasporto, con partenza alle 5:00 e rientro previsto alle 17:00. Costo di 35 euro a persona, skipass escluso. Posti limitati, iscrizioni tramite modulo online.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 35
+    },
+    "prenotazione": null,
+    "organizzatore": "San Colombano Young",
+    "fonti": [
+      {
+        "nome": "Comune di San Colombano al Lambro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sancolombanoallambro.mi.it/it/eventi/gita-sulla-neve",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-notte-dei-pupazzi-san-colombano-al-lambro",
+    "titolo": "La Notte dei Pupazzi",
+    "categoria": "bambini",
+    "inizio": "2026-12-11T20:30",
+    "fine": "2026-12-12T10:00",
+    "luogo": "Biblioteca comunale",
+    "indirizzo": "Via Monti, 53",
+    "cap": null,
+    "comune": "015191",
+    "frazione": null,
+    "lat": 45.17884,
+    "lon": 9.48793,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa per bambini dai 3 ai 6 anni per avvicinarli alla lettura. I bambini lasciano il proprio peluche a dormire in biblioteca tra i libri, ascoltando insieme delle storie. Il recupero del pupazzo è previsto per sabato 12 dicembre alle 10:00.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di San Colombano al Lambro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sancolombanoallambro.mi.it/it/eventi/la-notte-dei-pupazzi",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "consegna"
   }
 ]
