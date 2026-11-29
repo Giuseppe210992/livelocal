@@ -430006,5 +430006,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "odissea-i-suoni-di-ulisse-teatro-patologico-franco-parenti-milano",
+    "titolo": "Odissea – I suoni di Ulisse, del Teatro Patologico",
+    "categoria": "teatro",
+    "inizio": "2026-12-14T20:00",
+    "fine": null,
+    "luogo": "Teatro Franco Parenti",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Dopo «La Commedia Divina» e «Pinocchio – Una favola alla rovescia», il Teatro Patologico torna al Franco Parenti con uno spettacolo ispirato all'Odissea.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Patologico",
+    "fonti": [
+      {
+        "nome": "Teatro Patologico (Instagram)",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgNDZaQoCkV/",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatini-di-natale-villa-caldogno-caldogno",
+    "titolo": "Mercatini di Natale a Villa Caldogno",
+    "categoria": "mercatino",
+    "inizio": "2026-12-13T10:00",
+    "fine": "2026-12-13T19:00",
+    "luogo": "Villa Caldogno",
+    "indirizzo": "via Zanella 3, Caldogno",
+    "cap": null,
+    "comune": "024018",
+    "frazione": null,
+    "lat": 45.61121,
+    "lon": 11.51286,
+    "coordinateApprossimate": true,
+    "descrizione": "Oltre 130 bancarelle nel parco della villa palladiana, concerto di Natale alle 10:30, laboratori per bambini dalle 15, arrivo di Babbo Natale verso le 16, tour guidati «Il Natale nel Rinascimento» e stand gastronomico. In caso di maltempo la manifestazione è annullata.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Caldogno",
+    "fonti": [
+      {
+        "nome": "Pro Loco Caldogno (Instagram)",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgKu-gqoWlS/",
+        "consultata": "2026-11-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-29",
+    "inseritoDa": "ia"
   }
 ]
