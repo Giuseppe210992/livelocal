@@ -441292,5 +441292,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-30",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatini-di-natale-sant-ambrogio-sul-garigliano-2026",
+    "titolo": "Mercatini di Natale a Sant'Ambrogio sul Garigliano",
+    "categoria": "mercatino",
+    "inizio": "2026-12-05T16:00",
+    "fine": "2026-12-06T20:00",
+    "luogo": "Piazza San Biagio e Piazza Cadorna",
+    "indirizzo": "Piazza San Biagio, Sant'Ambrogio sul Garigliano",
+    "cap": null,
+    "comune": "060065",
+    "frazione": null,
+    "lat": 41.3913,
+    "lon": 13.8632,
+    "coordinateApprossimate": true,
+    "descrizione": "Due giorni di mercatini natalizi con artigianato, gastronomia, animazione musicale, attività per bambini e villaggio di Babbo Natale. Sabato dalle 16:00, domenica dalle 10:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sant'Ambrogio sul Garigliano",
+    "fonti": [
+      {
+        "nome": "Visit Ciociaria",
+        "tipo": "ufficiale",
+        "url": "https://visitciociaria.com/eventi/i-mercatini-di-natale-2026-santambrogio-sul-garigliano",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatini-di-natale-torre-le-nocelle-2026",
+    "titolo": "Mercatini di Natale alle Casaline di Torre Le Nocelle",
+    "categoria": "mercatino",
+    "inizio": "2026-12-04T15:30",
+    "fine": "2026-12-08T21:30",
+    "luogo": "Casaline",
+    "indirizzo": "Centro storico, Torre Le Nocelle",
+    "cap": null,
+    "comune": "064110",
+    "frazione": null,
+    "lat": 41.03,
+    "lon": 14.921,
+    "coordinateApprossimate": true,
+    "descrizione": "Cinque giorni di mercatini con prodotti tipici, aziende vitivinicole, artisti di strada, Babbo Natale e i suoi elfi. Inaugurazione il 4 dicembre alle 15:30; l'8 dicembre apertura dalle 10:30. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Torre Le Nocelle e Pro Loco Torre Le Nocelle APS",
+    "fonti": [
+      {
+        "nome": "Corriere dell'Irpinia",
+        "tipo": "stampa",
+        "url": "https://corriereirpinia.it/torre-le-nocelle-si-accende-con-la-magia-dei-mercatini-di-natale",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "accensione-albero-di-natale-auditorium-parco-della-musica-roma",
+    "titolo": "Accensione dell'albero di Natale e Auditorium Christmas Lights",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-06T18:00",
+    "fine": "2026-12-06T20:00",
+    "luogo": "Cavea e Giardini Pensili, Auditorium Parco della Musica",
+    "indirizzo": "Viale Pietro de Coubertin 30, Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.9283,
+    "lon": 12.473,
+    "coordinateApprossimate": true,
+    "descrizione": "Accensione dell'albero di Natale in Cavea e avvio dell'installazione luminosa «Auditorium Christmas Lights» nei Giardini Pensili, a ingresso libero. Apre il programma gratuito «Natale sotto l'Albero».",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Primanotizie",
+        "tipo": "stampa",
+        "url": "https://primanotizie.it/2026/11/26/auditorium-parco-musica-celebra-natale",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
   }
 ]
