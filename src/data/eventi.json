@@ -452966,5 +452966,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-30",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-inkinen-teatro-di-san-carlo-napoli-2026-12-13",
+    "titolo": "Concerto Inkinen al Teatro di San Carlo",
+    "categoria": "concerto",
+    "inizio": "2026-12-13",
+    "fine": "2026-12-13",
+    "luogo": "Teatro di San Carlo",
+    "indirizzo": "Via San Carlo 98, Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.8375,
+    "lon": 14.2497,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto sinfonico dell'Orchestra del Teatro di San Carlo nella stagione 2026-27. Orario e programma non indicati nel calendario.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro di San Carlo",
+    "fonti": [
+      {
+        "nome": "Vivaticket - Teatro San Carlo",
+        "tipo": "ufficiale",
+        "url": "https://teatrosancarlo.vivaticket.it/en/location/teatro-san-carlo/16565",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "gala-domingo-teatro-di-san-carlo-napoli-2026-12-17",
+    "titolo": "Gala Domingo al Teatro di San Carlo",
+    "categoria": "concerto",
+    "inizio": "2026-12-17",
+    "fine": "2026-12-17",
+    "luogo": "Teatro di San Carlo",
+    "indirizzo": "Via San Carlo 98, Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.8375,
+    "lon": 14.2497,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di gala di musica classica al San Carlo, nel cartellone 2026-27. Orario e programma non indicati nel calendario.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro di San Carlo",
+    "fonti": [
+      {
+        "nome": "Vivaticket - Teatro San Carlo",
+        "tipo": "ufficiale",
+        "url": "https://teatrosancarlo.vivaticket.it/en/location/teatro-san-carlo/16565",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatino-di-natale-di-piazza-navona-roma-2026",
+    "titolo": "Mercatino di Natale di Piazza Navona",
+    "categoria": "mercatino",
+    "inizio": "2026-12-01",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Navona",
+    "indirizzo": "Piazza Navona, Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.8992,
+    "lon": 12.4731,
+    "coordinateApprossimate": true,
+    "descrizione": "Il mercatino natalizio più celebre di Roma, con bancarelle di dolci, giocattoli e decorazioni, fino alla Befana del 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roma Capitale",
+    "fonti": [
+      {
+        "nome": "Sky TG24",
+        "tipo": "stampa",
+        "url": "https://tg24.sky.it/lifestyle/2026/11/08/mercatini-natale-roma-2026",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
   }
 ]
