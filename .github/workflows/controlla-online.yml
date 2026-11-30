@@ -1,0 +1,33 @@
+# Controlla il sito VERO, online, dopo ogni pubblicazione e una volta al giorno.
+# Se manca la mappa, una pagina non risponde o in una regione grande non ci sono eventi nei prossimi 7 giorni,
+# l'azione risulta FALLITA e GitHub manda l'email a Giuseppe. Soglie e controlli: scripts/controlla-online.mjs.
+name: Controlla il sito online
+
+on:
+  workflow_run:
+    workflows: ['Pubblica il sito']
+    types: [completed]
+  schedule:
+    - cron: '50 4 * * *'   # ogni giorno, anche se nessuno pubblica
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: controlla-online
+  cancel-in-progress: true
+
+jobs:
+  controlla:
+    # Dopo una pubblicazione FALLITA ci pensa già GitHub a scrivere: qui si controlla solo quando è andata bene.
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Controlla il sito online
+        run: node scripts/controlla-online.mjs
