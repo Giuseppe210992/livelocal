@@ -444731,5 +444731,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-30",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "people-places-things-cose-posti-e-persone-teatro-mercadante-napoli",
+    "titolo": "People, Places & Things - Cose, posti e persone, regia di Pierfrancesco Favino",
+    "categoria": "teatro",
+    "inizio": "2026-12-01",
+    "fine": "2026-12-06",
+    "luogo": "Teatro Mercadante",
+    "indirizzo": "Piazza Municipio 1, Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.8383,
+    "lon": 14.2523,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo diretto da Pierfrancesco Favino al Teatro Mercadante dall'1 al 6 dicembre. Orari: 1/12 ore 20:30, 2 e 3/12 ore 17:00, 4/12 ore 20:30, 5/12 ore 19:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro di Napoli - Teatro Nazionale",
+    "fonti": [
+      {
+        "nome": "Teatro di Napoli",
+        "tipo": "ufficiale",
+        "url": "https://teatrodinapoli.it/evento/people-places-things-cose-posti-e-persone",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "franciscus-simone-cristicchi-teatro-quirino-roma",
+    "titolo": "Simone Cristicchi in Franciscus. Il folle che parlava agli uccelli",
+    "categoria": "teatro",
+    "inizio": "2026-12-03",
+    "fine": "2026-12-08",
+    "luogo": "Teatro Quirino",
+    "indirizzo": "Via delle Vergini 7, Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.8995,
+    "lon": 12.4832,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale di Simone Cristicchi dedicato a San Francesco, con riflessioni, domande e canzoni inedite. Repliche dal 3 all'8 dicembre al Teatro Quirino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Simone Cristicchi",
+    "fonti": [
+      {
+        "nome": "Sito di Simone Cristicchi",
+        "tipo": "organizzatore",
+        "url": "https://www.simonecristicchi.it/events/franciscus-il-folle-che-parlava-agli-uccelli-roma-quirino-5-12/",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
   }
 ]
