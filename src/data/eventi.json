@@ -441060,5 +441060,237 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-30",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-medium-marta-cuscuna-piccolo-teatro-studio-melato-milano",
+    "titolo": "La Medium di Marta Cuscunà",
+    "categoria": "teatro",
+    "inizio": "2026-12-10",
+    "fine": "2026-12-20",
+    "luogo": "Teatro Studio Melato",
+    "indirizzo": "Via Rivoli 6, Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.4684,
+    "lon": 9.173,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di mentalismo femminista ispirato alla storia vera di Hersilie Rouy, donna rinchiusa in manicomio. In scena Marta Cuscunà, 75 minuti senza intervallo. Repliche dal 10 al 20 dicembre.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 42
+    },
+    "prenotazione": null,
+    "organizzatore": "Piccolo Teatro di Milano",
+    "fonti": [
+      {
+        "nome": "Piccolo Teatro di Milano",
+        "tipo": "ufficiale",
+        "url": "https://piccoloteatro.org/it/2026-2027/la-medium",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "stagione-sinfonica-5-concerto-renzetti-baglini-trieste",
+    "titolo": "Stagione Sinfonica: 5° concerto con Donato Renzetti e Maurizio Baglini",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T20:00",
+    "fine": "2026-12-18T22:00",
+    "luogo": "Teatro Verdi",
+    "indirizzo": "Riva del Mandracchio 2, Trieste",
+    "cap": null,
+    "comune": "032006",
+    "frazione": null,
+    "lat": 45.6496,
+    "lon": 13.7701,
+    "coordinateApprossimate": true,
+    "descrizione": "Quinto concerto della stagione sinfonica del Teatro Verdi: sul podio Donato Renzetti, al pianoforte Maurizio Baglini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Lirico Giuseppe Verdi di Trieste",
+    "fonti": [
+      {
+        "nome": "Teatro Verdi Trieste",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroverdi-trieste.com/it/",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presentazione-balletto-lo-schiaccianoci-teatro-verdi-trieste",
+    "titolo": "Presentazione del balletto «Lo Schiaccianoci»",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04T18:00",
+    "fine": "2026-12-04T19:00",
+    "luogo": "Sala Victor de Sabata, Ridotto del Teatro Verdi",
+    "indirizzo": "Riva del Mandracchio 2, Trieste",
+    "cap": null,
+    "comune": "032006",
+    "frazione": null,
+    "lat": 45.6496,
+    "lon": 13.7701,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro di presentazione del balletto Lo Schiaccianoci, in scena a Trieste dal 10 al 13 dicembre con il Balletto del Teatro di San Carlo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Lirico Giuseppe Verdi di Trieste",
+    "fonti": [
+      {
+        "nome": "Teatro Verdi Trieste",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroverdi-trieste.com/it/",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "lo-schiaccianoci-balletto-san-carlo-teatro-verdi-trieste-12-10",
+    "titolo": "Lo Schiaccianoci - Balletto del Teatro di San Carlo",
+    "categoria": "teatro",
+    "inizio": "2026-12-10",
+    "fine": "2026-12-10",
+    "luogo": "Teatro Verdi",
+    "indirizzo": "Riva del Mandracchio 2, Trieste",
+    "cap": null,
+    "comune": "032006",
+    "frazione": null,
+    "lat": 45.6496,
+    "lon": 13.7701,
+    "coordinateApprossimate": true,
+    "descrizione": "Il balletto di Čajkovskij con il Balletto del Teatro di San Carlo di Napoli, al Teatro Verdi. Recita del 10 dicembre; l'orario è sul sito del teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Lirico Giuseppe Verdi di Trieste",
+    "fonti": [
+      {
+        "nome": "Teatro Verdi Trieste",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroverdi-trieste.com/it/",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "lo-schiaccianoci-balletto-san-carlo-teatro-verdi-trieste-12-11",
+    "titolo": "Lo Schiaccianoci - Balletto del Teatro di San Carlo",
+    "categoria": "teatro",
+    "inizio": "2026-12-11",
+    "fine": "2026-12-11",
+    "luogo": "Teatro Verdi",
+    "indirizzo": "Riva del Mandracchio 2, Trieste",
+    "cap": null,
+    "comune": "032006",
+    "frazione": null,
+    "lat": 45.6496,
+    "lon": 13.7701,
+    "coordinateApprossimate": true,
+    "descrizione": "Il balletto di Čajkovskij con il Balletto del Teatro di San Carlo di Napoli, al Teatro Verdi. Recita del 11 dicembre; l'orario è sul sito del teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Lirico Giuseppe Verdi di Trieste",
+    "fonti": [
+      {
+        "nome": "Teatro Verdi Trieste",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroverdi-trieste.com/it/",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "lo-schiaccianoci-balletto-san-carlo-teatro-verdi-trieste-12-12",
+    "titolo": "Lo Schiaccianoci - Balletto del Teatro di San Carlo",
+    "categoria": "teatro",
+    "inizio": "2026-12-12",
+    "fine": "2026-12-12",
+    "luogo": "Teatro Verdi",
+    "indirizzo": "Riva del Mandracchio 2, Trieste",
+    "cap": null,
+    "comune": "032006",
+    "frazione": null,
+    "lat": 45.6496,
+    "lon": 13.7701,
+    "coordinateApprossimate": true,
+    "descrizione": "Il balletto di Čajkovskij con il Balletto del Teatro di San Carlo di Napoli, al Teatro Verdi. Recita del 12 dicembre; l'orario è sul sito del teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Lirico Giuseppe Verdi di Trieste",
+    "fonti": [
+      {
+        "nome": "Teatro Verdi Trieste",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroverdi-trieste.com/it/",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "lo-schiaccianoci-balletto-san-carlo-teatro-verdi-trieste-12-13",
+    "titolo": "Lo Schiaccianoci - Balletto del Teatro di San Carlo",
+    "categoria": "teatro",
+    "inizio": "2026-12-13",
+    "fine": "2026-12-13",
+    "luogo": "Teatro Verdi",
+    "indirizzo": "Riva del Mandracchio 2, Trieste",
+    "cap": null,
+    "comune": "032006",
+    "frazione": null,
+    "lat": 45.6496,
+    "lon": 13.7701,
+    "coordinateApprossimate": true,
+    "descrizione": "Il balletto di Čajkovskij con il Balletto del Teatro di San Carlo di Napoli, al Teatro Verdi. Recita del 13 dicembre; l'orario è sul sito del teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Lirico Giuseppe Verdi di Trieste",
+    "fonti": [
+      {
+        "nome": "Teatro Verdi Trieste",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroverdi-trieste.com/it/",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
   }
 ]
