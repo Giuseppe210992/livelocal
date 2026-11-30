@@ -445325,5 +445325,171 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-30",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-orchestra-barocca-di-bologna-palazzo-pepoli-2026-12-13",
+    "titolo": "Concerto di Natale dell'Orchestra Barocca di Bologna a Palazzo Pepoli",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T11:30",
+    "fine": "2026-12-13T13:00",
+    "luogo": "Palazzo Pepoli - Museo della Storia di Bologna",
+    "indirizzo": "Via Castiglione 10, Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Gloria RV 588 di Vivaldi e il Dixit Dominus di Aldrovandini con l'Orchestra Barocca di Bologna e l'Ensemble Vocale OBB, concertazione di Paolo Faldi. Il biglietto (17 euro, ridotto 12) include l'ingresso al museo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 17
+    },
+    "prenotazione": null,
+    "organizzatore": "Bologna Festival",
+    "fonti": [
+      {
+        "nome": "Bologna Festival",
+        "tipo": "ufficiale",
+        "url": "https://www.bolognafestival.it/it/concerti-bologna-2026/palazzo-pepoli-in-musica-2026/concerto-di-natale-obb/",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "lughe-e-istella-concerto-natalizio-cattedrale-nuoro-2026-12-01",
+    "titolo": "Lughe 'e Istella: concerto di Natale nella Cattedrale di Nuoro",
+    "categoria": "concerto",
+    "inizio": "2026-12-01T20:00",
+    "fine": "2026-12-01T21:00",
+    "luogo": "Cattedrale di Santa Maria della Neve",
+    "indirizzo": "Nuoro",
+    "cap": null,
+    "comune": "114027",
+    "frazione": null,
+    "lat": 40.33944,
+    "lon": 9.29952,
+    "coordinateApprossimate": true,
+    "descrizione": "Un'ora di musica e parole con Peppino Bande, Carlo Crisponi, Gianbattista Longu e Roberto Tangianu alle launeddas, organizzato con la Diocesi di Nuoro. Apre il tour natalizio di «Lughe 'e Istella».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Diocesi di Nuoro",
+    "fonti": [
+      {
+        "nome": "Sardegna Live",
+        "tipo": "stampa",
+        "url": "https://sardegnalive.net/in-sardegna/lughe-e-istella-a-nuoro-una-luce-per-il-natale-b4wa1p1j",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatini-di-natale-santa-maria-degli-angeli-assisi-2026",
+    "titolo": "Mercatini di Natale a Santa Maria degli Angeli",
+    "categoria": "mercatino",
+    "inizio": "2026-12-05",
+    "fine": "2026-12-20",
+    "luogo": "Piazza Garibaldi",
+    "indirizzo": "Piazza Garibaldi, Santa Maria degli Angeli, Assisi",
+    "cap": null,
+    "comune": "054001",
+    "frazione": null,
+    "lat": 43.0861,
+    "lon": 12.62518,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatini di Natale con artigianato e idee regalo accanto alla Basilica, dal 5 al 20 dicembre, tutti i giorni dalle 10 alle 19. Nei weekend ci sono anche espositori esterni (9-17). Fanno parte del «Natale ad Assisi».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco di Santa Maria degli Angeli",
+    "fonti": [
+      {
+        "nome": "Eventi Assisi",
+        "tipo": "ufficiale",
+        "url": "https://visit-assisi.it/eventi/evento/natale-ad-assisi-2026-mercatini-di-natale-a-santa-maria-degli-angeli",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "l-anno-che-verra-teatro-valli-reggio-emilia",
+    "titolo": "L'anno che verrà: l'opera su Lucio Dalla al Teatro Valli",
+    "categoria": "teatro",
+    "inizio": "2026-12-18",
+    "fine": "2026-12-20",
+    "luogo": "Teatro Valli",
+    "indirizzo": "Piazza Martiri del 7 Luglio, Reggio nell'Emilia",
+    "cap": null,
+    "comune": "035033",
+    "frazione": null,
+    "lat": 44.69741,
+    "lon": 10.63445,
+    "coordinateApprossimate": true,
+    "descrizione": "L'opera dedicata a Lucio Dalla in scena al Teatro Valli il 18, 19 e 20 dicembre, seconda tappa della tournée dopo il debutto a Ferrara. Gli orari non sono indicati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Valli",
+    "fonti": [
+      {
+        "nome": "ANSA",
+        "tipo": "stampa",
+        "url": "https://ansa.it/emiliaromagna/notizie/2026/11/26/lanno-che-verra-lopera-dedicata-a-lucio-dalla-debutta-a-ferrara-e-poi_92db19c4-2584-4d00-baf0-06ba8292e164.html",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "l-anno-che-verra-teatro-alighieri-ravenna",
+    "titolo": "L'anno che verrà: l'opera su Lucio Dalla al Teatro Alighieri",
+    "categoria": "teatro",
+    "inizio": "2026-12-22",
+    "fine": "2026-12-23",
+    "luogo": "Teatro Alighieri",
+    "indirizzo": "Via Mariani 2, Ravenna",
+    "cap": null,
+    "comune": "039014",
+    "frazione": null,
+    "lat": 44.41269,
+    "lon": 12.19304,
+    "coordinateApprossimate": true,
+    "descrizione": "L'opera dedicata a Lucio Dalla in scena al Teatro Alighieri il 22 e 23 dicembre, nella tournée dopo il debutto a Ferrara. Gli orari non sono indicati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Alighieri",
+    "fonti": [
+      {
+        "nome": "ANSA",
+        "tipo": "stampa",
+        "url": "https://ansa.it/emiliaromagna/notizie/2026/11/26/lanno-che-verra-lopera-dedicata-a-lucio-dalla-debutta-a-ferrara-e-poi_92db19c4-2584-4d00-baf0-06ba8292e164.html",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
   }
 ]
