@@ -452504,5 +452504,137 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-notte-di-natale-concerto-per-bambini-teatro-di-corte-monza",
+    "titolo": "La Notte di Natale: concerto per bambini al Teatro di Corte",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T11:00",
+    "fine": "2026-12-13T12:30",
+    "luogo": "Teatro di Corte della Reggia di Monza",
+    "indirizzo": "Viale Brianza 2, Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto-spettacolo con merenda per bambini e famiglie, nella rassegna «Natale in Villa Reale».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Villa Reale di Monza",
+    "fonti": [
+      {
+        "nome": "in-Lombardia",
+        "tipo": "ufficiale",
+        "url": "https://in-lombardia.it/evento/natale-villa-reale-1",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-verita-baroque-teatro-di-corte-monza",
+    "titolo": "Concerto di Natale con Verità Baroque",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T16:30",
+    "fine": "2026-12-13T18:00",
+    "luogo": "Teatro di Corte della Reggia di Monza",
+    "indirizzo": "Viale Brianza 2, Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Musiche natalizie del Settecento con capolavori di Vivaldi, Corelli e Torelli, accompagnate da un aperitivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Villa Reale di Monza",
+    "fonti": [
+      {
+        "nome": "in-Lombardia",
+        "tipo": "ufficiale",
+        "url": "https://in-lombardia.it/evento/natale-villa-reale-1",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-cielo-che-canta-musica-e-stravaganze-villa-reale-monza-12-16",
+    "titolo": "Musica e Stravaganze: Il Cielo che canta",
+    "categoria": "concerto",
+    "inizio": "2026-12-16T17:00",
+    "fine": "2026-12-16T18:30",
+    "luogo": "Salone d'Onore, Villa Reale di Monza",
+    "indirizzo": "Viale Brianza 1, Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Musica barocca e simbolismo degli uccelli, tra melodie ispirate al loro canto e suggestioni spirituali legate al Natale. Replica alle 21:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Villa Reale di Monza",
+    "fonti": [
+      {
+        "nome": "in-Lombardia",
+        "tipo": "ufficiale",
+        "url": "https://in-lombardia.it/evento/natale-villa-reale-1",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-il-natale-la-speranza-teatro-sociale-bergamo-2026-12-27",
+    "titolo": "Concerto di Natale: Il Natale, la speranza",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T15:30",
+    "fine": "2026-12-27T17:30",
+    "luogo": "Teatro Sociale",
+    "indirizzo": "Via Bartolomeo Colleoni 4, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale diretto da Mario Mora con I Piccoli Musici: brani di Mendelssohn e Schubert, composizioni di Ilse Weber, una cantata di Zuccante su testo di Tagore e canti di Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Donizetti",
+    "fonti": [
+      {
+        "nome": "Teatro Donizetti (Vivaticket)",
+        "tipo": "ufficiale",
+        "url": "https://teatrodonizetti.vivaticket.it/it/event/concerto-di-natale-il-natale-la-speranza/306330",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
   }
 ]
