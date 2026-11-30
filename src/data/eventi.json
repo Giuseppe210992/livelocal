@@ -447015,5 +447015,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-11-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-gospel-corona-gospel-choir-cine-teatro-odeon-reggio-calabria",
+    "titolo": "Concerto di Natale Gospel con il Corona Gospel Choir all'Odeon",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T20:30",
+    "fine": "2026-12-19T22:30",
+    "luogo": "Cine Teatro Odeon",
+    "indirizzo": "Via Francesco Cananzi, Reggio Calabria",
+    "cap": null,
+    "comune": "080063",
+    "frazione": null,
+    "lat": 38.11279,
+    "lon": 15.71818,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel natalizio con il Corona Gospel Choir, ultimo appuntamento della rassegna «Il Sentiero Incantato verso Natale». Parte dell'incasso va in beneficenza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cine Teatro Odeon",
+    "fonti": [
+      {
+        "nome": "Ci vediamo in Calabria",
+        "tipo": "stampa",
+        "url": "https://civediamoincalabria.it/eventi/gospel-concerto-di-natale",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-incanto-quartet-teatro-cilea-reggio-calabria-2026-12-22",
+    "titolo": "Concerto di Natale al Teatro Cilea con Incanto Quartet",
+    "categoria": "concerto",
+    "inizio": "2026-12-22T21:00",
+    "fine": "2026-12-22T23:00",
+    "luogo": "Teatro Francesco Cilea",
+    "indirizzo": "Corso Garibaldi 325, Reggio Calabria",
+    "cap": null,
+    "comune": "080063",
+    "frazione": null,
+    "lat": 38.11279,
+    "lon": 15.71818,
+    "coordinateApprossimate": true,
+    "descrizione": "Le quattro voci dell'Incanto Quartet con l'Orchestra del Conservatorio «Cilea»: un programma natalizio tra lirica e crossover sinfonico, nella rassegna «L'eleganza dell'Arte». Il prezzo non è ancora comunicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Publidema Eventi Musicali",
+    "fonti": [
+      {
+        "nome": "Ci vediamo in Calabria",
+        "tipo": "stampa",
+        "url": "https://civediamoincalabria.it/eventi/concerto-di-natale-2026-al-teatro-cilea-di-reggio-calabria-incanto-quartet-e-conservatorio",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "erat-lux-vera-concerto-chiesa-beata-vergine-del-soccorso-trieste",
+    "titolo": "«Erat lux vera veniens in mundum»: concerto meditativo di Avvento",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T17:00",
+    "fine": "2026-12-19T18:30",
+    "luogo": "Chiesa della Beata Vergine del Soccorso",
+    "indirizzo": "Piazzetta Santa Lucia 1, Trieste",
+    "cap": null,
+    "comune": "032006",
+    "frazione": null,
+    "lat": 45.66377,
+    "lon": 13.79869,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto meditativo con Alessandra Esposito all'organo, Luca Bellodi alla tromba, Athena Picech al violino, il gruppo vocale LeSandrine e il Coro Montasio della SAG-CAI di Trieste.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Chiesa della Beata Vergine del Soccorso",
+    "fonti": [
+      {
+        "nome": "Trieste Cafe",
+        "tipo": "stampa",
+        "url": "https://triestecafe.it/eventi/trieste-organo-tromba-e-voci-corali-per-il-natale-concerto-meditativo-alla-beata-vergine-del-soccorso-2026-11-30",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
   }
 ]
