@@ -197,7 +197,9 @@ export async function avviaEsplora(): Promise<void> {
     el.giorni.innerHTML = bottoni.join('');
     el.altraData.value = /^\d{4}-/.test(giorno) ? giorno : '';
     // Porta in vista il giorno scelto nella striscia
-    el.giorni.querySelector<HTMLElement>('[aria-pressed="true"]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+    // (si sposta solo la striscia, mai la pagina: scrollIntoView farebbe saltare la home più in basso)
+    const scelto = el.giorni.querySelector<HTMLElement>('[aria-pressed="true"]');
+    if (scelto) el.giorni.scrollLeft = scelto.offsetLeft - (el.giorni.clientWidth - scelto.offsetWidth) / 2;
   }
 
   const testoPopup = (e: EventoMappa & { km?: number }) =>

@@ -306,6 +306,13 @@ main li { margin-bottom: .35rem; }
 #invia:disabled { opacity: .6; cursor: not-allowed; }
 
 /* Avviso «possono esserci errori» e pulsante che sembra un collegamento */
+.mappa-home { margin: 0 0 20px; }
+.mappa-home__titolo { font-size: 1.15rem; margin: 0 0 8px; }
+.esplora--compatta { display: flex; flex-direction: column; }
+.esplora--compatta .mappa { order: -1; height: 46vh; min-height: 280px; max-height: 460px; margin-top: 0; }
+.esplora--compatta .nota-mappa, .esplora--compatta .mappa-intera { order: -1; }
+.esplora--compatta .filtro { margin-bottom: 8px; }
+.mappa-intera { margin: 4px 0 0; font-weight: 600; }
 .nota-mappa { font-size: .85rem; color: var(--tenue); margin: 6px 0 0; }
 .nota-mappa:empty { display: none; }
 .elenco .altri { list-style: none; text-align: center; padding: 8px 0 4px; }

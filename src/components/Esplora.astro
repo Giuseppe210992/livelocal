@@ -8,17 +8,18 @@ import { prossimi } from '../lib/eventi';
 import { href } from '../lib/sito';
 
 const ELENCO_SENZA_JS = 30;
-interface Props { posizioneInEvidenza?: boolean }
-const { posizioneInEvidenza = false } = Astro.props;
+// compatta: versione per la home. Mappa in alto, giorni e posizione sotto; senza elenco (nella home c'è già la ricerca).
+interface Props { posizioneInEvidenza?: boolean; compatta?: boolean }
+const { posizioneInEvidenza = false, compatta = false } = Astro.props;
 
 ---
-<div class="esplora" data-posizione-in-evidenza={posizioneInEvidenza ? 'si' : 'no'} data-luoghi={href('/comuni.json')} data-eventi={href('/mappa-eventi.json')}>
+<div class:list={['esplora', { 'esplora--compatta': compatta }]} data-posizione-in-evidenza={posizioneInEvidenza ? 'si' : 'no'} data-luoghi={href('/comuni.json')} data-eventi={href('/mappa-eventi.json')}>
   <section class="filtro" aria-labelledby="titolo-quando">
     <h2 id="titolo-quando" class="filtro__titolo">Quando</h2>
     <div class="giorni" id="giorni" role="group" aria-label="Scegli il giorno">
       <!-- I pulsanti dei giorni li crea lo script -->
     </div>
-    <label class="altra-data">
+    <label class="altra-data" hidden={compatta}>
       Altra data
       <input type="date" id="altra-data" />
     </label>
@@ -49,10 +50,11 @@ const { posizioneInEvidenza = false } = Astro.props;
     <noscript><p class="vuoto">Per vedere la mappa serve JavaScript. Qui sotto trovi comunque tutti i prossimi eventi.</p></noscript>
   </div>
   <p class="nota-mappa" id="nota-mappa" aria-live="polite"></p>
+  {compatta && <p class="mappa-intera"><a href={href('/mappa/')}>Apri la mappa a schermo intero e con l'elenco →</a></p>}
 
-  <h2 id="titolo-risultati" aria-live="polite">Prossimi eventi</h2>
-  <p class="nota-errori">Gli eventi arrivano da fonti pubbliche e da chi organizza: possono esserci errori. Prima di partire controlla con chi organizza.</p>
-  <ul class="elenco" id="risultati">
+  <h2 id="titolo-risultati" aria-live="polite" hidden={compatta}>Prossimi eventi</h2>
+  <p class="nota-errori" hidden={compatta}>Gli eventi arrivano da fonti pubbliche e da chi organizza: possono esserci errori. Prima di partire controlla con chi organizza.</p>
+  <ul class="elenco" id="risultati" hidden={compatta}>
     {prossimi().slice(0, ELENCO_SENZA_JS).map((e) => <SchedaEvento evento={e} />)}
   </ul>
 </div>
