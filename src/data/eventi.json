@@ -462897,5 +462897,137 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-nel-duomo-di-pietrasanta-2026-12-13",
+    "titolo": "Concerto di Natale nel Duomo di Pietrasanta",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T17:00",
+    "fine": "2026-12-13T18:30",
+    "luogo": "Duomo di San Martino",
+    "indirizzo": "Piazza del Duomo, Pietrasanta",
+    "cap": null,
+    "comune": "046024",
+    "frazione": null,
+    "lat": 43.95968,
+    "lon": 10.22025,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale con il tenore Mario Greco e Carl Philipp Fromherz all'organo. Ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pietrasanta",
+    "fonti": [
+      {
+        "nome": "Versilia in Tasca",
+        "tipo": "stampa",
+        "url": "https://versiliaintasca.it/articoli/borghi-versilia-storica-inverno",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "due-natali-ambaradan-teatro-ragazzi-auditorium-molinella-2026-12-13",
+    "titolo": "Due Natali: spettacolo di Natale per tutta la famiglia a Molinella",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T16:30",
+    "fine": "2026-12-13T18:00",
+    "luogo": "Teatro Auditorium di Molinella",
+    "indirizzo": "Molinella",
+    "cap": null,
+    "comune": "037039",
+    "frazione": null,
+    "lat": 44.60847,
+    "lon": 11.68591,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo di Natale di Ambaradan Teatro Ragazzi per tutta la famiglia, seguito da una merenda per tutti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ambaradan Teatro Ragazzi",
+    "fonti": [
+      {
+        "nome": "BolognaToday",
+        "tipo": "stampa",
+        "url": "https://bolognatoday.it/eventi/teatro/teatro-ragazzi-due-natali-teatro-molinella.html",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "un-magico-natale-con-carolina-teatro-lirico-gaber-milano-2026-12-13",
+    "titolo": "Un magico Natale con Carolina al Teatro Lirico Gaber",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T15:00",
+    "fine": "2026-12-13T16:30",
+    "luogo": "Teatro Lirico Giorgio Gaber",
+    "indirizzo": "Via Larga 14, Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Show musicale di Natale per bambini e famiglie con Carolina, domenica 13 dicembre con due spettacoli, alle 15:00 e alle 18:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Lirico Giorgio Gaber",
+    "fonti": [
+      {
+        "nome": "Mondo Milano",
+        "tipo": "stampa",
+        "url": "https://mondomilano.it/eventi/teatro/un-magico-natale-con-carolina-milano-2026",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "a-christmas-carol-musical-teatro-carcano-milano-2026-12-23",
+    "titolo": "A Christmas Carol Musical al Teatro Carcano",
+    "categoria": "teatro",
+    "inizio": "2026-12-23",
+    "fine": "2026-12-27",
+    "luogo": "Teatro Carcano",
+    "indirizzo": "Corso di Porta Romana 63, Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Versione musicale del racconto di Dickens, in scena dal 23 al 27 dicembre. Gli orari non sono indicati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Carcano",
+    "fonti": [
+      {
+        "nome": "Eventi Milano",
+        "tipo": "stampa",
+        "url": "https://eventimilano.it/event/a-christmas-carol-musical-milano-teatro-carcano-2026",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
