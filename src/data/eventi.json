@@ -470480,5 +470480,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ruoli-secondari-ozpetek-teatro-abc-catania-2026-12-02",
+    "titolo": "Ruoli secondari di Ferzan Özpetek al Teatro Abc",
+    "categoria": "teatro",
+    "inizio": "2026-12-02",
+    "fine": "2026-12-13",
+    "luogo": "Teatro Abc",
+    "indirizzo": "Via Sant'Anna 11, Catania",
+    "cap": null,
+    "comune": "087015",
+    "frazione": null,
+    "lat": 37.44224,
+    "lon": 15.03593,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale diretto da Ferzan Özpetek, prodotto da Nuovo Teatro di Marco Balsamo, in scena dal 2 al 13 dicembre. Orari non indicati dalla fonte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nuovo Teatro",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Sicilia",
+        "tipo": "stampa",
+        "url": "https://qds.it/ruoli-secondari-spettacolo-ferzan-ozpetek-abc-catania-palermo",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "ruoli-secondari-ozpetek-teatro-golden-palermo-2026-12-08",
+    "titolo": "Ruoli secondari di Ferzan Özpetek al Teatro Golden",
+    "categoria": "teatro",
+    "inizio": "2026-12-08",
+    "fine": "2026-12-10",
+    "luogo": "Teatro Golden",
+    "indirizzo": "Via Terrasanta 60, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale diretto da Ferzan Özpetek, prodotto da Nuovo Teatro di Marco Balsamo, in scena dal 8 al 10 dicembre. Orari non indicati dalla fonte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nuovo Teatro",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Sicilia",
+        "tipo": "stampa",
+        "url": "https://qds.it/ruoli-secondari-spettacolo-ferzan-ozpetek-abc-catania-palermo",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
