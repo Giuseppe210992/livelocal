@@ -468649,5 +468649,107 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "tosca-feminae-sala-sinopoli-auditorium-parco-della-musica-roma-2026-12-07",
+    "titolo": "Tosca: Feminae in Sala Sinopoli",
+    "categoria": "teatro",
+    "inizio": "2026-12-07T20:00",
+    "fine": "2026-12-07T22:00",
+    "luogo": "Auditorium Parco della Musica, Sala Sinopoli",
+    "indirizzo": "Viale Pietro de Coubertin 30, Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale-musicale di Tosca dedicato alle figure femminili della canzone e della cultura italiana, con band dal vivo. Biglietti da 37,50 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 37.5
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "RomaLike",
+        "tipo": "stampa",
+        "url": "https://romalike.it/2026/concerti-roma-7-13-dicembre-2026",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "irama-a-chi-ci-sara-sempre-palazzo-dello-sport-roma-2026-12-12",
+    "titolo": "Irama: A chi ci sarà sempre - Palasport 2026",
+    "categoria": "concerto",
+    "inizio": "2026-12-12",
+    "fine": "2026-12-12",
+    "luogo": "Palazzo dello Sport",
+    "indirizzo": "Piazzale dello Sport 1, Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Tappa romana del tour nei palasport di Irama. Biglietti da 55 euro. Orario non indicato dalla fonte.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 55
+    },
+    "prenotazione": null,
+    "organizzatore": "Irama",
+    "fonti": [
+      {
+        "nome": "RomaLike",
+        "tipo": "stampa",
+        "url": "https://romalike.it/2026/concerti-roma-7-13-dicembre-2026",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "i-tre-tenori-opera-e-lirica-san-paolo-entro-le-mura-roma-2026-12-08",
+    "titolo": "I Tre Tenori: opera e lirica a San Paolo entro le Mura",
+    "categoria": "concerto",
+    "inizio": "2026-12-08",
+    "fine": "2026-12-08",
+    "luogo": "Chiesa di San Paolo entro le Mura",
+    "indirizzo": "Via Nazionale, Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto con arie celebri del melodramma e canzoni napoletane, con archi e pianoforte. Biglietti da 27 euro. Orario non indicato dalla fonte.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 27
+    },
+    "prenotazione": null,
+    "organizzatore": "I Tre Tenori",
+    "fonti": [
+      {
+        "nome": "RomaLike",
+        "tipo": "stampa",
+        "url": "https://romalike.it/2026/concerti-roma-7-13-dicembre-2026",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
