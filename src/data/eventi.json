@@ -456551,5 +456551,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-modena-concerto-di-daniele-silvestri-parco-novi-sad-2026",
+    "titolo": "Capodanno a Modena: concerto di Daniele Silvestri",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:30",
+    "fine": "2027-01-01T01:30",
+    "luogo": "Parco Novi Sad",
+    "indirizzo": "Parco Novi Sad (Foro Boario), Modena",
+    "cap": null,
+    "comune": "036023",
+    "frazione": null,
+    "lat": 44.64398,
+    "lon": 10.9152,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gratuito di San Silvestro: dalle 22:30 animazione di Radio Bruno, alle 23:15 circa Daniele Silvestri con la sua band, brindisi di mezzanotte e poi dj set. Ingresso libero, in piedi o sulle tribune.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Modena",
+    "fonti": [
+      {
+        "nome": "Vivere Modena",
+        "tipo": "stampa",
+        "url": "https://www.viveremodena.it/2026/11/30/capodanno-a-modena-con-il-concerto-di-daniele-silvestri/220752/",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "capodanno-a-reggio-emilia-veglione-marabu-piazza-prampolini-2026",
+    "titolo": "Capodanno a Reggio Emilia: veglione con i dj del Marabù",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T21:30",
+    "fine": "2027-01-01T01:00",
+    "luogo": "Piazza Prampolini",
+    "indirizzo": "Piazza Prampolini, Reggio nell'Emilia",
+    "cap": null,
+    "comune": "035033",
+    "frazione": null,
+    "lat": 44.69741,
+    "lon": 10.63445,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa di San Silvestro in piazza con i dj della storica discoteca Marabù, che compie 50 anni. Organizza il Comune.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Reggio Emilia",
+    "fonti": [
+      {
+        "nome": "Reggionline",
+        "tipo": "stampa",
+        "url": "https://reggionline.com/capodanno-reggio-emilia-due-feste-san-silvestro-piazza-reggio-emilia",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "capodanno-dei-bambini-huntrix-mago-matteo-piazza-prampolini-reggio-emilia",
+    "titolo": "Capodanno dei bambini: tributo alle Huntrix e trucchi del mago Matteo",
+    "categoria": "bambini",
+    "inizio": "2026-12-31T11:00",
+    "fine": "2026-12-31T12:30",
+    "luogo": "Piazza Prampolini",
+    "indirizzo": "Piazza Prampolini, Reggio nell'Emilia",
+    "cap": null,
+    "comune": "035033",
+    "frazione": null,
+    "lat": 44.69741,
+    "lon": 10.63445,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo per i più piccoli con il tributo musicale alla band cartoon delle Huntrix, ballerini e video animazioni, insieme ai trucchi magici del mago Matteo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Reggio Emilia",
+    "fonti": [
+      {
+        "nome": "Reggionline",
+        "tipo": "stampa",
+        "url": "https://reggionline.com/capodanno-reggio-emilia-due-feste-san-silvestro-piazza-reggio-emilia",
+        "consultata": "2026-11-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-11-30",
+    "inseritoDa": "ia"
   }
 ]
