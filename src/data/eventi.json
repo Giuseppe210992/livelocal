@@ -458533,5 +458533,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "assemblea-musicale-teatrale-concerto-dedicato-a-francesco-guccini-teatro-della-tosse-genova",
+    "titolo": "Assemblea Musicale Teatrale: concerto dedicato a Francesco Guccini",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T20:30",
+    "fine": "2026-12-19T23:00",
+    "luogo": "Sala Aldo Trionfo, Teatro della Tosse",
+    "indirizzo": "Piazza Renato Negri 6, Genova",
+    "cap": null,
+    "comune": "010025",
+    "frazione": null,
+    "lat": 44.44135,
+    "lon": 8.89304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di canzoni di Gian Piero Alloisio, con arrangiamenti di Gianni Martini: nel primo tempo il ricordo della collaborazione con Guccini e le canzoni nuove, nel secondo la suite dell'album «Ribellarsi è giusto» e brani di repertorio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro della Tosse",
+    "fonti": [
+      {
+        "nome": "HappyTicket",
+        "tipo": "stampa",
+        "url": "https://www.happyticket.com/it/genova/acquista-biglietti/1-315884-assemblea-musicale-teatrale.htm",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-berretto-a-sonagli-silvio-orlando-teatro-ivo-chiesa-genova",
+    "titolo": "Silvio Orlando in «Il berretto a sonagli» al Teatro Ivo Chiesa",
+    "categoria": "teatro",
+    "inizio": "2026-12-17",
+    "fine": "2026-12-20",
+    "luogo": "Teatro Ivo Chiesa",
+    "indirizzo": "Genova",
+    "cap": null,
+    "comune": "010025",
+    "frazione": null,
+    "lat": 44.44135,
+    "lon": 8.89304,
+    "coordinateApprossimate": true,
+    "descrizione": "Quattro repliche dal 17 al 20 dicembre dello spettacolo di Pirandello con Silvio Orlando, programmato dal Teatro Nazionale di Genova. Gli orari non sono indicati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Nazionale di Genova",
+    "fonti": [
+      {
+        "nome": "Teatro.it",
+        "tipo": "stampa",
+        "url": "https://www.teatro.it/spettacoli/genova/ivo-chiesa/2026-2027/silvio-orlando-il-berretto-a-sonagli",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
