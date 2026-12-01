@@ -458302,5 +458302,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "intonaci-l-archeologia-del-presente-marco-morosini-spazio-marco-riccione",
+    "titolo": "Intonaci - L'archeologia del presente di Marco Morosini",
+    "categoria": "mostra",
+    "inizio": "2026-12-05",
+    "fine": "2027-11-07",
+    "luogo": "Spazio MArCo",
+    "indirizzo": "Viale Gramsci 1, Riccione",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra immersiva in cui il pubblico può scalfire con un martello di legno le opere coperte da intonaco per svelarne le parole nascoste. Inaugurazione sabato 5 dicembre alle 18; poi aperta ogni giorno 10-12:30 e 16-19:30. Ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Riccione",
+    "fonti": [
+      {
+        "nome": "Vivere Riccione (comunicato del Comune)",
+        "tipo": "stampa",
+        "url": "https://www.viverericcione.it/2026/11/29/intonaci-larcheologia-del-presente-dal-5-dicembre-la-nuova-mostra-immersiva-di-marco-morosini/219804/",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "passi-di-liberta-il-cammino-dei-nostri-primi-80-anni-palazzo-comunale-rivoli",
+    "titolo": "Passi di libertà. Il cammino dei nostri primi 80 anni (Rivoli)",
+    "categoria": "mostra",
+    "inizio": "2026-12-02",
+    "fine": "2026-12-11",
+    "luogo": "Palazzo Comunale",
+    "indirizzo": "Corso Francia 98, Rivoli",
+    "cap": null,
+    "comune": "001219",
+    "frazione": null,
+    "lat": 45.06705,
+    "lon": 7.52328,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra per l'80° anniversario della Repubblica e del voto alle donne, visitabile negli orari di apertura del Comune. Inaugurazione venerdì 4 dicembre alle 20:30 al Centro Congressi di via Dora Riparia 2. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Rivoli",
+    "fonti": [
+      {
+        "nome": "Comune di Rivoli",
+        "tipo": "ufficiale",
+        "url": "https://comune.rivoli.to.it/Vivere-il-Comune/Eventi/Mostra-Passi-di-liberta.-Il-cammino-dei-nostri-primi-80-anni",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mostra-alata-officina-degli-errori-camec-la-spezia-2026-12-04",
+    "titolo": "Mostra alata di Officina degli errori al CAMeC",
+    "categoria": "mostra",
+    "inizio": "2026-12-04",
+    "fine": "2026-12-06",
+    "luogo": "CAMeC - Centro d'Arte Moderna e Contemporanea",
+    "indirizzo": "Piazza Cesare Battisti 1, La Spezia",
+    "cap": null,
+    "comune": "011015",
+    "frazione": null,
+    "lat": 44.10989,
+    "lon": 9.82119,
+    "coordinateApprossimate": true,
+    "descrizione": "Opere del laboratorio di design e artigianato creativo per giovani con disabilità. Venerdì 4 alle 18:30 presentazione e incontro con gli artisti; domenica 6 alle 15:30 asta pubblica delle creazioni, il cui ricavato va agli artisti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune della Spezia, Amici del CAMeC e Rasoterra APS",
+    "fonti": [
+      {
+        "nome": "Gazzetta della Spezia (Comune della Spezia)",
+        "tipo": "stampa",
+        "url": "https://gazzettadellaspezia.com/cultura/184357-al-camec-la-mostra-alata-di-officina-degli-errori-esposizione-e-asta-pubblica-il-4-e-6-dicembre",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
