@@ -458599,5 +458599,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatini-di-natale-piazza-ghiaia-parma-2026",
+    "titolo": "Mercatini di Natale in Piazza Ghiaia a Parma",
+    "categoria": "mercatino",
+    "inizio": "2026-12-06",
+    "fine": "2026-12-20",
+    "luogo": "Piazza Ghiaia",
+    "indirizzo": "Piazza Ghiaia, Parma",
+    "cap": null,
+    "comune": "034027",
+    "frazione": null,
+    "lat": 44.79369,
+    "lon": 10.32759,
+    "coordinateApprossimate": true,
+    "descrizione": "Tornano i mercatini in Piazza Ghiaia domenica 6, lunedì 7, martedì 8, domenica 13 e domenica 20 dicembre, dopo l'apertura del 29 novembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Parma",
+    "fonti": [
+      {
+        "nome": "Visit Emilia",
+        "tipo": "ufficiale",
+        "url": "https://visitemilia.com/eventi/21711/natale-parma",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "grande-concerto-di-natale-auditorium-conad-forli-2026-12-20",
+    "titolo": "Grande Concerto di Natale a Forlì",
+    "categoria": "concerto",
+    "inizio": "2026-12-20",
+    "fine": "2026-12-20",
+    "luogo": "Auditorium Conad",
+    "indirizzo": "Forlì",
+    "cap": null,
+    "comune": "040012",
+    "frazione": null,
+    "lat": 44.2274,
+    "lon": 12.04983,
+    "coordinateApprossimate": true,
+    "descrizione": "Grande Concerto di Natale all'Auditorium Conad di Forlì, domenica 20 dicembre. L'orario non è indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Auditorium Conad",
+    "fonti": [
+      {
+        "nome": "Vita Romagna",
+        "tipo": "stampa",
+        "url": "https://vitaromagna.it/articoli/concerti-romagna-dicembre-2026",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
