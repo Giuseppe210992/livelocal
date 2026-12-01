@@ -468550,5 +468550,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "orchestra-mozart-daniele-gatti-teatro-nuovo-giovanni-da-udine-2026-12-03",
+    "titolo": "Orchestra Mozart diretta da Daniele Gatti a Udine",
+    "categoria": "concerto",
+    "inizio": "2026-12-03T20:30",
+    "fine": "2026-12-03T22:30",
+    "luogo": "Teatro Nuovo Giovanni da Udine",
+    "indirizzo": "Piazza Libertà 5, Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in prima nazionale con Ouverture di Weber, Mendelssohn e Schumann e la Sinfonia n. 1 di Brahms. Alle 18 conferenza di approfondimento a ingresso gratuito.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Nuovo Giovanni da Udine",
+    "fonti": [
+      {
+        "nome": "Teatro Udine",
+        "tipo": "organizzatore",
+        "url": "https://teatroudine.it/daniele-gatti-e-lorchestra-mozart-in-residenza-il-3-dicembre-concerto-in-prima-nazionale",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "john-coltrane-un-amore-supremo-teatro-san-giorgio-udine-2026-12-04",
+    "titolo": "John Coltrane, un amore supremo con Francesco Bearzatti",
+    "categoria": "concerto",
+    "inizio": "2026-12-04T20:00",
+    "fine": "2026-12-04T22:00",
+    "luogo": "Teatro San Giorgio",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Performance tra jazz e teatro per i cento anni dalla nascita di Coltrane, con il sassofono di Francesco Bearzatti, Federica Del Col e Valerio Marchi. Chiude la rassegna Note Nuove.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Euritmica",
+    "fonti": [
+      {
+        "nome": "Il Discorso",
+        "tipo": "stampa",
+        "url": "https://ildiscorso.it/venerdi-4-dicembre-teatro-san-giorgio-udine-john-coltrane-un-amore-supremo-con-francesco-bearzatti-produzione-euritmica",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-fondazione-perugia-vincent-bohanan-teatro-morlacchi-2026-12-14",
+    "titolo": "Concerto di Natale di Fondazione Perugia con Vincent Bohanan",
+    "categoria": "concerto",
+    "inizio": "2026-12-14T18:30",
+    "fine": "2026-12-14T20:30",
+    "luogo": "Teatro Morlacchi",
+    "indirizzo": "Perugia",
+    "cap": null,
+    "comune": "054039",
+    "frazione": null,
+    "lat": 43.13658,
+    "lon": 12.39516,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel di Vincent Bohanan & The Victorious Army con Umbria Jazz. Ingresso libero fino a esaurimento posti, con iscrizione su Eventbrite.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Perugia",
+    "fonti": [
+      {
+        "nome": "La Nazione",
+        "tipo": "stampa",
+        "url": "https://lanazione.it/umbria/cronaca/a-perugia-il-concerto-di-69f54565",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
