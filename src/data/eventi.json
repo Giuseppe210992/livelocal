@@ -470612,5 +470612,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "nabucco-teatro-pergolesi-jesi-2026-12-13",
+    "titolo": "Nabucco di Verdi al Teatro Pergolesi (recita del 13 dicembre)",
+    "categoria": "teatro",
+    "inizio": "2026-12-13T16:00",
+    "fine": "2026-12-13T19:00",
+    "luogo": "Teatro Pergolesi",
+    "indirizzo": "Piazza della Repubblica, Jesi",
+    "cap": null,
+    "comune": "042021",
+    "frazione": null,
+    "lat": 43.51653,
+    "lon": 13.26131,
+    "coordinateApprossimate": true,
+    "descrizione": "Recita pomeridiana del Nabucco, quarto titolo della 59ª stagione lirica di tradizione, nel nuovo allestimento con la regia di Paul-Émile Fourny. La recita è accessibile a persone cieche, ipovedenti, sorde e ipoudenti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Pergolesi Spontini",
+    "fonti": [
+      {
+        "nome": "Il Resto del Carlino",
+        "tipo": "stampa",
+        "url": "https://ilrestodelcarlino.it/ancona/cronaca/al-pergolesi-di-jesi-ce-051356b4",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "jazz-all-opera-aspettando-il-natale-biblioteca-unimc-macerata-2026-12-03",
+    "titolo": "Jazz all'opera: aspettando il Natale all'Università di Macerata",
+    "categoria": "concerto",
+    "inizio": "2026-12-03T18:30",
+    "fine": "2026-12-03T20:00",
+    "luogo": "Sala Mario Sbriccoli, biblioteca didattica di ateneo",
+    "indirizzo": "Università di Macerata",
+    "cap": null,
+    "comune": "043023",
+    "frazione": null,
+    "lat": 43.30328,
+    "lon": 13.45191,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Alessandro Menichelli al pianoforte e Stefano Conforti al sax, con arie celebri del melodramma italiano riviste in chiave jazz. Rassegna «Variazioni». Ingresso gratuito fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sistema bibliotecario dell'Università di Macerata",
+    "fonti": [
+      {
+        "nome": "Cronache Maceratesi",
+        "tipo": "stampa",
+        "url": "https://cronachemaceratesi.it/2026/12/01/a-unimc-le-grandi-arie-liriche-incontrano-il-jazz/2132294",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
