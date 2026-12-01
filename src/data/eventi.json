@@ -463062,5 +463062,72 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "canta-napoli-3-0-teatro-toto-napoli-2026-12-07",
+    "titolo": "Canta Napoli 3.0 al Teatro Totò",
+    "categoria": "concerto",
+    "inizio": "2026-12-07T18:00",
+    "fine": "2026-12-07T20:00",
+    "luogo": "Teatro Totò",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Micky Sepalone e Angela Piaf sulla storia della canzone napoletana, da Totò e Carosone a Pino Daniele, alla vigilia dell'Immacolata.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "Canta Napoli Band",
+    "fonti": [
+      {
+        "nome": "NapoliTime",
+        "tipo": "stampa",
+        "url": "https://napolitime.it/129467-vigilia-dellimmacolata-a-napoli-al-teatro-toto-va-in-scena-canta-napoli-3-0.html",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "simone-schettino-show-teatro-arbostella-salerno-2026-12-28",
+    "titolo": "Simone Schettino Show al Teatro Arbostella",
+    "categoria": "teatro",
+    "inizio": "2026-12-28T21:00",
+    "fine": "2026-12-28T23:00",
+    "luogo": "Teatro Arbostella Gino Esposito",
+    "indirizzo": "Viale Verdi, Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di cabaret con Simone Schettino, fuori abbonamento nella stagione del teatro: monologhi e battute sulla vita quotidiana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Arbostella",
+    "fonti": [
+      {
+        "nome": "Salernonotizie",
+        "tipo": "stampa",
+        "url": "https://salernonotizie.it/2026/11/27/teatro-arbostella-a-natale-arriva-simone-schettino-un-pieno-di-risate-il-28-dicembre",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
