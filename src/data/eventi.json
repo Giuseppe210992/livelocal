@@ -462797,5 +462797,105 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-musici-di-francesco-guccini-teatro-politeama-catanzaro-2026-12-17",
+    "titolo": "I Musici di Francesco Guccini al Teatro Politeama di Catanzaro",
+    "categoria": "concerto",
+    "inizio": "2026-12-17T21:00",
+    "fine": "2026-12-17T23:00",
+    "luogo": "Teatro Politeama",
+    "indirizzo": "Catanzaro",
+    "cap": null,
+    "comune": "079023",
+    "frazione": null,
+    "lat": 38.89001,
+    "lon": 16.60246,
+    "coordinateApprossimate": true,
+    "descrizione": "Omaggio a Guccini con la sua band storica: Flaco Biondini, Vince Tempera, Antonio Marangolo, Ellade Bandini e Giacomo Marzi nello spettacolo «Ma a noi piace pensarlo ancora dietro al motore». Chiude la 40ª edizione di Fatti di Musica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Show Net (Ruggero Pegna)",
+    "fonti": [
+      {
+        "nome": "Ci vediamo in Calabria",
+        "tipo": "stampa",
+        "url": "https://civediamoincalabria.it/eventi/i-musici-di-francesco-guccini",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "i-musici-di-francesco-guccini-teatro-cilea-reggio-calabria-2026-12-18",
+    "titolo": "I Musici di Francesco Guccini al Teatro Cilea",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T21:00",
+    "fine": "2026-12-18T23:00",
+    "luogo": "Teatro Francesco Cilea",
+    "indirizzo": "Corso Garibaldi 325, Reggio Calabria",
+    "cap": null,
+    "comune": "080063",
+    "frazione": null,
+    "lat": 38.11279,
+    "lon": 15.71818,
+    "coordinateApprossimate": true,
+    "descrizione": "La band storica di Guccini (Biondini, Tempera, Marangolo, Bandini, Marzi) ripercorre le sue canzoni nello spettacolo «Ma a noi piace pensarlo ancora dietro al motore». Biglietti da 23 euro in loggione a 38 in platea, più prevendita.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Show Net (Ruggero Pegna)",
+    "fonti": [
+      {
+        "nome": "Ci vediamo in Calabria",
+        "tipo": "stampa",
+        "url": "https://civediamoincalabria.it/eventi/i-musici-di-francesco-guccini",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "deriva-dei-continenti-stefano-graziani-magazzino-delle-idee-trieste",
+    "titolo": "Stefano Graziani. Deriva dei continenti",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-03-31",
+    "luogo": "Magazzino delle Idee",
+    "indirizzo": "Corso Cavour 2, Trieste",
+    "cap": null,
+    "comune": "032006",
+    "frazione": null,
+    "lat": 45.66377,
+    "lon": 13.79869,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra del fotografo triestino Stefano Graziani, a cura di Francesco Zanot e Andrea Pertoldeo: 45 fotografie a parete e una cinquantina di immagini in teche, con la nuova serie sul negozio Mirella. Intero 8 euro, ridotto 5.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "ERPAC Friuli Venezia Giulia",
+    "fonti": [
+      {
+        "nome": "Mincio e dintorni (comunicato ERPAC)",
+        "tipo": "stampa",
+        "url": "https://mincioedintorni.com/2026/11/26/deriva-dei-continenti-la-mostra-dedicata-a-stefano-graziani-magazzino-delle-idee-di-trieste",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
