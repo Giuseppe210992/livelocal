@@ -463360,5 +463360,2714 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "omaggio-a-beethoven-muggio",
+    "titolo": "Omaggio a Beethoven",
+    "categoria": "concerto",
+    "inizio": "2026-12-05T16:00",
+    "fine": "2026-12-05T17:30",
+    "luogo": "Centro Sociale AnzianI “Cascina Faipò”",
+    "indirizzo": "Via Filippo Meda, 2",
+    "cap": null,
+    "comune": "108034",
+    "frazione": null,
+    "lat": 45.58853,
+    "lon": 9.22576,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto natalizio dedicato a Beethoven, organizzato dalla Fondazione Stefania Onlus con il patrocinio del Comune di Muggiò. L'evento si rivolge ai residenti della Residenza per Anziani Luigi e Dario Villa e alle loro famiglie.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Stefania Onlus",
+    "fonti": [
+      {
+        "nome": "Comune di Muggiò",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.muggio.mb.it/it/eventi/omaggio-a-beethoven",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-piano-del-verde-per-monza-monza",
+    "titolo": "Un Piano del verde per Monza",
+    "categoria": "conferenza",
+    "inizio": "2026-12-01T18:30",
+    "fine": "2026-12-01T21:15",
+    "luogo": "Teatro di Corte",
+    "indirizzo": "Viale Brianza, 1, 20900 Monza MB, Italia",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Convegno dedicato alla pianificazione del verde urbano. Intervengono il sindaco Paolo Pilotto, l'assessora Irene Zappalà e i rappresentanti di LAND. Si discute la transizione da città del parco a Città-Parco.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Monza",
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/eventi/un-piano-del-verde-per-monza",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-liberta-non-si-misura-in-passi-nave",
+    "titolo": "La libertà non si misura in passi",
+    "categoria": "conferenza",
+    "inizio": "2026-12-19T16:00",
+    "fine": "2026-12-19T17:00",
+    "luogo": "Sala Consiliare",
+    "indirizzo": "Via Paolo VI, 17",
+    "cap": null,
+    "comune": "017117",
+    "frazione": null,
+    "lat": 45.58986,
+    "lon": 10.28763,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro di Nicola Defronzo organizzata dall'Assessorato alla Cultura. Interverranno il Sindaco di Nave, la presidente della cooperativa Futura, un progettista di tecnologie per l'autonomia e l'autrice della prefazione. L'incontro è condotto da Gabriele Biasin.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Assessorato alla Cultura",
+    "fonti": [
+      {
+        "nome": "Comune di Nave",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.nave.bs.it/it/eventi/la-liberta-non-si-misura-in-passi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-e-dell-oggettistica-nembro",
+    "titolo": "Mercatino dell'antiquariato e dell'oggettistica",
+    "categoria": "mercatino",
+    "inizio": "2026-12-05T08:00",
+    "fine": "2026-12-05T18:00",
+    "luogo": "Piazza della Libertà",
+    "indirizzo": "P.za Libertà, 9",
+    "cap": null,
+    "comune": "016144",
+    "frazione": null,
+    "lat": 45.75241,
+    "lon": 9.75274,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione dedicata all'esposizione e vendita di articoli di antiquariato e oggettistica. L'evento si svolge nella piazza centrale del paese con banchi di espositori aperti al pubblico per l'intera durata della giornata.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Nembro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.nembro.bg.it/it/eventi/mercatino-dell-antiquariato-e-dell-oggettistica-716156",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-di-teatro-dialettale-per-solcc-per-unur-per-amur-nembro",
+    "titolo": "Spettacolo di teatro dialettale: “Per solcc… per unur… per amur”",
+    "categoria": "teatro",
+    "inizio": "2026-12-05T20:45",
+    "fine": "2026-12-05T22:30",
+    "luogo": "Luogo non specificato",
+    "indirizzo": "Nembro",
+    "cap": null,
+    "comune": "016144",
+    "frazione": null,
+    "lat": 45.75241,
+    "lon": 9.75274,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia dialettale scritta da Roberto Giacomozzi e rappresentata dalla compagnia teatrale La Sfongata. Lo spettacolo narra le vicende di un paese attraverso i personaggi della piazzetta e della trattoria, con finali a sorpresa.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Coop. Sociale Gherim",
+    "fonti": [
+      {
+        "nome": "Comune di Nembro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.nembro.bg.it/it/eventi/spettacolo-di-teatro-dialettale-che-fadiga-a-spusas-731173-731188",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "viaggio-in-russia-attraverso-musiche-di-ciaikovski-e-prokofiev-nembro",
+    "titolo": "Viaggio in Russia attraverso musiche di Ciaikovski e Prokofiev",
+    "categoria": "concerto",
+    "inizio": "2026-12-16T15:00",
+    "fine": "2026-12-16T17:00",
+    "luogo": "Auditorium Parrocchiale San Giovanni XXIII",
+    "indirizzo": "Piazza Umberto I",
+    "cap": null,
+    "comune": "016144",
+    "frazione": null,
+    "lat": 45.75241,
+    "lon": 9.75274,
+    "coordinateApprossimate": true,
+    "descrizione": "Lezione-concerto dedicata alla musica russa con l'analisi delle opere di Čajkovskij e Prokofiev. Intervento del relatore Giuliano Todeschini nell'ambito del programma anteas per l'anno accademico in corso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "ANTEAS",
+    "fonti": [
+      {
+        "nome": "Comune di Nembro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.nembro.bg.it/it/eventi/presentazione-del-corso-e-il-ruolo-dell-amministratore-di-sostegno-724575-724577-724578-724579-724580-724581-724586-724587-724588-724589-724590-724591",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "open-day-scuole-primarie-i-c-enea-talpino-nembro-nembro",
+    "titolo": "Open Day Scuole Primarie I.C. Enea Talpino Nembro",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-19T09:00",
+    "fine": "2026-12-19T12:00",
+    "luogo": "Istituto Comprensivo E. Talpino",
+    "indirizzo": "Via Famiglia Riccardi",
+    "cap": null,
+    "comune": "016144",
+    "frazione": null,
+    "lat": 45.75241,
+    "lon": 9.75274,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata di apertura riservata alle famiglie per conoscere l'offerta formativa dei plessi delle scuole primarie. Prevede visite guidate ai diversi edifici scolastici del comprensorio nel corso della mattinata.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "I.C. Enea Talpino",
+    "fonti": [
+      {
+        "nome": "Comune di Nembro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.nembro.bg.it/it/eventi/open-day-scuole-primarie-i-c-enea-talpino-nembro",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-natale-da-leggere-insieme-nembro",
+    "titolo": "Un Natale da leggere insieme",
+    "categoria": "bambini",
+    "inizio": "2026-12-19T16:00",
+    "fine": "2026-12-19T17:30",
+    "luogo": "Biblioteca Centro Cultura Tullio Carrara",
+    "indirizzo": "Piazza Italia 3",
+    "cap": null,
+    "comune": "016144",
+    "frazione": null,
+    "lat": 45.75241,
+    "lon": 9.75274,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio di lettura dedicato ai bambini dai 3 ai 6 anni con l'accompagnamento dei genitori. Attività creativa e narrativa per avvicinare i più piccoli al libro in vista del periodo natalizio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Centro Cultura Tullio Carrara",
+    "fonti": [
+      {
+        "nome": "Comune di Nembro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.nembro.bg.it/it/eventi/un-natale-da-leggere-insieme",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sei-per-un-sogno-presentazione-del-libro-di-davide-bordoni-nembro",
+    "titolo": "SEI PER UN SOGNO presentazione del libro di Davide Bordoni",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T20:30",
+    "fine": "2026-12-19T23:00",
+    "luogo": "Villa Pellicioli",
+    "indirizzo": "Via Michelangelo Buonarroti, 7, Lonno",
+    "cap": null,
+    "comune": "016144",
+    "frazione": null,
+    "lat": 45.75241,
+    "lon": 9.75274,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro 'Sei per un sogno' di Davide Bordoni, accompagnata da letture recitate da attori e interventi musicali di chitarra e canto. L'evento è aperto al pubblico fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ufficio Cultura",
+    "fonti": [
+      {
+        "nome": "Comune di Nembro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.nembro.bg.it/it/eventi/sei-per-un-sogno-presentazione-del-libro-di-davide-bordoni",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-libro-mondina-oleggio",
+    "titolo": "Presentazione del libro “Mondina”",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04T18:00",
+    "fine": null,
+    "luogo": "Museo Civico “C. G. Fanchini”",
+    "indirizzo": "Oleggio",
+    "cap": null,
+    "comune": "003108",
+    "frazione": null,
+    "lat": 45.59683,
+    "lon": 8.64626,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro intitolato Mondina. L'evento si terrà presso il Museo Civico C. G. Fanchini di Oleggio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Oleggio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.oleggio.no.it/",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-teatrale-indovina-chi-viene-a-cena-novi-ligure",
+    "titolo": "Stagione teatrale: Indovina chi viene a cena",
+    "categoria": "teatro",
+    "inizio": "2027-03-07T21:00",
+    "fine": "2027-03-07T23:00",
+    "luogo": "Teatro Romualdo Marenco",
+    "indirizzo": "Via Nicolò Girardengo, 48, 15067 Novi Ligure AL, Italia",
+    "cap": null,
+    "comune": "006114",
+    "frazione": null,
+    "lat": 44.76516,
+    "lon": 8.79525,
+    "coordinateApprossimate": true,
+    "descrizione": "Adattamento teatrale del celebre film di William Arthur Rose. Con Cesare Bocci e Vittoria Belvedere. Regia di Guglielmo Ferro. Produzione Acast e Quirino srl.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Romualdo Marenco",
+    "fonti": [
+      {
+        "nome": "Comune di Novi Ligure",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noviligure.al.it/it/eventi/stagione-teatrale-sior-todero-brontolon-2511728-2511739-2519216-2519218-2519219-2519220-2519233-2519236",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-teatrale-from-italy-with-love-novi-ligure",
+    "titolo": "Stagione teatrale: From Italy with love",
+    "categoria": "teatro",
+    "inizio": "2027-03-16T21:00",
+    "fine": "2027-03-16T23:00",
+    "luogo": "Teatro Romualdo Marenco",
+    "indirizzo": "Via Nicolò Girardengo, 48, 15067 Novi Ligure AL, Italia",
+    "cap": null,
+    "comune": "006114",
+    "frazione": null,
+    "lat": 44.76516,
+    "lon": 8.79525,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza e musica del Balletto del Sud. Coreografie di Fredy Franzutti. Un viaggio attraverso l'anima dell'Italia intrecciando tradizione e modernità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Balletto del Sud",
+    "fonti": [
+      {
+        "nome": "Comune di Novi Ligure",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noviligure.al.it/it/eventi/stagione-teatrale-sior-todero-brontolon-2511728-2511739-2519216-2519218-2519219-2519220-2519233-2519236-2519238",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-teatrale-il-viaggio-di-nicola-calipari-novi-ligure",
+    "titolo": "Stagione teatrale: Il viaggio di Nicola Calipari",
+    "categoria": "teatro",
+    "inizio": "2027-04-18T21:00",
+    "fine": "2027-04-18T23:00",
+    "luogo": "Teatro Romualdo Marenco",
+    "indirizzo": "Via Nicolò Girardengo, 48, 15067 Novi Ligure AL, Italia",
+    "cap": null,
+    "comune": "006114",
+    "frazione": null,
+    "lat": 44.76516,
+    "lon": 8.79525,
+    "coordinateApprossimate": true,
+    "descrizione": "Pièce basata su documenti autentici sulla morte di Nicola Calipari. A seguire incontro con la giornalista Giuliana Sgrena. Produzione Tangram Teatro Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Tangram Teatro Torino",
+    "fonti": [
+      {
+        "nome": "Comune di Novi Ligure",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noviligure.al.it/it/eventi/stagione-teatrale-sior-todero-brontolon-2511728-2511739-2519216-2519218-2519219-2519220-2519233-2519236-2519238-2519240",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-osio-sotto-osio-sotto",
+    "titolo": "Natale a Osio Sotto",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-19T09:00",
+    "fine": "2027-01-09T21:00",
+    "luogo": "Piazza Papa Giovanni XXIII",
+    "indirizzo": "Piazza Papa Giovanni XXIII, 26, 24046 Osio Sotto BG",
+    "cap": null,
+    "comune": "016153",
+    "frazione": null,
+    "lat": 45.61491,
+    "lon": 9.58518,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione natalizia organizzata dall'amministrazione comunale per celebrare le festività insieme alla cittadinanza. L'evento prevede una visita libera dei allestimenti e attività festive, con inizio previsto alle 09:00 e conclusione alle 21:00 del giorno di fine.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione comunale",
+    "fonti": [
+      {
+        "nome": "Comune di Osio Sotto",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.osiosotto.bg.it/it/eventi/natale-a-osio-sotto-735568",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-pagani-2026-2027-pagani",
+    "titolo": "Natale a Pagani 2026/2027",
+    "categoria": "concerto",
+    "inizio": "2026-12-10T10:30",
+    "fine": "2026-12-10T13:12",
+    "luogo": "Basilica Pontificia di Sant'Alfonso",
+    "indirizzo": "Pagani 84016 SA",
+    "cap": null,
+    "comune": "065088",
+    "frazione": null,
+    "lat": 40.75258,
+    "lon": 14.60818,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale della Fanfara della Polizia di Stato. L'evento prevede una sfilata da Via G. Marconi alle ore 10:30 seguita da un'esibizione in Piazza Sant'Alfonso alle ore 11:00.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fanfara della Polizia di Stato",
+    "fonti": [
+      {
+        "nome": "Comune di Pagani",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pagani.sa.it/it/eventi/natale-a-pagani-2026-2027",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dialoghi-intorno-al-signor-ateius-pavia",
+    "titolo": "Dialoghi intorno al signor Ateius",
+    "categoria": "conferenza",
+    "inizio": "2026-12-02T14:00",
+    "fine": "2026-12-02T16:00",
+    "luogo": "Aula A (Scienze Politiche, Palazzo Centrale)",
+    "indirizzo": "Pavia",
+    "cap": null,
+    "comune": "018110",
+    "frazione": null,
+    "lat": 45.19776,
+    "lon": 9.16492,
+    "coordinateApprossimate": true,
+    "descrizione": "Seminario accademico dedicato alla figura di Ateius, organizzato il 2 dicembre 2026. L'incontro si svolge presso l'Aula A del Palazzo Centrale, sezione Scienze Politiche.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pavia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pavia.it/vivere-comune/eventi?f%5B0%5D=argomenti_eventi%3A376",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-conta-di-natale-pavia",
+    "titolo": "La conta di Natale",
+    "categoria": "teatro",
+    "inizio": "2026-12-05T15:30",
+    "fine": "2026-12-05T18:00",
+    "luogo": "Cinema Teatro Politeama",
+    "indirizzo": "Pavia",
+    "cap": null,
+    "comune": "018110",
+    "frazione": null,
+    "lat": 45.19776,
+    "lon": 9.16492,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale natalizio per famiglie parte della rassegna Teatro per Famiglie. La rappresentazione è programmata al Cinema Teatro Politeama.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pavia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pavia.it/vivere-comune/eventi?f%5B0%5D=quando%3Athis_weekend",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-libro-quando-pergine-scopri-il-motore-pergine-valsugana",
+    "titolo": "Presentazione del libro Quando Pergine scoprì il motore",
+    "categoria": "conferenza",
+    "inizio": "2026-12-05T16:00",
+    "fine": null,
+    "luogo": "Foyer del teatro comunale",
+    "indirizzo": "Pergine Valsugana",
+    "cap": null,
+    "comune": "022139",
+    "frazione": null,
+    "lat": 46.05828,
+    "lon": 11.2361,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del volume 'Quando Pergine scoprì il motore - 1900-1960' a cura di Renzo Giovannini, Iole Piva e Sandra Roner, che racconta l'arrivo del motore a Pergine nel Novecento.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Storia",
+    "fonti": [
+      {
+        "nome": "Comune di Pergine Valsugana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Quando-Pergine-scopri-il-motore",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "inaugurazione-della-mostra-cartoline-cara-signorina-pia-pergine-valsugana",
+    "titolo": "Inaugurazione della mostra Cartoline: Cara Signorina Pia",
+    "categoria": "mostra",
+    "inizio": "2026-12-08T11:30",
+    "fine": null,
+    "luogo": "Sala Maier",
+    "indirizzo": "Pergine Valsugana",
+    "cap": null,
+    "comune": "022139",
+    "frazione": null,
+    "lat": 46.05828,
+    "lon": 11.2361,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione della mostra di cartoline 'Cara Signorina Pia', preceduta da un corteo di auto storiche nel centro storico di Pergine.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Storia",
+    "fonti": [
+      {
+        "nome": "Comune di Pergine Valsugana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Quando-Pergine-scopri-il-motore",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "inaugurazione-della-mostra-motori-e-meccanica-dell-universo-pergine-valsugana",
+    "titolo": "Inaugurazione della mostra Motori e meccanica dell'universo",
+    "categoria": "mostra",
+    "inizio": "2026-12-08T17:00",
+    "fine": null,
+    "luogo": "Atelier Luciano Olzer",
+    "indirizzo": "via C. Battisti",
+    "cap": null,
+    "comune": "022139",
+    "frazione": null,
+    "lat": 46.05828,
+    "lon": 11.2361,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione della mostra d'autore 'Motori e meccanica dell'universo', parte della serie di iniziative dedicate alla storia del motore a Pergine.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Storia",
+    "fonti": [
+      {
+        "nome": "Comune di Pergine Valsugana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Quando-Pergine-scopri-il-motore",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "inaugurazione-della-mostra-fotografica-l-alta-valsugana-e-il-motore-pergine-valsugana",
+    "titolo": "Inaugurazione della mostra fotografica L'Alta Valsugana e il motore",
+    "categoria": "mostra",
+    "inizio": "2026-12-11T18:00",
+    "fine": null,
+    "luogo": "Palazzo a Prato, Salone Veneziano",
+    "indirizzo": "Pergine Valsugana",
+    "cap": null,
+    "comune": "022139",
+    "frazione": null,
+    "lat": 46.05828,
+    "lon": 11.2361,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione della mostra fotografica 'L'Alta Valsugana e il motore', che esplora il rapporto tra la valle e la tecnologia motoristica.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Storia",
+    "fonti": [
+      {
+        "nome": "Comune di Pergine Valsugana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Quando-Pergine-scopri-il-motore",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "inaugurazione-della-mostra-80-anni-in-vespa-artisti-in-sorpresa-pergine-valsugana",
+    "titolo": "Inaugurazione della mostra 80 anni in Vespa – Artisti in sorpresa",
+    "categoria": "mostra",
+    "inizio": "2026-12-13T18:00",
+    "fine": null,
+    "luogo": "Galleria Contempo",
+    "indirizzo": "via Maier",
+    "cap": null,
+    "comune": "022139",
+    "frazione": null,
+    "lat": 46.05828,
+    "lon": 11.2361,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione della mostra '80 anni in Vespa – Artisti in sorpresa', dedicata alla storia della Vespa e all'arte contemporanea.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Storia",
+    "fonti": [
+      {
+        "nome": "Comune di Pergine Valsugana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Quando-Pergine-scopri-il-motore",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "convegno-mobilita-storie-e-sfide-pergine-valsugana",
+    "titolo": "Convegno Mobilità, storie e sfide",
+    "categoria": "conferenza",
+    "inizio": "2026-12-18T18:00",
+    "fine": null,
+    "luogo": "Palazzo a Prato, Sala Rossi",
+    "indirizzo": "Pergine Valsugana",
+    "cap": null,
+    "comune": "022139",
+    "frazione": null,
+    "lat": 46.05828,
+    "lon": 11.2361,
+    "coordinateApprossimate": true,
+    "descrizione": "Convegno dal titolo 'Mobilità, storie e sfide' che approfondisce le tematiche legate alla mobilità storica e attuale nel territorio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Storia",
+    "fonti": [
+      {
+        "nome": "Comune di Pergine Valsugana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Quando-Pergine-scopri-il-motore",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "passeggiata-notturna-aspettando-natale-pergine-valsugana",
+    "titolo": "Passeggiata notturna Aspettando Natale",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-20T18:30",
+    "fine": null,
+    "luogo": "Sala Maier",
+    "indirizzo": "Pergine Valsugana",
+    "cap": null,
+    "comune": "022139",
+    "frazione": null,
+    "lat": 46.05828,
+    "lon": 11.2361,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata notturna guidata da Renzo Giovannini alla scoperta della città di notte, con partenza da Sala Maier. Richiede prenotazione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Storia",
+    "fonti": [
+      {
+        "nome": "Comune di Pergine Valsugana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Quando-Pergine-scopri-il-motore",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-babbo-natale-e-spettacoli-luminosi-pero",
+    "titolo": "Villaggio di Babbo Natale e spettacoli luminosi",
+    "categoria": "bambini",
+    "inizio": "2026-12-12T11:00",
+    "fine": "2026-12-12T18:00",
+    "luogo": "Parco comunale Enrico Mattei",
+    "indirizzo": "Via Sempione, 20016 Pero MI, Italia",
+    "cap": null,
+    "comune": "015170",
+    "frazione": null,
+    "lat": 45.51076,
+    "lon": 9.07707,
+    "coordinateApprossimate": true,
+    "descrizione": "Il parco Mattei ospiterà un villaggio di Babbo Natale con installazioni scenografiche, laboratorio creativo, musica e distribuzione di cioccolata calda. È previsto anche uno spettacolo luminoso con trampolieri per famiglie e bambini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pero",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pero.mi.it/it/eventi/villaggio-di-babbo-natale-e-spettacoli-luminosi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pranzo-di-natale-con-auser-pero-pero",
+    "titolo": "Pranzo di Natale con Auser Pero",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-18T12:30",
+    "fine": "2026-12-18T18:00",
+    "luogo": "Palestra Marconi",
+    "indirizzo": "Piazza Guglielmo Marconi, 20016 Pero MI, Italia",
+    "cap": null,
+    "comune": "015170",
+    "frazione": null,
+    "lat": 45.51076,
+    "lon": 9.07707,
+    "coordinateApprossimate": true,
+    "descrizione": "Pranzo tradizionale di Natale organizzato nell'ambito della convenzione comunale con Auser Pero e SettimoPero Welfood. Al termine del pranzo è previsto un pomeriggio danzante con il Duo Babylon.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 19
+    },
+    "prenotazione": null,
+    "organizzatore": "Auser Pero",
+    "fonti": [
+      {
+        "nome": "Comune di Pero",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pero.mi.it/it/eventi/pranzo-di-natale-con-auser-pero-694618-735627",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-racconto-di-natale-concerto-natalizio-a-puntocerchiate-pero",
+    "titolo": "Un racconto di Natale - Concerto natalizio a PuntoCerchiate",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T21:00",
+    "fine": "2026-12-18T23:00",
+    "luogo": "PuntoCerchiate",
+    "indirizzo": "Via G. Matteotti, 51, 20016 Pero MI",
+    "cap": null,
+    "comune": "015170",
+    "frazione": null,
+    "lat": 45.51076,
+    "lon": 9.07707,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto natalizio a cura del Suonova Vocal Project che eseguirà canti natalizi antichi e moderni, con repertori che spaziano da Mozart a John Lennon. L'evento si terrà nella serata del 18 dicembre.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Suonova Vocal Project",
+    "fonti": [
+      {
+        "nome": "Comune di Pero",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pero.mi.it/it/eventi/un-racconto-di-natale-concerto-natalizio-a-puntocerchiate",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "in-vulnerables-le-sculture-di-arkeo-alla-galleria-rossini-pesaro",
+    "titolo": "IN Vulnerables: le sculture di ARKEO alla Galleria Rossini",
+    "categoria": "mostra",
+    "inizio": "2026-12-01",
+    "fine": "2026-12-10",
+    "luogo": "Galleria Rossini",
+    "indirizzo": "via Rossini 38",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione della mostra di sculture ARKEO, un progetto artistico che mette al centro l'essere umano, nello spazio espositivo di via Rossini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "ARKEO",
+    "fonti": [
+      {
+        "nome": "Comune di Pesaro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pesaro.pu.it/novita-in-comune/eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "senza-una-ruga-pesaro",
+    "titolo": "Senza una ruga",
+    "categoria": "conferenza",
+    "inizio": "2026-12-05",
+    "fine": null,
+    "luogo": "Biblioteca San Giovanni",
+    "indirizzo": "Pesaro",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro di Elena Solimeo alla Biblioteca San Giovanni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pesaro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pesaro.pu.it/novita-in-comune/eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sulle-tracce-della-volpe-san-mauro-pascoli",
+    "titolo": "Sulle tracce della volpe",
+    "categoria": "teatro",
+    "inizio": "2027-01-10",
+    "fine": null,
+    "luogo": "Teatro di Villa Torlonia",
+    "indirizzo": "Via Due Martiri, 2, 47030 San Mauro Pascoli FC, Italia",
+    "cap": null,
+    "comune": "040041",
+    "frazione": null,
+    "lat": 44.11456,
+    "lon": 12.43209,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale 'Il Fanciullino - Teatro per le Famiglie' con la partecipazione di Alessia Canducci e Tiziano Paganelli. L'evento è dedicato al teatro per l'infanzia e le famiglie, parte della stagione Sillaba, con una trama incentrata sull'inseguimento di una volpe.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperativa Sillaba Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di San Mauro Pascoli",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanmauropascoli.fc.it/it/eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "generazione-alfabit-san-mauro-pascoli",
+    "titolo": "Generazione Alfabit",
+    "categoria": "teatro",
+    "inizio": "2027-01-24T17:30",
+    "fine": "2027-01-24T19:00",
+    "luogo": "Teatro di Villa Torlonia",
+    "indirizzo": "Via Due Martiri, 2, 47030 San Mauro Pascoli FC, Italia",
+    "cap": null,
+    "comune": "040041",
+    "frazione": null,
+    "lat": 44.11456,
+    "lon": 12.43209,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro del ciclo 'SCALPITI. Vari impulsi culturali' con Giuseppe Antonelli in dialogo con Roberto Mercadini. L'evento esplora la trasformazione della lingua italiana nell'era digitale, dall'invio dei primi SMS al dialogo con le intelligenze artificiali, in forma scenica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperativa Sillaba Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di San Mauro Pascoli",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanmauropascoli.fc.it/it/eventi/rassegna-teatrale-sillaba-2026-2027-728930-729182-729395-729396-733710-733715-733717-733719-733720",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "paolo-cevoli-la-penultima-cena-san-mauro-pascoli",
+    "titolo": "Paolo Cevoli - \"La penultima cena\"",
+    "categoria": "teatro",
+    "inizio": "2027-02-19",
+    "fine": null,
+    "luogo": "Teatro di Villa Torlonia",
+    "indirizzo": "Via Due Martiri, 2, 47030 San Mauro Pascoli FC, Italia",
+    "cap": null,
+    "comune": "040041",
+    "frazione": null,
+    "lat": 44.11456,
+    "lon": 12.43209,
+    "coordinateApprossimate": true,
+    "descrizione": "Monologo storico-comico-gastronomico 'La penultima cena' interpretato da Paolo Cevoli. Lo spettacolo, diretto da Daniele Sala e proposto fuori abbonamento, racconta la storia di un cuoco romano che finisce in Palestina e incontra Gesù, mescolando cucina, religione e politica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperativa Sillaba Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di San Mauro Pascoli",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanmauropascoli.fc.it/it/eventi/rassegna-teatrale-sillaba-2026-2027-728930-729182-729398",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "storie-di-ordinari-poeti-san-mauro-pascoli",
+    "titolo": "Storie di ordinari poeti",
+    "categoria": "teatro",
+    "inizio": "2027-02-28T17:30",
+    "fine": "2027-02-28T19:00",
+    "luogo": "Teatro di Villa Torlonia",
+    "indirizzo": "Via Due Martiri, 2, 47030 San Mauro Pascoli FC, Italia",
+    "cap": null,
+    "comune": "040041",
+    "frazione": null,
+    "lat": 44.11456,
+    "lon": 12.43209,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento della serie 'SCALPITI. Vari impulsi culturali' con Paolo Agrati in dialogo con Roberto Mercadini. L'evento si concentra sulle storie di poeti comuni, analizzando la figura del poeta nella contemporaneità attraverso conversazioni sceniche.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperativa Sillaba Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di San Mauro Pascoli",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanmauropascoli.fc.it/it/eventi/rassegna-teatrale-sillaba-2026-2027-728930-729182-729395-729396-733710-733715-733717-733719-734718",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-cina-e-gia-qui-san-mauro-pascoli",
+    "titolo": "La Cina è già qui",
+    "categoria": "teatro",
+    "inizio": "2027-03-14T17:30",
+    "fine": "2027-03-14T19:00",
+    "luogo": "Teatro di Villa Torlonia",
+    "indirizzo": "Via Due Martiri, 2, 47030 San Mauro Pascoli FC, Italia",
+    "cap": null,
+    "comune": "040041",
+    "frazione": null,
+    "lat": 44.11456,
+    "lon": 12.43209,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo 'La Cina è già qui' con Giada Messetti in dialogo con Roberto Mercadini. Parte del ciclo 'SCALPITI', l'evento esplora le connessioni culturali e linguistiche tra l'Italia e la Cina, utilizzando la forma della conferenza scenica per riflettere sul rapporto tra Oriente e Occidente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperativa Sillaba Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di San Mauro Pascoli",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanmauropascoli.fc.it/it/eventi/rassegna-teatrale-sillaba-2026-2027-728930-729182-729395-729396-733710-733715-733717-733719-734718-734723",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lucia-mascino-teresa-la-notte-san-mauro-pascoli",
+    "titolo": "Lucia Mascino - \"Teresa la notte\"",
+    "categoria": "teatro",
+    "inizio": "2027-03-20T21:00",
+    "fine": "2027-03-20T23:00",
+    "luogo": "Teatro di Villa Torlonia",
+    "indirizzo": "Via Due Martiri, 2, 47030 San Mauro Pascoli FC, Italia",
+    "cap": null,
+    "comune": "040041",
+    "frazione": null,
+    "lat": 44.11456,
+    "lon": 12.43209,
+    "coordinateApprossimate": true,
+    "descrizione": "Monologo 'Teresa la notte' interpretato da Lucia Mascino. Una storia di thriller psicologico ambientata a Milano, dove la protagonista, una madre di famiglia, si scontra con le minacce del web. Il testo è firmato da Paola Galassi e affronta temi di sicurezza e protezione famigliare.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperativa Sillaba Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di San Mauro Pascoli",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanmauropascoli.fc.it/it/eventi/rassegna-teatrale-sillaba-2026-2027-728930-729182-729395-729399",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-canto-dell-amazzonia-san-mauro-pascoli",
+    "titolo": "Il canto dell'Amazzonia",
+    "categoria": "teatro",
+    "inizio": "2027-04-04T17:30",
+    "fine": "2027-04-04T19:00",
+    "luogo": "Teatro di Villa Torlonia",
+    "indirizzo": "Via Due Martiri, 2, 47030 San Mauro Pascoli FC, Italia",
+    "cap": null,
+    "comune": "040041",
+    "frazione": null,
+    "lat": 44.11456,
+    "lon": 12.43209,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro 'Il canto dell'Amazzonia' con Riccardo Vedovato in dialogo con Roberto Mercadini. L'evento, inserito nel ciclo 'SCALPITI', approfondisce tematiche legate alla natura e all'ambiente, esplorando i cambiamenti ecologici e culturali attraverso una narrazione scenica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperativa Sillaba Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di San Mauro Pascoli",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanmauropascoli.fc.it/it/eventi/rassegna-teatrale-sillaba-2026-2027-728930-729182-729395-729396-733710-733715-733717-733719-734718-734729",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "denis-campitelli-barba-e-capelli-san-mauro-pascoli",
+    "titolo": "Denis Campitelli - \"Barba e capelli\"",
+    "categoria": "teatro",
+    "inizio": "2027-04-09T21:00",
+    "fine": "2027-04-09T23:00",
+    "luogo": "Teatro di Villa Torlonia",
+    "indirizzo": "Via Due Martiri, 2, 47030 San Mauro Pascoli FC, Italia",
+    "cap": null,
+    "comune": "040041",
+    "frazione": null,
+    "lat": 44.11456,
+    "lon": 12.43209,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo 'Barba e capelli' con Denis Campitelli. Un monologo in romagnolo dove un barbiere intrattiene i clienti con dissertazioni su politica, amore e attualità, riflettendo sulle inquietudini di una comunità e sulla generazione passata.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperativa Sillaba Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di San Mauro Pascoli",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sanmauropascoli.fc.it/it/eventi/rassegna-teatrale-sillaba-2026-2027-728930-729182-729395-729396",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-casa-del-tempo-santarcangelo-di-romagna",
+    "titolo": "La Casa del Tempo",
+    "categoria": "mercatino",
+    "inizio": "2026-12-06",
+    "fine": null,
+    "luogo": "Piazza Ganganelli",
+    "indirizzo": "piazza Ganganelli 1",
+    "cap": null,
+    "comune": "099018",
+    "frazione": null,
+    "lat": 44.0525,
+    "lon": 12.43586,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di antiquariato, modernariato e vintage in piazza Ganganelli, appuntamento della prima domenica del mese.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Blu Nautilus",
+    "fonti": [
+      {
+        "nome": "Comune di Santarcangelo di Romagna",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.santarcangelo.rn.it/it/eventi/la-casa-del-tempo-2513023",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "insieme-per-natale-in-biblioteca-scorze",
+    "titolo": "Insieme per Natale… in biblioteca",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T10:00",
+    "fine": "2026-12-06T18:00",
+    "luogo": "Biblioteca di Scorzè",
+    "indirizzo": "Via dei Soranzo, 7, 30037 Scorzè VE",
+    "cap": null,
+    "comune": "027037",
+    "frazione": null,
+    "lat": 45.57596,
+    "lon": 12.14136,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata aperta in biblioteca con tombola, giochi da tavolo e letture natalizie per bambini dai 5 ai 7 anni. Le attività sono pensate per grandi e piccoli durante i Mercatini di Natale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Scorzè",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.scorze.ve.it/it/eventi/insieme-per-natale-in-biblioteca",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-senso-dei-luoghi-scorze-18-12",
+    "titolo": "Il senso dei luoghi",
+    "categoria": "conferenza",
+    "inizio": "2026-12-18T17:30",
+    "fine": "2026-12-18T19:00",
+    "luogo": "Biblioteca comunale \"A. Stangherlin\"",
+    "indirizzo": "Via dei Soranzo, 7, 30037 Scorzè VE",
+    "cap": null,
+    "comune": "027037",
+    "frazione": null,
+    "lat": 45.57596,
+    "lon": 12.14136,
+    "coordinateApprossimate": true,
+    "descrizione": "Secondo incontro del laboratorio sul rapporto tra uomo e paesaggio. La dottoressa Bernardetta Michieletto guida la lettura della letteratura in chiave geografica per adulti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Scorzè",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.scorze.ve.it/it/eventi/il-senso-dei-luoghi-735751",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canto-di-natale-scorze",
+    "titolo": "Canto di Natale",
+    "categoria": "teatro",
+    "inizio": "2026-12-19T21:00",
+    "fine": "2026-12-19T22:30",
+    "luogo": "Teatro comunale \"Elios-Aldò\"",
+    "indirizzo": "Via Cercariolo, 42, 30037 Scorzè VE",
+    "cap": null,
+    "comune": "027037",
+    "frazione": null,
+    "lat": 45.57596,
+    "lon": 12.14136,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale musicale tratto dal romanzo di Charles Dickens, con la regia di Sebastiano Boschiero. La vicenda di Scrooge in una Londra vittoriana alla Vigilia di Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Streben Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di Scorzè",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.scorze.ve.it/it/eventi/canto-di-natale",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canto-di-natale-scorze-20-12",
+    "titolo": "Canto di Natale",
+    "categoria": "teatro",
+    "inizio": "2026-12-20T16:00",
+    "fine": "2026-12-20T17:30",
+    "luogo": "Teatro comunale \"Elios-Aldò\"",
+    "indirizzo": "Via Cercariolo, 42, 30037 Scorzè VE",
+    "cap": null,
+    "comune": "027037",
+    "frazione": null,
+    "lat": 45.57596,
+    "lon": 12.14136,
+    "coordinateApprossimate": true,
+    "descrizione": "Replica pomeridiana dello spettacolo teatrale musicale tratto dal romanzo di Charles Dickens. Adatto a tutto il pubblico, racconta la trasformazione di Ebenezer Scrooge.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Streben Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di Scorzè",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.scorze.ve.it/it/eventi/canto-di-natale-735530-735531",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-senso-dei-luoghi-scorze-29-01",
+    "titolo": "Il senso dei luoghi",
+    "categoria": "conferenza",
+    "inizio": "2027-01-29T17:30",
+    "fine": "2027-01-29T19:00",
+    "luogo": "Biblioteca comunale \"A. Stangherlin\"",
+    "indirizzo": "Via dei Soranzo, 7, 30037 Scorzè VE",
+    "cap": null,
+    "comune": "027037",
+    "frazione": null,
+    "lat": 45.57596,
+    "lon": 12.14136,
+    "coordinateApprossimate": true,
+    "descrizione": "Terzo e ultimo incontro del laboratorio condotto dalla dottoressa Bernardetta Michieletto. Si prosegue l'esplorazione di geografia, paesaggio e narrazione per adulti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Scorzè",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.scorze.ve.it/it/eventi/il-senso-dei-luoghi-735751-735753",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "su-di-corda-off-pino-torinese",
+    "titolo": "Su di Corda OFF",
+    "categoria": "concerto",
+    "inizio": "2026-12-05T16:30",
+    "fine": "2026-12-05T18:00",
+    "luogo": "Auditorium del Centro Polifunzionale",
+    "indirizzo": "Piazza M. Montessori, già Via Folis 9, 10025 Pino Torinese TO",
+    "cap": null,
+    "comune": "001192",
+    "frazione": null,
+    "lat": 45.04432,
+    "lon": 7.77754,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della sezione Off della rassegna di musica acustica Su di Corda, che vede esibirsi Lorenzo Favero e Andrea Scagliarini in un viaggio tra blues, swing, jazz, country e pop con chitarra, armonica e voce.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Unitre di Pino Torinese",
+    "fonti": [
+      {
+        "nome": "Comune di Pino Torinese",
+        "tipo": "ufficiale",
+        "url": "https://comune.pinotorinese.to.it/eventi/su-di-corda-off",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-canto-di-natale-la-notte-di-ebenezer-scrooge-pino-torinese",
+    "titolo": "Il canto di Natale – La notte di Ebenezer Scrooge",
+    "categoria": "teatro",
+    "inizio": "2026-12-13T16:00",
+    "fine": "2026-12-13T18:00",
+    "luogo": "Teatro Le Glicini",
+    "indirizzo": "Via Martini, 18, 10025 Pino Torinese TO",
+    "cap": null,
+    "comune": "001192",
+    "frazione": null,
+    "lat": 45.04432,
+    "lon": 7.77754,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale tratto dal romanzo di Charles Dickens con adattamento e regia di Luca Buggio. Il ricavato dell'offerta libera sarà devoluto alla formazione di start up di donne e giovani a Pikine Est, in Senegal.",
+    "prezzo": {
+      "tipo": "offerta"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pino Torinese",
+        "tipo": "ufficiale",
+        "url": "https://comune.pinotorinese.to.it/eventi/il-canto-di-natale-la-notte-di-ebenezer-scrooge",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "accensione-luminarie-e-utopia-in-concerto-anacapri",
+    "titolo": "Accensione luminarie e Utopia in concerto",
+    "categoria": "concerto",
+    "inizio": "2026-12-05T19:00",
+    "fine": "2026-12-05T21:00",
+    "luogo": "Piazza E.Cerio",
+    "indirizzo": "Piazza Edwin Cerio, 80071 Anacapri NA, Italia",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione musicale natalizia con accensione delle luminarie e concerto del gruppo Utopia. In programma distribuzione di panettone, castagne, vin brulé e pane olio. Organizzato da Amici di Cetrella, l'Oro di Capri e Faros.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici di Cetrella, l'Oro di Capri, Faros",
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/accensione-luminarie-e-utopia-in-concerto",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "vendita-di-beneficenza-stelle-di-natale-ail-anacapri",
+    "titolo": "Vendita di beneficenza Stelle di Natale AIL",
+    "categoria": "mercatino",
+    "inizio": "2026-12-06T10:00",
+    "fine": "2026-12-06T13:00",
+    "luogo": "Piazza Diaz",
+    "indirizzo": "VIA CAPRILE, 30",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di beneficenza dedicato alla raccolta fondi a favore dell'AIL (Associazione Italiana Lotta al Cancro). L'iniziativa si svolge nell'ambito delle Manifestazioni Natalizie 2026/2027 ed è aperta a tutti i cittadini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Forum dei Giovani di Anacapri",
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/vendita-di-beneficenza-stelle-di-natale-ail-735901",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "orienteering-cngei-sezione-scout-isola-di-capri-anacapri",
+    "titolo": "Orienteering - CNGEI Sezione Scout Isola di Capri",
+    "categoria": "sport",
+    "inizio": "2026-12-07T10:00",
+    "fine": "2026-12-07T13:00",
+    "luogo": "VIA CAPRILE, 30",
+    "indirizzo": "VIA CAPRILE, 30",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "Raduno sportivo di orienteering organizzato dalla sezione scout dell'isola di Capri nell'ambito delle manifestazioni natalizie. L'evento è aperto al pubblico e si svolge in un contesto all'aperto tipico dello sport di orienteering.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "CNGEI Sezione Scout Isola di Capri",
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/orienteering-cngei-sezione-scout-isola-di-capri",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "consegna-letterine-agli-elfi-di-babbo-natale-anacapri",
+    "titolo": "Consegna letterine agli Elfi di Babbo Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-07T13:00",
+    "fine": "2026-12-07T18:00",
+    "luogo": "Pergotenda Parco Giochi Paradiso",
+    "indirizzo": "VIA CAPRILE, 30",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa natalizia per bambini che prevede la consegna delle letterine destinate agli Elfi di Babbo Natale. L'evento si svolge presso la pergolatura del Parco Giochi Paradiso ed è curato dal Forum dei Giovani e dalla Cooperativa La Sciuscella.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Forum dei Giovani di Anacapri, Cooperativa La Sciuscella",
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/consegna-letterine-agli-elfi-di-babbo-natale",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "v-memorial-g-vespoli-gara-podistica-panoramica-anacapri",
+    "titolo": "V Memorial G. Vespoli - Gara Podistica Panoramica",
+    "categoria": "sport",
+    "inizio": "2026-12-08T10:00",
+    "fine": "2026-12-08T13:00",
+    "luogo": "Capri - Anacapri",
+    "indirizzo": "VIA CAPRILE, 30",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "Cinqueva edizione del Memorial Gianfranco Vespoli, una gara podistica di 15 km con percorso panoramico che collega le località di Capri e Anacapri. L'evento sportivo è aperto a tutti gli atleti e gli appassionati di corsa.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "ASD Poly Running",
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/v-memorila-g-vespoli-gara-podistica-panoramica",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "intervento-teatrale-a-cura-della-cooperativa-la-sciuscella-di-anacapri-anacapri",
+    "titolo": "Intervento teatrale a cura della Cooperativa La Sciuscella di Anacapri",
+    "categoria": "teatro",
+    "inizio": "2026-12-12T18:00",
+    "fine": "2026-12-12T20:00",
+    "luogo": "VIA CAPRILE, 30",
+    "indirizzo": "VIA CAPRILE, 30",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale nell'ambito dell'evento Azzurra Anacapri e delle Manifestazioni Natalizie. La rappresentazione è a cura della Cooperativa La Sciuscella di Anacapri e si rivolghe a un pubblico generico, promuovendo l'attività teatrale locale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperativa La Sciuscella di Anacapri",
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/intervento-teatrale-a-cura-della-cooperativa-la-sciuscella-di-anacapri",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serata-danzante-over-60-anacapri",
+    "titolo": "Serata Danzante over 60",
+    "categoria": "teatro",
+    "inizio": "2026-12-12T20:30",
+    "fine": "2026-12-12T22:30",
+    "luogo": "Pergotenda Parco Giochi Paradiso",
+    "indirizzo": "VIA CAPRILE, 30",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di ballo riservata agli over 60 organizzata nell'ambito delle Manifestazioni Natalizie. L'evento si tiene presso la pergolatura adiacente al Parco Giochi Paradiso, offrendo un momento di socializzazione e intrattenimento per gli anziani.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/serata-danzante-over-60-736266",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-anacapri",
+    "titolo": "Concerto di Natale",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T19:00",
+    "fine": "2026-12-13T21:00",
+    "luogo": "Chiesa di San Michele",
+    "indirizzo": "Piazza S. Nicola, 1, 80071 Anacapri NA, Italia",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto natalizio tenuto dal Coro Polifonico Isola di Capri presso la Chiesa di San Michele in Piazza San Nicola. L'evento fa parte delle Manifestazioni Natalizie 2026/2027 e propone repertori musicali legati alla tradizione del periodo festivo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Coro Polifonico Isola di Capri",
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/concerto-di-natale-736268",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-babbo-natale-andora",
+    "titolo": "Aspettando Babbo Natale",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-05T14:00",
+    "fine": "2026-12-05T18:00",
+    "luogo": "Piazzetta S. Rita",
+    "indirizzo": "Andora",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa natalizia curata dalla Protezione Civile di Andora. L'evento si svolge nella piazzetta Santa Rita ed è aperto a tutti con ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Protezione Civile di Andora",
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/aspettando-babbo-natale",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "29-fiera-del-vino-andora",
+    "titolo": "29ª Fiera del Vino",
+    "categoria": "sagra",
+    "inizio": "2026-12-06T09:00",
+    "fine": "2026-12-06T18:00",
+    "luogo": "Località Molino Nuovo",
+    "indirizzo": "Andora",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Fiera dedicata al vino che si tiene nella località Molino Nuovo. L'evento è aperto a tutti e l'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/29a-fiera-del-vino",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "xii-giornata-dello-studente-andora",
+    "titolo": "XII Giornata dello Studente",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-12T16:00",
+    "fine": "2026-12-12T18:00",
+    "luogo": "Palazzo Tagliaferro",
+    "indirizzo": "Largo Milano, 17051 Marina di Andora",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione dedicata agli studenti che si tiene nella Sala Polivalente di Palazzo Tagliaferro al terzo piano. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/xii-giornata-dello-studente",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "resistere-oggi-teatro-antifascismo-costituzione-andora",
+    "titolo": "Resistere oggi: teatro, antifascismo, Costituzione",
+    "categoria": "conferenza",
+    "inizio": "2026-12-13T17:00",
+    "fine": "2026-12-13T19:00",
+    "luogo": "Palazzo Tagliaferro",
+    "indirizzo": "Largo Milano, 17051 Marina di Andora",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione di un docufilm a cura dell'ANPI Andora che tratta temi di teatro, antifascismo e Costituzione. Si svolge nella Sala Piano Terra.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "ANPI Andora",
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/resistere-oggi-teatro-antifascismo-costituzione",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gospel-nights-26-andora",
+    "titolo": "Gospel Nights '26",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T20:00",
+    "fine": "2026-12-19T22:00",
+    "luogo": "Palazzetto dello Sport",
+    "indirizzo": "Via Piana del Merula",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione musicale con la partecipazione del coro Espressioni Gospel. Organizzata dalla Chiesa Cristiana Evangelica ADI di Andora.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Chiesa Cristiana Evangelica ADI di Andora",
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/gospel-nights-26",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "guide-all-ascolto-la-fille-du-regiment-di-gaetano-donizetti-andora",
+    "titolo": "Guide all'ascolto: La fille du régiment di Gaetano Donizetti",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T16:00",
+    "fine": "2026-12-20T18:00",
+    "luogo": "Palazzo Tagliaferro",
+    "indirizzo": "Largo Milano, 17051 Marina di Andora",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Guida all'ascolto dell'opera lirica di Donizetti tenuta dai maestri Mattia Pelosi e Nicholas Tagliatini nella Sala Polivalente.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/guide-all-ascolto-la-fille-du-regiment-di-gaetano-donizetti",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-il-natale-andora",
+    "titolo": "Aspettando il Natale",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-22T16:00",
+    "fine": "2026-12-22T18:00",
+    "luogo": "Vie Cittadine",
+    "indirizzo": "Marina di Andora",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Allestimento di un piccolo villaggio natalizio con la casa di Babbo Natale nelle vie cittadine, curato dall'A.S.D. Cuore di Danza.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "A.S.D. Cuore di Danza",
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/aspettando-il-natale",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "armonie-di-natale-nel-cuore-di-andora-andora",
+    "titolo": "Armonie di Natale nel Cuore di Andora",
+    "categoria": "concerto",
+    "inizio": "2026-12-23T15:30",
+    "fine": "2026-12-23T18:00",
+    "luogo": "Vie Cittadine",
+    "indirizzo": "Marina di Andora",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata musicale con duo di cornamuse che si esibiranno nelle vie del centro cittadino per le festività natalizie.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/armonie-di-natale-nel-cuore-di-andora",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-natale-coi-fiocchi-con-l-acrobata-squilibrio-andora",
+    "titolo": "Un Natale coi Fiocchi con l'acrobata Squilibrio",
+    "categoria": "teatro",
+    "inizio": "2026-12-26T16:00",
+    "fine": "2026-12-26T18:00",
+    "luogo": "Piazza S. Maria",
+    "indirizzo": "Piazza Santa Maria, 17051 Marina di Andora",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di magia, equilibrismo e giocoleria luminosa con l'acrobata Squilibrio in piazza Santa Maria.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/un-natale-coi-fiocchi-con-l-acrobata-squilibrio",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-natalizio-del-coro-di-andora-andora",
+    "titolo": "Concerto natalizio del Coro di Andora",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T21:00",
+    "fine": "2026-12-27T23:00",
+    "luogo": "Parrocchia del Cuore Immacolato di Maria",
+    "indirizzo": "Via dei Mille, 11, Andora",
+    "cap": null,
+    "comune": "009006",
+    "frazione": null,
+    "lat": 43.98139,
+    "lon": 8.12457,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica sacra e natalizia a cura del Coro di Andora, organizzato dall'Ass. Culturale Amusando con la Croce Bianca.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ass. Culturale Amusando",
+    "fonti": [
+      {
+        "nome": "Comune di Andora",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.andora.sv.it/it/eventi/concerto-natalizio-del-coro-di-andora",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "babbo-lake-2026-bardolino",
+    "titolo": "Babbo Lake 2026",
+    "categoria": "sport",
+    "inizio": "2026-12-13T10:00",
+    "fine": "2026-12-13T13:00",
+    "luogo": "Municipio",
+    "indirizzo": "Piazzetta S. Gervaso, 1, 37011 Bardolino VR, Italia",
+    "cap": null,
+    "comune": "023006",
+    "frazione": null,
+    "lat": 45.53899,
+    "lon": 10.69617,
+    "coordinateApprossimate": true,
+    "descrizione": "Camminata o corsa non competitiva di 4 o 5 km da Lazise o Garda a Bardolino. I partecipanti indossano il costume da Babbo Natale. La manifestazione sostiene AMO Baldo Garda e il Progetto Simone nel Mondo. Iscrizioni tramite Eventbrite o punti fisici.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Bardolino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bardolino.vr.it/it/eventi/babbo-lake-2026",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gruppo-di-lettura-mese-di-dicembre-bardolino",
+    "titolo": "Gruppo di lettura: mese di dicembre",
+    "categoria": "conferenza",
+    "inizio": "2026-12-14T18:30",
+    "fine": "2026-12-14T20:00",
+    "luogo": "Biblioteca \"Carrara-Bottagisio\" di Bardolino",
+    "indirizzo": "Via Cornicello, 1, 37011 Bardolino VR, Italia",
+    "cap": null,
+    "comune": "023006",
+    "frazione": null,
+    "lat": 45.53899,
+    "lon": 10.69617,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro del gruppo di lettura per discutere il libro \"Stupore e tremori\" di Amélie Nothomb. La partecipazione è libera e gratuita. La copia del libro è disponibile per il ritiro in biblioteca.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Comunale di Bardolino",
+    "fonti": [
+      {
+        "nome": "Comune di Bardolino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bardolino.vr.it/it/eventi/gruppo-di-lettura-dicembre",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "commedia-dialettale-la-farsa-per-il-testamento-boltiere",
+    "titolo": "Commedia Dialettale La farsa per il testamento",
+    "categoria": "teatro",
+    "inizio": "2026-12-04T21:00",
+    "fine": "2026-12-04T23:00",
+    "luogo": "Centro Civico Aldo Moro",
+    "indirizzo": "Boltiere",
+    "cap": null,
+    "comune": "016029",
+    "frazione": null,
+    "lat": 45.59861,
+    "lon": 9.57734,
+    "coordinateApprossimate": true,
+    "descrizione": "Messa in scena della commedia brillante \"La farsa per il testamento\", spettacolo teatrale in dialetto organizzato dall'Associazione Teatrale Acqua Tonica. L'evento è aperto a tutta la cittadinanza.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Teatrale Acqua Tonica",
+    "fonti": [
+      {
+        "nome": "Comune di Boltiere",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.boltiere.bg.it/vivere-il-comune/eventi/dettaglio-evento/Commedia-Dialettale-La-farsa-per-il-testamento",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fitness-natalizio-boltiere",
+    "titolo": "Fitness natalizio",
+    "categoria": "sport",
+    "inizio": "2026-12-19T14:30",
+    "fine": "2026-12-19T17:30",
+    "luogo": "Scuola Secondaria di primo grado Don Peppe Diana",
+    "indirizzo": "Boltiere",
+    "cap": null,
+    "comune": "016029",
+    "frazione": null,
+    "lat": 45.59861,
+    "lon": 9.57734,
+    "coordinateApprossimate": true,
+    "descrizione": "Sessione di fitness organizzata dall'Associazione sportiva Fitness&Dance ASD come parte delle iniziative natalizie. L'attività si svolge nella palestra della scuola secondaria di primo grado.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione sportiva Fitness&Dance ASD",
+    "fonti": [
+      {
+        "nome": "Comune di Boltiere",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.boltiere.bg.it/vivere-il-comune/eventi/dettaglio-evento/Fitness-natalizio",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "si-accende-la-magia-del-natale-accensione-dell-albero-di-natale-e-dell-borghetto-santo-spirito",
+    "titolo": "Si accende la magia del Natale! Accensione dell’albero di Natale e delle luminarie",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-02T16:00",
+    "fine": null,
+    "luogo": "Paese",
+    "indirizzo": "Borghetto Santo Spirito",
+    "cap": null,
+    "comune": "009012",
+    "frazione": null,
+    "lat": 44.1153,
+    "lon": 8.22932,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia pubblica per l'accensione dell'albero di Natale e delle luminarie festive. Momento di festa comunitaria che segna l'inizio del periodo natalizio nel borgo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Borghetto Santo Spirito",
+        "tipo": "ufficiale",
+        "url": "https://comune.borghettosantospirito.sv.it/eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "babbonatale-bovesano-e-shopping-natalizio-boves",
+    "titolo": "Babbonatale Bovesano e Shopping Natalizio",
+    "categoria": "sagra",
+    "inizio": "2026-12-06",
+    "fine": null,
+    "luogo": "Centro storico di Boves",
+    "indirizzo": "Boves",
+    "cap": null,
+    "comune": "004028",
+    "frazione": null,
+    "lat": 44.30749,
+    "lon": 7.55956,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro con Babbo Natale e avvio delle iniziative di shopping natalizio con il concorso a premi 'La Sporta ti premia' e 8.000 euro in buoni spesa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Boves",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.boves.cn.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stampa-a-caratteri-mobili-e-manifesto-creativo-boves",
+    "titolo": "Stampa a caratteri mobili e manifesto creativo",
+    "categoria": "bambini",
+    "inizio": "2026-12-17T17:00",
+    "fine": "2026-12-17T19:00",
+    "luogo": "Biblioteca Civica del Ricetto",
+    "indirizzo": "Spazio Lab",
+    "cap": null,
+    "comune": "004028",
+    "frazione": null,
+    "lat": 44.30749,
+    "lon": 7.55956,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per ragazzi tra gli 11 e i 14 anni per scoprire la tecnica della stampa a caratteri mobili e creare un manifesto creativo presso lo Spazio Lab.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Boves",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.boves.cn.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-piazza-offanengo",
+    "titolo": "Natale in Piazza",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-06T15:00",
+    "fine": null,
+    "luogo": "Piazza Senatore Narciso Franco Patrini",
+    "indirizzo": "Piazza Sen.Narciso Franco Patrini, 26010 Offanengo CR, Italia",
+    "cap": null,
+    "comune": "019062",
+    "frazione": null,
+    "lat": 45.38592,
+    "lon": 9.74976,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio con bancarelle, musica e foto. Offerta di vin brulé, tè caldo, cioccolata calda, caldarroste e polenta. Laboratori creativi per bambini e ragazzi. Accensione dell'albero alle ore 17:30.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Offanengo",
+        "tipo": "ufficiale",
+        "url": "https://comune.offanengo.cr.it/eventi/3690459/natale-piazza",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "h2o-felia-noventa-vicentina",
+    "titolo": "H2O Felia",
+    "categoria": "teatro",
+    "inizio": "2026-12-05T20:30",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale H2O Felia - Per Falde Acquifere Scomode in programma al Teatro Modernissimo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lo-schiaccianoci-noventa-vicentina",
+    "titolo": "Lo Schiaccianoci",
+    "categoria": "bambini",
+    "inizio": "2027-01-10T16:00",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo de Lo Schiaccianoci pensato per il pubblico giovane al Teatro Modernissimo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-porta-del-cielo-noventa-vicentina",
+    "titolo": "La Porta del Cielo",
+    "categoria": "teatro",
+    "inizio": "2027-01-24T17:00",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento teatrale La Porta del Cielo in scena al Teatro Modernissimo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-sacchetto-di-biglie-noventa-vicentina",
+    "titolo": "Un Sacchetto di Biglie",
+    "categoria": "teatro",
+    "inizio": "2027-01-31T16:00",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo Un Sacchetto di Biglie programmato al Teatro Modernissimo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "offro-io-noventa-vicentina",
+    "titolo": "Offro io!",
+    "categoria": "teatro",
+    "inizio": "2027-02-07T17:00",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione teatrale Offro io! in programma al Teatro Modernissimo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-avventure-della-famiglia-caccapuzza-noventa-vicentina",
+    "titolo": "Le Avventure della Famiglia Caccapuzza",
+    "categoria": "bambini",
+    "inizio": "2027-03-07T16:00",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo Le Avventure della Famiglia Caccapuzza per bambini al Teatro Modernissimo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-grande-grido-d-amore-noventa-vicentina",
+    "titolo": "Un Grande Grido d'Amore",
+    "categoria": "teatro",
+    "inizio": "2027-03-21T17:00",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo Un Grande Grido d'Amore in programma al Teatro Modernissimo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ti-ho-sposato-per-allegria-noventa-vicentina",
+    "titolo": "Ti Ho Sposato Per Allegria",
+    "categoria": "teatro",
+    "inizio": "2027-04-04T17:00",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione teatrale Ti Ho Sposato Per Allegria al Teatro Modernissimo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gaming-in-biblioteca-ostellato-03-12",
+    "titolo": "Gaming in Biblioteca",
+    "categoria": "bambini",
+    "inizio": "2026-12-03T16:00",
+    "fine": "2026-12-03T18:00",
+    "luogo": "Biblioteca Comunale",
+    "indirizzo": "Strada Marcavallo 35/C - 44020 - Ostellato (FE)",
+    "cap": null,
+    "comune": "038017",
+    "frazione": null,
+    "lat": 44.72374,
+    "lon": 11.97782,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata aperta dedicata al gioco di ruolo Dungeons & Dragons, pensata per ragazzi dagli 11 anni in su. L'iniziativa, organizzata in collaborazione con l'Hub Digitale, unisce lettura e tecnologia per stimolare la creatività.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Comunale Mario Soldati",
+    "fonti": [
+      {
+        "nome": "Comune di Ostellato",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ostellato.fe.it/evento/2026-12-03-gaming-in-biblioteca",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gaming-in-biblioteca-ostellato-10-12",
+    "titolo": "Gaming in Biblioteca",
+    "categoria": "bambini",
+    "inizio": "2026-12-10T16:00",
+    "fine": "2026-12-10T18:00",
+    "luogo": "Biblioteca Comunale",
+    "indirizzo": "Strada Marcavallo 35/C - 44020 - Ostellato (FE)",
+    "cap": null,
+    "comune": "038017",
+    "frazione": null,
+    "lat": 44.72374,
+    "lon": 11.97782,
+    "coordinateApprossimate": true,
+    "descrizione": "Continuazione della campagna di Dungeons & Dragons rivolta ai giovani dagli 11 anni. L'appuntamento in biblioteca offre un momento di socializzazione e creatività attraverso il gioco di ruolo e la tecnologia.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Comunale Mario Soldati",
+    "fonti": [
+      {
+        "nome": "Comune di Ostellato",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ostellato.fe.it/evento/2026-12-10-gaming-in-biblioteca",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-fotografia-intermedio-pedrengo",
+    "titolo": "Corso di fotografia intermedio",
+    "categoria": "mostra",
+    "inizio": "2027-01-11T20:45",
+    "fine": "2027-01-11T23:00",
+    "luogo": "Centro di aggregazione - Sala polivalente",
+    "indirizzo": "Piazza Alpini, 1, 24066 Pedrengo BG",
+    "cap": null,
+    "comune": "016160",
+    "frazione": null,
+    "lat": 45.69545,
+    "lon": 9.73998,
+    "coordinateApprossimate": true,
+    "descrizione": "Corso di fotografia intermedio tenuto dalla Digital Camera School. Si sviluppa in 4 incontri fino al 1 febbraio 2027, più un'uscita da concordare in aula. Rivolto a tutti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Digital Camera School",
+    "fonti": [
+      {
+        "nome": "Comune di Pedrengo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pedrengo.bg.it/it/eventi/corso-di-fotografia-di-base",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "consegna"
   }
 ]
