@@ -470744,5 +470744,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "festottanta-25-anni-radiottanta-teatro-sanbapolis-trento-2026-12-12",
+    "titolo": "Festottanta: 25 anni dei Radiottanta al Teatro Sanbàpolis",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T21:00",
+    "fine": "2026-12-12T23:59",
+    "luogo": "Teatro Sanbàpolis",
+    "indirizzo": "Via Sanseverino 95, Trento",
+    "cap": null,
+    "comune": "022205",
+    "frazione": null,
+    "lat": 46.06136,
+    "lon": 11.11077,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata anni Ottanta con la cover band Radiottanta per i suoi 25 anni, con il dj set di Andy dei Bluvertigo e l'apertura di Dj Ale Cocca. Promossa dal Centro Servizi Culturali Santa Chiara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Centro Servizi Culturali Santa Chiara",
+    "fonti": [
+      {
+        "nome": "L'Adige",
+        "tipo": "stampa",
+        "url": "https://ladige.it/cultura-e-spettacoli/trento-festa-anni-80-a-sanbapolis-per-i-25-anni-di-musica-dei-radiottanta-jotnfz48",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "apertura-straordinaria-reggia-di-caserta-immacolata-2026-12-08",
+    "titolo": "Apertura straordinaria della Reggia di Caserta per l'Immacolata",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2026-12-08",
+    "fine": "2026-12-08",
+    "luogo": "Reggia di Caserta",
+    "indirizzo": "Viale Douhet, Caserta",
+    "cap": null,
+    "comune": "061022",
+    "frazione": null,
+    "lat": 41.08761,
+    "lon": 14.35776,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura straordinaria nel consueto giorno di chiusura, nell'ambito dell'iniziativa del Ministero della Cultura: visitabili Appartamenti Reali, Parco Reale, Giardino Inglese e Serre di Graefer. Teatro di Corte e Gran Galleria chiusi. Alle 17 in Cappella Palatina il concerto «Sogno Celeste».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Reggia di Caserta",
+    "fonti": [
+      {
+        "nome": "Caserta Web",
+        "tipo": "stampa",
+        "url": "https://casertaweb.com/notizie/immacolata-alla-reggia-di-caserta-apertura-straordinaria-l8-dicembre-e-concerto-in-cappella-palatina",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
