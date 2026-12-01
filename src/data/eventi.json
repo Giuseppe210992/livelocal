@@ -461012,5 +461012,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-tornaccanta-donnaregina-nuova-napoli-2026-12-22",
+    "titolo": "Concerto di Natale a cura di Tornaccantà a Donnaregina Nuova",
+    "categoria": "concerto",
+    "inizio": "2026-12-22T18:30",
+    "fine": "2026-12-22T20:00",
+    "luogo": "Chiesa di Donnaregina Nuova",
+    "indirizzo": "Largo Donnaregina, Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale a cura di Tornaccantà nella Chiesa di Donnaregina Nuova, nella rassegna gratuita «Vedi Napoli sacra e misteriosa e poi torni».",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Napoli - Vedi Napoli sacra e misteriosa",
+    "fonti": [
+      {
+        "nome": "Comune di Napoli",
+        "tipo": "ufficiale",
+        "url": "https://comune.napoli.it/novita/52-appuntamenti-gratuiti-per-vedi-napoli-sacra-e-misteriosa-e-poi-torni",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-del-festival-della-pace-donnaregina-nuova-napoli-2026-12-29",
+    "titolo": "Concerto del Festival della Pace a Donnaregina Nuova",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T20:00",
+    "fine": "2026-12-29T21:30",
+    "luogo": "Chiesa di Donnaregina Nuova",
+    "indirizzo": "Largo Donnaregina, Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Festival della Pace (SAFF) nella Chiesa di Donnaregina Nuova, nella rassegna gratuita «Vedi Napoli sacra e misteriosa e poi torni».",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Napoli - Vedi Napoli sacra e misteriosa",
+    "fonti": [
+      {
+        "nome": "Comune di Napoli",
+        "tipo": "ufficiale",
+        "url": "https://comune.napoli.it/novita/52-appuntamenti-gratuiti-per-vedi-napoli-sacra-e-misteriosa-e-poi-torni",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
