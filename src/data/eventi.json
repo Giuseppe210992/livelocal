@@ -470678,5 +470678,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "dall-opera-al-salotto-concerto-di-natale-la-rondine-cadegliano-viconago-2026-12-05",
+    "titolo": "Dall'Opera al Salotto: concerto di Natale de La Rondine",
+    "categoria": "concerto",
+    "inizio": "2026-12-05T20:45",
+    "fine": "2026-12-05T22:15",
+    "luogo": "Sala consiliare del Comune",
+    "indirizzo": "Cadegliano Viconago",
+    "cap": null,
+    "comune": "012027",
+    "frazione": null,
+    "lat": 45.96775,
+    "lon": 8.83231,
+    "coordinateApprossimate": true,
+    "descrizione": "Il soprano Mariachiara Cavinato e il pianista Francesco Miotti, dal barocco alle romanze da salotto. Concerto offerto dall'associazione La Rondine per i suoi quindici anni, con brindisi finale alla biblioteca comunale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione culturale La Rondine",
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://varesenews.it/2026/12/la-rondine-festeggia-15-anni-con-un-concerto-di-natale-a-cadegliano-viconago/2756398",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-san-nicolo-messiah-accademia-corale-basilica-lecco-2026-12-12",
+    "titolo": "Concerto di San Nicolò: Messiah di Händel in Basilica",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T20:00",
+    "fine": "2026-12-12T22:00",
+    "luogo": "Basilica di San Nicolò",
+    "indirizzo": "Lecco",
+    "cap": null,
+    "comune": "097042",
+    "frazione": null,
+    "lat": 45.85777,
+    "lon": 9.42254,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale Concerto di San Nicolò dell'Accademia Corale di Lecco con il Messiah HWV 56 di Georg Friedrich Händel.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Accademia Corale di Lecco",
+    "fonti": [
+      {
+        "nome": "Lecco Notizie",
+        "tipo": "stampa",
+        "url": "https://lecconotizie.com/cultura/lecco-san-nicolo-tre-appuntamenti-in-basilica-tra-musica-e-celebrazioni",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
