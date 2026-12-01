@@ -470546,5 +470546,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-01",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "fiera-natale-44-edizione-fiera-di-cagliari-2026-12-06",
+    "titolo": "Fiera Natale, 44ª edizione",
+    "categoria": "mercatino",
+    "inizio": "2026-12-06",
+    "fine": "2026-12-20",
+    "luogo": "Fiera di Cagliari",
+    "indirizzo": "Viale Diaz, Cagliari",
+    "cap": null,
+    "comune": "118006",
+    "frazione": null,
+    "lat": 39.22448,
+    "lon": 9.08817,
+    "coordinateApprossimate": true,
+    "descrizione": "Villaggio del Natale con circa 170 espositori, concerti e attività per le famiglie. Aperta il 6, 7, 8, 12, 13, 19 e 20 dicembre, con orario continuato dalle 10 alle 20.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fiera di Cagliari",
+    "fonti": [
+      {
+        "nome": "Sardinia Post",
+        "tipo": "stampa",
+        "url": "https://sardiniapost.it/cronaca/fiera-natale-torna-a-cagliari-sette-giornate-con-170-espositori-concerti-e-attivita-per-le-famiglie",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "ubaldo-pantani-inimitabile-teatro-nuovo-verona-2026-12-10",
+    "titolo": "Ubaldo Pantani: Inimitabile al Teatro Nuovo",
+    "categoria": "teatro",
+    "inizio": "2026-12-10T21:00",
+    "fine": "2026-12-10T23:00",
+    "luogo": "Teatro Nuovo",
+    "indirizzo": "Piazza Viviani 10, Verona",
+    "cap": null,
+    "comune": "023091",
+    "frazione": null,
+    "lat": 45.44863,
+    "lon": 11.00207,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico di Ubaldo Pantani con la regia di Nicola Fanucchi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Nuovo di Verona",
+    "fonti": [
+      {
+        "nome": "L'Arena",
+        "tipo": "stampa",
+        "url": "https://larena.it/argomenti/spettacoli/appuntamenti/ubaldo-pantani-spettacolo-inimitabile-al-teatro-nuovo-1.13200020",
+        "consultata": "2026-12-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-01",
+    "inseritoDa": "ia"
   }
 ]
