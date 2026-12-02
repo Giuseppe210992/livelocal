@@ -472238,5 +472238,107 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-02",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-canto-del-mondo-e-il-ritmo-del-tempo-trent-anni-teatro-la-fenice-senigallia-2026-12-05",
+    "titolo": "Il canto del mondo e il ritmo del tempo: i trent'anni del Teatro La Fenice",
+    "categoria": "concerto",
+    "inizio": "2026-12-05T18:00",
+    "fine": "2026-12-05T20:00",
+    "luogo": "Teatro La Fenice",
+    "indirizzo": "Senigallia",
+    "cap": null,
+    "comune": "042045",
+    "frazione": null,
+    "lat": 43.68177,
+    "lon": 13.20089,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto per i trent'anni del teatro con I Virtuosi Italiani, il violinista Alberto Martini e il sassofonista Federico Mondelci: Vivaldi, Morricone e Rota. Biglietto a 10 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Senigallia",
+    "fonti": [
+      {
+        "nome": "Vivere Senigallia (comunicato del Comune)",
+        "tipo": "ufficiale",
+        "url": "https://vivere.me/hlZG-k",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-regina-delle-nevi-natale-a-teatro-teatro-delle-energie-grottammare-2026-12-06",
+    "titolo": "La regina delle nevi al Teatro delle Energie",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T17:00",
+    "fine": "2026-12-06T18:15",
+    "luogo": "Teatro delle Energie",
+    "indirizzo": "Grottammare",
+    "cap": null,
+    "comune": "044023",
+    "frazione": null,
+    "lat": 42.98042,
+    "lon": 13.85106,
+    "coordinateApprossimate": true,
+    "descrizione": "Primo spettacolo della nona edizione di «Natale a Teatro», rassegna per famiglie del circuito TIR, con la messinscena del Teatro Stabile La Contrada di Trieste. Consigliato dai 4 anni. Biglietto singolo 6,50 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 6.5
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Grottammare e Proscenio Teatro",
+    "fonti": [
+      {
+        "nome": "Vivere San Benedetto (comunicato del Comune)",
+        "tipo": "ufficiale",
+        "url": "https://viveresanbenedetto.it/2026/12/01/grottammare-natale-a-teatro-riparte-con-la-regina-delle-nevi-domenica-6-dicembre-il-primo-spettacolo/221729",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-orchestra-sinfonica-rossini-teatro-rossini-pesaro-2026-12-13",
+    "titolo": "Concerto di Natale dell'Orchestra Sinfonica G. Rossini",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T17:00",
+    "fine": "2026-12-13T19:00",
+    "luogo": "Teatro Rossini",
+    "indirizzo": "Piazza Lazzarini, Pesaro",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto con la Sinfonia n. 101 «L'orologio» di Haydn e la Messa dell'Incoronazione di Mozart, diretto da Emanuele Bizzarri con il Coro San Carlo. Biglietti da 7 euro; le offerte vanno alla Caritas di Pesaro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7
+    },
+    "prenotazione": null,
+    "organizzatore": "Orchestra Sinfonica G. Rossini",
+    "fonti": [
+      {
+        "nome": "EventiOK",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/eventi/concerto-di-natale-orchestra-sinfonica-rossini-pesaro/",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
   }
 ]
