@@ -483340,5 +483340,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-02",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-violino-di-mozart-natale-nei-palazzi-barocchi-ala-2026-12-07",
+    "titolo": "Il violino di Mozart – Natale nei Palazzi Barocchi",
+    "categoria": "concerto",
+    "inizio": "2026-12-07T18:30",
+    "fine": "2026-12-07T20:30",
+    "luogo": "Palazzi barocchi di Ala",
+    "indirizzo": "Centro storico, Ala",
+    "cap": null,
+    "comune": "022001",
+    "frazione": null,
+    "lat": 45.74785,
+    "lon": 11.03974,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto con il violino di Alessandro Mele e Dario Falcone nell'undicesima edizione di «Natale nei Palazzi Barocchi», dal 5 all'8 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Natale nei Palazzi Barocchi",
+    "fonti": [
+      {
+        "nome": "La voce del Trentino",
+        "tipo": "stampa",
+        "url": "https://lavocedeltrentino.it/eventi/ala-natale-nei-palazzi-barocchi-quattro-giorni-tra-mozart-arte-e-magia-delle-feste/",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "voci-d-inverno-concerto-inaugurale-cles-2026-12-06",
+    "titolo": "Voci d'inverno – concerto inaugurale a Cles",
+    "categoria": "concerto",
+    "inizio": "2026-12-06T16:00",
+    "fine": "2026-12-06T18:00",
+    "luogo": "Piazza Luigi de Campi",
+    "indirizzo": "Piazza Luigi de Campi, Cles",
+    "cap": null,
+    "comune": "022062",
+    "frazione": null,
+    "lat": 46.34696,
+    "lon": 10.98891,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto inaugurale della rassegna natalizia di Cles, in piazza Luigi de Campi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cles",
+    "fonti": [
+      {
+        "nome": "La voce del Trentino",
+        "tipo": "stampa",
+        "url": "https://lavocedeltrentino.it/eventi/spettacoli-mostre-concerti-laboratori-un-natale-ricco-di-appuntamenti-a-cles/",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
   }
 ]
