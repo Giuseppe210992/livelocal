@@ -483406,5 +483406,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-02",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "un-natale-da-gustare-cinema-teatro-nuovo-abbiate-guazzone-tradate-2026-12-13",
+    "titolo": "Un Natale da gustare – concerto a menù fisso",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T15:30",
+    "fine": "2026-12-13T17:30",
+    "luogo": "Cinema Teatro Nuovo",
+    "indirizzo": "Abbiate Guazzone, Tradate",
+    "cap": null,
+    "comune": "012127",
+    "frazione": null,
+    "lat": 45.71521,
+    "lon": 8.91804,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto a menù fisso, formato originale per avvicinarsi al Natale, al Cinema Teatro Nuovo di Abbiate Guazzone.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cinema Teatro Nuovo",
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://varesenews.it/2026/12/un-natale-da-gustare-ad-abbiate-guazzone-il-concerto-a-menu-fisso-arriva-al-cinema-teatro-nuovo-di-tradate/2753407",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "l-infinito-fra-le-mani-omaggio-a-battiato-teatro-sala-raffaello-roma-2026-12-13",
+    "titolo": "L'infinito fra le mani – spettacolo su Franco Battiato",
+    "categoria": "teatro",
+    "inizio": "2026-12-13T17:30",
+    "fine": "2026-12-13T19:30",
+    "luogo": "Teatro Sala Raffaello",
+    "indirizzo": "Via Terni 92, Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale su Franco Battiato, per la regia di Vincenzo Greco e Stefano Pio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Sala Raffaello",
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "stampa",
+        "url": "https://oggiroma.it/eventi/spettacoli/l-infinito-fra-le-mani-sperimentazioni-psico-cosmiche-di-un-allievo-silente/94315",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "puro-cioccolato-festival-udine-2026-12-11",
+    "titolo": "Puro Cioccolato Festival",
+    "categoria": "mercatino",
+    "inizio": "2026-12-11T10:00",
+    "fine": "2026-12-13T20:00",
+    "luogo": "Via Mercatovecchio",
+    "indirizzo": "Via Mercatovecchio, Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival del cioccolato in via Mercatovecchio dall'11 al 13 dicembre, nel programma Il Natale in Città.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Udine",
+    "fonti": [
+      {
+        "nome": "Il Natale in Città – Comune di Udine",
+        "tipo": "stampa",
+        "url": "https://natale.comune.udine.it/giorno.php?data=2026-12-12",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
   }
 ]
