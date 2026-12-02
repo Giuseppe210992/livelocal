@@ -484702,5 +484702,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-02",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-paese-mercatini-di-natale-adro-2026-12-08",
+    "titolo": "Natale in Paese – mercatini di Natale ad Adro",
+    "categoria": "mercatino",
+    "inizio": "2026-12-08T08:30",
+    "fine": "2026-12-08T19:00",
+    "luogo": "Oratorio, Piazza della Chiesa e Piazza Caduti",
+    "indirizzo": "Centro storico, Adro",
+    "cap": null,
+    "comune": "017002",
+    "frazione": null,
+    "lat": 45.62003,
+    "lon": 9.96562,
+    "coordinateApprossimate": true,
+    "descrizione": "Bancarelle natalizie, area food, visite al Museo Parrocchiale, villaggio di Natale per bambini, discesa di Babbo Natale dalla Torre alle 15 e aperitivo in musica, in collaborazione con la Parrocchia.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Adro",
+    "fonti": [
+      {
+        "nome": "Comune di Adro",
+        "tipo": "ufficiale",
+        "url": "https://comune.adro.bs.it/vivere-il-comune/eventi/natale-paese-2026",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "inaugurazione-mercatini-di-natale-corso-umberto-i-caltanissetta-2026-12-08",
+    "titolo": "Caltanissetta Città del Natale – inaugurazione dei mercatini",
+    "categoria": "mercatino",
+    "inizio": "2026-12-08T17:00",
+    "fine": "2026-12-08T19:00",
+    "luogo": "Corso Umberto I",
+    "indirizzo": "Corso Umberto I, Caltanissetta",
+    "cap": null,
+    "comune": "085004",
+    "frazione": null,
+    "lat": 37.4696,
+    "lon": 14.00735,
+    "coordinateApprossimate": true,
+    "descrizione": "Il programma natalizio parte l'8 dicembre con l'inaugurazione dei mercatini di Natale in Corso Umberto I alle 17; alle 17.30 segue il programma in Piazza Garibaldi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Caltanissetta",
+    "fonti": [
+      {
+        "nome": "La Milano (Caltanissetta)",
+        "tipo": "stampa",
+        "url": "https://lamilano.it/caltanissetta/caltanissetta-citta-del-natale-2026-un-mese-di-mercatini-presepi-concerti-e-spettacoli",
+        "consultata": "2026-12-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-02",
+    "inseritoDa": "ia"
   }
 ]
