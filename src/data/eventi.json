@@ -485994,5 +485994,137 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-03",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-cielo-dentro-concerto-di-natale-teatro-ponchielli-cremona-2026-12-19",
+    "titolo": "Il cielo dentro – concerto di Natale",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T20:30",
+    "fine": "2026-12-19T22:30",
+    "luogo": "Teatro Amilcare Ponchielli",
+    "indirizzo": "Cremona",
+    "cap": null,
+    "comune": "019036",
+    "frazione": null,
+    "lat": 45.14092,
+    "lon": 10.02976,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata musicale di Natale al Teatro Ponchielli, pensata per essere vicini a chi ha bisogno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Ponchielli",
+    "fonti": [
+      {
+        "nome": "Teatro Ponchielli",
+        "tipo": "organizzatore",
+        "url": "https://teatroponchielli.it/spettacolo/il-cielo-dentro",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-degli-auguri-di-natale-auditorium-san-domenico-foligno-2026-12-19",
+    "titolo": "Concerto degli auguri di Natale – Gioventù Musicale Foligno",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T21:00",
+    "fine": "2026-12-19T23:00",
+    "luogo": "Auditorium San Domenico",
+    "indirizzo": "Foligno",
+    "cap": null,
+    "comune": "054018",
+    "frazione": null,
+    "lat": 42.97673,
+    "lon": 12.79097,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto degli auguri con cantanti lirici, nella stagione 2026/2027 della Gioventù Musicale di Foligno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gioventù Musicale Foligno",
+    "fonti": [
+      {
+        "nome": "Comune di Foligno",
+        "tipo": "ufficiale",
+        "url": "https://comune.foligno.pg.it/vivere-il-comune/eventi/concerto-auguri-di-natale",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-gospel-coro-white-spirit-teatro-nuovo-cannobio-2026-12-19",
+    "titolo": "Concerto gospel – Coro White Spirit",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T21:00",
+    "fine": "2026-12-19T23:00",
+    "luogo": "Teatro Nuovo",
+    "indirizzo": "Cannobio",
+    "cap": null,
+    "comune": "103017",
+    "frazione": null,
+    "lat": 46.06814,
+    "lon": 8.67161,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel del Coro White Spirit diretto da Emanuela Piccini al Teatro Nuovo di Cannobio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cannobio",
+    "fonti": [
+      {
+        "nome": "Comune di Cannobio",
+        "tipo": "ufficiale",
+        "url": "https://comune.cannobio.vb.it/vivere-il-comune/eventi/concerto-gospel-coro-white-spirit-5620",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "cameristi-orchestra-sinfonica-nazionale-rai-piccolo-teatro-bolognini-pistoia-2026-12-19",
+    "titolo": "I Cameristi dell'Orchestra Sinfonica Nazionale della Rai",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T20:30",
+    "fine": "2026-12-19T22:30",
+    "luogo": "Piccolo Teatro Mauro Bolognini",
+    "indirizzo": "Pistoia",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dei Cameristi dell'Orchestra Sinfonica Nazionale della Rai al Piccolo Teatro Mauro Bolognini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Piccolo Teatro Mauro Bolognini",
+    "fonti": [
+      {
+        "nome": "Visit Pistoia",
+        "tipo": "stampa",
+        "url": "https://visitpistoia.eu/evento/i-cameristi-dellorchestra-sinfonica-nazionale-della-rai",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
   }
 ]
