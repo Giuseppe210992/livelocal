@@ -494589,5 +494589,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-03",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "io-non-disegno-copio-giuseppe-stampone-villa-bottini-lucca-2026-12-19",
+    "titolo": "Giuseppe Stampone – Io non disegno, copio",
+    "categoria": "mostra",
+    "inizio": "2026-12-19T17:00",
+    "fine": "2027-02-21T19:00",
+    "luogo": "Villa Bottini",
+    "indirizzo": "Lucca",
+    "cap": null,
+    "comune": "046017",
+    "frazione": null,
+    "lat": 43.86468,
+    "lon": 10.47352,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra personale di Giuseppe Stampone a cura di Elena Borghi, con disegni a penna Bic sul rapporto tra storia dell'arte e cultura visiva. Inaugurazione e talk sabato 19 dicembre alle 17; aperta fino al 21 febbraio (mar-gio 10-18, ven-dom 11-19, lunedì chiuso).",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione ESEDRA",
+    "fonti": [
+      {
+        "nome": "Fondazione ESEDRA",
+        "tipo": "organizzatore",
+        "url": "https://www.fondazioneesedra.it/giuseppe-stampone-io-non-disegno-copio/",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "sguardi-su-savonarola-tra-mito-e-storia-museo-di-san-marco-firenze-2026-12-04",
+    "titolo": "Sguardi su Savonarola tra mito e storia",
+    "categoria": "mostra",
+    "inizio": "2026-12-04",
+    "fine": "2027-02-28",
+    "luogo": "Museo di San Marco, sala di Fra Bartolomeo",
+    "indirizzo": "Piazza San Marco, Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra-dossier che mette a confronto due dipinti ottocenteschi poco noti su Girolamo Savonarola, di Paolo Feroni e Stefano Bardini, nella sala di Fra Bartolomeo del Museo di San Marco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo di San Marco",
+    "fonti": [
+      {
+        "nome": "ANSA",
+        "tipo": "stampa",
+        "url": "https://www.ansa.it/sito/notizie/cultura/arte/2026/12/02/a-firenze-una-mostra-racconta-limmagine-di-girolamo-savonarola_76b5b194-2e41-40b5-b5ee-fb22a23fc11f.html",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
   }
 ]
