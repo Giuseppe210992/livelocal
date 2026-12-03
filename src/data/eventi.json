@@ -494325,5 +494325,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-03",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-ensemble-concentus-venezze-teatro-ballarin-lendinara-2026-12-13",
+    "titolo": "Concerto di Natale – Ensemble Concentus Venezze",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T17:30",
+    "fine": "2026-12-13T19:30",
+    "luogo": "Teatro Comunale Ballarin",
+    "indirizzo": "Lendinara",
+    "cap": null,
+    "comune": "029029",
+    "frazione": null,
+    "lat": 45.0752,
+    "lon": 11.5866,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale dell'Ensemble Concentus Venezze al Teatro Comunale Ballarin.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Comunale Ballarin",
+    "fonti": [
+      {
+        "nome": "Instagram (Comune)",
+        "tipo": "stampa",
+        "url": "https://www.instagram.com/p/DgdJG46Ir0P/",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "cor-il-coro-celtico-chiesa-di-san-donato-a-lamole-greve-in-chianti-2026-12-13",
+    "titolo": "Auguri in Coro 2026 – CÓR, il Coro Celtico a Lamole",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T17:00",
+    "fine": "2026-12-13T19:00",
+    "luogo": "Chiesa di San Donato a Lamole",
+    "indirizzo": "Lamole, Greve in Chianti",
+    "cap": null,
+    "comune": "048021",
+    "frazione": null,
+    "lat": 43.60459,
+    "lon": 11.33097,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del coro celtico CÓR nella chiesa di San Donato a Lamole, nella rassegna Auguri in Coro tra le colline del Chianti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "CÓR – Il Coro Celtico",
+    "fonti": [
+      {
+        "nome": "Clover Danze Irlandesi",
+        "tipo": "organizzatore",
+        "url": "https://cloverdanzeirlandesi.it/eventi/cor-coro-celtico-concerto-natale-chianti-2026",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
   }
 ]
