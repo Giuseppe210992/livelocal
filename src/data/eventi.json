@@ -487512,5 +487512,72 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-03",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "basta-un-filo-di-rossetto-barbara-foria-teatro-di-lonigo-2026-12-17",
+    "titolo": "Basta un filo di rossetto! – Barbara Foria",
+    "categoria": "teatro",
+    "inizio": "2026-12-17T21:00",
+    "fine": "2026-12-17T23:00",
+    "luogo": "Teatro Comunale di Lonigo",
+    "indirizzo": "Lonigo",
+    "cap": null,
+    "comune": "024052",
+    "frazione": null,
+    "lat": 45.38572,
+    "lon": 11.383,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico di Barbara Foria, diario ironico di una donna alle prese con le nevrosi dei tempi, con regia di Marco Terenzi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro di Lonigo",
+    "fonti": [
+      {
+        "nome": "Teatro di Lonigo",
+        "tipo": "organizzatore",
+        "url": "https://www.teatrodilonigo.it/spettacolo/basta-un-filo-di-rossetto/",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "a-christmas-carol-in-inglese-teatro-manini-narni-2026-12-16",
+    "titolo": "A Christmas Carol (in lingua inglese) al Teatro Manini",
+    "categoria": "teatro",
+    "inizio": "2026-12-16T21:00",
+    "fine": "2026-12-16T23:00",
+    "luogo": "Teatro Comunale G. Manini",
+    "indirizzo": "Narni",
+    "cap": null,
+    "comune": "055022",
+    "frazione": null,
+    "lat": 42.50405,
+    "lon": 12.51404,
+    "coordinateApprossimate": true,
+    "descrizione": "Versione del racconto di Dickens in inglese, con l'attenzione sul rapporto tra Scrooge e gli spiriti che lo vogliono redimere; adatta a tutte le età.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 12
+    },
+    "prenotazione": null,
+    "organizzatore": "L V F srl",
+    "fonti": [
+      {
+        "nome": "Ticket Italia",
+        "tipo": "aggregatore",
+        "url": "https://ticketitalia.com/a-christmas-carol-teatro-manini-narni-16-dicembre-2026",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
   }
 ]
