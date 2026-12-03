@@ -486456,5 +486456,137 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-03",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "sagra-della-polenta-e-della-pizza-di-polenta-a-km-0-palazzaccio-artena-2026-12-05",
+    "titolo": "6ª Sagra della Polenta e della Pizza di polenta a Km 0",
+    "categoria": "sagra",
+    "inizio": "2026-12-05T19:00",
+    "fine": "2026-12-06T23:00",
+    "luogo": "Salone del Palazzaccio",
+    "indirizzo": "Piazza Giovanni Genocchi, Artena",
+    "cap": null,
+    "comune": "058011",
+    "frazione": null,
+    "lat": 41.72795,
+    "lon": 12.89331,
+    "coordinateApprossimate": true,
+    "descrizione": "Polenta di mais locale macinato a pietra e pizza di polenta, a cura della Pro Loco, al coperto. Sabato dalle 19 con musica e balli; domenica dalle 10 con la cerimonia di gemellaggio con Boville Ernica, pranzo dalle 12.30 e musica fino a sera.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco di Artena",
+    "fonti": [
+      {
+        "nome": "Città metropolitana di Roma Capitale",
+        "tipo": "ufficiale",
+        "url": "https://www.cittametropolitanaroma.it/vivere-il-territorio/eventi/artena-6a-sagra-della-polenta-e-della-pizza-di-polenta-km-0",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatini-di-natale-e-sagra-della-lumaca-bobbio-2026-12-06",
+    "titolo": "Mercatini di Natale e Sagra della Lumaca a Bobbio",
+    "categoria": "mercatino",
+    "inizio": "2026-12-06",
+    "fine": "2026-12-06",
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Bobbio",
+    "cap": null,
+    "comune": "033005",
+    "frazione": null,
+    "lat": 44.79207,
+    "lon": 9.38596,
+    "coordinateApprossimate": true,
+    "descrizione": "Bancarelle natalizie e prodotti tipici fin dal mattino; alle 12 degustazione gratuita delle lumache alla bobbiese De.Co. offerte dal Comune.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Bobbio",
+    "fonti": [
+      {
+        "nome": "Piacenza24",
+        "tipo": "stampa",
+        "url": "https://www.piacenza24.eu/bobbio-il-6-dicembre-mercatini-di-natale-e-la-sagra-della-lumaca/",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "i-popolli-a-natale-manicomics-auditorium-daverio-bobbio-2026-12-06",
+    "titolo": "I popòlli a Natale – teatro per famiglie con i Manicomics",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T15:00",
+    "fine": "2026-12-06T16:30",
+    "luogo": "Auditorium Daverio",
+    "indirizzo": "Bobbio",
+    "cap": null,
+    "comune": "033005",
+    "frazione": null,
+    "lat": 44.79207,
+    "lon": 9.38596,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo gratuito per famiglie della compagnia Manicomics, tra comicità, teatro e poesia natalizia.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Bobbio",
+    "fonti": [
+      {
+        "nome": "Piacenza24",
+        "tipo": "stampa",
+        "url": "https://www.piacenza24.eu/bobbio-il-6-dicembre-mercatini-di-natale-e-la-sagra-della-lumaca/",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "polentata-in-piazza-della-vittoria-alvito-2026-12-06",
+    "titolo": "2ª Polentata di Alvito",
+    "categoria": "sagra",
+    "inizio": "2026-12-06T12:00",
+    "fine": "2026-12-06T22:00",
+    "luogo": "Piazza della Vittoria",
+    "indirizzo": "Piazza della Vittoria, Alvito",
+    "cap": null,
+    "comune": "060004",
+    "frazione": null,
+    "lat": 41.70963,
+    "lon": 13.75035,
+    "coordinateApprossimate": true,
+    "descrizione": "Polentata al coperto con musica dal vivo, dalle 12 fino alla sera. Ingresso e costo da confermare.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Alvito",
+    "fonti": [
+      {
+        "nome": "Visit Valle di Comino",
+        "tipo": "stampa",
+        "url": "https://visitvalledicomino.com/en/eventi/2a-polentata-di-alvito-in-piazza-della-vittoria",
+        "consultata": "2026-12-03"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-03",
+    "inseritoDa": "ia"
   }
 ]
