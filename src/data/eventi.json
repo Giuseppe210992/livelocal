@@ -526955,5 +526955,73 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-05",
     "inseritoDa": "consegna"
+  },
+  {
+    "cap": null,
+    "frazione": null,
+    "coordinateApprossimate": true,
+    "prenotazione": null,
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia",
+    "slug": "al-bano-e-yari-carrisi-capodanno-piazza-castello-augusta-2026-12-31",
+    "titolo": "Capodanno ad Augusta con Al Bano e Yari Carrisi",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:00",
+    "fine": "2026-12-31T23:59",
+    "luogo": "Piazza Castello",
+    "indirizzo": "Piazza Castello, Augusta",
+    "comune": "089001",
+    "lat": 37.2288,
+    "lon": 15.2216,
+    "descrizione": "Concerto di Al Bano e del figlio Yari Carrisi per salutare il 2027 in piazza Castello, alle 23. Dopo la mezzanotte continua la festa con lo spettacolo «Voglio tornare negli anni '90». Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito",
+      "importo": null
+    },
+    "organizzatore": "Comune di Augusta",
+    "fonti": [
+      {
+        "nome": "SiracusaNews",
+        "tipo": "stampa",
+        "url": "https://www.siracusanews.it/augusta-capodanno-in-piazza-con-al-bano-e-yari-carrisi/",
+        "consultata": "2026-12-04"
+      }
+    ]
+  },
+  {
+    "cap": null,
+    "frazione": null,
+    "coordinateApprossimate": true,
+    "prenotazione": null,
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia",
+    "slug": "concerto-di-capodanno-dargen-d-amico-piazza-liberta-ragusa-2026-12-31",
+    "titolo": "Concerto di Capodanno con Dargen D'Amico a Ragusa",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": "2026-12-31",
+    "luogo": "Piazza Libertà",
+    "indirizzo": "Piazza Libertà, Ragusa",
+    "comune": "088009",
+    "lat": 36.9262,
+    "lon": 14.7258,
+    "descrizione": "Grande concerto di San Silvestro con Dargen D'Amico in piazza Libertà. La festa comincia prima del concerto e prosegue anche dopo, in tutto il centro. Organizza il Comune di Ragusa; orari non ancora indicati.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "organizzatore": "Comune di Ragusa",
+    "fonti": [
+      {
+        "nome": "Ragusa Welcome",
+        "tipo": "ufficiale",
+        "url": "https://www.ragusawelcome.com/it/scopri-ragusa/eventi/2026/dicembre-2026/concerto-di-capodanno-dargen-d-amico",
+        "consultata": "2026-12-04"
+      }
+    ]
   }
 ]
