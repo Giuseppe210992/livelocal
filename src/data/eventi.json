@@ -500182,5 +500182,511 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-04",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-mio-letto-e-una-nave-teatro-tascabile-bergamo-2026-12-05",
+    "titolo": "Il mio letto è una nave – Teatro tascabile di Bergamo",
+    "categoria": "teatro",
+    "inizio": "2026-12-05T20:30",
+    "fine": "2026-12-05T22:00",
+    "luogo": "Monastero del Carmine",
+    "indirizzo": "Via Bartolomeo Colleoni 21, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale (dai 6 anni) ispirato ai racconti di Stevenson e Colette sul tempo magico dell'infanzia. Repliche il 7 dicembre alle 20.30 e l'8 alle 11. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro tascabile di Bergamo",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-lanterna-di-santa-lucia-teatro-san-giorgio-bergamo-2026-12-06",
+    "titolo": "La lanterna di Santa Lucia – Teatro Prova (6 dicembre)",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T15:30",
+    "fine": "2026-12-06T16:30",
+    "luogo": "Teatro San Giorgio",
+    "indirizzo": "Via San Giorgio 1/F, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per famiglie (dai 3 anni) sulla notte dei desideri e la lanterna di Santa Lucia. Repliche il 6 alle 17.30, l'8 e il 13 dicembre alle 16.30. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Prova",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-lanterna-di-santa-lucia-teatro-san-giorgio-bergamo-2026-12-13",
+    "titolo": "La lanterna di Santa Lucia – Teatro Prova (13 dicembre)",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T16:30",
+    "fine": "2026-12-13T17:30",
+    "luogo": "Teatro San Giorgio",
+    "indirizzo": "Via San Giorgio 1/F, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per famiglie (dai 3 anni) sulla notte dei desideri e la lanterna di Santa Lucia. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Prova",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "un-dono-per-lucia-pandemonium-teatro-di-loreto-bergamo-2026-12-13",
+    "titolo": "Un dono per Lucia – Pandemonium Teatro",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T16:30",
+    "fine": "2026-12-13T17:30",
+    "luogo": "Teatro di Loreto",
+    "indirizzo": "Largo Guglielmo Rontgen 4, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale (3-10 anni): un fattorino deve recapitare un misterioso pacchetto a Santa Lucia. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7
+    },
+    "prenotazione": null,
+    "organizzatore": "Pandemonium Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "tra-le-storie-di-santa-lucia-teatro-caverna-bergamo-2026-12-13",
+    "titolo": "Tra le storie di Santa Lucia – Teatro Caverna",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T16:30",
+    "fine": "2026-12-13T17:30",
+    "luogo": "Spazio Caverna",
+    "indirizzo": "Via Tagliamento 7, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Viaggio tra i racconti della tradizione di Santa Lucia con musica, animazione e comicità (dai 3 anni). Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 2
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Caverna",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "pesciolino-e-superverme-cult-palazzo-della-liberta-bergamo-2026-12-12",
+    "titolo": "Pesciolino & Superverme – cinema per bambini",
+    "categoria": "bambini",
+    "inizio": "2026-12-12T15:30",
+    "fine": "2026-12-12T16:30",
+    "luogo": "Palazzo della Libertà (CULT!)",
+    "indirizzo": "Piazza della Libertà, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Due mediometraggi di animazione tratti dagli albi di Julia Donaldson e Axel Scheffler (dai 3 anni), a cura di Lab 80 film con Bergamo Film Meeting. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Lab 80 film",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "le-avventure-di-pinocchio-comencini-cult-palazzo-della-liberta-bergamo-2026-12-13",
+    "titolo": "Le avventure di Pinocchio di Comencini – proiezione e incontro",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T18:00",
+    "fine": "2026-12-13T20:15",
+    "luogo": "Palazzo della Libertà (CULT!)",
+    "indirizzo": "Piazza della Libertà, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film di Luigi Comencini nei 200 anni dalla nascita di Collodi, con il burattino originale del film (dagli 8 anni). Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Lab 80 film e Libreria San Paolo",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "e-vissero-felici-e-contenti-burattini-gres-art-671-bergamo-2026-12-05",
+    "titolo": "E vissero felici e contenti – I Burattini Cortesi",
+    "categoria": "bambini",
+    "inizio": "2026-12-05T16:30",
+    "fine": "2026-12-05T17:30",
+    "luogo": "Gres art 671",
+    "indirizzo": "Via San Bernardino 141, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di burattini (dai 3 anni) con Gioppino, nella rassegna Burattini a Natale. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione ARTS – I Teatri dei Bambini",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "storie-con-i-fiocchi-alla-finestra-con-il-naso-all-insu-gres-art-671-bergamo-2026-12-12",
+    "titolo": "Storie con i fiocchi – Alla finestra con il naso all'insù",
+    "categoria": "bambini",
+    "inizio": "2026-12-12T16:30",
+    "fine": "2026-12-12T17:30",
+    "luogo": "Gres art 671",
+    "indirizzo": "Via San Bernardino 141, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro di narrazione e di oggetti di Teatro Gioco Vita (dai 3 anni), nella rassegna Burattini a Natale. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione ARTS – I Teatri dei Bambini",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "arte-per-le-feste-museo-diocesano-bernareggi-bergamo-2026-12-06",
+    "titolo": "Arte per le feste! – visita e laboratorio al Museo Bernareggi",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T15:30",
+    "fine": "2026-12-06T17:00",
+    "luogo": "Museo diocesano Adriano Bernareggi",
+    "indirizzo": "Piazza Duomo 5, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita e laboratorio (5-10 anni) sulla luce, a partire dalla storia di Santa Lucia. Prenotazione obbligatoria. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 2
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo diocesano Adriano Bernareggi",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "visioni-fenomenali-christmas-edition-museo-delle-storie-bergamo-2026-12-06",
+    "titolo": "Visioni fenomenali – Christmas edition",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T16:00",
+    "fine": "2026-12-06T17:30",
+    "luogo": "Convento di San Francesco, Museo delle storie di Bergamo",
+    "indirizzo": "Piazza Mercato del fieno 6/a, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio (6-11 anni): una scatola di scarpe diventa una macchina fotografica. Prenotazione obbligatoria. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 3
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo delle storie di Bergamo",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "un-museo-pieno-di-magia-gamec-bergamo-2026-12-10",
+    "titolo": "Un museo pieno di magia – visita con attività alla GAMeC",
+    "categoria": "bambini",
+    "inizio": "2026-12-10T16:30",
+    "fine": "2026-12-10T17:30",
+    "luogo": "GAMeC",
+    "indirizzo": "Via San Tomaso 53, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita con attività (4-8 anni) tra luci, ombre e bagliori. Prenotazione obbligatoria. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "GAMeC",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "esprimi-un-desiderio-percorso-guidato-accademia-carrara-bergamo-2026-12-12",
+    "titolo": "Esprimi un desiderio… – percorso guidato all'Accademia Carrara",
+    "categoria": "bambini",
+    "inizio": "2026-12-12T15:30",
+    "fine": "2026-12-12T16:30",
+    "luogo": "Fondazione Accademia Carrara",
+    "indirizzo": "Piazza Giacomo Carrara 82, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso guidato interattivo (4-6 anni) tra le opere del museo. Prenotazione obbligatoria. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Accademia Carrara",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "una-lanterna-per-santa-lucia-civico-museo-archeologico-bergamo-2026-12-12",
+    "titolo": "Una lanterna per Santa Lucia – laboratorio al Museo Archeologico",
+    "categoria": "bambini",
+    "inizio": "2026-12-12T16:00",
+    "fine": "2026-12-12T17:30",
+    "luogo": "Civico Museo Archeologico",
+    "indirizzo": "Piazza Cittadella 9, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio (5-10 anni) per costruire le lanterne di Santa Lucia. Prenotazione obbligatoria. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Civico Museo Archeologico",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "santa-lucia-in-museo-naturalmente-museo-caffi-bergamo-2026-12-13",
+    "titolo": "Santa Lucia in Museo… NATURAlmente",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T15:00",
+    "fine": "2026-12-13T16:30",
+    "luogo": "Museo Civico di Scienze Naturali Enrico Caffi",
+    "indirizzo": "Piazza Cittadella 10, Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio (6-11 anni) con esperimenti e quiz da giovani naturalisti. Prenotazione obbligatoria. Nel calendario «Santa Lucia 2026» del Comune di Bergamo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico di Scienze Naturali Enrico Caffi",
+    "fonti": [
+      {
+        "nome": "Comune di Bergamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bergamo.it/notizie/santa-lucia-2026-bergamo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
   }
 ]
