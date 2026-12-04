@@ -501756,5 +501756,73 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-04",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "christmas-gospel-sherrita-duran-teatro-doglio-cagliari-2026-12-13",
+    "titolo": "Christmas Gospel con Sherrita Duran e il suo Gospel Choir a Cagliari",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T20:00",
+    "fine": null,
+    "luogo": "Teatro Doglio",
+    "indirizzo": "Palazzo Doglio, Vico Logudoro",
+    "cap": null,
+    "comune": "118006",
+    "frazione": null,
+    "lat": 39.22448,
+    "lon": 9.08817,
+    "coordinateApprossimate": true,
+    "descrizione": "Sesta edizione del Christmas Gospel del Teatro Doglio: sul palco Sherrita Duran e il suo Gospel Choir.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Doglio",
+    "fonti": [
+      {
+        "nome": "SardegnaEventi24",
+        "tipo": "aggregatore",
+        "url": "https://sardegnaeventi24.it/eventi/christmas-gospel-di-teatro-doglio-con-sherrita-duran-e-il-suo-gospel-choir/",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "rigoletto-di-verdi-teatro-comunale-sassari-2026-12-11",
+    "titolo": "Rigoletto di Verdi al Teatro Comunale di Sassari (11 dicembre)",
+    "categoria": "teatro",
+    "inizio": "2026-12-11T20:30",
+    "fine": null,
+    "luogo": "Teatro Comunale",
+    "indirizzo": "Sassari",
+    "cap": null,
+    "comune": "112050",
+    "frazione": null,
+    "lat": 40.74467,
+    "lon": 8.36425,
+    "coordinateApprossimate": true,
+    "descrizione": "Ultimo titolo della stagione lirica dell'Ente Concerti Marialisa de Carolis, con Leonardo Sini sul podio. Biglietti da 20 euro (loggione) a 55 euro (platea).",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Ente Concerti Marialisa de Carolis",
+    "fonti": [
+      {
+        "nome": "Everas",
+        "tipo": "aggregatore",
+        "url": "https://www.everas.it/eventi/rigoletto-di-verdi-muuveens",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
   }
 ]
