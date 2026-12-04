@@ -524205,5 +524205,2355 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-04",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "circolo-di-lettura-borgo-san-lorenzo",
+    "titolo": "Circolo di lettura",
+    "categoria": "conferenza",
+    "inizio": "2026-12-11T14:30",
+    "fine": "2026-12-11T15:30",
+    "luogo": "Biblioteca Comunale",
+    "indirizzo": "Piazza Giuseppe Garibaldi, 10",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Secondo appuntamento del circolo di lettura per giovani alla Biblioteca di Borgo San Lorenzo. L'attività è consigliata per l'età dai 13 ai 16 anni ma l'accesso è libero e aperto a tutti i partecipanti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/circolo-di-lettura",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "puliamo-borgo-borgo-san-lorenzo-12-12",
+    "titolo": "Puliamo Borgo",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-12T09:30",
+    "fine": "2026-12-12T13:00",
+    "luogo": "Municipio",
+    "indirizzo": "Piazza Dante, 2",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa di sensibilizzazione ambientale in versione natalizia promossa dai volontari IL VERDE È NOSTRO. Due appuntamenti contemporanei a Luco e Borgo San Lorenzo, con ritrovo rispettivamente davanti alla scuola e al Comune, e brindizio finale a Borgo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "IL VERDE È NOSTRO",
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/puliamo-borgo-736186",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "m-umberto-cerini-in-concerto-borgo-san-lorenzo",
+    "titolo": "M. Umberto Cerini in concerto",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T18:00",
+    "fine": "2026-12-13T20:00",
+    "luogo": "Santuario del Santissimo Crocifisso",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del maestro Umberto Cerini, Cappellano della Basilica Ambrosiana di San Lorenzo a Firenze. Rappresenta il terzo appuntamento della seconda edizione di Natale con l'Organo Stefanini, con musiche di Frescobaldi, Storace, Pasquini e altri compositori.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/m-umberto-cerini-in-concerto",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-dei-the-pilgrims-borgo-san-lorenzo",
+    "titolo": "Concerto di Natale dei The Pilgrims",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T21:00",
+    "fine": "2026-12-18T23:00",
+    "luogo": "Cinema Teatro Don Bosco",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale a cura del gruppo vocale The Pilgrims, diretto dal maestro Gianni Mini, che vedrà la partecipazione di Riccardo Giannini. Le prevendite per l'ingresso sono disponibili presso l'Ottica Panchenti in Via Mazzini 23.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/concerto-di-natale-dei-the-pilgrims-736385",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-per-cornamusa-e-organo-borgo-san-lorenzo",
+    "titolo": "Concerto per cornamusa e organo",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T18:00",
+    "fine": "2026-12-27T20:00",
+    "luogo": "Santuario del Santissimo Crocifisso",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di musica tradizionale scozzese nell'ambito di Natale con l'Organo Stefanini, con la partecipazione di Nick Mac Vicar alla cornamusa e Marilisa Cantini all'organo. Durante l'evento sarà messo in vendita il CD ufficiale contenente i brani eseguiti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/concerto-per-cornamusa-e-organo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "kikke-in-sfida-gita-di-natale-borgo-san-lorenzo",
+    "titolo": "Kikke in sfida - Gita di Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-29T13:00",
+    "fine": "2026-12-29T20:00",
+    "luogo": "Centro Giovani Chicchessia",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Gita a Firenze organizzata dal Centro Giovani Chicchessia per ragazzi di 11-15 anni residenti nel comune. Il programma prevede un pomeriggio all'insegna del divertimento, con attività, giochi, sfide ed enigmi in giro per la città.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Centro Giovani Chicchessia",
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/kikke-in-sfida-gita-di-natale",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "buon-natale-brescia-2026-brescia-04-12",
+    "titolo": "Buon Natale Brescia 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-04T10:00",
+    "fine": "2026-12-04T23:55",
+    "luogo": "Centro città di Brescia",
+    "indirizzo": "Brescia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Programma natalizio con pista di ghiaccio, giostra di cavalli d'epoca, mercatini di Natale e animazione in centro storico. Include luminarie, installazione luminosa su corso Mameli e ingresso gratuito ai Musei Civici per residenti bresciani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Brescia",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/buon-natale-brescia-2026-2520959-2520966-2521040",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "premiazione-premio-blaumann-2026-brescia",
+    "titolo": "Premiazione Premio Blaumann 2026",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-04T17:30",
+    "fine": "2026-12-04T19:30",
+    "luogo": "Auditorium della Camera di Commercio",
+    "indirizzo": "via Einaudi 23",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia di premiazione della quarta edizione del Premio Blaumann, che riconosce lavori scientifici o filosofici di giovani ricercatori. Seguono dibattiti sulla compatibilità tra evoluzione umana e pianeta con relisti di spicco.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Blaumann",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/premiazione-premio-blaumann-2026",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "convegno-emanuele-severino-brescia",
+    "titolo": "Convegno Emanuele Severino",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04T17:30",
+    "fine": "2026-12-04T19:30",
+    "luogo": "Auditorium San Barnaba",
+    "indirizzo": "corso Magenta 44",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Prima giornata del convegno filosofico dedicato al pensiero di Emanuele Severino, con interventi di Leonardo Messinese e Umberto Galimberti, seguito da dibattito aperto al pubblico sui grandi temi della contemporaneità.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Centro Casa Severino – Associazione Studi Emanuele Severino",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/convegno-emanuele-severino",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-teatro-grande-2026-canti-scuciti-brescia",
+    "titolo": "Stagione Teatro Grande 2026: Canti scuciti",
+    "categoria": "concerto",
+    "inizio": "2026-12-04T20:00",
+    "fine": "2026-12-04T22:00",
+    "luogo": "Ridotto del Teatro Grande",
+    "indirizzo": "Corso Giuseppe Zanardelli 9A",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale con Beatrice Sberna alla voce ed Emanuele Maniscalco al pianoforte che reinterpretano canzoni italiane nascoste, unendo jazz, cantautorato e tradizione popolare in un percorso di sperimentazione improvvisativa.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 12
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Grande",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/stagione-teatro-grande-2026-2521132",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mo-ca-2026-guarda-in-su-guarda-in-giu-brescia",
+    "titolo": "Mo.Ca 2026 – Guarda in su guarda in giù",
+    "categoria": "mostra",
+    "inizio": "2026-12-04T16:00",
+    "fine": "2026-12-06T19:00",
+    "luogo": "MO.CA - Centro per le nuove culture",
+    "indirizzo": "via Moretto 78",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione dell'installazione di Chiara Anna Zilioli composta da cinque interventi site-specific che fondono arte, artigianato e arredamento, esplorando il confine tra espressione personale e funzione pratica attraverso materiali e colori.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "MO.CA",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/mo-ca-2026-guarda-in-su-guarda-in-giu",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-santa-cecilia-con-il-complesso-filarmonico-castelfidardo",
+    "titolo": "Concerto di Santa Cecilia con il Complesso Filarmonico",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T17:15",
+    "fine": "2026-12-12T19:00",
+    "luogo": "Salone degli Stemmi",
+    "indirizzo": "Piazza Repubblica, 8, 60022 Castelfidardo AN, Italia",
+    "cap": null,
+    "comune": "042010",
+    "frazione": null,
+    "lat": 43.46436,
+    "lon": 13.56325,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Complesso Filarmonico città di Castelfidardo propone un itinerario musicale che spazia dal Risorgimento ai giorni nostri. L'ingresso è gratuito ma richiede la prenotazione obbligatoria a causa dei posti limitati.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Complesso Filarmonico città di Castelfidardo",
+    "fonti": [
+      {
+        "nome": "Comune di Castelfidardo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.castelfidardo.an.it/it/eventi/concerto-di-santa-cecilia-con-il-complesso-filarmonica",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "storie-di-natale-como",
+    "titolo": "Storie di Natale",
+    "categoria": "mostra",
+    "inizio": "2026-12-01",
+    "fine": "2027-01-06",
+    "luogo": "Biblioteca comunale Paolo Borsellino",
+    "indirizzo": "Piazzetta Venosto Lucati 1 - 22100 - Como",
+    "cap": null,
+    "comune": "013075",
+    "frazione": null,
+    "lat": 45.80459,
+    "lon": 9.08099,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso di lettura dedicato al Natale proposto dalla biblioteca, con esposizioni periodiche di libri a tema. Include classici come il Canto di Natale di Dickens, saggi storici e antropologici, manualistica per la casa e sezioni per bambini, con possibilità di prestito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca",
+    "fonti": [
+      {
+        "nome": "Comune di Como",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.como.it/vivere-il-comune/eventi/Storie-di-Natale-00001",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "laboratorio-di-uncinetto-natalizio-concesio",
+    "titolo": "Laboratorio di uncinetto natalizio",
+    "categoria": "bambini",
+    "inizio": "2026-12-15T16:00",
+    "fine": "2026-12-15T18:00",
+    "luogo": "Biblioteca Comunale di Concesio - BICO",
+    "indirizzo": "Via Enrico Mattei, 99, 25062 Concesio BS, Italia",
+    "cap": null,
+    "comune": "017061",
+    "frazione": null,
+    "lat": 45.61149,
+    "lon": 10.21419,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio di uncinetto per creare un oggetto natalizio personalizzato. Rivolto a ragazzi dagli 8 anni in su. Organizzato dal Club della Calzetta della BiCO.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Club della Calzetta della BiCO",
+    "fonti": [
+      {
+        "nome": "Comune di Concesio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.concesio.bs.it/it/eventi/laboratorio-di-uncinetto-natalizio",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canto-di-natale-concesio",
+    "titolo": "Canto di Natale",
+    "categoria": "teatro",
+    "inizio": "2026-12-22T16:30",
+    "fine": "2026-12-22T18:30",
+    "luogo": "Auditorium Sant'Andrea",
+    "indirizzo": "Via delle Camerate, 25062 Concesio BS, Italia",
+    "cap": null,
+    "comune": "017061",
+    "frazione": null,
+    "lat": 45.61149,
+    "lon": 10.21419,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per bambini e famiglie nell'ambito della rassegna teatrale Scintille a teatro 2026. Ingresso libero con prenotazione tramite Eventbrite.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Assessorato alla cultura di Concesio",
+    "fonti": [
+      {
+        "nome": "Comune di Concesio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.concesio.bs.it/it/eventi/canto-di-natale",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-cusano-milanino-cusano-milanino",
+    "titolo": "Natale a Cusano Milanino",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-06T15:00",
+    "fine": "2026-12-20T20:00",
+    "luogo": "Cusano Milanino",
+    "indirizzo": "Cusano Milanino",
+    "cap": null,
+    "comune": "015098",
+    "frazione": null,
+    "lat": 45.55264,
+    "lon": 9.18469,
+    "coordinateApprossimate": true,
+    "descrizione": "Tre giornate di eventi organizzate per le festività natalizie con gazebo, esibizioni musicali, animazioni e intrattenimento in diverse piazze e vie del centro. L'iniziativa coinvolge commercianti e associazioni locali.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Su La Testa",
+    "fonti": [
+      {
+        "nome": "Comune di Cusano Milanino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cusano-milanino.mi.it/agenda/natale-a-cusano-milanino",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-solidarieta-prepara-la-pace-mercatino-solidale-cusano-milanino",
+    "titolo": "La solidarietà prepara la Pace – Mercatino solidale",
+    "categoria": "mercatino",
+    "inizio": "2026-12-13T14:30",
+    "fine": "2026-12-13T19:30",
+    "luogo": "Sala E. Moneta",
+    "indirizzo": "via Alemanni, 1 – Cusano Milanino",
+    "cap": null,
+    "comune": "015098",
+    "frazione": null,
+    "lat": 45.55264,
+    "lon": 9.18469,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino solidale a sostegno di Emergency a Gaza con banchetti, laboratori creativi e l'intervento di un coordinatore dei volontari. L'evento è patrocinato dall'Assessorato alla Solidarietà e Pace.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "ANPI sezione Giuseppe Chiesa",
+    "fonti": [
+      {
+        "nome": "Comune di Cusano Milanino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cusano-milanino.mi.it/agenda/la-solidarieta-prepara-la-pace-mercatino-solidale",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "iniziativa-per-bambini-la-befana-sotto-processo-cusano-milanino",
+    "titolo": "Iniziativa per bambini “La befana sotto processo”",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T10:30",
+    "fine": null,
+    "luogo": "Dancing Vallechiara",
+    "indirizzo": "Via Adige, 22 - Cusano Milanino",
+    "cap": null,
+    "comune": "015098",
+    "frazione": null,
+    "lat": 45.55264,
+    "lon": 9.18469,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa per bambini in occasione dell'Epifania organizzata dalla Proloco con il patrocinio dell'Assessorato alla Cultura. Partecipazione libera e gratuita.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Proloco Cusano Milanino",
+    "fonti": [
+      {
+        "nome": "Comune di Cusano Milanino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cusano-milanino.mi.it/agenda/iniziativa-per-bambini-la-befana-sotto-processo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-strade-dei-libri-un-bambino-vuole-sapere-francavilla-fontana",
+    "titolo": "Le Strade dei Libri: \"Un bambino vuole sapere\"",
+    "categoria": "bambini",
+    "inizio": "2026-12-05T16:00",
+    "fine": null,
+    "luogo": "Palazzo del Sedile",
+    "indirizzo": "Francavilla Fontana",
+    "cap": null,
+    "comune": "074008",
+    "frazione": null,
+    "lat": 40.52981,
+    "lon": 17.56353,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura con il Kamishibai, il piccolo teatro di carta giapponese, seguita da un laboratorio dedicato a bambine e bambini con Francesco Cuna. L'evento fa parte del festival Le Strade dei Libri, dedicato quest'anno al tema dell'illusione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Le Radici e Le Ali",
+    "fonti": [
+      {
+        "nome": "Comune di Francavilla Fontana",
+        "tipo": "ufficiale",
+        "url": "https://francavillafontana.comune.digital/eventi/c/0/i/98856341/le-strade-dei-libri-un-bambino-vuole-sapere-inizio-ore-16-00",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-strade-dei-libri-masch-i-erata-francavilla-fontana",
+    "titolo": "Le Strade dei Libri: \"Masch(i)erata\"",
+    "categoria": "bambini",
+    "inizio": "2026-12-05T17:30",
+    "fine": null,
+    "luogo": "Palazzo del Sedile",
+    "indirizzo": "Francavilla Fontana",
+    "cap": null,
+    "comune": "074008",
+    "frazione": null,
+    "lat": 40.52981,
+    "lon": 17.56353,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura e laboratorio dedicati a bambine e bambini con Francesco Cuna, nell'ambito del festival Le Strade dei Libri. L'evento, con età consigliata dai 7 anni in su, esplora il tema dell'illusione attraverso attività interattive.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Le Radici e Le Ali",
+    "fonti": [
+      {
+        "nome": "Comune di Francavilla Fontana",
+        "tipo": "ufficiale",
+        "url": "https://francavillafontana.comune.digital/eventi/c/0/i/98856338/le-strade-dei-libri-masch-i-erata-inizio-ore-17-30",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-strade-dei-libri-trame-e-intrecci-francavilla-fontana",
+    "titolo": "Le Strade dei Libri: \"Trame e intrecci\"",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T17:00",
+    "fine": null,
+    "luogo": "Palazzo del Sedile",
+    "indirizzo": "Francavilla Fontana",
+    "cap": null,
+    "comune": "074008",
+    "frazione": null,
+    "lat": 40.52981,
+    "lon": 17.56353,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio di comunità che coinvolge gli artigiani del territorio, pensato per i bambini a partire dai 6 anni. L'iniziativa si inserisce nel programma del festival Le Strade dei Libri sul tema dell'illusione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Le Radici e Le Ali",
+    "fonti": [
+      {
+        "nome": "Comune di Francavilla Fontana",
+        "tipo": "ufficiale",
+        "url": "https://francavillafontana.comune.digital/eventi/c/0/i/98856343/le-strade-dei-libri-trame-e-intrecci-inizio-ore-17-00",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-strade-dei-libri-la-ncartata-francavilla-fontana",
+    "titolo": "Le Strade dei Libri: \"La 'ncartata\"",
+    "categoria": "mostra",
+    "inizio": "2026-12-06T18:30",
+    "fine": null,
+    "luogo": "Palazzo del Sedile",
+    "indirizzo": "Francavilla Fontana",
+    "cap": null,
+    "comune": "074008",
+    "frazione": null,
+    "lat": 40.52981,
+    "lon": 17.56353,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro \"La 'ncartata\" di Paola Pomarico, con la presenza dell'autrice. L'evento, rivolto a giovani e adulti, conclude una giornata di appuntamenti del festival dedicato all'illusione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Le Radici e Le Ali",
+    "fonti": [
+      {
+        "nome": "Comune di Francavilla Fontana",
+        "tipo": "ufficiale",
+        "url": "https://francavillafontana.comune.digital/eventi/c/0/i/98856342/le-strade-dei-libri-la-ncartata-inizio-ore-18-30",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-strade-dei-libri-spettacolo-spaidermen-francavilla-fontana",
+    "titolo": "Le Strade dei Libri: spettacolo \"Spaidermen\"",
+    "categoria": "teatro",
+    "inizio": "2026-12-06T20:00",
+    "fine": null,
+    "luogo": "Palazzo del Sedile",
+    "indirizzo": "Francavilla Fontana",
+    "cap": null,
+    "comune": "074008",
+    "frazione": null,
+    "lat": 40.52981,
+    "lon": 17.56353,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di e con Giacomo Di Mase, con drammaturgia e messa in scena di Enrico Messina per Armamaxa Teatro. Consigliato a un pubblico dai 10 anni in su e adulti, fa parte del festival Le Strade dei Libri.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Le Radici e Le Ali",
+    "fonti": [
+      {
+        "nome": "Comune di Francavilla Fontana",
+        "tipo": "ufficiale",
+        "url": "https://francavillafontana.comune.digital/eventi/c/0/i/98856344/le-strade-dei-libri-spettacolo-spaidermen-inizio-ore-20-00",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-strade-dei-libri-tavola-rotonda-fare-sud-francavilla-fontana",
+    "titolo": "Le Strade dei Libri: tavola rotonda \"Fare Sud\"",
+    "categoria": "conferenza",
+    "inizio": "2026-12-09T18:30",
+    "fine": null,
+    "luogo": "Biblioteca comunale \"Giovanni Calò\"",
+    "indirizzo": "Primo Vico Castello 6",
+    "cap": null,
+    "comune": "074008",
+    "frazione": null,
+    "lat": 40.52981,
+    "lon": 17.56353,
+    "coordinateApprossimate": true,
+    "descrizione": "Tavola rotonda dedicata a comunità, territori e welfare culturale, ispirata al libro di Gianluca Palma. Intervengono lo scrittore Gianluca Palma, la bibliotecaria Ada Facchini e l'assessore alla Cultura Antonello Denuzzo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Le Radici e Le Ali",
+    "fonti": [
+      {
+        "nome": "Comune di Francavilla Fontana",
+        "tipo": "ufficiale",
+        "url": "https://francavillafontana.comune.digital/eventi/c/0/i/98856345/le-strade-dei-libri-tavola-rotonda-fare-sud-inizio-ore-18-30",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tutto-teatro-drammi-e-commedie-sugli-scenari-del-tempo-pistoia",
+    "titolo": "Tutto teatro. Drammi e commedie sugli scenari del tempo",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04T16:30",
+    "fine": "2026-12-04T18:45",
+    "luogo": "Biblioteca San Giorgio",
+    "indirizzo": "Via Sandro Pertini, n. 340",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro 'Tutto teatro' di Mario Agnoli. Intervengono Andrea Bolognesi e Marina Zampolini Agnoli. L'evento è a cura della compagnia teatrale I Narranti-Città di Pistoia.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia teatrale I Narranti-Città di Pistoia",
+    "fonti": [
+      {
+        "nome": "Comune di Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pistoia.it/it/eventi/tutto-teatro-drammi-e-commedie-sugli-scenari-del-tempo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-filo-resistente-otto-storie-ricamate-dal-mondo-pistoia",
+    "titolo": "Il filo resistente. Otto storie ricamate dal mondo",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04T16:30",
+    "fine": "2026-12-04T19:00",
+    "luogo": "Biblioteca San Giorgio",
+    "indirizzo": "Via Sandro Pertini, n. 340",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro su migrazione e inclusione con Rassa Ghaffari in dialogo con Alessandra Repossi. Include lettura scenica delle otto storie a cura di Gaia Perretta e visita alla mostra dei libri ricamati.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Isole nel Sapere aps",
+    "fonti": [
+      {
+        "nome": "Comune di Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pistoia.it/it/eventi/il-filo-resistente-otto-storie-ricamate-dal-mondo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiabeggiando-in-compagnia-pistoia",
+    "titolo": "Fiabeggiando in compagnia",
+    "categoria": "bambini",
+    "inizio": "2026-12-04T18:15",
+    "fine": "2026-12-04T19:30",
+    "luogo": "Sala Polivalente Traiettorie dei Tre Mulini",
+    "indirizzo": "Via XXVII Aprile, 10",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro laboratoriale e educativo di crescita personale con Samanta Agresti. Comprende aperitivo e presentazione del corso di crescita personale dall'omonimo titolo con breve gioco dimostrativo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione i 3 Mulini ETS",
+    "fonti": [
+      {
+        "nome": "Comune di Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pistoia.it/it/eventi/fiabeggiando-in-compagnia",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "duo-pianistico-alessia-zanghi-e-matteo-bogazzi-pistoia",
+    "titolo": "Duo pianistico Alessia Zanghì e Matteo Bogazzi",
+    "categoria": "concerto",
+    "inizio": "2026-12-04T21:30",
+    "fine": "2026-12-04T23:00",
+    "luogo": "Seminario Vescovile di Pistoia",
+    "indirizzo": "Via Niccolò Puccini",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto per pianoforte a quattro mani con musiche di Fauré, Poulenc e Schubert interpretate da Alessia Zanghì e Matteo Bogazzi.",
+    "prezzo": {
+      "tipo": "offerta"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Amici dell'Opera di Pistoia",
+    "fonti": [
+      {
+        "nome": "Comune di Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pistoia.it/it/eventi/duo-pianistico-alessia-zanchi-e-matteo-bogazzi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "una-scena-tre-direzioni-pistoia",
+    "titolo": "Una scena, tre direzioni",
+    "categoria": "mostra",
+    "inizio": "2026-11-28T10:00",
+    "fine": "2027-02-21T18:00",
+    "luogo": "Palazzo Buontalenti",
+    "indirizzo": "Via de' Rossi, 7",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che presenta oltre 80 opere di Roberto Barni, Umberto Buscioni e Gianni Ruffi provenienti dalla donazione Carlo Palli alla Fondazione Caript. Opere di arte contemporanea italiana.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Pistoia Musei",
+    "fonti": [
+      {
+        "nome": "Comune di Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pistoia.it/it/eventi/una-scena-tre-direzioni",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-mercatino-delle-meraviglie-locri",
+    "titolo": "Il Mercatino delle meraviglie",
+    "categoria": "mercatino",
+    "inizio": "2026-12-05T14:00",
+    "fine": null,
+    "luogo": "Via Macri",
+    "indirizzo": "Locri",
+    "cap": null,
+    "comune": "080043",
+    "frazione": null,
+    "lat": 38.23859,
+    "lon": 16.23924,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino artigianale con materiale di riciclo, laboratori per bambini e adulti e giochi di altri tempi. L'evento è organizzato dall'associazione Masci Locri2.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Masci Locri2",
+    "fonti": [
+      {
+        "nome": "Comune di Locri",
+        "tipo": "ufficiale",
+        "url": "https://locri.comune.digital/eventi/c/0/i/98863699/il-mercatino-delle-meraviglie-dalle-ore-14-00",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "persefone-locri",
+    "titolo": "Persefone",
+    "categoria": "teatro",
+    "inizio": "2026-12-05T18:00",
+    "fine": null,
+    "luogo": "Biblioteca Palazzo Nieddu",
+    "indirizzo": "Corso Vittorio Emanuele",
+    "cap": null,
+    "comune": "080043",
+    "frazione": null,
+    "lat": 38.23859,
+    "lon": 16.23924,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale scritto e interpretato da Katia Colica. La regia è di Matteo Tarasco, le musiche di Antonio Aprile e la produzione è a cura di Adexo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Adexo",
+    "fonti": [
+      {
+        "nome": "Comune di Locri",
+        "tipo": "ufficiale",
+        "url": "https://locri.comune.digital/eventi/c/0/i/98864381/persefone-ovvero-non-si-puo-essere-salvate-prima-di-volersi-salvare-inizio-ore-18-00",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-mercatino-delle-meraviglie-locri-06-12",
+    "titolo": "Il Mercatino delle meraviglie",
+    "categoria": "mercatino",
+    "inizio": "2026-12-06T14:00",
+    "fine": null,
+    "luogo": "Via Macri",
+    "indirizzo": "Locri",
+    "cap": null,
+    "comune": "080043",
+    "frazione": null,
+    "lat": 38.23859,
+    "lon": 16.23924,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Macri, Locri, 06/12. Mercatino artigianale con materiale di riciclo, laboratori per bambini e adulti e giochi di altri tempi. L'evento è organizzato dall'associazione Masci Locri2.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Masci Locri2",
+    "fonti": [
+      {
+        "nome": "Comune di Locri",
+        "tipo": "ufficiale",
+        "url": "https://locri.comune.digital/eventi/c/0/i/98863701/copia-di-il-mercatino-delle-meraviglie-dalle-ore-1400",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "variazioni-da-shakespeare-doppio-sogno-da-apuleio-a-shakespeare-a-locr-locri",
+    "titolo": "Variazioni da Shakespeare - Doppio sogno: da Apuleio a Shakespeare a Locri",
+    "categoria": "teatro",
+    "inizio": "2026-12-06T16:00",
+    "fine": null,
+    "luogo": "Museo e parco archeologico nazionale di Locri Epizefiri",
+    "indirizzo": "Locri",
+    "cap": null,
+    "comune": "080043",
+    "frazione": null,
+    "lat": 38.23859,
+    "lon": 16.23924,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento teatrale intitolato \"Variazioni da Shakespeare – Doppio sogno: da Apuleio a Shakespeare a Locri\". Si tiene presso il museo e parco archeologico nazionale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Locri",
+        "tipo": "ufficiale",
+        "url": "https://locri.comune.digital/eventi/c/0/i/98856679/variazioni-da-shakespeare",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "locri-on-ice-il-natale-piu-bello-di-sempre-locri",
+    "titolo": "Locri On Ice - Il Natale più Bello di sempre",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Piazza dei Martiri",
+    "indirizzo": "Locri",
+    "cap": null,
+    "comune": "080043",
+    "frazione": null,
+    "lat": 38.23859,
+    "lon": 16.23924,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione natalizia giunta alla tredicesima edizione che trasforma la piazza in un villaggio con attrazioni e attività festive dal periodo di Natale a fine gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Locri",
+        "tipo": "ufficiale",
+        "url": "https://locri.comune.digital/eventi/c/0/i/98856655/locri-ice-il-natale-piu-bello-di-sempre",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-villaggio-di-babbo-natale-locri",
+    "titolo": "Il Villaggio di Babbo Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-08T10:00",
+    "fine": null,
+    "luogo": "Piazza dei Martiri",
+    "indirizzo": "Locri",
+    "cap": null,
+    "comune": "080043",
+    "frazione": null,
+    "lat": 38.23859,
+    "lon": 16.23924,
+    "coordinateApprossimate": true,
+    "descrizione": "Attrazione natalizia \"Il Villaggio di Babbo Natale\" che si svolge nell'ambito del progetto Locri On Ice. Ingresso aperto al pubblico dalle ore 10:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Locri",
+        "tipo": "ufficiale",
+        "url": "https://locri.comune.digital/eventi/c/0/i/98865919/copia-di-locri-ice-il-natale-piu-bello-di-sempre",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-mercatino-delle-meraviglie-locri-08-12",
+    "titolo": "Il Mercatino delle meraviglie",
+    "categoria": "mercatino",
+    "inizio": "2026-12-08T14:00",
+    "fine": null,
+    "luogo": "Via Macri",
+    "indirizzo": "Locri",
+    "cap": null,
+    "comune": "080043",
+    "frazione": null,
+    "lat": 38.23859,
+    "lon": 16.23924,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Macri, Locri, 08/12. Mercatino artigianale con materiale di riciclo, laboratori per bambini e adulti e giochi di altri tempi. L'evento è organizzato dall'associazione Masci Locri2.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Masci Locri2",
+    "fonti": [
+      {
+        "nome": "Comune di Locri",
+        "tipo": "ufficiale",
+        "url": "https://locri.comune.digital/eventi/c/0/i/98863702/copia-di-il-mercatino-delle-meraviglie-dalle-ore-1400",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "processione-festa-co-patrona-locri-locri",
+    "titolo": "Processione festa co-patrona Locri",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08T17:00",
+    "fine": null,
+    "luogo": "Locri",
+    "indirizzo": "Locri",
+    "cap": null,
+    "comune": "080043",
+    "frazione": null,
+    "lat": 38.23859,
+    "lon": 16.23924,
+    "coordinateApprossimate": true,
+    "descrizione": "Processione religiosa in onore della co-patrona di Locri, che si svolge in centro città nella giornata della festa patronale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Locri",
+        "tipo": "ufficiale",
+        "url": "https://locri.comune.digital/eventi/c/0/i/98872523/copia-di-accensione-albero-di-natale-locri-ice-il-natale-piu-bello-di-sempre-dalle-ore-2000",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-ballata-del-re-delle-api-almese",
+    "titolo": "La ballata del Re delle api",
+    "categoria": "concerto",
+    "inizio": "2026-12-05T18:30",
+    "fine": null,
+    "luogo": "Teatro Magnetto",
+    "indirizzo": "Via Avigliana 17",
+    "cap": null,
+    "comune": "001006",
+    "frazione": null,
+    "lat": 45.11825,
+    "lon": 7.41999,
+    "coordinateApprossimate": true,
+    "descrizione": "Film drammatico e thriller diretto da Andrew Patterson, con Matthew McConaughey. Racconta la storia di Amziah King, produttore di miele e musicista bluegrass, coinvolto in una lotta contro rivali senza scrupoli. Proiezione in Prima Visione.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Magnetto",
+    "fonti": [
+      {
+        "nome": "Teatro Magnetto",
+        "tipo": "organizzatore",
+        "url": "https://www.teatromagnetto.it/event/la-ballata-del-re-delle-api/2026-12-05",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-notte-delle-fragole-almese",
+    "titolo": "La notte delle fragole",
+    "categoria": "concerto",
+    "inizio": "2026-12-05T21:15",
+    "fine": null,
+    "luogo": "Teatro Magnetto",
+    "indirizzo": "Via Avigliana 17",
+    "cap": null,
+    "comune": "001006",
+    "frazione": null,
+    "lat": 45.11825,
+    "lon": 7.41999,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia diretta da Alessandro Genovesi con cast italiano. Racconta l'arrivo inaspettato di Salvo, ex marito di Elena, nella casa di Valentino, generando incomprensioni e situazioni comiche. Proiezione in Prima Visione.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Magnetto",
+    "fonti": [
+      {
+        "nome": "Teatro Magnetto",
+        "tipo": "organizzatore",
+        "url": "https://www.teatromagnetto.it/event/la-notte-delle-fragole/2026-12-05",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "hexe-il-regno-delle-streghe-almese",
+    "titolo": "Hexe - Il regno delle streghe",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T16:00",
+    "fine": null,
+    "luogo": "Teatro Magnetto",
+    "indirizzo": "Via Avigliana 17",
+    "cap": null,
+    "comune": "001006",
+    "frazione": null,
+    "lat": 45.11825,
+    "lon": 7.41999,
+    "coordinateApprossimate": true,
+    "descrizione": "Film d'animazione Disney in cui Billie scopre poteri magici e si ritrova nel regno di Hexe. Dovrà affrontare la regina Celeste e svelare i misteri della sua famiglia insieme alla madre Alice. Proiezione in Prima Visione.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Magnetto",
+    "fonti": [
+      {
+        "nome": "Teatro Magnetto",
+        "tipo": "organizzatore",
+        "url": "https://www.teatromagnetto.it/event/hexe-il-regno-delle-streghe/2026-12-06",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "homebound-storia-di-un-amicizia-in-india-almese-07-12",
+    "titolo": "Homebound - storia di un'amicizia in India",
+    "categoria": "concerto",
+    "inizio": "2026-12-07T15:30",
+    "fine": null,
+    "luogo": "Teatro Magnetto",
+    "indirizzo": "Via Avigliana 17",
+    "cap": null,
+    "comune": "001006",
+    "frazione": null,
+    "lat": 45.11825,
+    "lon": 7.41999,
+    "coordinateApprossimate": true,
+    "descrizione": "Ripetizione della proiezione del film drammatico indiano diretto da Neeraj Ghaywan. Due amici sognano di entrare nella polizia, affrontando le sfide sociali dell'India. Ingresso riservato agli abbonati o a pagamento per i non abbonati.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 6
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Magnetto",
+    "fonti": [
+      {
+        "nome": "Teatro Magnetto",
+        "tipo": "organizzatore",
+        "url": "https://www.teatromagnetto.it/event/homebound-storia-di-unamicizia-in-india/2026-12-07",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-villa-butera-il-teatro-di-nino-martoglio-incontra-l-arte-bagheria",
+    "titolo": "A villa Butera il teatro di Nino Martoglio incontra l’arte",
+    "categoria": "teatro",
+    "inizio": "2026-12-06T17:00",
+    "fine": null,
+    "luogo": "Teatro Monsignor Giovanni Muratore di villa Butera",
+    "indirizzo": "Bagheria",
+    "cap": null,
+    "comune": "082006",
+    "frazione": null,
+    "lat": 38.07619,
+    "lon": 13.49711,
+    "coordinateApprossimate": true,
+    "descrizione": "Messa in scena della commedia \"L'Aria del Continente\" di Nino Martoglio dalla compagnia Gli Amici dell'Arte di Villabate. Contestualmente si terrà la mostra di acquerelli \"Il colore che fluisce\" di Marisa Pietraperzia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Bagheria",
+    "fonti": [
+      {
+        "nome": "Comune di Bagheria",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bagheria.pa.it/it/eventi/a-villa-butera-il-teatro-di-nino-martoglio-incontra-larte",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-concertistica-bagheria-una-viola-d-amore-bagheria",
+    "titolo": "Stagione Concertistica Bagheria. “Una viola... d'amore!”",
+    "categoria": "concerto",
+    "inizio": "2026-12-06T19:00",
+    "fine": null,
+    "luogo": "Sala Martorana Fumagalli di villa Butera",
+    "indirizzo": "Bagheria",
+    "cap": null,
+    "comune": "082006",
+    "frazione": null,
+    "lat": 38.07619,
+    "lon": 13.49711,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 100° appuntamento della Stagione Concertistica con il Duo AltoPiano (Salvatore Giuliano e Adriana Biondolillo). Programma con musiche di Yiruma, Piazzolla, Morricone e Piovani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Bequadro",
+    "fonti": [
+      {
+        "nome": "Comune di Bagheria",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bagheria.pa.it/it/eventi/stagione-concertistica-bagheria-una-viola-d-amore",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sicula-siculorum-l-8-dicembre-a-villa-butera-il-concerto-bagheria",
+    "titolo": "\"Sicula Siculorum\": l'8 dicembre a villa Butera il concerto",
+    "categoria": "concerto",
+    "inizio": "2026-12-08T18:30",
+    "fine": "2026-12-08T22:30",
+    "luogo": "Sala Martorana Fumagalli di villa Butera",
+    "indirizzo": "Bagheria",
+    "cap": null,
+    "comune": "082006",
+    "frazione": null,
+    "lat": 38.07619,
+    "lon": 13.49711,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto \"Sicula Siculorum\" di Alba Cavallaro e Francesco Maria Martorana, dedicato alla tradizione musicale siciliana. Due repliche la stessa giornata (ore 18:30 e 20:30). Ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia Tango Disìu – Le Musiche dei Porti",
+    "fonti": [
+      {
+        "nome": "Comune di Bagheria",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bagheria.pa.it/it/eventi/sicula-siculorum-l-8-dicembre-a-villa-butera-il-concerto",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-fortuna-con-l-effe-maiuscola-buccinasco",
+    "titolo": "La fortuna con l'effe maiuscola",
+    "categoria": "teatro",
+    "inizio": "2026-12-11T20:45",
+    "fine": "2026-12-11T23:00",
+    "luogo": "Auditorium Medini",
+    "indirizzo": "Via Tiziano, 7, 20090 Buccinasco MI, Italia",
+    "cap": null,
+    "comune": "015036",
+    "frazione": null,
+    "lat": 45.40712,
+    "lon": 9.10934,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia brillante di Eduardo De Filippo rappresentata dagli Amici del Teatro. L'evento è aperto a tutti e si svolge presso l'Auditorium Medini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici del Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di Buccinasco",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.buccinasco.mi.it/it/eventi/la-fortuna-con-la-f-maiuscola-649301-735995",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "amicobosco-buccinasco",
+    "titolo": "Amicobosco",
+    "categoria": "teatro",
+    "inizio": "2026-12-12T10:00",
+    "fine": "2026-12-12T12:00",
+    "luogo": "Scuola secondaria di 1° grado via Emilia",
+    "indirizzo": "Via Emilia, 53, 20090 Buccinasco MI, Italia",
+    "cap": null,
+    "comune": "015036",
+    "frazione": null,
+    "lat": 45.40712,
+    "lon": 9.10934,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale dedicato ai bambini della scuola dell'infanzia dell'Istituto Rita Levi Montalcini. L'evento è organizzato con il patrocinio del Comune di Buccinasco.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Buccinasco",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.buccinasco.mi.it/it/eventi/amicobosco",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-km0-buccinasco-13-12",
+    "titolo": "Mercato Km0",
+    "categoria": "mercatino",
+    "inizio": "2026-12-13T09:00",
+    "fine": "2026-12-13T13:00",
+    "luogo": "Municipio di Buccinasco",
+    "indirizzo": "Via Roma, 2, 20090 Buccinasco MI, Italia",
+    "cap": null,
+    "comune": "015036",
+    "frazione": null,
+    "lat": 45.40712,
+    "lon": 9.10934,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato contadino Km0 con vendita diretta di frutta, verdura, uova, carni, formaggi, salumi, pane, pasta, miele e altri prodotti alimentari tipici.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Buccinasco",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.buccinasco.mi.it/it/eventi/mercato-km0-v4-2022-v4-2022-v5-10-01-2022-27-06-2022-2023-v5-09-01-2023-cp-cp-cp-cp-631319-cp-654135-654136-654137-659286-717227-725069-725071-725072-735985",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-te-latino-cameri",
+    "titolo": "Un tè latino",
+    "categoria": "conferenza",
+    "inizio": "2026-12-17T15:30",
+    "fine": null,
+    "luogo": "Biblioteca Civica",
+    "indirizzo": "Via Novara, 20 - Cameri NO",
+    "cap": null,
+    "comune": "003032",
+    "frazione": null,
+    "lat": 45.51442,
+    "lon": 8.66523,
+    "coordinateApprossimate": true,
+    "descrizione": "Ciclo gratuito di conferenze dedicato alla letteratura latinoamericana, rivolto alla terza età. L'evento si svolge nella Biblioteca Civica di Cameri con ingresso libero e prevede diverse date a dicembre e gennaio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cameri",
+        "tipo": "ufficiale",
+        "url": "https://comune.cameri.no.it/vivere-il-comune/evento/un-te-latino",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-gran-voce-desio-in-fiaba-desio",
+    "titolo": "Natale a gran voce | Desio in Fiaba",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T21:00",
+    "fine": "2026-12-12T23:30",
+    "luogo": "Chiesa dei Santi Pietro e Paolo",
+    "indirizzo": "via S. Caterina 9",
+    "cap": null,
+    "comune": "108023",
+    "frazione": null,
+    "lat": 45.61757,
+    "lon": 9.20336,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica corale natalizia con l'Ensemble Corale Echo diretto da Cristian Chiggiato, insieme a cori del territorio come il Piccolo Coro del Collegio Paola di Rosa e il Cantiere Corale di Desio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione CSC",
+    "fonti": [
+      {
+        "nome": "Comune di Desio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.desio.mb.it/it/eventi/natale-a-gran-voce-desio-in-fiaba",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dall-alto-arriva-la-befana-firenze",
+    "titolo": "Dall’alto arriva la Befana",
+    "categoria": "mostra",
+    "inizio": "2027-01-06T11:30",
+    "fine": null,
+    "luogo": "Piazza della Repubblica",
+    "indirizzo": "piazza della Repubblica - 50100 Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa natalizia in collaborazione con Confcommercio, Edilizia Acrobatica e Conad. La Befana arriva dall'alto in Piazza della Repubblica.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Firenze",
+    "fonti": [
+      {
+        "nome": "Comune di Firenze",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.firenze.it/vivere-il-comune/eventi/evento-culturale/dallalto-arriva-la-befana",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "auguri-dall-alto-con-babbo-natale-e-gli-elfi-firenze",
+    "titolo": "Auguri dall’Alto, con Babbo Natale e gli Elfi",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-20T11:30",
+    "fine": null,
+    "luogo": "Palazzo Vecchio",
+    "indirizzo": "Piazza della Signoria 1 - 50121 Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Babbo Natale e gli Elfi scendono dalla Torre di Arnolfo di Palazzo Vecchio per dare gli auguri. Iniziativa in collaborazione con Confcommercio, Edilizia Acrobatica e Conad.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Firenze",
+    "fonti": [
+      {
+        "nome": "Comune di Firenze",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.firenze.it/vivere-il-comune/eventi/evento-culturale/auguri-dallalto-con-babbo-natale-e-gli-elfi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "auguri-della-sindaca-alla-citta-firenze",
+    "titolo": "Auguri della sindaca alla Città",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-17T17:30",
+    "fine": null,
+    "luogo": "Palazzo Vecchio",
+    "indirizzo": "Piazza della Signoria 1 - 50121 Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "La sindaca Sara Funaro porta i tradizionali auguri di fine anno alla cittadinanza nel Salone dei Cinquecento di Palazzo Vecchio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Firenze",
+    "fonti": [
+      {
+        "nome": "Comune di Firenze",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.firenze.it/vivere-il-comune/eventi/evento-culturale/auguri-della-sindaca-alla-citta",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "accensione-albero-piazzale-michelangelo-firenze",
+    "titolo": "Accensione albero piazzale Michelangelo",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-08T19:30",
+    "fine": null,
+    "luogo": "Piazzale Michelangelo",
+    "indirizzo": "Piazzale Michelangelo - 50100 Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Accensione dell'albero di Natale a Piazzale Michelangelo accompagnata dall'esibizione dei ragazzi di The Voice Kids a partire dalle 17:00.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Firenze",
+    "fonti": [
+      {
+        "nome": "Comune di Firenze",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.firenze.it/vivere-il-comune/eventi/evento-culturale/accensione-albero-piazzale-michelangelo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "accensione-dell-albero-piazza-repubblica-firenze",
+    "titolo": "Accensione dell'albero piazza Repubblica",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-08T18:00",
+    "fine": null,
+    "luogo": "Piazza della Repubblica",
+    "indirizzo": "piazza della Repubblica - 50100 Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Accensione dell'albero di Natale in Piazza della Repubblica alla presenza della Fanfara della Scuola Marescialli e Brigadieri dei Carabinieri di Firenze.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Firenze",
+    "fonti": [
+      {
+        "nome": "Comune di Firenze",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.firenze.it/vivere-il-comune/eventi/evento-culturale/accensione-dellalbero-piazza-repubblica",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "accensione-albero-in-piazza-duomo-firenze",
+    "titolo": "Accensione albero in piazza Duomo",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-08T18:00",
+    "fine": null,
+    "luogo": "Piazza Duomo",
+    "indirizzo": "piazza del Duomo - 50100 Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale accensione dell'albero di Natale in Piazza Duomo alla presenza della sindaca Sara Funaro.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Firenze",
+    "fonti": [
+      {
+        "nome": "Comune di Firenze",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.firenze.it/vivere-il-comune/eventi/evento-culturale/accensione-albero-piazza-duomo",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "esibizione-del-coro-della-compagnia-di-babbo-natale-firenze",
+    "titolo": "Esibizione del Coro della Compagnia di Babbo Natale",
+    "categoria": "concerto",
+    "inizio": "2026-12-08T16:30",
+    "fine": null,
+    "luogo": "Palazzo Vecchio",
+    "indirizzo": "Piazza della Signoria 1 - 50121 Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale del Coro della Compagnia di Babbo Natale in Palazzo Vecchio durante il periodo natalizio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Firenze",
+    "fonti": [
+      {
+        "nome": "Comune di Firenze",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.firenze.it/vivere-il-comune/eventi/evento-culturale/esibizione-del-coro-della-compagnia-di-babbo-natale",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-al-mercato-coperto-dal-4-al-23-dicembre-mantova",
+    "titolo": "Natale al Mercato Coperto - Dal 4 al 23 dicembre",
+    "categoria": "mercatino",
+    "inizio": "2026-12-04T09:00",
+    "fine": "2026-12-04T19:00",
+    "luogo": "Mercato Coperto di Campagna Amica, Piazza Broletto",
+    "indirizzo": "Piazza Broletto, 46100 Mantova",
+    "cap": null,
+    "comune": "020030",
+    "frazione": null,
+    "lat": 45.14921,
+    "lon": 10.80693,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa natalizia nel Mercato Coperto che promuove le produzioni agricole locali. Il programma include aperture straordinarie, esposizione florovivaistica, promozione dell'olio EVO e degustazioni gastronomiche. Evento organizzato da Coldiretti Mantova per favorire l'incontro tra cittadini e agricoltori.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Coldiretti Mantova – Campagna Amica Mantova",
+    "fonti": [
+      {
+        "nome": "Comune di Mantova",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.mantova.it/it/eventi/natale-al-mercato-coperto-dal-4-al-23-dicembre",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giovannino-perdigiorno-5-dicembre-mantova",
+    "titolo": "Giovannino perdigiorno - 5 dicembre",
+    "categoria": "teatro",
+    "inizio": "2026-12-05T16:30",
+    "fine": "2026-12-05T18:30",
+    "luogo": "Sala Polivalente oratorio Formigosa",
+    "indirizzo": "46100 Mantova",
+    "cap": null,
+    "comune": "020030",
+    "frazione": null,
+    "lat": 45.14921,
+    "lon": 10.80693,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di teatro di figura basato sul racconto di Gianni Rodari. La vicenda racconta il viaggio di Giovannino in una stazione fantastica, dove incontra personaggi insoliti e impara che l'esperienza del viaggio è unica. Organizzato da Le stanze di Igor-Centro Teatrale Corniani.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Le stanze di Igor-Centro Teatrale Corniani",
+    "fonti": [
+      {
+        "nome": "Comune di Mantova",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.mantova.it/it/eventi/giovannino-perdigiorno-5-dicembre",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "da-festanebbia-a-fumana-8-dicembre-mantova",
+    "titolo": "Da Festanebbia a Fumana - 8 dicembre",
+    "categoria": "mostra",
+    "inizio": "2026-12-08T11:00",
+    "fine": "2026-12-08T12:30",
+    "luogo": "Casa del Rigoletto",
+    "indirizzo": "Piazza Sordello, 23, 46100 Mantova",
+    "cap": null,
+    "comune": "020030",
+    "frazione": null,
+    "lat": 45.14921,
+    "lon": 10.80693,
+    "coordinateApprossimate": true,
+    "descrizione": "Finissage della mostra dedicata alla memoria di Ilario Chiaventi, vicesindaco e assessore alla cultura di Mantova. L'evento commemora la sua figura a vent'anni dalla scomparsa, ricorrendo il suo ruolo nella promozione della prima edizione di Festanebbia nel 2004.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fumana",
+    "fonti": [
+      {
+        "nome": "Comune di Mantova",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.mantova.it/it/eventi/da-festanebbia-a-fumana-8-dicembre",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-babbo-natale-monte-argentario",
+    "titolo": "Un babbo Natale",
+    "categoria": "teatro",
+    "inizio": "2026-12-19T16:00",
+    "fine": null,
+    "luogo": "Teatro ex Aeronautica",
+    "indirizzo": "Via del Campone, 17",
+    "cap": null,
+    "comune": "053016",
+    "frazione": null,
+    "lat": 42.40583,
+    "lon": 11.15136,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione natalizia che si svolge al Teatro ex Aeronautica. L'evento è classificato come manifestazione a tema tempo libero e si terrà il pomeriggio del 19 dicembre 2026. Non sono disponibili ulteriori dettagli sulla trama o sugli ospiti nella descrizione fornita.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monte Argentario",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monteargentario.gr.it/it-it/vivere-il-comune/eventi/un-babbo-natale-134086-1-e6163ac4ab5be1762a708fdd6f175efd",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-magico-mondo-di-babbo-natale-paderno-dugnano",
+    "titolo": "Il magico mondo di Babbo Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-06T11:00",
+    "fine": "2026-12-06T18:00",
+    "luogo": "Piazza della Resistenza",
+    "indirizzo": "Piazza della Resistenza - 20037 Paderno Dugnano (MI)",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata di festa per bambini e famiglie con la casetta di Babbo Natale, allestimenti a tema, laboratori e piccoli doni. I bambini potranno incontrare Babbo Natale e l'Elfo pasticcione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ufficio S.U.A.P. - Sportello Unico Attività Produttive",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Il-magico-mondo-di-Babbo-Natale-00001",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-impresa-che-fa-persone-perche-fai-impresa-cosi-paderno-dugnano",
+    "titolo": "L'impresa che fa persone – \"Perché fai (impresa) così?\"",
+    "categoria": "conferenza",
+    "inizio": "2026-12-11T18:30",
+    "fine": null,
+    "luogo": "Auditorium Tilane",
+    "indirizzo": "Auditorium Tilane in piazza della Divina Commedia, 3-5",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Tavola rotonda su imprese e territorio per ripensare il rapporto tra impresa, persone e territorio. Dopo l'introduzione della Sindaca, imprenditrici e imprenditori si confronteranno con la moderazione dell'Assessore.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Paderno Dugnano con Ethycon e Compagnia della Formazione",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Limpresa-che-fa-persone-Perche-fai-impresa-cosi-00001",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-slitta-dei-mercanti-paderno-dugnano",
+    "titolo": "La slitta dei mercanti",
+    "categoria": "mercatino",
+    "inizio": "2026-12-12T10:00",
+    "fine": "2026-12-12T18:00",
+    "luogo": "Tilane - Biblioteca comunale e Centro Culturale",
+    "indirizzo": "Piazza della Divina Commedia 3/5 – 20037 Paderno Dugnano (MI)",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata dedicata allo shopping natalizio tra le bancherelle dei commercianti della città. Saranno disponibili idee regalo, prodotti locali e tante proposte per vivere insieme la magia del Natale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ufficio Unità di staff - Webmaster",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/La-slitta-dei-mercanti",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gemme-di-luce-paderno-dugnano",
+    "titolo": "Gemme di Luce",
+    "categoria": "sagra",
+    "inizio": "2026-12-13T09:00",
+    "fine": null,
+    "luogo": "Piazza della Resistenza",
+    "indirizzo": "Piazza della Resistenza, Paderno Dugnano",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Proposte di solidarietà e cultura in preparazione al Natale con stand di associazioni di volontariato, coltivatori diretti e operatori commerciali.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Fera De Dugnan",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Gemme-di-Luce-00001",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "consiglio-comunale-del-14-dicembre-2026-paderno-dugnano",
+    "titolo": "Consiglio Comunale del 14 dicembre 2026",
+    "categoria": "conferenza",
+    "inizio": "2026-12-14T20:00",
+    "fine": null,
+    "luogo": "Municipio di Paderno Dugnano",
+    "indirizzo": "Via Achille Grandi, 15, 20037 Paderno Dugnano MI, Italia",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Seduta pubblica in sessione straordinaria per l'approvazione aliquote IMU 2027, conferma addizionale IRPEF, approvazione DUP e Bilancio di Previsione 2027-2029.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ufficio Segreteria Generale - Partecipazione",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Consiglio-Comunale-del-14-dicembre-2026-00001",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-aspettando-il-natale-paderno-dugnano",
+    "titolo": "Concerto Aspettando il Natale",
+    "categoria": "concerto",
+    "inizio": "2026-12-17T20:45",
+    "fine": null,
+    "luogo": "Cineteca Milano Metropolis",
+    "indirizzo": "via Oslavia, 8 Paderno Dugnano, 20037 Paderno Dugnano MI",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto prenatalizio augurale degli allievi dell'Accademia dei corsi di strumento e canto. Iniziativa a cura di Ass. Accademia H. Villa Lobos.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ass. Accademia H. Villa Lobos",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Concerto-Aspettando-il-Natale-00001",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-di-natale-avis-paderno-dugnano",
+    "titolo": "Festa di Natale Avis",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T21:00",
+    "fine": null,
+    "luogo": "Oratorio di Palazzolo Milanese",
+    "indirizzo": "Oratorio di Palazzolo Milanese",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Intrattenimento con spettacolo di \"Roxybus\", gruppo covers pop-rock. L'evento rientra nel programma delle iniziative natalizie Luci di Festa 2026.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Avis Paderno Dugnano",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Festa-di-Natale-Avis",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "trame-di-mazzarelli-marina-di-ragusa-si-racconta-ragusa",
+    "titolo": "Trame di Mazzarelli - Marina di Ragusa si racconta",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-05",
+    "fine": "2026-12-08",
+    "luogo": "Marina di Ragusa",
+    "indirizzo": "Ragusa",
+    "cap": null,
+    "comune": "088009",
+    "frazione": null,
+    "lat": 36.90686,
+    "lon": 14.66391,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione culturale di quattro giorni che trasforma il borgo di Marina di Ragusa in un palcoscenico a cielo aperto. Il programma include installazioni narrative, passeggiate storiche, teatro, cinema, laboratori, cucina e musica per valorizzare la storia e le tradizioni della frazione marinara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "GAL Pesca del Sud Est Sicilia, Comune di Ragusa, Associazione Mecenate ETS",
+    "fonti": [
+      {
+        "nome": "Comune di Ragusa",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ragusa.it/it/eventi/trame-di-mazzarelli-marina-di-ragusa-si-racconta",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-luci-ed-ombre-ragusa",
+    "titolo": "Mostra: Luci ed ombre",
+    "categoria": "mostra",
+    "inizio": "2026-12-05",
+    "fine": "2026-12-12",
+    "luogo": "Museo L'Italia in Africa",
+    "indirizzo": "Ragusa",
+    "cap": null,
+    "comune": "088009",
+    "frazione": null,
+    "lat": 36.90686,
+    "lon": 14.66391,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione visitabile presso il Museo L'Italia in Africa che presenta opere dedicate al tema delle luci e delle ombre. L'evento è aperto al pubblico per una settimana di mostre artistiche.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ragusa",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ragusa.it/it/eventi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "manifestazione-nazionale-stelle-di-natale-2026-figline-e-incisa-valdarno",
+    "titolo": "Manifestazione Nazionale \"Stelle di Natale 2026\"",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-04T15:00",
+    "fine": "2026-12-04T18:00",
+    "luogo": "Piazza don Giovanni Minzoni",
+    "indirizzo": "Piazza don Giovanni Minzoni",
+    "cap": null,
+    "comune": "048052",
+    "frazione": null,
+    "lat": 43.62427,
+    "lon": 11.43479,
+    "coordinateApprossimate": true,
+    "descrizione": "Raccolta fondi promossa dall'AIL per sostenere la ricerca sulle leucemie e i linfomi. L'iniziativa prevede anche la manutenzione delle strutture di assistenza per i malati ematologici. L'evento si tiene in piazza con ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "AIL Firenze",
+    "fonti": [
+      {
+        "nome": "Comune di Figline e Incisa Valdarno",
+        "tipo": "ufficiale",
+        "url": "https://www.comunefiv.it/vivere-il-comune/eventi/manifestazione-nazionale-stelle-di-natale-2026-2",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-libro-vie-di-uscita-racconti-dei-detenuti-del-carcere-di-figline-e-incisa-valdarno",
+    "titolo": "Presentazione libro \"Vie di Uscita – racconti dei detenuti del carcere di Sollicciano\"",
+    "categoria": "conferenza",
+    "inizio": "2026-12-05T17:00",
+    "fine": null,
+    "luogo": "Centro Sociale Il Giardino",
+    "indirizzo": "Via Roma, 149",
+    "cap": null,
+    "comune": "048052",
+    "frazione": null,
+    "lat": 43.62427,
+    "lon": 11.43479,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro di Monica Sarsini. Saranno presenti l'autrice, il professor Vincenzo Scalia e lo scrittore Angelo Australi per un dibattito sulla scrittura in carcere e sul valore della parola. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Il Giardino",
+    "fonti": [
+      {
+        "nome": "Comune di Figline e Incisa Valdarno",
+        "tipo": "ufficiale",
+        "url": "https://www.comunefiv.it/vivere-il-comune/eventi/presentazione-libro-vie-di-uscita-racconti-dei-detenuti-del-carcere-di-sollicciano",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
   }
 ]
