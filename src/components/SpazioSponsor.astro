@@ -12,7 +12,7 @@ const s = (dati.sponsor as { nome: string; titolo: string; testo: string; link: 
 {s && spazio === 'barra'
   ? <aside class="sponsor-barra" aria-label="Sponsor">
       <span class="sponsor-spazio__etichetta">Sponsor</span>
-      {s.logo && <img class="sponsor-logo sponsor-logo--piccolo" src={href(s.logo)} alt="" width="28" height="28" loading="lazy" />}
+      {s.logo && <img class="sponsor-logo sponsor-logo--piccolo" src={href(s.logo)} alt={`Logo di ${s.nome}`} width="28" height="28" loading="lazy" />}
       <span class="sponsor-barra__testo"><b>{s.titolo}.</b></span>
       <a class="sponsor-barra__link" href={s.link} rel="noopener">{s.testoLink}</a>
     </aside>
@@ -20,7 +20,7 @@ const s = (dati.sponsor as { nome: string; titolo: string; testo: string; link: 
   ? <aside class="sponsor-spazio sponsor-spazio--occupato" aria-label="Sponsor">
       <span class="sponsor-spazio__etichetta">Sponsor</span>
       <div class="sponsor-spazio__riga">
-        {s.logo && <a href={s.link} rel="noopener" tabindex="-1" aria-hidden="true"><img class="sponsor-logo" src={href(s.logo)} alt="" width="64" height="64" /></a>}
+        {s.logo && <a href={s.link} rel="noopener" tabindex="-1" aria-hidden="true"><img class="sponsor-logo" src={href(s.logo)} alt={`Logo di ${s.nome}`} width="64" height="64" /></a>}
         <p><b>{s.titolo}.</b> {s.testo} <a class="sponsor-spazio__link" href={s.link} rel="noopener">{s.testoLink}</a></p>
       </div>
       <p class="sponsor-spazio__nota">{s.promotore ? `${s.nome} è il promotore di LiveLocal. ` : ''}Vuoi uno spazio anche tu? <a href={href('/sponsor/#richiesta')}>Richiedi un preventivo</a></p>
