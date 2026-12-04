@@ -526555,5 +526555,405 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-04",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fame-da-luppolo-lonigo",
+    "titolo": "Fame da Luppolo",
+    "categoria": "concerto",
+    "inizio": "2026-12-17",
+    "fine": null,
+    "luogo": "Borsa - Caffè Bistrot",
+    "indirizzo": "Piazza Giuseppe Garibaldi",
+    "cap": null,
+    "comune": "024052",
+    "frazione": null,
+    "lat": 45.387872,
+    "lon": 11.388432,
+    "coordinateApprossimate": false,
+    "descrizione": "Serata dedicata alla birra artigianale Hibu e alla cucina tradizionale con bolliti e salse. Ospiti della serata lo Sten Organ Trio che propone un concerto jazz dal vivo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Borsa - Caffè Bistrot",
+    "fonti": [
+      {
+        "nome": "Borsa - Caffè Bistrot",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgcOHeYIYeo",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mega-jam-milano",
+    "titolo": "Mega Jam",
+    "categoria": "concerto",
+    "inizio": "2026-12-09T20:15",
+    "fine": null,
+    "luogo": "Rock'n'Roll Milano",
+    "indirizzo": "Via Giuseppe Bruschetti 11",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.492534,
+    "lon": 9.207564,
+    "coordinateApprossimate": false,
+    "descrizione": "Serata di musica live con la Mega Jam al Rock'n'Roll Milano. Ingresso a 10 euro con consumazione inclusa, inizio previsto per le ore 20:15.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Rock'n'Roll Milano",
+    "fonti": [
+      {
+        "nome": "Rock'n'Roll Milano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DgcMAzDo-Y9",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspromonte-il-cammino-della-gioia-di-e-con-alessandro-frontera-cardano-al-campo",
+    "titolo": "ASPROMONTE – Il cammino della Gioia | Di e con Alessandro Frontera",
+    "categoria": "conferenza",
+    "inizio": "2026-12-10T21:00",
+    "fine": "2026-12-10T23:00",
+    "luogo": "Circolo Quarto Stato",
+    "indirizzo": "Via Vittorio Veneto 1",
+    "cap": null,
+    "comune": "012032",
+    "frazione": null,
+    "lat": 45.646574,
+    "lon": 8.773382,
+    "coordinateApprossimate": false,
+    "descrizione": "Rassegna \"Un circolo in cammino\": racconto di viaggio a piedi sull'Aspromonte, tra fiumare, boschi e montagne, con il camminatore e storyteller Alessandro Frontera.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Quarto Stato",
+    "fonti": [
+      {
+        "nome": "Circolo Quarto Stato",
+        "tipo": "organizzatore",
+        "url": "https://circoloquartostato.it/eventi",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "total-reverends-live-al-nidaba-theatre-milano",
+    "titolo": "TOTAL REVERENDS live al Nidaba Theatre",
+    "categoria": "concerto",
+    "inizio": "2026-12-10T20:00",
+    "fine": null,
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.448978,
+    "lon": 9.175648,
+    "coordinateApprossimate": false,
+    "descrizione": "Concerto rock blues dei Total Reverends, progetto italiano guidato da Francesco Forni e Piero Monterisi. La serata è dedicata alla presentazione del nuovo album omonimo, unendo influenze anni '70, alt-rock e spiritual/blues in un sound viscerale. Ingresso gratuito con prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/total-reverends-live-al-nidaba-theatre",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "satin-groove-live-santeramo-in-colle",
+    "titolo": "Satin Groove live",
+    "categoria": "concerto",
+    "inizio": "2026-12-08T19:00",
+    "fine": null,
+    "luogo": "Tangram",
+    "indirizzo": "Via Giorgio La Pira 22",
+    "cap": null,
+    "comune": "072041",
+    "frazione": null,
+    "lat": 40.793939,
+    "lon": 16.762367,
+    "coordinateApprossimate": false,
+    "descrizione": "Il duo Satin Groove si esibisce in un live che fonde sonorità elettroniche e techno con le vibrazioni del sassofono, creando un dialogo musicale originale e avvolgente per dare il via alle festività natalizie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Tangram",
+    "fonti": [
+      {
+        "nome": "Tangram",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgdEGX3RN1L",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pino-daniele-al-dublin-square-pomigliano-d-arco",
+    "titolo": "Pino Daniele al Dublin Square",
+    "categoria": "concerto",
+    "inizio": "2026-12-10",
+    "fine": null,
+    "luogo": "Dublin Square",
+    "indirizzo": "Piazza Garibaldi 9",
+    "cap": null,
+    "comune": "063057",
+    "frazione": null,
+    "lat": 40.91138,
+    "lon": 14.386345,
+    "coordinateApprossimate": false,
+    "descrizione": "Serata live con i Lazzari Felici, tribute band di Pino Daniele, con brani da 'Je so' pazzo' a 'Quando', da 'Napule è' a 'A me me piace 'o blues'.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Dublin Square",
+    "fonti": [
+      {
+        "nome": "Dublin Square",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DghmsbytALk",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-cenone-e-dj-set-in-vinile-80-volte-80-legnano",
+    "titolo": "Capodanno – Cenone e DJ set in vinile 80 volte 80",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T20:00",
+    "fine": null,
+    "luogo": "Circolo Fratellanza e Pace",
+    "indirizzo": "Via San Bernardino 12",
+    "cap": null,
+    "comune": "015118",
+    "frazione": null,
+    "lat": 45.588749,
+    "lon": 8.912154,
+    "coordinateApprossimate": false,
+    "descrizione": "Cenone di Capodanno con menù a più portate (antipasti, primi, secondi, dolce) e DJ set in vinile con i successi degli anni 80. Acqua e una bottiglia di vino incluse per ogni 4 persone. Inizio ore 20:00.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 95
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Fratellanza e Pace",
+    "fonti": [
+      {
+        "nome": "Circolo Fratellanza e Pace",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgf8F4bsK6P",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dance-jam-set-live-marino",
+    "titolo": "Dance Jam Set Live",
+    "categoria": "concerto",
+    "inizio": "2026-12-05T21:30",
+    "fine": null,
+    "luogo": "Kirby's Garden",
+    "indirizzo": "Via dei Mille 8",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.774903,
+    "lon": 12.6096,
+    "coordinateApprossimate": false,
+    "descrizione": "Una performance esplosiva dal vivo che unisce musica dance, sax live e dj set per una serata all'insegna del divertimento da ballare e cantare.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Kirby's Garden",
+    "fonti": [
+      {
+        "nome": "Kirby's Garden",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgh3mz-IOfQ",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ti-sblocco-un-ricordo-special-edition-marino",
+    "titolo": "Ti Sblocco un Ricordo - Special Edition",
+    "categoria": "concerto",
+    "inizio": "2026-12-07",
+    "fine": null,
+    "luogo": "Kirby's Garden",
+    "indirizzo": "Via dei Mille 8",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.774903,
+    "lon": 12.6096,
+    "coordinateApprossimate": false,
+    "descrizione": "Un coinvolgente viaggio musicale tra le canzoni e le hit generazionali più celebri con Andrew C. Dj e Paciullo per una serata prefestiva.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Kirby's Garden",
+    "fonti": [
+      {
+        "nome": "Kirby's Garden",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgfuSKNhqhb",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "whiskey-facile-a-night-with-fred-buscaglione-cureggio",
+    "titolo": "Whiskey Facile – A Night with Fred Buscaglione",
+    "categoria": "concerto",
+    "inizio": "2026-12-10T19:30",
+    "fine": null,
+    "luogo": "Bar Circus",
+    "indirizzo": "Piazza Cesare Battisti 3",
+    "cap": null,
+    "comune": "003058",
+    "frazione": null,
+    "lat": 45.675037,
+    "lon": 8.461981,
+    "coordinateApprossimate": false,
+    "descrizione": "Serata di musica live in chiave whiskey facile con Fred Buscaglione, dedicata ai brindisi natalizi. Tavoli limitati, prenotazione consigliata per securedo un posto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Bar Circus",
+    "fonti": [
+      {
+        "nome": "Bar Circus",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgahnowoqoz",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "25-aprile-in-birrificio-peccioli",
+    "titolo": "25 Aprile in birrificio",
+    "categoria": "sagra",
+    "inizio": "2027-04-25",
+    "fine": null,
+    "luogo": "Birrificio agricolo Poggio Rosso",
+    "indirizzo": "Strada della Bonifica 158",
+    "cap": null,
+    "comune": "050025",
+    "frazione": null,
+    "lat": 43.493218,
+    "lon": 10.78683,
+    "coordinateApprossimate": false,
+    "descrizione": "Seconda parte del Picnic al Poggio Rosso: il birrificio mette a disposizione tavoli e bevande, i partecipanti portano il cibo da casa. Evento aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Birrificio agricolo Poggio Rosso",
+    "fonti": [
+      {
+        "nome": "Birrificio agricolo Poggio Rosso",
+        "tipo": "organizzatore",
+        "url": "https://www.birrificioagricolopoggiorosso.it/eventi-e-news",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cena-sotto-l-albero-busto-arsizio",
+    "titolo": "Cena sotto l'albero",
+    "categoria": "concerto",
+    "inizio": "2026-12-24",
+    "fine": null,
+    "luogo": "Dieci",
+    "indirizzo": "Via Martiri di Belfiore 10",
+    "cap": null,
+    "comune": "012026",
+    "frazione": null,
+    "lat": 45.613929,
+    "lon": 8.865295,
+    "coordinateApprossimate": false,
+    "descrizione": "Cena della Vigilia di Natale con menù di mare, accompagnata dai classici natalizi riarrangiati in chiave jazz ed eseguiti dal vivo dal Silver Lining Trio.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 78
+    },
+    "prenotazione": null,
+    "organizzatore": "Dieci",
+    "fonti": [
+      {
+        "nome": "Dieci",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgiCtBVhul4",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
   }
 ]
