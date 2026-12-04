@@ -508120,5 +508120,107 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-04",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-di-natale-piazza-santa-caterina-pescara-2026-12-18",
+    "titolo": "Mercatino di Natale in piazza Santa Caterina a Pescara",
+    "categoria": "mercatino",
+    "inizio": "2026-12-18",
+    "fine": "2026-12-20",
+    "luogo": "Piazza Santa Caterina",
+    "indirizzo": "Piazza Santa Caterina, Pescara",
+    "cap": null,
+    "comune": "068028",
+    "frazione": null,
+    "lat": 42.4558,
+    "lon": 14.20337,
+    "coordinateApprossimate": true,
+    "descrizione": "Per la prima volta un mercatino natalizio in piazza Santa Caterina, venerdì 18, sabato 19 e domenica 20 dicembre. Nuove date il 4, 5 e 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pescara",
+    "fonti": [
+      {
+        "nome": "La Dolce Vita (calendario Natale a Pescara 2026)",
+        "tipo": "stampa",
+        "url": "https://www.ladolcevita.tv/natale-pescara-2026-eventi-calendario/",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatino-natalizio-corso-vittorio-emanuele-ii-pescara-2026-12-06",
+    "titolo": "Mercatino natalizio in corso Vittorio Emanuele II a Pescara",
+    "categoria": "mercatino",
+    "inizio": "2026-12-06T10:00",
+    "fine": "2026-12-06T20:00",
+    "luogo": "Corso Vittorio Emanuele II",
+    "indirizzo": "Corso Vittorio Emanuele II, Pescara",
+    "cap": null,
+    "comune": "068028",
+    "frazione": null,
+    "lat": 42.4558,
+    "lon": 14.20337,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di Natale dalle 10 alle 20, accompagnato da spettacoli e animazione.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pescara",
+    "fonti": [
+      {
+        "nome": "La Dolce Vita (calendario Natale a Pescara 2026)",
+        "tipo": "stampa",
+        "url": "https://www.ladolcevita.tv/natale-pescara-2026-eventi-calendario/",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatino-natalizio-piazza-sacro-cuore-pescara-2026-12-06",
+    "titolo": "Mercatino natalizio in piazza Sacro Cuore a Pescara",
+    "categoria": "mercatino",
+    "inizio": "2026-12-06",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Sacro Cuore",
+    "indirizzo": "Piazza Sacro Cuore, Pescara",
+    "cap": null,
+    "comune": "068028",
+    "frazione": null,
+    "lat": 42.4558,
+    "lon": 14.20337,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino natalizio in piazza Sacro Cuore dal 6 dicembre 2026 al 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pescara",
+    "fonti": [
+      {
+        "nome": "La Dolce Vita (calendario Natale a Pescara 2026)",
+        "tipo": "stampa",
+        "url": "https://www.ladolcevita.tv/natale-pescara-2026-eventi-calendario/",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
   }
 ]
