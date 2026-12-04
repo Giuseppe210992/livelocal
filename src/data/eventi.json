@@ -522076,5 +522076,636 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-04",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "domeniche-gratuite-al-mart-rovereto",
+    "titolo": "Domeniche gratuite al Mart",
+    "categoria": "mostra",
+    "inizio": "2026-12-06T10:00",
+    "fine": "2026-12-06T18:00",
+    "luogo": "Mart - Museo di arte moderna e contemporanea di Trento e Rovereto",
+    "indirizzo": "Corso Bettini, 43 - 38068 Rovereto (TN) - Italia",
+    "cap": null,
+    "comune": "022161",
+    "frazione": null,
+    "lat": 45.86489,
+    "lon": 11.04545,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata di ingresso gratuito al Mart e alla Casa d'Arte Futurista Depero. La visita è aperta a tutto il pubblico come parte delle domeniche gratuite previste dal museo tra ottobre 2026 e marzo 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Mart - Museo di arte moderna e contemporanea di Trento e Rovereto",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rovereto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-domeniche-gratuite-al-mart-rovereto-tn",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-per-i-docenti-alla-mostra-fronti-opposti-rovereto",
+    "titolo": "Visita guidata per i docenti alla mostra “Fronti opposti”",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-11T16:30",
+    "fine": "2026-12-11T17:30",
+    "luogo": "Mart - Museo di arte moderna e contemporanea di Trento e Rovereto",
+    "indirizzo": "Corso Bettini, 43 - 38068 Rovereto (TN) - Italia",
+    "cap": null,
+    "comune": "022161",
+    "frazione": null,
+    "lat": 45.86489,
+    "lon": 11.04545,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata riservata ai docenti per la mostra dedicata al dibattito tra arte astratta e figurativa nel secondo dopoguerra, che va dalla Biennale del 1948 alla Pop Art del 1964. Verrà rilasciato attestato per aggiornamento.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Mart - Museo di arte moderna e contemporanea di Trento e Rovereto",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rovereto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-visita-guidata-per-i-docenti-alla-mostra-fronti-opposti-rovereto-tn",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "napul-e-la-prima-festa-partenopea-d-italia-modugno",
+    "titolo": "NAPUL'E' - La Prima Festa Partenopea d'Italia",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-05T22:30",
+    "fine": "2026-12-06T00:30",
+    "luogo": "Demodè Club",
+    "indirizzo": "Via dei Cedri, 14",
+    "cap": null,
+    "comune": "072027",
+    "frazione": null,
+    "lat": 41.08384,
+    "lon": 16.78494,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival di musica napoletana con DJ set, frontman e corpo di ballo. Show con karaoke, coriandoli e animazione. Ingresso over 20.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 13.5
+    },
+    "prenotazione": null,
+    "organizzatore": "Napul'è, Demodè Club",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Modugno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-napule-la-prima-festa-partenopea-ditalia-demode-club-modugno-ba",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "voglio-tornare-negli-anni-90-r-capodanno-fondi-lt-fondi",
+    "titolo": "Voglio Tornare Negli Anni 90 r – Capodanno – Fondi (LT)",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:00",
+    "fine": "2027-01-01T01:00",
+    "luogo": "Piazza Giacomo Matteotti",
+    "indirizzo": "Corso Appio Claudio, 04022 Fondi (LT)",
+    "cap": null,
+    "comune": "059007",
+    "frazione": null,
+    "lat": 41.33594,
+    "lon": 13.40963,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale a tema anni '90 con live show, effetti speciali e animazione. L'evento fa parte del tour 'Voglio Tornare Negli Anni 90 r', considerato il più amato in Italia. Ingresso gratuito per tutti i presenti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Voglio Tornare Negli Anni 90",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Fondi",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-voglio-tornare-negli-anni-90-r-capodanno-fondi-lt",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tra-cielo-e-mare-trekking-sul-monte-redentore-formia-formia",
+    "titolo": "Tra Cielo E Mare Trekking Sul Monte Redentore - Formia",
+    "categoria": "sport",
+    "inizio": "2026-12-27T10:00",
+    "fine": "2026-12-27T12:00",
+    "luogo": "Rifugio Pornito",
+    "indirizzo": "sentiero della statua - 04023 Formia (LT)",
+    "cap": null,
+    "comune": "059008",
+    "frazione": null,
+    "lat": 41.28458,
+    "lon": 13.6279,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione di trekking sul Monte Redentore (1.252 m) nei Monti Aurunci. Il percorso di 12 km A/R passa per l'Eremo rupestre di San Michele Arcangelo e offre viste panoramiche sul Golfo di Gaeta e le Isole Ponziane. Richiede scarpe da trekking e buona forma fisica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Mucchio Selvaggio Adventure, Campi Flegrei Experience, Meraviglie della Campania, CampaniaPlanet, Miseno Experience, Campania To",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Formia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-tra-cielo-e-mare-trekking-sul-monte-redentore-formia-lt",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "chiedi-all-avvocato-2026-chieri",
+    "titolo": "Chiedi all'Avvocato 2026",
+    "categoria": "conferenza",
+    "inizio": "2026-12-16T15:00",
+    "fine": "2026-12-16T18:00",
+    "luogo": "Chieri",
+    "indirizzo": "Chieri",
+    "cap": null,
+    "comune": "001078",
+    "frazione": null,
+    "lat": 45.00365,
+    "lon": 7.828,
+    "coordinateApprossimate": true,
+    "descrizione": "Sessione di consulenza o informativa legale per la cittadinanza. Si terrà il 16 dicembre 2026, dalle 15:00 alle 18:00, nella città di Chieri.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Chieri",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/torino/chieri",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-belluno-belluno",
+    "titolo": "Natale a Belluno",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-27",
+    "fine": "2026-12-10",
+    "luogo": "Piazza dei Martiri",
+    "indirizzo": "Piazza dei Martiri, 56 - 32100 Belluno (BL)",
+    "cap": null,
+    "comune": "025006",
+    "frazione": null,
+    "lat": 46.14066,
+    "lon": 12.21916,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio nel centro storico di Belluno che include mercatini artigianali, pista di pattinaggio, area food e laboratori per bambini. Il programma offre musica dal vivo e animazioni festive fino a Piazza dei Martiri.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Adorable Belluno",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Belluno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-natale-a-belluno-bl",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "belluno-suona-buena-vista-social-club-sesion-cubana-al-teatro-dino-buz-belluno",
+    "titolo": "Belluno Suona Buena Vista Social Club Sesiòn Cubana al Teatro Dino Buzzati",
+    "categoria": "concerto",
+    "inizio": "2027-02-25T21:00",
+    "fine": "2027-02-25T23:00",
+    "luogo": "Teatro Dino Buzzati",
+    "indirizzo": "Piazza Vittorio Emanuele II, 2 - 32100 Belluno (BL)",
+    "cap": null,
+    "comune": "025006",
+    "frazione": null,
+    "lat": 46.14066,
+    "lon": 12.21916,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto tributo al repertorio del Buena Vista Social Club con ensemble cubani ed europei. Lo spettacolo ripercorre il Son Cubano tra canzoni classiche e atmosfere avanaesche al Teatro Dino Buzzati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Temporary Band",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Belluno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2027-belluno-suona-buena-vista-social-club-sesion-cubana-al-teatro-dino-buzzati-bl",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "innuendo-experience-live-teatro-dino-buzzati-belluno-bl-belluno",
+    "titolo": "Innuendo Experience Live - Teatro Dino Buzzati - Belluno (BL)",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T17:00",
+    "fine": "2026-12-11T19:00",
+    "luogo": "Teatro Dino Buzzati",
+    "indirizzo": "Piazza Vittorio Emanuele Secondo, 2 - 32100 Belluno (BL)",
+    "cap": null,
+    "comune": "025006",
+    "frazione": null,
+    "lat": 46.14066,
+    "lon": 12.21916,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettaccio live tributo ai Queen che ripercorre la storia della band attraverso i suoi brani più celebri. L'evento è una celebrazione rock con suoni fedeli agli originali e arrangiamenti curati al Teatro Comunale di Belluno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Innuendo Experience",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Belluno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-innuendo-experience-live-teatro-dino-buzzati-belluno-bl",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "riftbound-lol-lega-nexus-night-il-labirinto-bollate",
+    "titolo": "Riftbound Lol Lega Nexus Night – Il Labirinto",
+    "categoria": "sport",
+    "inizio": "2026-12-04T21:15",
+    "fine": "2026-12-04T21:30",
+    "luogo": "Il Labirinto - Comics, Cards and Games",
+    "indirizzo": "Via Don Vincenzo Donadeo, 7",
+    "cap": null,
+    "comune": "015027",
+    "frazione": null,
+    "lat": 45.5503,
+    "lon": 9.11464,
+    "coordinateApprossimate": true,
+    "descrizione": "Torneo di carte collezionabili League of Legends in formato Nexus Night. L'evento prevede 3 turni di svizzera da 60 minuti, con iscrizione a 10 euro e premi in store credit per i classificati.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Labirinto - Comics, Cards & Games",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bollate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-riftbound-lol-lega-nexus-night-il-labirinto-bollate-mi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "flesh-blood-armored-league-il-labirinto-bollate",
+    "titolo": "FLESH & BLOOD Armored League – Il Labirinto",
+    "categoria": "sport",
+    "inizio": "2026-12-08T21:00",
+    "fine": "2026-12-08T21:15",
+    "luogo": "Il Labirinto - Comics, Cards and Games",
+    "indirizzo": "Via Don Vincenzo Donadeo, 7",
+    "cap": null,
+    "comune": "015027",
+    "frazione": null,
+    "lat": 45.5503,
+    "lon": 9.11464,
+    "coordinateApprossimate": true,
+    "descrizione": "Tappa della lega di carte collezionabili Flesh & Blood in formato Armored Constructed. Il torneo prevede turni da 50 minuti e richiede la registrazione al sito ufficiale del gioco.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Labirinto - Comics, Cards & Games",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bollate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-flesh-blood-armored-league-il-labirinto-bollate-mi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "one-piece-tcg-store-tournament-il-labirinto-bollate",
+    "titolo": "One Piece TCG Store Tournament Il Labirinto",
+    "categoria": "sport",
+    "inizio": "2026-12-08T21:15",
+    "fine": "2026-12-08T23:30",
+    "luogo": "Il Labirinto - Comics, Cards and Games",
+    "indirizzo": "Via Don Vincenzo Donadeo, 7",
+    "cap": null,
+    "comune": "015027",
+    "frazione": null,
+    "lat": 45.5503,
+    "lon": 9.11464,
+    "coordinateApprossimate": true,
+    "descrizione": "Torneo di carte collezionabili One Piece TCG ospitato dal negozio Il Labirinto. L'evento è aperto ai giocatori che desiderano competere in un ambiente competitivo dedicato al franchise.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Labirinto - Comics, Cards & Games",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bollate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/bollate",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "modern-2015-lega-ogni-mercoledi-sera-bollate",
+    "titolo": "MODERN 2015º LEGA! Ogni Mercoledì sera!",
+    "categoria": "sport",
+    "inizio": "2026-12-09T21:15",
+    "fine": "2026-12-09T23:00",
+    "luogo": "Il Labirinto - Comics, Cards and Games",
+    "indirizzo": "Via Don Vincenzo Donadeo, 7",
+    "cap": null,
+    "comune": "015027",
+    "frazione": null,
+    "lat": 45.5503,
+    "lon": 9.11464,
+    "coordinateApprossimate": true,
+    "descrizione": "Torneo settimanale di Magic: The Gathering in formato Modern. L'evento fa parte della lega annuale organizzata dal negozio, con iscrizione a 7 euro e montepremi in buoni e buste.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Labirinto - Comics, Cards & Games",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bollate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/bollate",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-mercatino-di-natale-di-villa-arconati-2026-bollate",
+    "titolo": "Il Mercatino di Natale di Villa Arconati 2026",
+    "categoria": "mercatino",
+    "inizio": "2026-12-12T10:00",
+    "fine": "2026-12-13T19:00",
+    "luogo": "Villa Arconati",
+    "indirizzo": "Castellazzo di Bollate",
+    "cap": null,
+    "comune": "015027",
+    "frazione": null,
+    "lat": 45.5503,
+    "lon": 9.11464,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di Natale ospitato presso Villa Arconati a Castellazzo di Bollate. L'evento offre un'atmosfera festiva con banchi di artigianato e prodotti tipici, aperto al pubblico per due giorni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bollate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/bollate",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "valtellina-in-tour-x-il-mercatino-di-natale-di-villa-arconati-2026-bollate",
+    "titolo": "Valtellina in Tour x Il Mercatino di Natale di Villa Arconati 2026",
+    "categoria": "mercatino",
+    "inizio": "2026-12-12T10:00",
+    "fine": "2026-12-13T19:00",
+    "luogo": "Villa Arconati",
+    "indirizzo": "Castellazzo di Bollate",
+    "cap": null,
+    "comune": "015027",
+    "frazione": null,
+    "lat": 45.5503,
+    "lon": 9.11464,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento tematico dedicato alla Valtellina all'interno del Mercatino di Natale di Villa Arconati. Propone prodotti enogastronomici e culturali della zona, in concomitanza con il mercatino principale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bollate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/bollate",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lum-te-paes-e-de-ad-santa-lucia-riccione",
+    "titolo": "Lùm te Paes – E dè ad Santa Lucia",
+    "categoria": "mercatino",
+    "inizio": "2026-12-13T09:00",
+    "fine": "2026-12-13T11:00",
+    "luogo": "Paese - Viale Lazio, 25",
+    "indirizzo": "Viale Lazio, 25, 47036 Riccione (RN)",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato della luce di Santa Lucia a Riccione Paese: mercatino diffuso di 150 auto, antiquariato, street food, musica itinerante e animazione. L'evento celebra il solstizio d'inverno con atmosfera conviviale nel borgo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Riccione Paese",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Riccione",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-lum-te-paes-e-de-ad-santa-lucia-riccione-rn",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serata-dei-single-a-riccione-di-rimini-by-celestino-riccione",
+    "titolo": "Serata dei single a Riccione di Rimini by Celestino",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-19T20:15",
+    "fine": "2026-12-19T23:59",
+    "luogo": "La voglia - Viale Gabriele D'Annunzio",
+    "indirizzo": "Viale Gabriele D'Annunzio, Riccione (RN)",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Cena per single a tema natalizio con menù a scelta (pesce o tradizionale), flûte di benvenuto e atmosfera conviviale. L'evento si tiene al ristorante La Voglia con tavoli disposti per fasce d'età.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Celestino",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Riccione",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-serata-dei-single-a-riccione-di-rimini-by-celestino-rn",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "angelo-branduardi-il-cantico-conegliano",
+    "titolo": "Angelo Branduardi Il Cantico",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T21:00",
+    "fine": "2026-12-11T23:00",
+    "luogo": "Teatro Accademia",
+    "indirizzo": "Piazza Giovanni Battista Cima",
+    "cap": null,
+    "comune": "026021",
+    "frazione": null,
+    "lat": 45.89965,
+    "lon": 12.29353,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in occasione degli 800 anni del Cantico delle Creature. Il tour porta il pubblico in un viaggio musicale e spirituale attraverso la vita e le parole di San Francesco d'Assisi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Futura Eventi, Sport & Show Management Group, Futura Eventi Live",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Conegliano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-angelo-branduardi-il-cantico-conegliano-tv",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-scarlet-dew-solo-set-live-at-bar-radio-golden-conegliano",
+    "titolo": "The Scarlet Dew (solo set) live at Bar Radio Golden",
+    "categoria": "concerto",
+    "inizio": "2026-12-06T18:00",
+    "fine": "2026-12-06T20:00",
+    "luogo": "Bar Radio Golden",
+    "indirizzo": "Via Carlo Rosselli",
+    "cap": null,
+    "comune": "026021",
+    "frazione": null,
+    "lat": 45.89965,
+    "lon": 12.29353,
+    "coordinateApprossimate": true,
+    "descrizione": "Esibizione in acustico con voce e chitarra. Vengono proposti brani dal disco recente e cover di artisti come Bob Dylan, Velvet Underground, Kinks e Beck.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "The Scarlet Dew, BarRadiogolden Conegliano, Jungle Records",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Conegliano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-the-scarlet-dew-solo-set-live-at-bar-radio-golden-conegliano-tv",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
   }
 ]
