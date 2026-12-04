@@ -135,6 +135,7 @@ export async function avviaEsplora(): Promise<void> {
   const mappa = L.map(el.mappa, { scrollWheelZoom: false }).fitBounds(RIQUADRO_INIZIALE);
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
+    alt: 'Mappa di OpenStreetMap',
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(mappa);
   const livelloEventi = L.layerGroup().addTo(mappa);

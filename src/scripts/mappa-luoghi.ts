@@ -32,7 +32,7 @@ async function avvia(radice: HTMLElement) {
   try { dati = (await (await fetch(radice.dataset.dati!)).json()).l; } catch { stato.textContent = 'Non riesco a caricare i luoghi: riprova tra poco.'; return; }
 
   const mappa = L.map(q('[data-mappa]'), { scrollWheelZoom: false, preferCanvas: true }).fitBounds(RIQUADRO_ITALIA);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(mappa);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, alt: 'Mappa di OpenStreetMap', attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(mappa);
   const livello = L.layerGroup().addTo(mappa), livelloAqui = L.layerGroup().addTo(mappa);
 
   // ---------- stato dei filtri ----------
