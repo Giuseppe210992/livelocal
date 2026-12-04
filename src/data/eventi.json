@@ -524165,5 +524165,45 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-04",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-capodanno-piazza-vittorio-veneto-matera-2026-12-31",
+    "titolo": "Concerto di Capodanno in piazza Vittorio Veneto a Matera",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T21:30",
+    "fine": "2027-01-01T02:30",
+    "luogo": "Piazza Vittorio Veneto",
+    "indirizzo": "Piazza Vittorio Veneto, Matera",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6674,
+    "lon": 16.6046,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto e festeggiamenti di San Silvestro in piazza, dalle 21:30 fino alle 2:30 del mattino. Il Comune ha scelto la proposta della Vurro Concerti con un avviso pubblico; sono previsti artisti di rilievo nazionale e animazione. Ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Matera",
+    "fonti": [
+      {
+        "nome": "FestivalIndex",
+        "tipo": "aggregatore",
+        "url": "https://festivalindex.com/it-it/events/76832-concerto-e-festeggiamenti-di-capodanno-a-matera-2026",
+        "consultata": "2026-12-04"
+      },
+      {
+        "nome": "SassiLive",
+        "tipo": "stampa",
+        "url": "https://sassilive.it/cultura-e-spettacoli/musica-cultura-e-spettacoli/concerto-del-31-dicembre-2026-per-festeggiare-capodanno-2027-in-piazza-vittorio-veneto-a-matera-avviso-pubblico-di-manifestazione-di-interesse-per-comparto-artistico",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "ia"
   }
 ]
