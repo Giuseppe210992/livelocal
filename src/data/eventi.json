@@ -515914,5 +515914,996 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-04",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "cortili-aperti-sangineto",
+    "titolo": "Cortili aperti",
+    "categoria": "mostra",
+    "inizio": "2026-12-13",
+    "fine": "2026-12-13",
+    "luogo": "Castello del Principe",
+    "indirizzo": "Sangineto",
+    "cap": null,
+    "comune": "078117",
+    "frazione": null,
+    "lat": 39.61075,
+    "lon": 15.91309,
+    "coordinateApprossimate": true,
+    "descrizione": "Prima edizione nazionale dell'iniziativa dell'Associazione Dimore Storiche Italiane. Visita di cortili e spazi esterni di dimore storiche in Calabria, con visite guidate, mercatini e concerti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Dimore Storiche Italiane ETS",
+    "fonti": [
+      {
+        "nome": "Il Reggino",
+        "tipo": "stampa",
+        "url": "https://www.ilreggino.it/eventi/lassociazione-dimore-storiche-lancia-la-prima-edizione-nazionale-di-cortili-aperti-ecco-cosa-vedere-in-calabria-lalc9zwx",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-vie-del-vino-e-della-memoria-brancaleone",
+    "titolo": "Le vie del vino e della memoria",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-06T09:15",
+    "fine": null,
+    "luogo": "Symposion Wine Atelier",
+    "indirizzo": "Brancaleone",
+    "cap": null,
+    "comune": "080014",
+    "frazione": null,
+    "lat": 37.96946,
+    "lon": 16.07248,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata all'antico borgo di Brancaleone Superiore con focus sulla civiltà rupestre. Compresa degustazione di vini e prodotti locali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Symposion Wine Atelier",
+    "fonti": [
+      {
+        "nome": "Il Reggino",
+        "tipo": "stampa",
+        "url": "https://www.ilreggino.it/eventi/brancaleone-tra-le-tracce-della-civilta-rupestre-e-le-tradizioni-vitivinicole-prende-forma-un-nuovo-itinerario-alla-riscoperta-dellidentita-della-calabria-greca-xsextmqu",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gin-game-soverato",
+    "titolo": "Gin Game",
+    "categoria": "teatro",
+    "inizio": "2026-12-06T17:00",
+    "fine": null,
+    "luogo": "Teatro del Grillo",
+    "indirizzo": "Soverato",
+    "cap": null,
+    "comune": "079137",
+    "frazione": null,
+    "lat": 38.69036,
+    "lon": 16.53212,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale interpretato da Giuseppe Pambieri e Pamela Villoresi. La commedia, terza appuntamento della stagione Vivi, vede due personaggi interagire in una casa di riposo attraverso il gioco del gin rummy.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Catanzaro Channel",
+        "tipo": "stampa",
+        "url": "https://www.catanzarochannel.it/eventi/gin-game-giuseppe-pambieri-e-pamela-villoresi-al-teatro-del-grillo-di-soverato-h79emr8p",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-vie-dell-unpli-il-natale-dei-territori-caraffa-di-catanzaro",
+    "titolo": "Le Vie dell’UNPLI: Il Natale dei Territori",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-12T17:00",
+    "fine": "2026-12-12T21:00",
+    "luogo": "Caraffa di Catanzaro",
+    "indirizzo": "Caraffa di Catanzaro",
+    "cap": null,
+    "comune": "079017",
+    "frazione": null,
+    "lat": 38.87433,
+    "lon": 16.50778,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata dedicata alla valorizzazione delle identità locali con installazioni artistiche, musei aperti, musica itinerante e stand delle Pro Loco. Si concluderà alle ore 21 con il brindisi delle Pro Loco partecipanti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Arbëreshë Caraffa",
+    "fonti": [
+      {
+        "nome": "Catanzaro Channel",
+        "tipo": "stampa",
+        "url": "https://www.catanzarochannel.it/eventi/caraffa-si-accende-con-le-vie-dellunpli-il-natale-tra-arte-musica-e-tradizioni-ode46dp8",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tempesta-roccella-ionica",
+    "titolo": "Tempesta",
+    "categoria": "teatro",
+    "inizio": "2026-12-04T19:00",
+    "fine": null,
+    "luogo": "Largo Molinero",
+    "indirizzo": "Roccella Ionica",
+    "cap": null,
+    "comune": "080067",
+    "frazione": null,
+    "lat": 38.34692,
+    "lon": 16.37499,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale itinerante ispirato a Shakespeare, che apre il programma 'Natale all'Immacolata' a Roccella Jonica. La rappresentazione inizia alle 19:00.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Roccella Jonica",
+    "fonti": [
+      {
+        "nome": "CityNow",
+        "tipo": "stampa",
+        "url": "https://www.citynow.it/natale-roccella-2026-eventi-immacolata-4-dicembre",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "e-non-serve-che-sia-natale-roccella-ionica",
+    "titolo": "E non serve che sia Natale",
+    "categoria": "concerto",
+    "inizio": "2026-12-06T19:00",
+    "fine": null,
+    "luogo": "ex Convento dei Minimi",
+    "indirizzo": "Roccella Ionica",
+    "cap": null,
+    "comune": "080067",
+    "frazione": null,
+    "lat": 38.34692,
+    "lon": 16.37499,
+    "coordinateApprossimate": true,
+    "descrizione": "Reading musicale in programma il 6 dicembre nell'ambito del programma 'Natale all'Immacolata' di Roccella Jonica. L'evento si tiene presso l'ex Convento dei Minimi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Roccella Jonica",
+    "fonti": [
+      {
+        "nome": "CityNow",
+        "tipo": "stampa",
+        "url": "https://www.citynow.it/natale-roccella-2026-eventi-immacolata-4-dicembre",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-genesis-in-versione-rock-sinfonica-presentati-da-carlo-massarini-mantova",
+    "titolo": "I Genesis in versione rock sinfonica presentati da Carlo Massarini",
+    "categoria": "concerto",
+    "inizio": "2026-12-09T21:00",
+    "fine": null,
+    "luogo": "PalaUnical Teatro",
+    "indirizzo": "Mantova",
+    "cap": null,
+    "comune": "020030",
+    "frazione": null,
+    "lat": 45.14921,
+    "lon": 10.80693,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della tappa mantovana del tour Genesis – one night with the Orchestra. La serata è presentata dal giornalista Carlo Massarini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "La Voce di Mantova",
+        "tipo": "stampa",
+        "url": "https://vocedimantova.it/eventi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canto-di-natale-adro",
+    "titolo": "Canto di Natale",
+    "categoria": "teatro",
+    "inizio": "2026-12-23T16:00",
+    "fine": null,
+    "luogo": "Palazzo Bargnani-Dandolo",
+    "indirizzo": "Via Tullio Dandolo, Adro, BS, Italia",
+    "cap": null,
+    "comune": "017002",
+    "frazione": null,
+    "lat": 45.62003,
+    "lon": 9.96562,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale ispirato al romanzo di Charles Dickens, incentrato sulla figura di Ebenezer Scrooge. La regia è di Giacomo Segulia con le interpretazioni di Chiara Cervati e Ettore Oldi. L'evento è una versione teatrale pensata per un pubblico adulto e giovane.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Centopercento Teatro",
+    "fonti": [
+      {
+        "nome": "Comune di Adro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.adro.bs.it/vivere-il-comune/eventi/canto-di-natale",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "governare-le-montagne-le-leggi-italiana-e-francese-a-confronto-aosta",
+    "titolo": "Governare le montagne. Le leggi italiana e francese a confronto",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04T18:00",
+    "fine": null,
+    "luogo": "Salone Ducale del comune di Aosta",
+    "indirizzo": "Aosta",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Conferenza in occasione della Giornata internazionale della Montagna. Intervengono in videoconferenza Roberto Calderoli, Xavier Roseren e Nicolas Évrard. Moderata da Luciano Caveri. Si confrontano le legislazioni italiana e francese sugli ecosistemi montani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondation Emile Chanoux",
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/eventi/governare-le-montagne-le-leggi-italiana-e-francese-a-confronto",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "non-e-solo-un-immagine-al-plus-una-serata-su-pornografia-media-e-sguar-aosta",
+    "titolo": "“Non è solo un’immagine”, al Plus una serata su pornografia, media e sguardo sulle donne",
+    "categoria": "conferenza",
+    "inizio": "2026-12-04T19:30",
+    "fine": "2026-12-04T20:30",
+    "luogo": "Plus di Aosta",
+    "indirizzo": "viale Garibaldi 7",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di confronto su pornografia e media e il modo in cui costruiscono lo sguardo sulle donne. La serata si apre alle 19:30 con apericena e l'incontro inizia alle 20:30. Ingresso libero. Primo appuntamento del progetto 'Il ruolo della pornografia nella violenza contro le donne'.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/eventi/non-e-solo-unimmagine-al-plus-una-serata-su-pornografia-media-e-sguardo-sulle-donne",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-cina-ad-aosta-aosta",
+    "titolo": "La Cina ad Aosta",
+    "categoria": "mostra",
+    "inizio": "2026-12-05T14:45",
+    "fine": "2026-12-05T19:00",
+    "luogo": "Plus Aosta",
+    "indirizzo": "viale Giuseppe Garibaldi",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di incontri e laboratori gratuiti dedicati alla cultura cinese: scrittura del nome cinese, trucco dell'Opera di Pechino, nodi cinesi, cerimonia del tè. Inaugurazione della mostra 'Tra uomo e natura' alle 18:30.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Istituto Confucio dell’Università di Torino",
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/eventi/la-cina-ad-aosta-laboratori-gratuiti-e-cerimonia-del-te-a-plus",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-libro-aeterna-di-lorenzo-targhetta-aosta",
+    "titolo": "Presentazione del libro “Aeterna” di Lorenzo Targhetta",
+    "categoria": "conferenza",
+    "inizio": "2026-12-05T18:00",
+    "fine": null,
+    "luogo": "sede del CSV VdA",
+    "indirizzo": "via Avondo 8",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "L'associazione Sharks in Life presenta 'Aeterna – Il risveglio del Veritas anomalo', il nuovo libro di Lorenzo Targhetta. Ingresso gratuito con prenotazione obbligatoria. Consigliato dai 15 anni in su. Rinfresco al termine.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sharks in Life",
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/eventi/sabato-5-dicembre-alle-18-aeterna-con-sharks-in-life-la-presentazione-del-libro-di-lorenzo-targhetta",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "costruisco-la-mia-casa-degli-elfi-3d-aosta",
+    "titolo": "Costruisco la mia casa degli elfi 3D",
+    "categoria": "bambini",
+    "inizio": "2026-12-05T15:00",
+    "fine": "2026-12-05T16:15",
+    "luogo": "libreria BrivioDue",
+    "indirizzo": "corso Lancieri",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per bambini a cura di Federica Mossetti per costruire pagine speciali che diventano stanze tridimensionali della casa degli elfi o di Babbo Natale. Si impara la tecnica con la carta. Materiale incluso.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "libreria BrivioDue",
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/eventi/ad-aosta-il-laboratorio-per-bambini-costruisco-la-mia-casa-degli-elfi-3d",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "antologia-horror-montagne-taglienti-aosta",
+    "titolo": "Antologia horror “Montagne Taglienti”",
+    "categoria": "conferenza",
+    "inizio": "2026-12-05T17:30",
+    "fine": null,
+    "luogo": "libreria Briviodue",
+    "indirizzo": "Aosta",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione della raccolta di racconti 'Montagne Taglienti - horror tra le cime', scritti da diversi autori under 30. A cura di Carlotta Marricco insieme agli autori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/cosa-fare-ad-aosta",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "zaza-con-la-banda-in-testa-bard",
+    "titolo": "Zazà con la banda in testa",
+    "categoria": "teatro",
+    "inizio": "2026-12-05T21:00",
+    "fine": null,
+    "luogo": "teatro della Mab",
+    "indirizzo": "Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo scritto e interpretato da Roberta Lidia De Stefano ispirato alla figura di Gabriella Ferri. Un viaggio tra musica, poesia e ironia. Parte del Festival d'autunno alla Maison des Artistes Bard.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "compagnia teatrale Palinodie",
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/eventi/alla-mab-teatro-e-rimedi-naturali-chiudono-il-festival-dautunno",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-tutta-natura-bard",
+    "titolo": "A tutta natura",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-06T11:00",
+    "fine": null,
+    "luogo": "Maison des Artistes Bard",
+    "indirizzo": "Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio guidato dalla Maison des Anciens Remèdes per preparare tisane, dentifrici all'argilla e sali alle erbe. Chiude il Festival d'autunno alla MAB.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Maison des Anciens Remèdes",
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/eventi/alla-mab-teatro-e-rimedi-naturali-chiudono-il-festival-dautunno",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "j-ai-plusieurs-terres-aosta",
+    "titolo": "J’ai plusieurs terres",
+    "categoria": "teatro",
+    "inizio": "2026-12-11T11:00",
+    "fine": null,
+    "luogo": "teatro di Plus",
+    "indirizzo": "Aosta",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Matinée gratuita della compagnia francese Yaena. Spettacolo documentario che intreccia testo, danza, canto e musica. Racconto di Mavikana Badinga sulla sua storia e quella del nonno. Chiude il progetto 'Elogio della paura'.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "compagnia francese Yaena",
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/eventi/matinee-gratuita-al-teatro-di-plus-con-jai-plusieurs-terres",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepi-in-mostra-2026-castellarano",
+    "titolo": "Presepi in Mostra 2026",
+    "categoria": "mostra",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-06",
+    "luogo": "Rocchetta",
+    "indirizzo": "Piazzale Cairoli",
+    "cap": null,
+    "comune": "035014",
+    "frazione": null,
+    "lat": 44.523,
+    "lon": 10.70193,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata alla tradizione del presepe con rappresentazioni della Natività. L'evento si tiene alla Rocchetta, con inaugurazione il 5 dicembre. Orari di apertura nei weekend e festivi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Castellarano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.castellarano.re.it/it/eventi/presepi-in-mostra-2026",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giovanni-cacioppo-in-compilashown-salerno",
+    "titolo": "Giovanni Cacioppo in “CompilaSHOWn”",
+    "categoria": "teatro",
+    "inizio": "2026-12-04",
+    "fine": null,
+    "luogo": "Cinema Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di prosa comica con Giovanni Cacioppo, in programma il 4 dicembre 2026 al Teatro Augusteo di Salerno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-arbostella-al-marito-ci-pensa-dio-alla-moglie-ci-penso-io-salerno",
+    "titolo": "Teatro Arbostella – Al marito ci pensa Dio… alla moglie ci penso io",
+    "categoria": "teatro",
+    "inizio": "2026-12-05",
+    "fine": "2026-12-20",
+    "luogo": "Teatro Arbostella",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico della XIX stagione del Teatro Arbostella 'Gino Esposito' di Salerno, in programma dal 5 al 20 dicembre 2026.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Arbostella",
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "filippo-caccamo-fuori-di-tela-salerno",
+    "titolo": "Filippo Caccamo – Fuori di Tela",
+    "categoria": "teatro",
+    "inizio": "2026-12-06",
+    "fine": null,
+    "luogo": "Cinema Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Filippo Caccamo in programma il 6 dicembre 2026 al Teatro Augusteo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fire-of-georgia-royal-national-ballet-of-georgia-salerno",
+    "titolo": "Fire of Georgia – Royal National Ballet of Georgia",
+    "categoria": "teatro",
+    "inizio": "2026-12-09",
+    "fine": null,
+    "luogo": "Cinema Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza del Royal National Ballet of Georgia, descritto come pirotecnico, in programma il 9 dicembre al Teatro Augusteo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Royal National Ballet of Georgia",
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "amedeo-colella-e-i-guarracini-sei-regine-sfortunate-salerno",
+    "titolo": "Amedeo Colella e I Guarracini – Sei Regine Sfortunate",
+    "categoria": "teatro",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Cinema Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale a cura di Amedeo Colella e I Guarracini, in scena al Teatro Augusteo il 12 dicembre 2026.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amedeo Colella e I Guarracini",
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quincy-blue-choir-in-concerto-tutta-la-magia-del-gospel-bard",
+    "titolo": "Quincy Blue Choir in concerto, tutta la magia del gospel",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T16:00",
+    "fine": "2026-12-29T17:30",
+    "luogo": "Piazza d'Armi",
+    "indirizzo": "11020 Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Quincy Blue Choir, coro nato a Quincinetto e diretto dal Maestro Lorenzo Vacca. Il gruppo propone uno stile di urban gospel che fonde brani contemporanei con rivisitazioni di classici, inserendo contaminazioni blues e jazz in un repertorio raffinato.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Forte di Bard",
+    "fonti": [
+      {
+        "nome": "Forte di Bard",
+        "tipo": "ufficiale",
+        "url": "https://www.fortedibard.it/evento/quincy-blue-choir-in-concerto-tutta-la-magia-del-gospel",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "di-tutto-un-folk-pomeriggio-in-musica-in-piazza-d-armi-bard",
+    "titolo": "Di tutto un Folk, pomeriggio in musica in Piazza d’Armi",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T15:00",
+    "fine": "2027-01-02T17:00",
+    "luogo": "Piazza d'Armi",
+    "indirizzo": "11020 Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio dedicato alla musica popolare e folk con l'esibizione del gruppo Di Tutto un Folk. L'appuntamento si terrà accanto al Villaggio di Babbo Natale, portando energia e tradizione musicale nelle aree esterne del complesso fortificato.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Forte di Bard",
+    "fonti": [
+      {
+        "nome": "Forte di Bard",
+        "tipo": "ufficiale",
+        "url": "https://www.fortedibard.it/evento/di-tutto-un-folk-pomeriggio-in-musica-in-piazza-darmi",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cover-jazz-e-successi-pop-con-la-strass-band-bard",
+    "titolo": "Cover jazz e successi pop con la Strass Band",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T15:00",
+    "fine": "2027-01-03T17:00",
+    "luogo": "Piazza d'Armi",
+    "indirizzo": "11020 Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "La Strass Band, progetto della Società Filarmonica Valperghese, propone un concerto di cover jazz e brani pop con arrangiamenti urbani. L'esibizione si terrà in piazza, portando la musica ottone e fiati oltre i confini tradizionali delle sale da concerto.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Forte di Bard",
+    "fonti": [
+      {
+        "nome": "Forte di Bard",
+        "tipo": "ufficiale",
+        "url": "https://www.fortedibard.it/evento/cover-jazz-e-successi-pop-con-la-strass-band",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-duo-comico-dei-panpers-in-terapia-di-coppia-bard",
+    "titolo": "Il duo comico dei Panpers in Terapia di coppia",
+    "categoria": "teatro",
+    "inizio": "2027-04-24T21:00",
+    "fine": "2027-04-24T23:00",
+    "luogo": "Piazza d'Armi",
+    "indirizzo": "11020 Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico teatrale interpretato da Andrea Pisani e Luca Peracino. La commedia 'Terapia di coppia' affronta con ironia le dinamiche delle relazioni umane e della convivenza, offrendo una commedia brillante in stile sketch e situazioni surreali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Forte di Bard",
+    "fonti": [
+      {
+        "nome": "Forte di Bard",
+        "tipo": "ufficiale",
+        "url": "https://www.fortedibard.it/evento/il-duo-comico-dei-panpers-in-terapia-di-coppia",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "christmas-jazz-bellaria-igea-marina",
+    "titolo": "Christmas Jazz",
+    "categoria": "concerto",
+    "inizio": "2026-12-06T15:30",
+    "fine": "2026-12-06T18:30",
+    "luogo": "Isola dei Platani",
+    "indirizzo": "Viale Paolo Guidi",
+    "cap": null,
+    "comune": "099001",
+    "frazione": null,
+    "lat": 44.1317,
+    "lon": 12.46353,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamenti musicali dedicati al jazz in occasione delle festività natalizie. Esibizioni dal vivo di Trio Michele Scucchia, Duo Anna Ghetti e Paolo Ghetti e EthnEnsEmblE OPEN MUSIC lungo Viale Paolo Guidi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Bellaria Igea Marina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bellaria-igea-marina.rn.it/it/eventi/christmas-jazz",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "muta-imago-il-viale-del-tramonto-bellaria-igea-marina",
+    "titolo": "Muta Imago - Il viale del tramonto",
+    "categoria": "teatro",
+    "inizio": "2026-12-06T21:00",
+    "fine": "2026-12-06T23:00",
+    "luogo": "Cinema Teatro Astra",
+    "indirizzo": "Via Guidi Paolo, 77, 47814 Bellaria-Igea Marina RN",
+    "cap": null,
+    "comune": "099001",
+    "frazione": null,
+    "lat": 44.1317,
+    "lon": 12.46353,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale della compagnia Muta Imago con Iaia Forte, Massimo Verdastro e Giovanni Onorato. La compagnia attraversa la parabola di Norma Desmond, la diva dimenticata che continua a vivere nel ricordo della propria grandezza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Approdi Srl",
+    "fonti": [
+      {
+        "nome": "Comune di Bellaria Igea Marina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bellaria-igea-marina.rn.it/it/eventi/la-misteriosa-scomparsa-di-w-725226",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-di-sabbia-bellaria-igea-marina-06-12",
+    "titolo": "Presepe di sabbia",
+    "categoria": "mostra",
+    "inizio": "2026-12-06T09:00",
+    "fine": "2027-01-10T18:30",
+    "luogo": "Spiaggia di Bellaria Igea Marina",
+    "indirizzo": "Viali lungomare Colombo, Carrà e Pinzon",
+    "cap": null,
+    "comune": "099001",
+    "frazione": null,
+    "lat": 44.1317,
+    "lon": 12.46353,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra del tradizionale Presepe di Sabbia con monumentali sculture in sabbia. Allestito in Viale A. Pinzon 159, all'altezza del Bagno 78, in Piazza Alda Merini. Orari variabili a seconda della data, con inaugurazione il 5 dicembre.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Bellaria Igea Marina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bellaria-igea-marina.rn.it/it/eventi/presepe-di-sabbia-733816-734951",
+        "consultata": "2026-12-04"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-04",
+    "inseritoDa": "consegna"
   }
 ]
