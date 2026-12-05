@@ -38,7 +38,7 @@ interface Partenza { lat: number; lon: number; nome: string; daGps: boolean; slu
 
 const GIORNI_VISIBILI = 14;
 const PER_PAGINA = 40;        // schede mostrate nell'elenco; le altre con «Mostra altri»
-const MAX_PUNTINE = 150;      // puntine disegnate insieme sulla mappa (con migliaia di eventi il telefono si bloccherebbe)
+const CASELLA = 56;           // lato (in pixel) della casella entro cui le puntine vicine si raggruppano in un cerchio col numero
 const RAGGI = [10, 25, 50, 100, 0]; // 0 = tutta Italia
 
 // ---------- date (fuso italiano) ----------
@@ -274,25 +274,56 @@ export async function avviaEsplora(): Promise<void> {
     el.risultati.innerHTML = schede.join('');
   }
 
-  /** Puntine: solo quelle nella zona visibile, al massimo MAX_PUNTINE (le più vicine al centro). */
+  /**
+   * Puntine raggruppate: la zona visibile è divisa in caselle di CASELLA pixel. Una casella con un solo evento
+   * mostra la puntina, con più eventi mostra un cerchio col numero. Toccando il cerchio la mappa ingrandisce;
+   * se gli eventi sono nello stesso punto (o la mappa è già al massimo) si apre la scheda con l'elenco.
+   */
   function disegnaPuntine(): void {
     livelloEventi.clearLayers();
     const adesso = Date.now();
     const zona = mappa.getBounds().pad(0.05);
-    const centro = mappa.getCenter();
-    const dentro = lista.filter((e) => zona.contains([e.lat, e.lon]));
-    const scelti = dentro.length > MAX_PUNTINE
-      ? dentro.map((e) => ({ e, d: distanzaKm({ lat: centro.lat, lon: centro.lng }, e) })).sort((a, b) => a.d - b.d).slice(0, MAX_PUNTINE).map((x) => x.e)
-      : dentro;
-    for (const e of scelti) {
-      const concluso = e.fineMs < adesso;
-      L.marker([e.lat, e.lon], { icon: icona(e.cat, concluso), title: e.titolo, alt: e.titolo })
-        .on('click', () => apriScheda(e))
-        .addTo(livelloEventi);
+    const zoom = mappa.getZoom();
+    const caselle = new Map<string, (EventoMappa & { km?: number })[]>();
+    for (const e of lista) {
+      if (!zona.contains([e.lat, e.lon])) continue;
+      const pt = mappa.project([e.lat, e.lon], zoom);
+      const chiave = `${Math.floor(pt.x / CASELLA)}:${Math.floor(pt.y / CASELLA)}`;
+      const g = caselle.get(chiave);
+      if (g) g.push(e); else caselle.set(chiave, [e]);
     }
-    el.notaMappa.textContent = dentro.length > scelti.length
-      ? `Sulla mappa vedi ${scelti.length} eventi su ${dentro.length.toLocaleString('it-IT')} in questa zona: ingrandisci per vederli tutti.`
-      : '';
+    for (const gruppo of caselle.values()) {
+      if (gruppo.length === 1) {
+        const e = gruppo[0];
+        L.marker([e.lat, e.lon], { icon: icona(e.cat, e.fineMs < adesso), title: e.titolo, alt: e.titolo })
+          .on('click', () => apriScheda(e))
+          .addTo(livelloEventi);
+        continue;
+      }
+      const lat = gruppo.reduce((t, e) => t + e.lat, 0) / gruppo.length;
+      const lon = gruppo.reduce((t, e) => t + e.lon, 0) / gruppo.length;
+      const grande = gruppo.length >= 100 ? ' gruppo--grande' : gruppo.length >= 10 ? ' gruppo--medio' : '';
+      L.marker([lat, lon], {
+        icon: L.divIcon({ className: `gruppo${grande}`, html: `<span>${gruppo.length >= 1000 ? Math.round(gruppo.length / 100) / 10 + 'k' : gruppo.length}</span>`, iconSize: [40, 40] }),
+        title: `${gruppo.length} eventi`, alt: `${gruppo.length} eventi qui`,
+      }).on('click', () => {
+        const limiti = L.latLngBounds(gruppo.map((e) => L.latLng(e.lat, e.lon)));
+        const stessoPunto = limiti.getNorthEast().equals(limiti.getSouthWest(), 1e-5);
+        if (stessoPunto || zoom >= mappa.getMaxZoom() - 1) apriElenco(gruppo);
+        else mappa.fitBounds(limiti, { padding: [48, 48], maxZoom: mappa.getMaxZoom() - 1 });
+      }).addTo(livelloEventi);
+    }
+    el.notaMappa.textContent = '';
+  }
+
+  /** Scheda con l'elenco degli eventi che stanno nello stesso punto. */
+  function apriElenco(gruppo: (EventoMappa & { km?: number })[]): void {
+    schedaMappa.dataset.cat = '';
+    const ordinati = gruppo.slice().sort((x, y) => x.giornoInizio.localeCompare(y.giornoInizio));
+    schedaMappa.innerHTML = `<div class="mappa-scheda__testata"><span>${ordinati.length} eventi in questo punto</span><button type="button" data-chiudi aria-label="Chiudi">×</button></div>
+      <ul class="mappa-scheda__elenco">${ordinati.slice(0, 30).map((e) => `<li><a href="${esc(e.url)}"><b>${esc(e.titolo)}</b><span>${esc(e.quando)} · ${esc(e.luogo)}</span></a></li>`).join('')}</ul>
+      ${ordinati.length > 30 ? `<p class="mappa-scheda__altri">…e altri ${ordinati.length - 30}. Scegli un giorno o una categoria per restringere.</p>` : ''}`;
+    schedaMappa.hidden = false;
   }
 
   function descrizioneDove(): string {
@@ -380,6 +411,24 @@ export async function avviaEsplora(): Promise<void> {
       { enableHighAccuracy: false, timeout: 15000, maximumAge: 5 * 60 * 1000 },
     );
   }
+
+  // Pulsante sulla mappa: porta la vista sulla tua posizione (la chiede solo al tocco).
+  const Centra = L.Control.extend({
+    onAdd() {
+      const b = L.DomUtil.create('button', 'mappa-centra') as HTMLButtonElement;
+      b.type = 'button';
+      b.setAttribute('aria-label', 'Centra sulla mia posizione');
+      b.title = 'Centra sulla mia posizione';
+      b.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="7.5"/></svg>';
+      L.DomEvent.disableClickPropagation(b);
+      b.addEventListener('click', () => {
+        if (partenza?.daGps) mappa.setView([partenza.lat, partenza.lon], Math.max(mappa.getZoom(), 13));
+        else chiediPosizione();
+      });
+      return b;
+    },
+  });
+  new Centra({ position: 'topleft' }).addTo(mappa);
 
   // ----- eventi dei controlli -----
   el.giorni.addEventListener('click', (ev) => {
