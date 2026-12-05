@@ -535251,5 +535251,73 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-05",
     "inseritoDa": "ia"
+  },
+  {
+    "cap": null,
+    "frazione": null,
+    "comune": "112050",
+    "coordinateApprossimate": true,
+    "prenotazione": null,
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "ia",
+    "slug": "gran-concerto-di-natale-chiesa-santissimo-nome-di-gesu-ottava-sassari-2026-12-05",
+    "titolo": "Gran Concerto di Natale a Ottava (9ª edizione)",
+    "categoria": "concerto",
+    "inizio": "2026-12-05T21:00",
+    "fine": null,
+    "luogo": "Chiesa del Santissimo Nome di Gesù",
+    "indirizzo": "Ottava, Sassari",
+    "lat": 40.74467,
+    "lon": 8.36425,
+    "descrizione": "Concerto gratuito del Festival delle Bellezze con l'Insieme Vocale Nova Euphonia e la Corale Studentesca «Città di Sassari», diretti da Vincenzo Cossu, con la cantante Laura Giordo. Presenta Manuela Muzzu; omaggio a Gigi Camedda.",
+    "prezzo": {
+      "tipo": "gratuito",
+      "importo": null
+    },
+    "organizzatore": "Festival delle Bellezze",
+    "fonti": [
+      {
+        "nome": "L'Unione Sarda",
+        "tipo": "stampa",
+        "url": "https://www.unionesarda.it/news-sardegna/agenda/sassari-nona-edizione-per-il-gran-concerto-di-natale-a-sassari-d72myee6",
+        "consultata": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "cap": null,
+    "frazione": null,
+    "comune": "112050",
+    "coordinateApprossimate": true,
+    "prenotazione": null,
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "ia",
+    "slug": "concerto-di-capodanno-con-zucchero-piazzale-segni-sassari-2026-12-31",
+    "titolo": "Concerto di Capodanno con Zucchero in piazzale Segni",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": "2026-12-31",
+    "luogo": "Piazzale Segni",
+    "indirizzo": "Piazzale Segni, Sassari",
+    "lat": 40.74467,
+    "lon": 8.36425,
+    "descrizione": "Gran finale del programma «Destinazione Natale» del Comune di Sassari con il concerto di Zucchero. Il programma dettagliato sarà presentato nelle prossime settimane.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "organizzatore": "Comune di Sassari",
+    "fonti": [
+      {
+        "nome": "L'Unione Sarda",
+        "tipo": "stampa",
+        "url": "https://unionesarda.it/news-sardegna/sassari-provincia/destinazione-natale-200-appuntamenti-a-sassari-fino-allepifania-veu2jars",
+        "consultata": "2026-12-05"
+      }
+    ]
   }
 ]
