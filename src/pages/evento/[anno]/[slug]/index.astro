@@ -4,9 +4,10 @@ import Base from '../../../../layouts/Base.astro';
 import Briciole from '../../../../components/Briciole.astro';
 import SchedaEvento from '../../../../components/SchedaEvento.astro';
 import InvitoSegnala from '../../../../components/InvitoSegnala.astro';
+import SpazioSponsor from '../../../../components/SpazioSponsor.astro';
 import { eventi, prossimi, eventiDelComune, localita, percorsoLocalita, testoPrezzo, riassunto, ETICHETTA_FONTE } from '../../../../lib/eventi';
 import type { Evento } from '../../../../lib/eventi';
-import { briciole } from '../../../../lib/luoghi';
+import { briciole, distanzaKm } from '../../../../lib/luoghi';
 import { quandoEsteso, dataSemplice, dataCorta, maiuscola } from '../../../../lib/date';
 import { jsonLdEvento, jsonLdBriciole } from '../../../../lib/jsonld';
 import { SITO, href } from '../../../../lib/sito';
@@ -23,6 +24,8 @@ const mappa = `https://www.google.com/maps/search/?api=1&query=${e.lat},${e.lon}
 const altri = prossimi(eventiDelComune(e.comuneDati)).filter((x) => x.slug !== e.slug).slice(0, 4);
 const mostraIndirizzo = e.indirizzo !== e.luogo && e.indirizzo !== e.frazioneDati?.nome;
 const consultata = e.fonti.map((f) => f.consultata).sort().at(-1)!;
+// Lo sponsor «Dormi a Scauri» compare solo per gli eventi vicini a Scauri (entro 35 km), sempre con l'etichetta «Sponsor».
+const vicinoAScauri = !e.concluso && e.stato !== 'annullato' && distanzaKm(e.lat, e.lon, 41.2527, 13.7289) <= 35;
 const titoloPagina = `${e.titolo} · ${dataCorta(e.inizio, e.fine)} | ${SITO.nome}`;
 ---
 <Base
@@ -92,6 +95,8 @@ const titoloPagina = `${e.titolo} · ${dataCorta(e.inizio, e.fine)} | ${SITO.nom
       <p><b>Potrebbero esserci errori.</b> Le informazioni arrivano da fonti pubbliche e possono essere incomplete o cambiare: prima di partire, conferma con chi organizza.</p>
     </aside>
   </article>
+
+  {vicinoAScauri && <SpazioSponsor spazio="evento" />}
 
   {altri.length > 0 && (
     <section aria-labelledby="titolo-altri">

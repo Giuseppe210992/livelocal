@@ -5,9 +5,11 @@
 //  - spazio="barra": barra di una riga, in tutte le pagine tranne home e luoghi; "home" e "luoghi": riquadro più grande.
 import { href } from '../lib/sito';
 import dati from '../data/sponsor.json';
-interface Props { spazio: 'home' | 'barra' | 'luoghi' }
+interface Props { spazio: 'home' | 'barra' | 'luoghi' | 'evento' }
 const { spazio } = Astro.props;
-const s = (dati.sponsor as { nome: string; titolo: string; testo: string; link: string; testoLink: string; logo?: string; promotore?: boolean; spazi: string[] }[]).find((x) => x.spazi.includes(spazio));
+const s = (dati.sponsor as { nome: string; titolo: string; testo: string; link: string; testoLink: string; logo?: string; titoloEvento?: string; testoEvento?: string; promotore?: boolean; spazi: string[] }[]).find((x) => x.spazi.includes(spazio));
+const titolo = spazio === 'evento' && s?.titoloEvento ? s.titoloEvento : s?.titolo;
+const testo = spazio === 'evento' && s?.testoEvento ? s.testoEvento : s?.testo;
 ---
 {s && spazio === 'barra'
   ? <aside class="sponsor-barra" aria-label="Sponsor">
@@ -21,7 +23,7 @@ const s = (dati.sponsor as { nome: string; titolo: string; testo: string; link: 
       <span class="sponsor-spazio__etichetta">Sponsor</span>
       <div class="sponsor-spazio__riga">
         {s.logo && <a href={s.link} rel="noopener" tabindex="-1" aria-hidden="true"><img class="sponsor-logo" src={href(s.logo)} alt={`Logo di ${s.nome}`} width="64" height="64" /></a>}
-        <p><b>{s.titolo}.</b> {s.testo} <a class="sponsor-spazio__link" href={s.link} rel="noopener">{s.testoLink}</a></p>
+        <p><b>{titolo}.</b> {testo} <a class="sponsor-spazio__link" href={s.link} rel="noopener">{s.testoLink}</a></p>
       </div>
       <p class="sponsor-spazio__nota">{s.promotore ? `${s.nome} è il promotore di LiveLocal. ` : ''}Vuoi uno spazio anche tu? <a href={href('/sponsor/#richiesta')}>Richiedi un preventivo</a></p>
     </aside>

@@ -1,5 +1,5 @@
 {
-  "_nota": "Chi occupa gli spazi sponsor. Ogni voce di «sponsor» ha: nome, titolo, testo (2 righe al massimo), link, testoLink, logo (facoltativo, file in public/sponsor/), promotore (true se è il promotore del progetto: lo si dichiara sempre), spazi (dove compare: home, barra, luoghi). Dove nessuno sponsor occupa lo spazio compare l'invito «Spazio disponibile». Il «link» è un normale collegamento, senza tracciamento. Per mettere un altro sponsor: aggiungi una voce con gli stessi campi; se due occupano lo stesso spazio compare quello più in alto nell'elenco.",
+  "_nota": "Chi occupa gli spazi sponsor. Ogni voce di «sponsor» ha: nome, titolo, testo (2 righe al massimo), link, testoLink, logo (facoltativo, file in public/sponsor/), promotore (true se è il promotore del progetto: lo si dichiara sempre), spazi (dove compare: home, barra, luoghi). Dove nessuno sponsor occupa lo spazio compare l'invito «Spazio disponibile». Il «link» è un normale collegamento, senza tracciamento. Per mettere un altro sponsor: aggiungi una voce con gli stessi campi; se due occupano lo stesso spazio compare quello più in alto nell'elenco. Lo spazio «evento» compare solo nelle pagine degli eventi entro 35 km da Scauri; titoloEvento e testoEvento (facoltativi) sostituiscono titolo e testo in quello spazio.",
   "sponsor": [
     {
       "nome": "Room & Relax",
@@ -9,7 +9,13 @@
       "testoLink": "Scopri le camere",
       "logo": "/sponsor/room-and-relax.svg",
       "promotore": true,
-      "spazi": ["home", "luoghi"]
+      "spazi": [
+        "home",
+        "luoghi",
+        "evento"
+      ],
+      "titoloEvento": "Vieni per questo evento? Dormi a Scauri",
+      "testoEvento": "Room & Relax ha camere private con bagno e posto auto a Scauri (Minturno), nei pressi della stazione e a 100 metri dal mare. Prezzi e disponibilità sul sito."
     }
   ]
 }

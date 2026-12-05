@@ -3,6 +3,9 @@ import Base from '../../../../../layouts/Base.astro';
 import Briciole from '../../../../../components/Briciole.astro';
 import ElencoEventi from '../../../../../components/ElencoEventi.astro';
 import Pastiglia from '../../../../../components/Pastiglia.astro';
+import SchedaLuogo from '../../../../../components/SchedaLuogo.astro';
+import { luoghiDelComune, luoghiBase, percorsoZona } from '../../../../../lib/luoghiDaVisitare';
+import { href } from '../../../../../lib/sito';
 import { comuni, provincia, regione, briciole, percorsoComune, percorsoFrazione, nomeProvincia } from '../../../../../lib/luoghi';
 import type { Comune } from '../../../../../lib/luoghi';
 import { eventiDelComune, eventiDellaFrazione, prossimi, comuniConPagina, riassunto } from '../../../../../lib/eventi';
@@ -19,6 +22,9 @@ export function getStaticPaths() {
 const { c } = Astro.props as { c: Comune };
 const p = provincia(c.provincia);
 const voci = briciole(c);
+// Luoghi da visitare di questo comune: dati già presenti (schede con orari verificati e luoghi con sito ufficiale), niente testi inventati.
+const schedeLuoghi = luoghiDelComune(c).slice(0, 6);
+const altriLuoghi = luoghiBase.filter((l) => l.comuneDati.codiceIstat === c.codiceIstat).slice(0, 10);
 const nomiFrazioni = c.frazioni.map((f) => f.nome);
 const conFrazioni = nomiFrazioni.length > 1
   ? ` e nelle frazioni ${nomiFrazioni.slice(0, -1).join(', ')} e ${nomiFrazioni.at(-1)}`
@@ -48,4 +54,17 @@ const conFrazioni = nomiFrazioni.length > 1
     )}
   </section>
   <ElencoEventi lista={eventiDelComune(c)} nomeLuogo={`a ${c.nome}`} />
+
+  {(schedeLuoghi.length > 0 || altriLuoghi.length > 0) && (
+    <section aria-labelledby="titolo-luoghi">
+      <h2 id="titolo-luoghi">Luoghi da visitare a {c.nome}</h2>
+      {schedeLuoghi.length > 0 && <ul class="elenco">{schedeLuoghi.map((l) => <SchedaLuogo luogo={l} />)}</ul>}
+      {altriLuoghi.length > 0 && (
+        <ul class="nota" aria-label="Altri luoghi, con il sito ufficiale">
+          {altriLuoghi.map((l) => <li>{l.nome} <small>({l.tipo})</small> · <a href={l.sito} rel="noopener nofollow">sito ufficiale</a></li>)}
+        </ul>
+      )}
+      <p><a href={href(percorsoZona(p))}>Tutti i luoghi della zona →</a></p>
+    </section>
+  )}
 </Base>
