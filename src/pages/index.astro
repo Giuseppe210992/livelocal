@@ -21,8 +21,10 @@ const regioniOrdinate = regioniConEventi().sort((a, b) => prossimi(eventiDellaRe
 >
   <section class="apertura apertura--home">
     <h1>Cosa fare vicino a te</h1>
-    <p class="apertura__testo">Eventi, mostre, concerti e sagre di tutta Italia, e i luoghi da visitare con orari e prezzi. Gratis, senza registrazione e senza tracciamento.</p>
+    <p class="apertura__testo">Eventi, mostre, concerti e sagre di tutta Italia, e i luoghi da visitare con orari e prezzi. Gratis, senza registrazione e senza tracciamento. Tocca «Vicino a me» per vedere cosa c'è intorno a te: la posizione resta sul tuo telefono.</p>
   </section>
+
+  <CercaEventi />
 
   <section class="mappa-home" aria-labelledby="titolo-mappa-home">
     <h2 id="titolo-mappa-home" class="mappa-home__titolo">Mappa degli eventi</h2>
@@ -30,8 +32,6 @@ const regioniOrdinate = regioniConEventi().sort((a, b) => prossimi(eventiDellaRe
   </section>
 
   <SpazioSponsor spazio="home" />
-
-  <CercaEventi />
 
   <section class="riquadri" aria-label="Altre sezioni">
     <a class="riquadro" href={href('/luoghi/')}>
