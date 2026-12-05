@@ -412,3 +412,39 @@ main li { margin-bottom: .35rem; }
 .sponsor-spazio__riga { display: flex; gap: 14px; align-items: center; }
 .sponsor-logo { display: block; flex: none; width: 64px; height: 64px; border-radius: 8px; }
 .sponsor-logo--piccolo { width: 28px; height: 28px; border-radius: 5px; }
+
+/* ---- Preferiti, condivisione, «Sorprendimi» (solo con JavaScript) ---- */
+.cuore, .richiede-js { display: none; }
+.js .richiede-js { display: inline-flex; }
+.scheda { position: relative; }
+.cuore {
+  position: absolute; top: .35rem; right: .35rem; width: 2.75rem; height: 2.75rem; padding: 0;
+  align-items: center; justify-content: center; border: 0; border-radius: 50%; background: transparent; color: var(--tenue, #6b6b6b); cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.js .cuore { display: inline-flex; }
+.cuore svg, .testata__preferiti svg, .icona-cuore { width: 1.35rem; height: 1.35rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+.cuore:hover { background: rgba(0, 0, 0, .05); }
+.cuore[aria-pressed="true"], [data-preferito][aria-pressed="true"] .icona-cuore { color: #d6336c; }
+.cuore[aria-pressed="true"] svg, [data-preferito][aria-pressed="true"] .icona-cuore { fill: currentColor; }
+.cuore[aria-pressed="true"] svg { animation: batti .35s ease; }
+@keyframes batti { 0% { transform: scale(1); } 40% { transform: scale(1.35); } 100% { transform: scale(1); } }
+.scheda > div:nth-of-type(2) { padding-right: 2.6rem; }
+.testata__preferiti { position: relative; display: none; align-items: center; justify-content: center; width: 2.75rem; height: 2.75rem; color: inherit; border-radius: 50%; }
+.js .testata__preferiti { display: inline-flex; }
+.testata__conta {
+  position: absolute; top: .15rem; right: .1rem; min-width: 1.1rem; height: 1.1rem; padding: 0 .25rem; border-radius: .6rem;
+  background: #d6336c; color: #fff; font-size: .7rem; line-height: 1.1rem; text-align: center; font-weight: 700;
+}
+.testata__conta[hidden] { display: none; }
+.avviso-breve {
+  position: fixed; left: 50%; bottom: 1.2rem; transform: translate(-50%, 1.5rem); max-width: calc(100% - 2rem); padding: .7rem 1.1rem;
+  background: #1f2937; color: #fff; border-radius: .8rem; font-size: .95rem; box-shadow: 0 6px 24px rgba(0, 0, 0, .3);
+  opacity: 0; pointer-events: none; transition: opacity .25s ease, transform .25s ease; z-index: 2000;
+}
+.avviso-breve--visibile { opacity: 1; transform: translate(-50%, 0); }
+@media (prefers-reduced-motion: reduce) { .cuore[aria-pressed="true"] svg { animation: none; } .avviso-breve { transition: none; } }
+
+/* Telefoni stretti: «Segnala» più corto, così il cuore dei preferiti sta sulla stessa riga del marchio */
+.testata__preferiti { margin-left: auto; }
+@media (max-width: 420px) { .testata__cta-extra { display: none; } }

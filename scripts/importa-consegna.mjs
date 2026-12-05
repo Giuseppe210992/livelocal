@@ -36,6 +36,9 @@ for (const c of territorio.comuni) {
 }
 
 const slugEsistenti = new Set(eventi.map((e) => e.slug));
+import { stessoEvento } from './doppioni.mjs';
+const perGiorno = new Map(); // comune|giorno → eventi già presenti (per riconoscere i doppioni anche con titoli diversi)
+for (const e of eventi) { const k = `${e.comune}|${e.inizio.slice(0, 10)}`; (perGiorno.get(k) ?? perGiorno.set(k, []).get(k)).push(e); }
 const chiaviEsistenti = new Set(eventi.map((e) => chiave(e.titolo, e.inizio)));
 const descrizioniEsistenti = new Set(eventi.map((e) => e.descrizione));
 const OGGI = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
@@ -134,6 +137,11 @@ lettura: for (const c of lette) {
   }
 
   if (inizio && chiaviEsistenti.has(chiave(c.titolo, inizio))) err.push('doppione di un evento già presente (stesso titolo e data)');
+  if (inizio && comune) {
+    const cand = { comune: comune.codiceIstat, inizio, titolo: c.titolo, luogo: c.luogo };
+    const gia = [...(perGiorno.get(`${cand.comune}|${inizio.slice(0, 10)}`) ?? []), ...nuovi.filter((n) => n.comune === cand.comune)].find((e) => stessoEvento(cand, e));
+    if (gia) err.push(`doppione di «${gia.titolo}» (stesso comune, giorno e luogo, titolo molto simile)`);
+  }
   if (inizio && nuovi.some((n) => chiave(n.titolo, n.inizio) === chiave(c.titolo, inizio))) err.push('doppione dentro lo stesso file');
   if (err.length) { scarti.push({ nome, err }); continue lettura; }
 

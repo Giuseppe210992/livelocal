@@ -2,6 +2,7 @@
 // e aggiunge ciò che serve alle pagine (indirizzo della pagina, stato, luogo completo).
 // Se un dato è sbagliato la costruzione del sito si ferma con un messaggio chiaro.
 
+import { cercaCoordinateEvento } from './osmGrezzi';
 import grezzi from '../data/eventi.json';
 import { GIORNI_INDICE } from './indicizzazione';
 import categorieDati from '../data/categorie.json';
@@ -85,7 +86,13 @@ function controlla(e: EventoGrezzo): void {
     errore(e, 'la descrizione o l\'organizzatore sembrano contenere un\'email o un telefono: i contatti non si pubblicano');
 }
 
-function arricchisci(e: EventoGrezzo): Evento {
+function arricchisci(e0: EventoGrezzo): Evento {
+  // Se la posizione era solo il centro del paese, si cerca il luogo vero in OpenStreetMap (stesso comune, nome molto simile).
+  let e = e0;
+  if (e0.coordinateApprossimate) {
+    const o = cercaCoordinateEvento(e0.luogo, e0.comune);
+    if (o) e = { ...e0, lat: o.lat, lon: o.lon, coordinateApprossimate: false };
+  }
   const comuneDati = trovaComune(e.comune)!;
   const frazioneDati = e.frazione ? comuneDati.frazioni.find((f) => f.slug === e.frazione)! : null;
   const provinciaDati = provincia(comuneDati.provincia);

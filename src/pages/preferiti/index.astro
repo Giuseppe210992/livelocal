@@ -1,0 +1,33 @@
+---
+// I preferiti stanno solo nel telefono di chi li salva (localStorage): la pagina è identica per tutti e non si indicizza.
+import Base from '../../layouts/Base.astro';
+import { SITO, href } from '../../lib/sito';
+---
+<Base
+  titolo={`I tuoi preferiti | ${SITO.nome}`}
+  descrizione="Gli eventi che hai salvato con il cuore: restano solo sul tuo telefono, senza account."
+  percorso="/preferiti/"
+  noindex
+  senzaSponsor
+>
+  <section class="apertura">
+    <p class="apertura__sopra">Solo per te</p>
+    <h1>I tuoi preferiti</h1>
+    <p class="apertura__testo">Gli eventi che salvi con il cuore compaiono qui. Restano sul tuo telefono: non c'è nessun account e non li vediamo.</p>
+  </section>
+
+  <div data-preferiti data-ricerca={href('/ricerca.json')} data-base={href('/')}>
+    <noscript><p class="nota">Per usare i preferiti serve JavaScript attivo nel browser.</p></noscript>
+    <p class="vuoto" data-stato>Carico i tuoi preferiti…</p>
+    <ul class="elenco" data-lista></ul>
+    <p class="azioni" data-azioni hidden>
+      <button type="button" class="bottone" data-calendario>
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M12 13v5M9.5 15.5h5"/></svg>
+        Metti tutti nel calendario
+      </button>
+      <button type="button" class="bottone bottone--secondario" data-svuota>Svuota l'elenco</button>
+    </p>
+  </div>
+  <p><a href={href('/')}>← Torna agli eventi</a></p>
+</Base>
+<script>import '../../scripts/pagina-preferiti.ts';</script>

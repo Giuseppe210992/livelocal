@@ -24,4 +24,9 @@ const classeStato = e.etichettaStato?.toLowerCase().replace(/\s+/g, '-');
       {quandoBreve(e.inizio, e.fine)} · {e.luogo}{mostraLocalita && <>, {localita(e)}</>}
     </p>
   </div>
+  {!e.concluso && (
+    <button type="button" class="cuore" data-preferito={href(e.percorso)} data-titolo={e.titolo} aria-pressed="false" aria-label={`Salva tra i preferiti: ${e.titolo}`}>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.4-9.3C1.3 8 3.1 4.9 6.3 4.9c2 0 3.2 1.1 3.7 2.2.5-1.1 1.7-2.2 3.7-2.2 3.2 0 5 3.1 3.7 6.3-1.9 4.7-9.4 9.3-9.4 9.3Z"/></svg>
+    </button>
+  )}
 </li>

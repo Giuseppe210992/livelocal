@@ -5,6 +5,8 @@
 // - i filtri restano nell'indirizzo della pagina, così si può condividere la ricerca
 // Senza JavaScript la pagina mostra comunque i prossimi eventi (HTML già pronto).
 
+import { cuore } from './cuore';
+
 type Riga = [string, string, string, string, string, string, string, number, number, number, string, string];
 interface Dati { agg: string; cat: Record<string, string>; e: Riga[] }
 type Quando = 'prossimi' | 'oggi' | 'domani' | 'weekend' | 'mese';
@@ -83,7 +85,7 @@ function avvia(radice: HTMLElement) {
     return `<li class="scheda"><div class="data" aria-hidden="true"><span class="data__settimana">${sett}</span><span class="data__giorno">${Number(inizio.slice(8))}</span><span class="data__mese">${mese}</span></div>
 <div><span class="scheda__categoria">${html(dati!.cat[r[2]] ?? r[2])}</span>${r[11] ? ` <span class="stato stato--${r[11].toLowerCase().replace(/\s+/g, '-')}">${html(r[11])}</span>` : ''}
 <h3 class="scheda__titolo"><a href="${base}${r[0].replace(/^\//, '')}">${html(r[1])}</a></h3>
-<p class="scheda__info">${quandoBreve(r[3], r[4])} · ${html(r[10])}, ${html(r[5])} (${r[6]})${dist}</p></div></li>`;
+<p class="scheda__info">${quandoBreve(r[3], r[4])} · ${html(r[10])}, ${html(r[5])} (${r[6]})${dist}</p></div>${cuore(base + r[0].replace(/^\//, ''), r[1])}</li>`;
   }
   function disegna() {
     const tutti = risultati(), vis = tutti.slice(0, S.mostra);
@@ -140,6 +142,14 @@ function avvia(radice: HTMLElement) {
   radice.querySelectorAll<HTMLButtonElement>('[data-cat]').forEach((b) => b.addEventListener('click', () => { S.cat = b.dataset.cat ?? ''; aggiorna(); }));
   radice.querySelectorAll<HTMLButtonElement>('[data-raggio]').forEach((b) => b.addEventListener('click', () => { S.raggio = Number(b.dataset.raggio); aggiorna(); }));
   q<HTMLButtonElement>('[data-gratis]').addEventListener('click', () => { S.gratis = !S.gratis; aggiorna(); });
+  // «Sorprendimi»: apre un evento a caso tra quelli che rispettano i filtri scelti (prima i più vicini nel tempo).
+  radice!.querySelector<HTMLButtonElement>('[data-sorprendi]')?.addEventListener('click', async () => {
+    await carica();
+    const tutti = risultati();
+    if (!tutti.length) { stato.textContent = 'Non c\'è niente da proporre con questi filtri: provane altri.'; return; }
+    const x = tutti[Math.floor(Math.random() * Math.min(tutti.length, 150))];
+    location.href = base + x.r[0].replace(/^\//, '');
+  });
   altri.addEventListener('click', () => { S.mostra += 20; if (dati) disegna(); });
   azzera.addEventListener('click', () => { S.testo = ''; campo.value = ''; S.quando = 'prossimi'; S.cat = ''; S.gratis = false; S.centro = null; S.raggio = 25; aggiorna(); });
 

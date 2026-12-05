@@ -65,9 +65,13 @@ const immagineOg = urlAssoluto(immagine);
           </svg>
           <span class="marchio__nome">Live<b>Local</b></span>
         </a>
-        <a class="testata__cta" href={href('/segnala/')}>
+        <a class="testata__cta" href={href('/segnala/')} aria-label="Segnala un evento">
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 5v14M5 12h14"/></svg>
-          Segnala un evento
+          Segnala<span class="testata__cta-extra"> un evento</span>
+        </a>
+        <a class="testata__preferiti" href={href('/preferiti/')} aria-label="I tuoi preferiti">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.4-9.3C1.3 8 3.1 4.9 6.3 4.9c2 0 3.2 1.1 3.7 2.2.5-1.1 1.7-2.2 3.7-2.2 3.2 0 5 3.1 3.7 6.3-1.9 4.7-9.4 9.3-9.4 9.3Z"/></svg>
+          <span class="testata__conta" data-conta-preferiti hidden></span>
         </a>
         <nav class="testata__menu" aria-label="Menu principale">
           <a href={href('/')}>Eventi</a>
@@ -83,6 +87,8 @@ const immagineOg = urlAssoluto(immagine);
     <main id="contenuto" class="contenitore">
       <slot />
     </main>
+
+    <script>import '../scripts/interazioni.ts';</script>
 
     <footer class="piede">
       <div class="contenitore">

@@ -6,6 +6,7 @@
 // Mappa: Leaflet + OpenStreetMap (nessuna chiave a pagamento).
 
 import L from 'leaflet';
+import { cuore } from './cuore';
 import 'leaflet/dist/leaflet.css';
 
 interface EventoMappa {
@@ -234,6 +235,7 @@ export async function avviaEsplora(): Promise<void> {
           ${e.km !== undefined ? `<p class="scheda__distanza">a ${testoKm(e.km)}${partenza?.daGps ? ' da te' : ` da ${esc(partenza!.nome)}`}</p>` : ''}
           <button type="button" class="vedi-mappa" data-indice="${i}">Mostra sulla mappa</button>
         </div>
+        ${concluso ? '' : cuore(e.url, e.titolo)}
       </li>`;
     });
     const restanti = lista.length - mostrati;

@@ -23,7 +23,9 @@ function file(dir) {
 }
 
 const tutti = file(DIST);
-const pagine = tutti.filter((p) => p.endsWith('.html'));
+// Le pagine di reindirizzamento (schede doppie unite, src/data/reindirizzamenti.json) non sono pagine vere: si saltano.
+const èReindirizzamento = (p) => readFileSync(p, 'utf8').startsWith('<!doctype html><title>Redirecting');
+const pagine = tutti.filter((p) => p.endsWith('.html') && !èReindirizzamento(p));
 
 // 1. Privacy
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+\.[A-Za-z]{2,}/g;

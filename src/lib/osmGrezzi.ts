@@ -30,3 +30,21 @@ export function cercaCoordinate(nome: string, codiceComune: string): { lat: numb
   for (const o of perComune.get(codiceComune) ?? []) { const s = somiglianza(nome, o.nome); if (s >= punti) { punti = s; migliore = o; } }
   return migliore ? { lat: migliore.lat, lon: migliore.lon } : null;
 }
+
+/**
+ * Coordinate esatte del luogo di un EVENTO (teatro, museo, piazza…) da OpenStreetMap, nello stesso comune.
+ * Più severa di cercaCoordinate: soglia 0,75 e, se il nome del luogo ha una sola parola significativa
+ * (es. «Chiesa», «Piazza»), serve il nome identico, per non scegliere il primo luogo generico che capita.
+ */
+export function cercaCoordinateEvento(luogo: string, codiceComune: string): { lat: number; lon: number } | null {
+  const nomeLuogo = normNome(luogo);
+  if (!nomeLuogo) return null;
+  const unaParola = parole(luogo).size < 2;
+  let migliore: OsmGrezzo | null = null, punti = 0.75;
+  for (const o of perComune.get(codiceComune) ?? []) {
+    if (unaParola && normNome(o.nome) !== nomeLuogo) continue;
+    const s = somiglianza(luogo, o.nome);
+    if (s >= punti) { punti = s; migliore = o; }
+  }
+  return migliore ? { lat: migliore.lat, lon: migliore.lon } : null;
+}
