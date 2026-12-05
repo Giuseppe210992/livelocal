@@ -4,6 +4,27 @@
 
 L'indirizzo email del titolare (per riepiloghi e approvazioni) lo trovi nel testo dell'attività programmata. Non scriverlo nei file del repository, che è pubblico: fa eccezione `src/data/impostazioni.json`, dove Giuseppe l'ha scelto come contatto pubblico per l'informativa privacy.
 
+## GIRO LEGGERO (vale per i giri orari: leggi prima questa sezione e basta)
+
+**Perché:** ogni giro che rilegge tutta la procedura (≈ 7.000 parole) e CLAUDE.md consuma molti token. I giri orari fanno quindi **un solo piccolo compito**, poi si fermano. Le Action con FreeLLMAPI (`estrai-*.yml`) fanno già il lavoro grosso fuori da Claude.
+
+**Chi segue cosa**
+- **Giri orari (ogni ora al minuto :59):** solo questa sezione. **Non rileggere CLAUDE.md né il resto del file**; apri le sezioni «4 bis» (che cosa è un evento), «5» (controllo in 4 punti) e «7» (compilare l'evento) **solo se hai davvero un evento da inserire**.
+- **Giri storici delle 2:37 e 14:37:** la procedura completa, come prima.
+
+**Il giro leggero, in ordine**
+1. `git pull origin main`. Niente `npm ci`, niente build completa (dura ~10 minuti: la fa la Action di pubblicazione).
+2. **Scegli UN compito** (a rotazione, in base all'ora: ore pari A, ore dispari B):
+   - **A. Coda Instagram:** prendi **al massimo 8 link** da `ricerca/instagram-nuovi.json` → `daVerificare` (i più recenti), leggili con `fetch_content` (solo post degli ultimi 21 giorni; locandine solo se il testo non basta).
+   - **B. Un buco di copertura:** da `docs/copertura.md` scegli **una** provincia senza eventi in programma e fai **al massimo 5 ricerche e 10 pagine** (calendario del Comune, Pro Loco, teatro, museo).
+3. **Fermati presto:** se dopo 3 ricerche o 5 pagine non c'è niente di nuovo e verificabile, chiudi con una riga («Nessun evento nuovo») **senza commit e senza email**.
+4. **Per inserire gli eventi non modificare a mano `eventi.json`:** scrivi un file `ricerca/consegne/AAAA-MM-GG-hhmm-leggero.txt` nel formato di `docs/consegna-eventi.md` e lancia `node scripts/importa-consegna.mjs <file> --prova`, poi senza `--prova`. Lo script controlla formato, comune, date, doppioni e contatti: se scarta un evento, non insistere.
+5. Togli da `instagram-nuovi.json` i link trattati, `git add -A`, commit in italiano, `git push origin main`. Al massimo **10 eventi nuovi per giro**.
+6. **Email:** nessuna, tranne (a) il riepilogo serale nel primo giro dopo le 20:00 (vedi sezione 9) e (b) un problema che blocca tutto (al massimo una al giorno).
+7. **Risposta finale: una riga** con eventi pubblicati e compito svolto.
+
+**Limiti del giro leggero:** 5 ricerche, 10 pagine, 8 link Instagram, 10 eventi, nessuna approvazione per email da leggere (tutti gli eventi vanno online senza approvazione, per scelta di Giuseppe del 4/11/2026). Non usare strumenti a pagamento.
+
 ## Regole che non si cambiano
 
 - **Mai inventare eventi.** Ogni evento deve comparire, con titolo, data e luogo, in una pagina che hai letto davvero. Se manca la data o il luogo, scartalo.
