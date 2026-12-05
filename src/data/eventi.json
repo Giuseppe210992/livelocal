@@ -530701,5 +530701,72 @@
     "lat": 43.8803,
     "lon": 11.0987,
     "descrizione": "Spettacolo di strada di MascheraViva nel programma Cirk Fantastik! del Natale pratese."
+  },
+  {
+    "slug": "jazzedi-special-kako-klicati-zmaja-how-to-call-a-dragon-padova",
+    "titolo": "JAZZEDÌ special: KAKO KLICATI ZMAJA - HOW TO CALL A DRAGON",
+    "categoria": "concerto",
+    "inizio": "2026-12-10T21:00",
+    "fine": null,
+    "luogo": "Circolo Nadir",
+    "indirizzo": "Piazzetta Cesira Gasparotto 10",
+    "cap": null,
+    "comune": "028060",
+    "frazione": null,
+    "lat": 45.414081,
+    "lon": 11.879458,
+    "coordinateApprossimate": false,
+    "descrizione": "Set live di duo percussivo Zlatko Kaučič e Francesco Cigana, seguito da jam session aperta con backline completa. La serata è dedicata all'improvvisazione e alla condivisione musicale nel circolo Arci di Padova.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Nadir",
+    "fonti": [
+      {
+        "nome": "Circolo Nadir",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgdE56YEVB9",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ufojam-con-demikhov-padova",
+    "titolo": "UFOJAM con Demikhov",
+    "categoria": "concerto",
+    "inizio": "2026-12-09T21:00",
+    "fine": null,
+    "luogo": "Circolo Nadir",
+    "indirizzo": "Piazzetta Cesira Gasparotto 10",
+    "cap": null,
+    "comune": "028060",
+    "frazione": null,
+    "lat": 45.414081,
+    "lon": 11.879458,
+    "coordinateApprossimate": false,
+    "descrizione": "Serata dedicata all'improvvisazione collettiva e alle sonorità psichedeliche e noise. In apertura si esibirà il trio Demikhov, seguito dalla jam session Ufojam aperta a tutti gli strumenti.",
+    "prezzo": {
+      "tipo": "offerta"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Nadir",
+    "fonti": [
+      {
+        "nome": "Circolo Nadir",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Df49PvPkY2U",
+        "consultata": "2026-12-05"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "consegna"
   }
 ]
