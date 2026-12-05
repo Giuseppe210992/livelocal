@@ -10,7 +10,8 @@ import { comuni, provincia, regione, briciole, percorsoComune, percorsoFrazione,
 import type { Comune } from '../../../../../lib/luoghi';
 import { eventiDelComune, eventiDellaFrazione, prossimi, comuniConPagina, riassunto } from '../../../../../lib/eventi';
 import { jsonLdBriciole } from '../../../../../lib/jsonld';
-import { SITO } from '../../../../../lib/sito';
+import { SITO, urlAssoluto } from '../../../../../lib/sito';
+import { dataSemplice } from '../../../../../lib/date';
 
 export function getStaticPaths() {
   return comuniConPagina(comuni).map((c) => {
@@ -25,6 +26,17 @@ const voci = briciole(c);
 // Luoghi da visitare di questo comune: dati già presenti (schede con orari verificati e luoghi con sito ufficiale), niente testi inventati.
 const schedeLuoghi = luoghiDelComune(c).slice(0, 6);
 const altriLuoghi = luoghiBase.filter((l) => l.comuneDati.codiceIstat === c.codiceIstat).slice(0, 10);
+// Introduzione costruita dai dati veri del comune: quanti eventi, il prossimo e dove si svolgono. Niente testi generici.
+const futuri = prossimi(eventiDelComune(c));
+const luoghiEventi = [...new Set(futuri.map((e) => e.luogo).filter((l) => l && !/^centro storico$/i.test(l)))].slice(0, 3);
+const introDati = futuri.length > 0
+  ? `${futuri.length === 1 ? 'È in programma 1 evento' : `Sono in programma ${futuri.length} eventi`} a ${c.nome}. Il prossimo è «${futuri[0].titolo}» (${dataSemplice(futuri[0].inizio)}).${luoghiEventi.length > 0 ? ` Si svolgono, tra l'altro, in questi luoghi: ${luoghiEventi.join(', ')}.` : ''}`
+  : `Per ora non ci sono eventi in programma a ${c.nome}: sotto trovi quelli già passati, che restano come archivio.`;
+const elencoLd = futuri.length > 0 ? {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: `Prossimi eventi a ${c.nome}`,
+  numberOfItems: Math.min(futuri.length, 10),
+  itemListElement: futuri.slice(0, 10).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: urlAssoluto(e.percorso), name: e.titolo })),
+} : null;
 const nomiFrazioni = c.frazioni.map((f) => f.nome);
 const conFrazioni = nomiFrazioni.length > 1
   ? ` e nelle frazioni ${nomiFrazioni.slice(0, -1).join(', ')} e ${nomiFrazioni.at(-1)}`
@@ -34,7 +46,7 @@ const conFrazioni = nomiFrazioni.length > 1
   titolo={`Eventi a ${c.nome} (${p.sigla}): cosa fare | ${SITO.nome}`}
   descrizione={riassunto(`Calendario degli eventi a ${c.nome}${conFrazioni}: mostre, visite, concerti, sagre e feste. Gratuito, aggiornato ogni ora.`, 158)}
   percorso={percorsoComune(c)}
-  jsonLd={[jsonLdBriciole(voci)]}
+  jsonLd={[jsonLdBriciole(voci), ...(elencoLd ? [elencoLd] : [])]}
 >
   <Briciole voci={voci} />
   <section class="apertura">
@@ -42,7 +54,7 @@ const conFrazioni = nomiFrazioni.length > 1
     <h1>Eventi a {c.nome}</h1>
     {c.frazioni.length > 0 ? (
       <>
-        <p class="apertura__testo">Tutto quello che succede a {c.nome} e nelle frazioni. Scegli una frazione per vedere solo i suoi eventi.</p>
+        <p class="apertura__testo">{introDati} Scegli una frazione per vedere solo i suoi eventi.</p>
         <ul class="pastiglie" aria-label="Frazioni">
           {c.frazioni.map((f) => (
             <Pastiglia nome={f.nome} percorso={percorsoFrazione(c, f)} conteggio={prossimi(eventiDellaFrazione(c, f)).length} />
@@ -50,7 +62,7 @@ const conFrazioni = nomiFrazioni.length > 1
         </ul>
       </>
     ) : (
-      <p class="apertura__testo">Tutto quello che succede a {c.nome}: in programma e già passato.</p>
+      <p class="apertura__testo">{introDati}</p>
     )}
   </section>
   <ElencoEventi lista={eventiDelComune(c)} nomeLuogo={`a ${c.nome}`} />

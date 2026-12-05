@@ -25,7 +25,7 @@ const altri = prossimi(eventiDelComune(e.comuneDati)).filter((x) => x.slug !== e
 const mostraIndirizzo = e.indirizzo !== e.luogo && e.indirizzo !== e.frazioneDati?.nome;
 const consultata = e.fonti.map((f) => f.consultata).sort().at(-1)!;
 // Lo sponsor «Dormi a Scauri» compare solo per gli eventi vicini a Scauri (entro 35 km), sempre con l'etichetta «Sponsor».
-const vicinoAScauri = !e.concluso && e.stato !== 'annullato' && distanzaKm(e.lat, e.lon, 41.2527, 13.7289) <= 35;
+const vicinoAScauri = !e.concluso && e.stato !== 'annullato' && distanzaKm(e.lat, e.lon, 41.2551, 13.7130) <= 35;
 const titoloPagina = `${e.titolo} · ${dataCorta(e.inizio, e.fine)} | ${SITO.nome}`;
 ---
 <Base
@@ -96,7 +96,7 @@ const titoloPagina = `${e.titolo} · ${dataCorta(e.inizio, e.fine)} | ${SITO.nom
     </aside>
   </article>
 
-  {vicinoAScauri && <SpazioSponsor spazio="evento" />}
+  {vicinoAScauri && <SpazioSponsor spazio="evento" slug={e.slug} />}
 
   {altri.length > 0 && (
     <section aria-labelledby="titolo-altri">
