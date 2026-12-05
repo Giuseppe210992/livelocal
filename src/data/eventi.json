@@ -530293,5 +530293,73 @@
     "lat": 44.8374,
     "lon": 11.6192,
     "descrizione": "Appuntamento della tradizione ferrarese nel fossato del Castello Estense, alla vigilia di Natale. Ingresso gratuito."
+  },
+  {
+    "cap": null,
+    "frazione": null,
+    "coordinateApprossimate": true,
+    "prenotazione": null,
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "ia",
+    "slug": "the-kolors-capodanno-piazza-falcone-ladispoli-2026-12-31",
+    "titolo": "Capodanno a Ladispoli con i The Kolors",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": "2026-12-31",
+    "luogo": "Piazza Falcone",
+    "indirizzo": "Piazza Falcone, Ladispoli",
+    "comune": "058116",
+    "lat": 41.9538,
+    "lon": 12.0983,
+    "descrizione": "Concerto gratuito dei The Kolors in piazza Falcone per salutare il 2027, annunciato dal sindaco. Sul palco anche altri artisti in apertura e chiusura; il programma completo sarà comunicato più avanti.",
+    "prezzo": {
+      "tipo": "gratuito",
+      "importo": null
+    },
+    "organizzatore": "Comune di Ladispoli",
+    "fonti": [
+      {
+        "nome": "iMusicFun",
+        "tipo": "stampa",
+        "url": "https://www.imusicfun.it/top-news/capodanno-a-ladispoli-2027-in-piazza-arrivano-i-the-kolors-concerto-gratuito-il-31-dicembre/",
+        "consultata": "2026-12-05"
+      }
+    ]
+  },
+  {
+    "cap": null,
+    "frazione": null,
+    "coordinateApprossimate": true,
+    "prenotazione": null,
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-05",
+    "inseritoDa": "ia",
+    "slug": "concerto-di-fine-anno-teatro-verdi-trieste-2026-12-31",
+    "titolo": "Concerto di fine anno al Teatro Verdi di Trieste",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T18:00",
+    "fine": null,
+    "luogo": "Teatro Lirico Giuseppe Verdi",
+    "indirizzo": "Riva III Novembre 1, Trieste",
+    "comune": "032006",
+    "lat": 45.6492,
+    "lon": 13.7684,
+    "descrizione": "Concerto di fine anno nella stagione lirica e sinfonica 2026-2027 del Teatro Verdi, alle 18 del 31 dicembre. Per i biglietti conviene consultare il sito del teatro.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "organizzatore": "Teatro Lirico Giuseppe Verdi",
+    "fonti": [
+      {
+        "nome": "Comuni Italia",
+        "tipo": "aggregatore",
+        "url": "https://comuniaitalia.it/event/concerto-di-fine-anno-al-teatro-verdi",
+        "consultata": "2026-12-05"
+      }
+    ]
   }
 ]
