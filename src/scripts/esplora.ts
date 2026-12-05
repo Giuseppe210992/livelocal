@@ -38,7 +38,7 @@ interface Partenza { lat: number; lon: number; nome: string; daGps: boolean; slu
 
 const GIORNI_VISIBILI = 14;
 const PER_PAGINA = 40;        // schede mostrate nell'elenco; le altre con «Mostra altri»
-const CASELLA = 56;           // lato (in pixel) della casella entro cui le puntine vicine si raggruppano in un cerchio col numero
+const CASELLA = 72;           // lato (in pixel) della casella entro cui le puntine vicine si raggruppano in un cerchio col numero
 const RAGGI = [10, 25, 50, 100, 0]; // 0 = tutta Italia
 
 // ---------- date (fuso italiano) ----------

@@ -188,7 +188,7 @@ a.pastiglia:hover { border-color: var(--mare); }
 .filtro__titolo { font-size: .8rem; text-transform: uppercase; letter-spacing: .06em; color: var(--tenue); margin: 0 0 8px; }
 .giorni {
   display: flex; align-items: center; gap: 8px; overflow-x: auto; padding: 2px 2px 8px; margin: 0 -2px;
-  scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scrollbar-width: thin;
+  scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch; scrollbar-width: none;
 }
 .giorni > * { scroll-snap-align: center; flex: none; }
 .chip {
@@ -343,7 +343,8 @@ main li { margin-bottom: .35rem; }
 .cerca__campo:focus { border-color: var(--mare); outline: none; }
 .cerca__form .bottone { min-height: 48px; white-space: nowrap; }
 .filtri { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 10px; }
-.filtri--scorri { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; margin-inline: -16px; padding-inline: 16px; scrollbar-width: thin; }
+.filtri--scorri { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 4px; margin-inline: -16px; padding-inline: 16px; scrollbar-width: none; }
+.filtri--scorri::-webkit-scrollbar, .giorni::-webkit-scrollbar { display: none; }
 .filtri__etichetta { color: var(--tenue); font-size: .85rem; font-weight: 700; }
 .chip {
   flex: none; min-height: 40px; padding: 6px 14px; border-radius: 999px; font: inherit; font-size: .93rem; font-weight: 600; cursor: pointer;
