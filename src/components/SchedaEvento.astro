@@ -10,7 +10,7 @@ const { evento: e, mostraLocalita = true } = Astro.props;
 const d = riquadroData(e.inizio);
 const classeStato = e.etichettaStato?.toLowerCase().replace(/\s+/g, '-');
 ---
-<li class:list={['scheda', { 'scheda--conclusa': e.concluso }]}>
+<li class:list={['scheda', { 'scheda--conclusa': e.concluso }]} data-cat={e.categoria}>
   <div class="data" aria-hidden="true">
     <span class="data__settimana">{d.settimana}</span>
     <span class="data__giorno">{d.giorno}</span>

@@ -62,7 +62,7 @@ async function avvia(el: HTMLElement) {
     const trovati = salvati.map((k) => perPercorso.get(k)).filter((r): r is Riga => !!r).sort((a, b) => a[3].localeCompare(b[3]));
     const persi = salvati.filter((k) => !perPercorso.has(k));
     stato.hidden = true;
-    lista.innerHTML = trovati.map((r) => `<li class="scheda"><div class="data" aria-hidden="true"><span class="data__giorno">${Number(r[3].slice(8, 10))}</span><span class="data__mese">${MESI[Number(r[3].slice(5, 7)) - 1]}</span></div>
+    lista.innerHTML = trovati.map((r) => `<li class="scheda" data-cat="${r[2]}"><div class="data" aria-hidden="true"><span class="data__giorno">${Number(r[3].slice(8, 10))}</span><span class="data__mese">${MESI[Number(r[3].slice(5, 7)) - 1]}</span></div>
 <div><span class="scheda__categoria">${html(dati!.cat[r[2]] ?? r[2])}</span>
 <h3 class="scheda__titolo"><a href="${base}${r[0].replace(/^\//, '')}">${html(r[1])}</a></h3>
 <p class="scheda__info">${quando(r)} · ${html(r[10])}, ${html(r[5])} (${r[6]})</p></div>${cuore(base + r[0].replace(/^\//, ''), r[1])}</li>`).join('')

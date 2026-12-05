@@ -12,6 +12,7 @@ export const GET: APIRoute = () => {
     titolo: e.titolo,
     url: href(e.percorso),
     categoria: e.categoriaDati.nome,
+    cat: e.categoria,
     giornoInizio: e.inizio.slice(0, 10),
     giornoFine: (e.fine ?? e.inizio).slice(0, 10),
     fineMs: e.fineIstante.getTime(),

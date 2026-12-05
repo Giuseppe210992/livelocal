@@ -82,7 +82,7 @@ function avvia(radice: HTMLElement) {
     const r = x.r, g = (r[3]).slice(0, 10), oggi = oggiRoma(), inizio = g < oggi ? oggi : g;
     const sett = fmt(inizio, { weekday: 'short' }).replace('.', ''), mese = fmt(inizio, { month: 'short' }).replace('.', '');
     const dist = x.d !== null ? ` · a ${x.d < 10 ? x.d.toFixed(1).replace('.', ',') : Math.round(x.d)} km` : '';
-    return `<li class="scheda"><div class="data" aria-hidden="true"><span class="data__settimana">${sett}</span><span class="data__giorno">${Number(inizio.slice(8))}</span><span class="data__mese">${mese}</span></div>
+    return `<li class="scheda" data-cat="${r[2]}"><div class="data" aria-hidden="true"><span class="data__settimana">${sett}</span><span class="data__giorno">${Number(inizio.slice(8))}</span><span class="data__mese">${mese}</span></div>
 <div><span class="scheda__categoria">${html(dati!.cat[r[2]] ?? r[2])}</span>${r[11] ? ` <span class="stato stato--${r[11].toLowerCase().replace(/\s+/g, '-')}">${html(r[11])}</span>` : ''}
 <h3 class="scheda__titolo"><a href="${base}${r[0].replace(/^\//, '')}">${html(r[1])}</a></h3>
 <p class="scheda__info">${quandoBreve(r[3], r[4])} · ${html(r[10])}, ${html(r[5])} (${r[6]})${dist}</p></div>${cuore(base + r[0].replace(/^\//, ''), r[1])}</li>`;

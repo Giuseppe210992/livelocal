@@ -13,6 +13,7 @@ interface EventoMappa {
   titolo: string;
   url: string;
   categoria: string;
+  cat?: string;
   giornoInizio: string; // AAAA-MM-GG
   giornoFine: string;
   fineMs: number;
@@ -226,7 +227,7 @@ export async function avviaEsplora(): Promise<void> {
     const schede = lista.slice(0, mostrati).map((e, i) => {
       const concluso = e.fineMs < adesso;
       const etichetta = e.stato === 'annullato' ? ['Annullato', 'annullato'] : e.stato === 'rinviato' ? ['Rinviato', 'nuove-date'] : concluso ? ['Concluso', 'concluso'] : e.nuoveDate ? ['Nuove date', 'nuove-date'] : null;
-      return `<li class="scheda${concluso ? ' scheda--conclusa' : ''}">
+      return `<li class="scheda${concluso ? ' scheda--conclusa' : ''}"${e.cat ? ` data-cat="${esc(e.cat)}"` : ''}>
         <div class="data" aria-hidden="true"><span class="data__settimana">${esc(e.data.settimana)}</span><span class="data__giorno">${esc(e.data.giorno)}</span><span class="data__mese">${esc(e.data.mese)}</span></div>
         <div>
           <span class="scheda__categoria">${esc(e.categoria)}</span>${etichetta ? ` <span class="stato stato--${etichetta[1]}">${etichetta[0]}</span>` : ''}
