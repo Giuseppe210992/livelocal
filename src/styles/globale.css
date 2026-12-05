@@ -489,3 +489,41 @@ main li { margin-bottom: .35rem; }
 .scheda[data-cat="sport"]::before { background-image: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2024%2024%27%20fill=%27none%27%20stroke=%27white%27%20stroke-width=%271.6%27%20stroke-linecap=%27round%27%20stroke-linejoin=%27round%27%20opacity=%27.9%27%3E%3Ccircle%20cx=%2712%27%20cy=%2712%27%20r=%279%27/%3E%3Cpath%20d=%27M3%2012h18M12%203c3%203%203%2015%200%2018M12%203c-3%203-3%2015%200%2018%27/%3E%3C/svg%3E"), linear-gradient(120deg, #1d4ed8, #1e3a8a); }
 .scheda[data-cat="bambini"]::before { background-image: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2024%2024%27%20fill=%27none%27%20stroke=%27white%27%20stroke-width=%271.6%27%20stroke-linecap=%27round%27%20stroke-linejoin=%27round%27%20opacity=%27.9%27%3E%3Ccircle%20cx=%2712%27%20cy=%2712%27%20r=%279%27/%3E%3Cpath%20d=%27M8.500%2014a4%204%200%200%200%207%200%27/%3E%3Ccircle%20cx=%279%27%20cy=%2710%27%20r=%27.6%27/%3E%3Ccircle%20cx=%2715%27%20cy=%2710%27%20r=%27.6%27/%3E%3C/svg%3E"), linear-gradient(120deg, #0891b2, #155e75); }
 .scheda[data-cat="cerimonia"]::before { background-image: url("data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2024%2024%27%20fill=%27none%27%20stroke=%27white%27%20stroke-width=%271.6%27%20stroke-linecap=%27round%27%20stroke-linejoin=%27round%27%20opacity=%27.9%27%3E%3Cpath%20d=%27M6%2021V4M6%205h12l-2%204%202%204H6%27/%3E%3C/svg%3E"), linear-gradient(120deg, #6d28d9, #3b0764); }
+
+/* ---- Mappa: puntine per categoria e scheda dal basso ---- */
+.puntina--mostra span { background: #7c3aed; }
+.puntina--visita-guidata span { background: #0b5e8a; }
+.puntina--apertura-straordinaria span { background: #0f766e; }
+.puntina--concerto span { background: #db2777; }
+.puntina--teatro span { background: #b91c1c; }
+.puntina--sagra span { background: #c2410c; }
+.puntina--festa-religiosa span { background: #a16207; }
+.puntina--mercatino span { background: #15803d; }
+.puntina--conferenza span { background: #334155; }
+.puntina--sport span { background: #1d4ed8; }
+.puntina--bambini span { background: #0891b2; }
+.puntina--cerimonia span { background: #6d28d9; }
+.mappa { position: relative; }
+.mappa-scheda { position: absolute; left: 8px; right: 8px; bottom: 8px; z-index: 1000; max-width: 460px; margin: 0 auto; background: var(--carta); color: var(--testo); border-radius: 14px; box-shadow: 0 4px 18px rgb(0 0 0 / 30%); overflow: hidden; animation: sale .18s ease-out; }
+.mappa-scheda[hidden] { display: none; }
+@keyframes sale { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { .mappa-scheda { animation: none; } }
+.mappa-scheda__testata { display: flex; justify-content: space-between; align-items: center; padding: 6px 6px 6px 14px; color: #fff; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; background: linear-gradient(120deg, var(--mare), #073b57); }
+.mappa-scheda__testata button { font: inherit; font-size: 1.5rem; line-height: 1; width: 2.75rem; height: 2.75rem; color: #fff; background: none; border: 0; cursor: pointer; }
+.mappa-scheda[data-cat="mostra"] .mappa-scheda__testata { background: #7c3aed; }
+.mappa-scheda[data-cat="visita-guidata"] .mappa-scheda__testata { background: #0b5e8a; }
+.mappa-scheda[data-cat="apertura-straordinaria"] .mappa-scheda__testata { background: #0f766e; }
+.mappa-scheda[data-cat="concerto"] .mappa-scheda__testata { background: #db2777; }
+.mappa-scheda[data-cat="teatro"] .mappa-scheda__testata { background: #b91c1c; }
+.mappa-scheda[data-cat="sagra"] .mappa-scheda__testata { background: #c2410c; }
+.mappa-scheda[data-cat="festa-religiosa"] .mappa-scheda__testata { background: #a16207; }
+.mappa-scheda[data-cat="mercatino"] .mappa-scheda__testata { background: #15803d; }
+.mappa-scheda[data-cat="conferenza"] .mappa-scheda__testata { background: #334155; }
+.mappa-scheda[data-cat="sport"] .mappa-scheda__testata { background: #1d4ed8; }
+.mappa-scheda[data-cat="bambini"] .mappa-scheda__testata { background: #0891b2; }
+.mappa-scheda[data-cat="cerimonia"] .mappa-scheda__testata { background: #6d28d9; }
+.mappa-scheda__corpo { padding: 10px 14px 14px; display: grid; gap: 2px; font-size: .92rem; color: var(--tenue); }
+.mappa-scheda__corpo p { margin: 0; }
+.mappa-scheda__titolo { font-size: 1.08rem; font-weight: 700; color: var(--testo) !important; text-decoration: none; }
+.mappa-scheda__azioni { display: flex; gap: 8px; margin-top: 10px; }
+.mappa-scheda__azioni .bottone { flex: 1; text-align: center; min-height: 44px; }

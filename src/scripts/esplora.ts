@@ -142,8 +142,17 @@ export async function avviaEsplora(): Promise<void> {
   }).addTo(mappa);
   const livelloEventi = L.layerGroup().addTo(mappa);
   const livelloPartenza = L.layerGroup().addTo(mappa);
-  const segnaposto = L.divIcon({ className: 'puntina', html: '<span></span>', iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
-  const segnapostoConcluso = L.divIcon({ className: 'puntina puntina--concluso', html: '<span></span>', iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
+  const icone = new Map<string, L.DivIcon>();
+  /** Puntina colorata come la testata della categoria (grigia se l'evento è concluso). */
+  const icona = (cat: string | undefined, concluso: boolean): L.DivIcon => {
+    const chiave = concluso ? 'concluso' : cat || 'altro';
+    let i = icone.get(chiave);
+    if (!i) {
+      i = L.divIcon({ className: `puntina ${concluso ? 'puntina--concluso' : `puntina--${chiave}`}`, html: '<span></span>', iconSize: [30, 30], iconAnchor: [15, 30] });
+      icone.set(chiave, i);
+    }
+    return i;
+  };
 
   // ----- filtro -----
   function eventiFiltrati(): (EventoMappa & { km?: number })[] {
@@ -205,15 +214,36 @@ export async function avviaEsplora(): Promise<void> {
     if (scelto) el.giorni.scrollLeft = scelto.offsetLeft - (el.giorni.clientWidth - scelto.offsetWidth) / 2;
   }
 
-  const testoPopup = (e: EventoMappa & { km?: number }) =>
-    `<div class="popup">
-      <span class="scheda__categoria">${esc(e.categoria)}</span>
-      <a class="popup__titolo" href="${esc(e.url)}">${esc(e.titolo)}</a>
-      <span>${esc(e.quando)}</span>
-      <span>${esc(e.luogo)}</span>
-      ${e.km !== undefined ? `<span>a ${testoKm(e.km)}</span>` : ''}
-      ${e.approssimata ? '<small>Posizione indicativa (centro del paese)</small>' : ''}
-    </div>`;
+  /** Scheda che sale dal fondo della mappa quando si tocca una puntina (al posto del fumetto). */
+  const schedaMappa = document.createElement('div');
+  schedaMappa.className = 'mappa-scheda';
+  schedaMappa.hidden = true;
+  el.mappa.appendChild(schedaMappa);
+  L.DomEvent.disableClickPropagation(schedaMappa);
+  L.DomEvent.disableScrollPropagation(schedaMappa);
+  const chiudiScheda = (): void => { schedaMappa.hidden = true; };
+  schedaMappa.addEventListener('click', (ev) => { if ((ev.target as HTMLElement).closest('[data-chiudi]')) chiudiScheda(); });
+  mappa.on('click', chiudiScheda);
+
+  function apriScheda(e: EventoMappa & { km?: number }): void {
+    schedaMappa.dataset.cat = e.cat || '';
+    schedaMappa.innerHTML = `<div class="mappa-scheda__testata"><span>${esc(e.categoria)}</span><button type="button" data-chiudi aria-label="Chiudi">×</button></div>
+      <div class="mappa-scheda__corpo">
+        <a class="mappa-scheda__titolo" href="${esc(e.url)}">${esc(e.titolo)}</a>
+        <p>${esc(e.quando)}</p>
+        <p>${esc(e.luogo)}${e.km !== undefined ? ` · a ${testoKm(e.km)}` : ''}</p>
+        ${e.approssimata ? '<small>Posizione indicativa (centro del paese)</small>' : ''}
+        <div class="mappa-scheda__azioni">
+          <a class="bottone" href="${esc(e.url)}">Apri evento</a>
+          <a class="bottone bottone--secondario" href="https://www.google.com/maps/dir/?api=1&destination=${e.lat},${e.lon}" rel="noopener">Indicazioni</a>
+        </div>
+      </div>`;
+    schedaMappa.hidden = false;
+    // Se la puntina finisce sotto la scheda, sposta la mappa in modo che resti visibile.
+    const alto = el.mappa.clientHeight, ingombro = schedaMappa.offsetHeight + 40;
+    const y = mappa.latLngToContainerPoint([e.lat, e.lon]).y;
+    if (y > alto - ingombro) mappa.panBy([0, y - (alto - ingombro)], { animate: true });
+  }
 
   /** Elenco a pagine: solo le prime «mostrati» schede, le altre con il pulsante «Mostra altri». */
   function disegnaElenco(): void {
@@ -245,9 +275,7 @@ export async function avviaEsplora(): Promise<void> {
   }
 
   /** Puntine: solo quelle nella zona visibile, al massimo MAX_PUNTINE (le più vicine al centro). */
-  let popupAperto = false; // finché un fumetto è aperto non si ridisegna (si chiuderebbe da solo)
   function disegnaPuntine(): void {
-    if (popupAperto) return;
     livelloEventi.clearLayers();
     const adesso = Date.now();
     const zona = mappa.getBounds().pad(0.05);
@@ -258,8 +286,8 @@ export async function avviaEsplora(): Promise<void> {
       : dentro;
     for (const e of scelti) {
       const concluso = e.fineMs < adesso;
-      L.marker([e.lat, e.lon], { icon: concluso ? segnapostoConcluso : segnaposto, title: e.titolo, alt: e.titolo })
-        .bindPopup(testoPopup(e))
+      L.marker([e.lat, e.lon], { icon: icona(e.cat, concluso), title: e.titolo, alt: e.titolo })
+        .on('click', () => apriScheda(e))
         .addTo(livelloEventi);
     }
     el.notaMappa.textContent = dentro.length > scelti.length
@@ -397,12 +425,10 @@ export async function avviaEsplora(): Promise<void> {
       if (!e) return;
       el.mappa.scrollIntoView({ behavior: 'smooth', block: 'center' });
       mappa.setView([e.lat, e.lon], Math.max(mappa.getZoom(), 15), { animate: false });
-      L.popup({ offset: [0, -28] }).setLatLng([e.lat, e.lon]).setContent(testoPopup(e)).openOn(mappa);
+      apriScheda(e);
     }
   });
   // Spostando o ingrandendo la mappa si ridisegnano le puntine della zona visibile.
-  mappa.on('popupopen', () => { popupAperto = true; });
-  mappa.on('popupclose', () => { popupAperto = false; window.clearTimeout(attesaPuntine); attesaPuntine = window.setTimeout(disegnaPuntine, 120); });
   let attesaPuntine: number | undefined;
   mappa.on('moveend', () => { window.clearTimeout(attesaPuntine); attesaPuntine = window.setTimeout(disegnaPuntine, 120); });
   el.raggi.addEventListener('click', (ev) => {
