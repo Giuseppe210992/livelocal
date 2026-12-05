@@ -448,3 +448,24 @@ main li { margin-bottom: .35rem; }
 /* Telefoni stretti: «Segnala» più corto, così il cuore dei preferiti sta sulla stessa riga del marchio */
 .testata__preferiti { margin-left: auto; }
 @media (max-width: 420px) { .testata__cta-extra { display: none; } }
+
+/* ---- Barra in basso, come un'app (solo telefoni) ---- */
+.barra-app { display: none; }
+@media (max-width: 720px) {
+  .barra-app {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 1500; background: var(--carta);
+    border-top: 1px solid var(--bordo); box-shadow: 0 -4px 18px rgba(0, 0, 0, .08); padding-bottom: env(safe-area-inset-bottom);
+  }
+  .barra-app a {
+    position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .15rem;
+    min-height: 3.6rem; color: var(--tenue); text-decoration: none; font-size: .72rem; font-weight: 600;
+  }
+  .barra-app svg { width: 1.45rem; height: 1.45rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+  .barra-app a[aria-current="page"] { color: var(--mare); }
+  .barra-app a[aria-current="page"] svg { stroke-width: 2.4; }
+  .barra-app .testata__conta { top: .3rem; right: calc(50% - 1.6rem); }
+  /* la barra sostituisce menu e cuore dell'intestazione */
+  .testata__menu, .testata__preferiti { display: none !important; }
+  body { padding-bottom: 4.2rem; }
+  .avviso-breve { bottom: 5rem; }
+}
