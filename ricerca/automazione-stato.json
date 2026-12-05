@@ -2,19 +2,19 @@
  "_nota": "Generato da scripts/estrai-eventi-ia.mjs: ultimo giro per ogni fonte.",
  "fonti": {
   "https://www.comune.peschieraborromeo.mi.it/it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 2,
-   "esito": "ok: 12 proposti, 2 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.piacenza.it/it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 3,
+   "esito": "ok: 5 proposti, 3 superano il controllo",
    "falliti": 0
   },
   "https://visitpiacenza.it/events/natale-a-piacenza/": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 4,
    "esito": "ok: 4 proposti, 4 superano il controllo",
    "falliti": 0
@@ -26,21 +26,21 @@
    "falliti": 4
   },
   "https://www.culturabologna.it/agenda": {
-   "ultima": "2026-12-03",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.pianodisorrento.na.it/": {
-   "ultima": "2026-12-03",
-   "eventi": 5,
-   "esito": "ok: 9 proposti, 5 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://teatrostabile.umbria.it/calendario": {
-   "ultima": "2026-12-03",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 15,
+   "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0
   },
   "https://cultura.gov.it/evento": {
@@ -50,21 +50,21 @@
    "falliti": 4
   },
   "https://www.teatrotrianon.org/programmazione": {
-   "ultima": "2026-12-03",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 14,
+   "esito": "ok: 14 proposti, 14 superano il controllo",
    "falliti": 0
   },
   "https://www.teatroghione.it/eventi": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.fiesoleforyou.it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 8,
+   "esito": "ok: 8 proposti, 8 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.napoli.it/vivere-il-comune/eventi": {
@@ -74,7 +74,7 @@
    "falliti": 4
   },
   "https://www.teatrosancarlo.it/spettacoli": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -86,9 +86,9 @@
    "falliti": 4
   },
   "https://www.comune.monza.it/it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 4,
-   "esito": "ok: 6 proposti, 4 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
    "falliti": 0
   },
   "https://www.teatrodiroma.net/spettacoli": {
@@ -98,7 +98,7 @@
    "falliti": 4
   },
   "https://teatripiacenza.it/calendario/": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 15,
    "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0
@@ -110,9 +110,9 @@
    "falliti": 4
   },
   "https://acqualagna.com/programma": {
-   "ultima": "2026-12-03",
-   "eventi": 14,
-   "esito": "ok: 15 proposti, 14 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://comune.lainate.mi.it/vivere-il-comune/evento": {
@@ -122,15 +122,15 @@
    "falliti": 4
   },
   "https://teatrogrande.it/it/calendario": {
-   "ultima": "2026-12-03",
-   "eventi": 13,
-   "esito": "ok: 13 proposti, 13 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 14,
+   "esito": "ok: 15 proposti, 14 superano il controllo",
    "falliti": 0
   },
   "https://www.cuneocultura.it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 11,
+   "esito": "ok: 15 proposti, 11 superano il controllo",
    "falliti": 0
   },
   "https://www.in-lombardia.it/evento": {
@@ -140,27 +140,27 @@
    "falliti": 4
   },
   "https://www.comune.montecchio-maggiore.vi.it/it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 1,
+   "esito": "ok: 2 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://www.fierasanmartinochieri.it/programma": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 0,
-   "esito": "ok: 8 proposti, 0 superano il controllo",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://romajazzfestival.it/programma": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.noviligure.al.it/it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 3,
-   "esito": "ok: 9 proposti, 3 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 5,
+   "esito": "ok: 10 proposti, 5 superano il controllo",
    "falliti": 0
   },
   "https://eliseoteatro.it/spettacoli": {
@@ -170,31 +170,31 @@
    "falliti": 4
   },
   "https://teatromanzoniroma.it/programma": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
+   "eventi": 13,
+   "esito": "ok: 13 proposti, 13 superano il controllo",
+   "falliti": 0
+  },
+  "https://www.teatropetrolini.it/spettacoli": {
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
-  "https://www.teatropetrolini.it/spettacoli": {
-   "ultima": "2026-12-03",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
-   "falliti": 0
-  },
   "https://www.fondazionepetruzzelli.it/category/eventi": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 12,
    "esito": "ok: 15 proposti, 12 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.giussano.mb.it/it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 9,
-   "esito": "ok: 13 proposti, 9 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://romaeuropa.net/programma": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -206,13 +206,13 @@
    "falliti": 4
   },
   "https://www.teatrolafenice.it/en/whats-on": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 0,
-   "esito": "ok: 10 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "non letta: HTTP 502",
+   "falliti": 1
   },
   "https://comune.gorgonzola.mi.it/vivere-il-comune/evento": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -224,15 +224,15 @@
    "falliti": 4
   },
   "https://www.auditorium.com/it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 7,
-   "esito": "ok: 8 proposti, 7 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.chiavari.ge.it/it/events": {
-   "ultima": "2026-12-03",
-   "eventi": 1,
-   "esito": "ok: 3 proposti, 1 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://novara.circololettori.it/eventi": {
@@ -1118,9 +1118,9 @@
    "falliti": 0
   },
   "https://www.fondazionemacte.com/it/programma": {
-   "ultima": "2026-12-02",
-   "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comunefiv.it/vivere-il-comune/eventi": {
@@ -1130,43 +1130,43 @@
    "falliti": 0
   },
   "https://www.feltrinellieditore.it/appuntamenti": {
-   "ultima": "2026-12-02",
-   "eventi": 0,
-   "esito": "ok: 10 proposti, 0 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
    "falliti": 0
   },
   "https://lacascinacornaredo.it/eventi": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.laquilacongressi.it/evento": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0
+  },
+  "https://jesolo.it/events-1/categoria/eventi": {
+   "ultima": "2026-12-05",
+   "eventi": 11,
+   "esito": "ok: 11 proposti, 11 superano il controllo",
+   "falliti": 0
+  },
+  "https://www.illagomaggiore.it/eventi": {
+   "ultima": "2026-12-05",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "falliti": 0
+  },
+  "https://letsgo.gorizia.it/eventi": {
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
-  "https://jesolo.it/events-1/categoria/eventi": {
-   "ultima": "2026-12-02",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.illagomaggiore.it/eventi": {
-   "ultima": "2026-12-02",
-   "eventi": 16,
-   "esito": "ok: 16 proposti, 16 superano il controllo",
-   "falliti": 0
-  },
-  "https://letsgo.gorizia.it/eventi": {
-   "ultima": "2026-12-02",
-   "eventi": 4,
-   "esito": "ok: 5 proposti, 4 superano il controllo",
-   "falliti": 0
-  },
   "https://www.museodellacittalivorno.it/eventi": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 1,
    "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
@@ -1178,15 +1178,15 @@
    "falliti": 4
   },
   "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi": {
-   "ultima": "2026-12-03",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.museibassano.it/it/eventi": {
-   "ultima": "2026-12-03",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
    "falliti": 0
   },
   "https://palazzorealedinapoli.org/evento": {
@@ -1478,15 +1478,15 @@
    "falliti": 0
   },
   "https://www.leggo.it/schede/13_novembre_2026_giuliacci_gravi_eventi_meteo_poche_ore_tregua_altri_10_giorni_pioggia_colpa_nuova_perturbazione-9888117.html": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.unionesarda.it/news-sardegna/agenda": {
-   "ultima": "2026-12-02",
-   "eventi": 5,
-   "esito": "ok: 7 proposti, 5 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 6,
+   "esito": "ok: 12 proposti, 6 superano il controllo",
    "falliti": 0
   },
   "https://www.ilgiorno.it/cosa-fare": {
@@ -1556,91 +1556,91 @@
    "falliti": 0
   },
   "https://bologna.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://firenze.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://trieste.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://venezia.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
-   "eventi": 8,
-   "esito": "ok: 10 proposti, 8 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://perugia.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://ancona.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://trento.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://catanzaro.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://laquila.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://potenza.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://sardegna.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://aosta.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://bari.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://campobasso.notizie.it/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.imolalicei.edu.it/pagine/calendario-eventi": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1724,9 +1724,9 @@
    "falliti": 0
   },
   "https://www.torresette.news/rubriche/eventi": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.ilvibonese.it/eventi": {
@@ -1772,25 +1772,25 @@
    "falliti": 0
   },
   "https://www.sportmediaset.mediaset.it/drive-up/dani-pedrosa-batte-una-formula-1-sul-ghiaccio_118930110-202602k.shtml": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.varesenews.it/cosa-fare-varese-eventi/": {
-   "ultima": "2026-12-02",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-05",
+   "eventi": 1,
+   "esito": "ok: 2 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://www.balcanicaucaso.org/categoria-pagina/eventi/": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.2duerighe.com/eventi": {
-   "ultima": "2026-12-02",
+   "ultima": "2026-12-05",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
