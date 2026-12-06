@@ -3,6 +3,7 @@
 // Se un dato è sbagliato la costruzione del sito si ferma con un messaggio chiaro.
 
 import { cercaCoordinateEvento } from './osmGrezzi';
+import { cercaGeocodificata } from './geocodifica';
 import grezzi from '../data/eventi.json';
 import { GIORNI_INDICE } from './indicizzazione';
 import categorieDati from '../data/categorie.json';
@@ -92,6 +93,10 @@ function arricchisci(e0: EventoGrezzo): Evento {
   if (e0.coordinateApprossimate) {
     const o = cercaCoordinateEvento(e0.luogo, e0.comune);
     if (o) e = { ...e0, lat: o.lat, lon: o.lon, coordinateApprossimate: false };
+    else {
+      const g = cercaGeocodificata(e0.luogo, e0.indirizzo, e0.comune);
+      if (g) e = { ...e0, lat: g.lat, lon: g.lon, coordinateApprossimate: false };
+    }
   }
   const comuneDati = trovaComune(e.comune)!;
   const frazioneDati = e.frazione ? comuneDati.frazioni.find((f) => f.slug === e.frazione)! : null;

@@ -1,0 +1,70 @@
+# Trova la posizione esatta dei luoghi degli eventi (oggi molti stanno solo al «centro del paese»).
+# Cerca indirizzo o nome del luogo con Nominatim (OpenStreetMap, gratuito, 1 richiesta al secondo) e salva il risultato in ricerca/geocodifica.json.
+# Il sito usa quel file quando si ricostruisce: i luoghi trovati passano da «posizione indicativa» a posizione esatta.
+# Non usa Claude né FreeLLMAPI. A mano da Actions → «Geocodifica i luoghi degli eventi» → Run workflow (scegli quanti luoghi).
+name: Geocodifica i luoghi degli eventi
+
+on:
+  schedule:
+    - cron: '47 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      quanti:
+        description: 'Quanti luoghi in questo giro'
+        default: '450'
+      prova:
+        description: 'Solo prova: mostra cosa troverebbe, senza salvare'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: geocodifica
+  cancel-in-progress: false
+
+jobs:
+  geocodifica:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Decide se partire
+        id: decide
+        env:
+          EVENTO: ${{ github.event_name }}
+          ATTIVO: ${{ vars.ATTIVO }}
+        run: |
+          if [ "$EVENTO" = "schedule" ] && [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v4
+        if: steps.decide.outputs.run == 'true'
+      - uses: actions/setup-node@v4
+        if: steps.decide.outputs.run == 'true'
+        with:
+          node-version: 22
+      - name: Cerca le posizioni
+        if: steps.decide.outputs.run == 'true'
+        env:
+          GEO_PER_GIRO: ${{ inputs.quanti || '450' }}
+          BUDGET_MINUTI: '25'
+        run: |
+          if [ "${{ inputs.prova }}" = "true" ]; then
+            node scripts/geocodifica.mjs --prova | tee giro.txt
+          else
+            node scripts/geocodifica.mjs | tee giro.txt
+          fi
+      - name: Salva
+        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        run: |
+          git config user.name "livelocal-bot"
+          git config user.email "livelocal-bot@users.noreply.github.com"
+          git add ricerca/geocodifica.json
+          if git diff --cached --quiet; then echo "Niente da salvare."; exit 0; fi
+          git commit -m "Posizioni esatte dei luoghi (Nominatim): $(date +%F-%H%M)"
+          for i in 1 2 3 4; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "Salvataggio non riuscito dopo 4 tentativi."; exit 1
