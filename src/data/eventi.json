@@ -539637,5 +539637,107 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-06",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatini-di-natale-in-sette-piazze-palermo-2026-11-27",
+    "titolo": "Mercatini di Natale in sette piazze a Palermo",
+    "categoria": "mercatino",
+    "inizio": "2026-11-27",
+    "fine": "2027-01-10",
+    "luogo": "Politeama, piazza Marina, via Maqueda e altre piazze",
+    "indirizzo": "Piazza Ruggero Settimo, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.128,
+    "lon": 13.351,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatini ed eventi del Comune tra piazza Castelnuovo, piazza Ruggero Settimo, piazza Marina, Albergheria, via Maqueda, piazza Camilleri, piazzale Ungheria e viale Regina Elena a Mondello.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Palermo",
+    "fonti": [
+      {
+        "nome": "Regione Sicilia (guida)",
+        "tipo": "stampa",
+        "url": "https://regionesicilia.org/natale-a-palermo-2026/",
+        "consultata": "2026-12-06"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-06",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-teatro-politeama-garibaldi-palermo-2026-12-18",
+    "titolo": "Concerto di Natale al Politeama Garibaldi",
+    "categoria": "concerto",
+    "inizio": "2026-12-18",
+    "fine": "2026-12-18",
+    "luogo": "Teatro Politeama Garibaldi",
+    "indirizzo": "Piazza Ruggero Settimo, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.1285,
+    "lon": 13.3535,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto natalizio al Politeama Garibaldi, nel calendario delle feste a Palermo.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Palermo",
+    "fonti": [
+      {
+        "nome": "Regione Sicilia (guida)",
+        "tipo": "stampa",
+        "url": "https://regionesicilia.org/natale-a-palermo-2026/",
+        "consultata": "2026-12-06"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-06",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-capodanno-teatro-massimo-palermo-2027-01-01",
+    "titolo": "Concerto di Capodanno al Teatro Massimo con Pretty Yende e Charles Castronovo",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T18:30",
+    "fine": null,
+    "luogo": "Teatro Massimo",
+    "indirizzo": "Piazza Giuseppe Verdi, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.1203,
+    "lon": 13.3573,
+    "coordinateApprossimate": true,
+    "descrizione": "Diretto da Diego Matheuz, con il soprano Pretty Yende e il tenore Charles Castronovo.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Massimo",
+    "fonti": [
+      {
+        "nome": "Regione Sicilia (guida)",
+        "tipo": "stampa",
+        "url": "https://regionesicilia.org/natale-a-palermo-2026/",
+        "consultata": "2026-12-06"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-06",
+    "inseritoDa": "ia"
   }
 ]
