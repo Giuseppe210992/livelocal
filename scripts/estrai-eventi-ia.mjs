@@ -149,7 +149,7 @@ function linkDettaglio(html, base) {
 // ---------- 2) Modello ----------
 function costruisciPrompt(pagine, hint = '') {
   const testo = pagine.map((p, i) => `=== PAGINA ${i + 1}: ${p.url}\n${p.testo}`).join('\n\n');
-  return `${hint ? hint + '\n' : ''}Oggi è ${OGGI}. Estrai gli eventi pubblici in luogo fisico, aperti al pubblico, che iniziano da oggi in poi, dalle pagine qui sotto. Usa SOLO ciò che è scritto nelle pagine.
+  return `${hint ? hint + '\n' : ''}Oggi è ${OGGI}. Estrai gli eventi pubblici in luogo fisico, aperti al pubblico, che iniziano da oggi in poi, dalle pagine qui sotto. Scrivi anche gli eventi di più giorni GIÀ INIZIATI ma che finiscono oggi o dopo (mercatini di Natale, mostre, rassegne, luminarie, «dal 29 novembre al 6 gennaio»): in quel caso scrivi la vera data di inizio e la fine (la data di inizio può essere passata), e il luogo dove si svolgono; se la pagina elenca anche i singoli appuntamenti con data e ora, scrivi anche quelli. Usa SOLO ciò che è scritto nelle pagine.
 
 Regole:
 - Un evento si scrive solo se la pagina riporta già la data di inizio (con giorno e mese) e un luogo preciso (un posto con un nome; «Centro storico» va bene). Altrimenti saltalo. Mai dedurre date da «ogni sabato» o simili, mai indovinare.
@@ -328,9 +328,13 @@ async function preparaComuni(quanti) {
   const abitanti = await abitantiComuni();
   const giorniDa = (d) => (Date.now() - new Date(d || '2000-01-01').getTime()) / 86400000;
   const dovuto = (c, giorni) => { const p = progresso.fatti[c.codiceIstat]; if (!p) return true; if (String(p.data) >= OGGI) return false; return giorniDa(p.data) >= (p.esito === 'fonti-illeggibili' ? 7 : giorni); };
+  // Comuni con pochi eventi nei prossimi 30 giorni: si rileggono per primi (di solito manca una fonte o un programma lungo non è stato letto).
+  const fra30 = new Date(Date.now() + 30 * 86400000).toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
+  const prossimi30 = {};
+  for (const e of JSON.parse(readFileSync('src/data/eventi.json', 'utf8'))) if (e.stato === 'pubblicato' && String(e.inizio).slice(0, 10) <= fra30 && String(e.fine || e.inizio).slice(0, 10) >= OGGI) prossimi30[e.comune] = (prossimi30[e.comune] ?? 0) + 1;
   const ordine = (a, b) => {
     const pa = progresso.fatti[a.codiceIstat], pb = progresso.fatti[b.codiceIstat];
-    return Number(!!pa) - Number(!!pb) || String(pa?.data ?? '').localeCompare(String(pb?.data ?? '')) || a.nome.localeCompare(b.nome, 'it') || a.codiceIstat.localeCompare(b.codiceIstat);
+    return Number(!!pa) - Number(!!pb) || Math.min(prossimi30[a.codiceIstat] ?? 0, 5) - Math.min(prossimi30[b.codiceIstat] ?? 0, 5) || String(pa?.data ?? '').localeCompare(String(pb?.data ?? '')) || a.nome.localeCompare(b.nome, 'it') || a.codiceIstat.localeCompare(b.codiceIstat);
   };
   const duGrandi = territorio.comuni.filter((c) => grandi.has(c.codiceIstat) && dovuto(c, 1)).sort(ordine);
   const duMedi = territorio.comuni.filter((c) => !grandi.has(c.codiceIstat) && (abitanti[c.codiceIstat] ?? 0) >= 5000 && dovuto(c, 3)).sort(ordine);
@@ -725,7 +729,7 @@ async function lavora(fonte) {
       }
       // Anno dimenticato: se la citazione non scrive l'anno e la data è già passata, è l'anno dopo (es. «sabato 10 gennaio» letto a dicembre).
       // Il controllo del giorno della settimana, subito dopo, scarta l'evento se la correzione non torna.
-      if (/^\d{4}-\d{2}-\d{2}/.test(String(e.inizio)) && !/\b20\d\d\b/.test(String(e.citazione_data ?? '')) && String(e.inizio).slice(0, 10) < OGGI) {
+      if (/^\d{4}-\d{2}-\d{2}/.test(String(e.inizio)) && !/\b20\d\d\b/.test(String(e.citazione_data ?? '')) && String(e.inizio).slice(0, 10) < OGGI && !(e.fine && String(e.fine).slice(0, 10) >= OGGI)) { // se la fine è oggi o dopo, l'evento è già in corso: l'anno è giusto
         const piuUno = (d) => d ? String(Number(String(d).slice(0, 4)) + 1) + String(d).slice(4) : d;
         if (piuUno(String(e.inizio)).slice(0, 10) >= OGGI) { e.inizio = piuUno(e.inizio); if (e.fine) e.fine = piuUno(e.fine); }
       }
