@@ -1,0 +1,98 @@
+# Lettura quotidiana dei post pubblici di alcune pagine Facebook (Comuni, Pro Loco, locali) con Apify, poi estrazione degli eventi
+# con FreeLLMAPI e gli stessi controlli anti-invenzione degli altri giri. Spesa tenuta sotto il piano gratuito di Apify (5 $ al mese):
+# 8 pagine per giro, 3 post per pagina, tetto di 800 post al mese (stato in ricerca/facebook-stato.json). I post non si salvano nel repository.
+# Segreti: APIFY_TOKEN, FREELLMAPI_KEY. Per sospendere: variabile ATTIVO=false (o ricerche sospese da chat).
+# A mano: Actions → «Leggi Facebook» → Run workflow.
+name: Leggi Facebook
+
+on:
+  schedule:
+    - cron: '40 5 * * *'
+  workflow_dispatch:
+    inputs:
+      pagine:
+        description: 'Quante pagine leggere in questo giro'
+        default: '8'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estrai-eventi
+  cancel-in-progress: false
+
+jobs:
+  facebook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decide se partire
+        id: decide
+        env:
+          EVENTO: ${{ github.event_name }}
+          ATTIVO: ${{ vars.ATTIVO }}
+        run: |
+          if [ "$EVENTO" = "schedule" ] && [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.decide.outputs.run == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+        if: steps.decide.outputs.run == 'true'
+      - name: Installa Tesseract (lettura delle locandine)
+        if: steps.decide.outputs.run == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-ita
+      - name: Leggi i post con Apify
+        if: steps.decide.outputs.run == 'true'
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          FB_PAGINE: ${{ inputs.pagine || vars.FB_PAGINE || '8' }}
+          FB_USCITA: ${{ runner.temp }}/facebook-post.json
+          TZ: Europe/Rome
+        run: node scripts/leggi-facebook-apify.mjs
+      - name: Estrai gli eventi
+        if: steps.decide.outputs.run == 'true'
+        env:
+          FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
+          FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
+          FREELLMAPI_MODEL: ${{ vars.FREELLMAPI_MODEL }}
+          FB_USCITA: ${{ runner.temp }}/facebook-post.json
+          BUDGET_MINUTI: '40'
+          CONCORRENZA: '3'
+          TZ: Europe/Rome
+        run: node scripts/estrai-eventi-ia.mjs --facebook | tee giro.txt
+      - name: Controlla che il sito si costruisca
+        if: steps.decide.outputs.run == 'true'
+        run: npm run build
+        env:
+          TZ: Europe/Rome
+      - name: Salva
+        if: steps.decide.outputs.run == 'true'
+        run: |
+          git config user.name "livelocal-bot"
+          git config user.email "livelocal-bot@users.noreply.github.com"
+          git add src/data/eventi.json ricerca
+          if git diff --cached --quiet; then echo "Niente da salvare."; exit 0; fi
+          git commit -m "Facebook (Apify + FreeLLMAPI): $(date +%F-%H%M)"
+          for i in 1 2 3 4; do
+            if ! git pull --rebase origin main; then
+              if node scripts/risolvi-conflitto-eventi.mjs; then
+                git add src/data/eventi.json ricerca
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort; sleep $((i * 5)); continue; }
+              else
+                git rebase --abort; sleep $((i * 5)); continue
+              fi
+            fi
+            git push origin HEAD:main && break
+            sleep $((i * 5))
+          done
+      - name: Riepilogo
+        if: ${{ always() && steps.decide.outputs.run == 'true' }}
+        run: |
+          echo '### Giro Facebook' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          tail -60 giro.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"

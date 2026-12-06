@@ -51,7 +51,7 @@ const eventiEsistenti = JSON.parse(readFileSync('src/data/eventi.json', 'utf8'))
 const MESI = ['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'];
 
 const pausa = (ms) => new Promise((r) => setTimeout(r, ms));
-const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[“”«»"']/g, '"').replace(/\s+/g, ' ').trim();
+const norm = (s) => s.normalize('NFKC').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[“”«»"']/g, '"').replace(/\s+/g, ' ').trim();
 const normUrl = (u) => { try { const x = new URL(u); x.hash = ''; let s = x.toString(); if (s.endsWith('/') && x.pathname !== '/') s = s.slice(0, -1); return s; } catch { return u; } };
 const urlNote = new Set(eventiEsistenti.flatMap((e) => e.fonti.map((f) => normUrl(f.url))));
 
@@ -247,6 +247,7 @@ const modalitaPortali = args.includes('--portali');
 const fileStatoPortali = 'ricerca/portali-stato.json'; // per ogni comune: ultimo controllo della pagina del portale e impronta del contenuto
 const statoPortali = existsSync(fileStatoPortali) ? JSON.parse(readFileSync(fileStatoPortali, 'utf8')) : {};
 const modalitaRicerca = args.includes('--ricerca');
+const modalitaFacebook = args.includes('--facebook'); // post pubblici di pagine Facebook letti da scripts/leggi-facebook-apify.mjs (file temporaneo)
 const fileStatoRicerca = 'ricerca/ricerca-stato.json'; // per ogni comune: ultima ricerca web e quanti eventi ha dato
 const statoRicerca = existsSync(fileStatoRicerca) ? JSON.parse(readFileSync(fileStatoRicerca, 'utf8')) : {};
 
@@ -606,8 +607,21 @@ async function preparaPortali(quanti) {
   return out;
 }
 
+function preparaFacebook() {
+  const file = process.env.FB_USCITA || `${tmpdir()}/facebook-post.json`;
+  if (!existsSync(file)) { console.log('Facebook: nessun file di post da leggere.'); return []; }
+  const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
+  const nomeComune = new Map(territorio.comuni.map((c) => [c.codiceIstat, c.nome]));
+  return JSON.parse(readFileSync(file, 'utf8')).map((pg) => {
+    const comune = nomeComune.get(String(pg.comune ?? ''));
+    const hint = `Le pagine qui sotto sono post pubblici recenti della pagina Facebook «${pg.pagina}» (${pg.origine === 'comune' ? 'Comune' : pg.origine === 'locale' ? 'locale' : 'ente o organizzatore'}${comune ? ' di ' + comune : ''}). Scrivi SOLO eventi aperti al pubblico che il post annuncia con una data e un luogo scritti nel post (o nel testo letto dalla locandina). Il post è la fonte: fonte_url è l'indirizzo del post. La data può essere scritta senza anno («sabato 12 dicembre»): l'anno è quello più vicino a oggi nel futuro. comune e provincia: quelli del luogo dove si tiene l'evento${comune ? `; se il post non dice il comune è ${comune}` : ''}. Ignora comunicati, avvisi, lavori, consigli comunali, ringraziamenti, resoconti di eventi passati e post senza un appuntamento preciso. Non copiare nomi di persone private, telefoni, email né commenti: "organizzatore" è il nome di un ente, associazione o locale, altrimenti vuoto.`;
+    return { nome: `Facebook: ${pg.pagina}`, url: `facebook:${pg.pagina}`, tipo: pg.origine === 'comune' ? 'ufficiale' : 'organizzatore', dettagli: false, hint, pagineDirette: pg.posts.map((p) => ({ url: normUrl(p.url), testo: `[Post pubblicato il ${p.data}]\n${p.testo}` })) };
+  });
+}
+
 let elenco;
-if (modalitaPortali) elenco = await preparaPortali(/^\d+$/.test(opz('--portali') ?? '') ? Number(opz('--portali')) : Number(process.env.COMUNI_PORTALI_PER_GIRO || 60));
+if (modalitaFacebook) elenco = preparaFacebook();
+else if (modalitaPortali) elenco = await preparaPortali(/^\d+$/.test(opz('--portali') ?? '') ? Number(opz('--portali')) : Number(process.env.COMUNI_PORTALI_PER_GIRO || 60));
 else if (modalitaRicerca) elenco = await preparaRicerca(/^\d+$/.test(opz('--ricerca') ?? '') ? Number(opz('--ricerca')) : Number(process.env.COMUNI_RICERCA_PER_GIRO || 25));
 else if (modalitaLocali) elenco = await preparaLocali(Number(process.env.LOCALI_PER_GIRO || 80));
 else if (modalitaComuni) elenco = await preparaComuni(PER_GIRO_COMUNI);
@@ -627,8 +641,8 @@ else {
 }
 const ROTTA_DA_GIORNI = 14;
 const giorniFa = (d) => (Date.now() - new Date(d || '2000-01-01').getTime()) / 86400000;
-if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali) elenco = elenco.filter((f) => { const s = stato.fonti[f.url]; return !(s && (s.falliti ?? 0) >= 3 && giorniFa(s.ultima) < ROTTA_DA_GIORNI); }); // pagine che falliscono da 3 giri: si riprova dopo 14 giorni
-if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali) elenco = [...elenco].sort((a, b) => (stato.fonti[a.url]?.ultima ?? '').localeCompare(stato.fonti[b.url]?.ultima ?? '')).slice(0, MAX_FONTI);
+if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook) elenco = elenco.filter((f) => { const s = stato.fonti[f.url]; return !(s && (s.falliti ?? 0) >= 3 && giorniFa(s.ultima) < ROTTA_DA_GIORNI); }); // pagine che falliscono da 3 giri: si riprova dopo 14 giorni
+if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook) elenco = [...elenco].sort((a, b) => (stato.fonti[a.url]?.ultima ?? '').localeCompare(stato.fonti[b.url]?.ultima ?? '')).slice(0, MAX_FONTI);
 
 // Prima di cominciare: il modello risponde? Se no, ci si ferma subito con un messaggio chiaro.
 if (!simula && !args.includes('--prompt')) {
