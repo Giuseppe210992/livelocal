@@ -539,3 +539,6 @@ main li { margin-bottom: .35rem; }
 .mappa-scheda__elenco a { display: grid; gap: 2px; padding: 10px 14px; text-decoration: none; color: var(--testo); min-height: 44px; }
 .mappa-scheda__elenco a span { font-size: .85rem; color: var(--tenue); }
 .mappa-scheda__altri { margin: 0; padding: 8px 14px 12px; font-size: .85rem; color: var(--tenue); }
+
+/* Posizione indicativa (centro del paese): puntina più leggera con bordo tratteggiato */
+.puntina--approssimata span { opacity: .72; border-style: dashed; }

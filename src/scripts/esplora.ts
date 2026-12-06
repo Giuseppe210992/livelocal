@@ -143,12 +143,12 @@ export async function avviaEsplora(): Promise<void> {
   const livelloEventi = L.layerGroup().addTo(mappa);
   const livelloPartenza = L.layerGroup().addTo(mappa);
   const icone = new Map<string, L.DivIcon>();
-  /** Puntina colorata come la testata della categoria (grigia se l'evento è concluso). */
-  const icona = (cat: string | undefined, concluso: boolean): L.DivIcon => {
-    const chiave = concluso ? 'concluso' : cat || 'altro';
+  /** Puntina colorata come la testata della categoria (grigia se concluso; bordo tratteggiato se la posizione è solo il centro del paese). */
+  const icona = (cat: string | undefined, concluso: boolean, approssimata: boolean): L.DivIcon => {
+    const chiave = `${concluso ? 'concluso' : cat || 'altro'}${approssimata ? '-ap' : ''}`;
     let i = icone.get(chiave);
     if (!i) {
-      i = L.divIcon({ className: `puntina ${concluso ? 'puntina--concluso' : `puntina--${chiave}`}`, html: '<span></span>', iconSize: [30, 30], iconAnchor: [15, 30] });
+      i = L.divIcon({ className: `puntina ${concluso ? 'puntina--concluso' : `puntina--${cat || 'altro'}`}${approssimata ? ' puntina--approssimata' : ''}`, html: '<span></span>', iconSize: [30, 30], iconAnchor: [15, 30] });
       icone.set(chiave, i);
     }
     return i;
@@ -295,7 +295,7 @@ export async function avviaEsplora(): Promise<void> {
     for (const gruppo of caselle.values()) {
       if (gruppo.length === 1) {
         const e = gruppo[0];
-        L.marker([e.lat, e.lon], { icon: icona(e.cat, e.fineMs < adesso), title: e.titolo, alt: e.titolo })
+        L.marker([e.lat, e.lon], { icon: icona(e.cat, e.fineMs < adesso, e.approssimata), title: e.titolo, alt: e.titolo })
           .on('click', () => apriScheda(e))
           .addTo(livelloEventi);
         continue;
@@ -313,7 +313,8 @@ export async function avviaEsplora(): Promise<void> {
         else mappa.fitBounds(limiti, { padding: [48, 48], maxZoom: mappa.getMaxZoom() - 1 });
       }).addTo(livelloEventi);
     }
-    el.notaMappa.textContent = '';
+    const conIndicative = [...caselle.values()].some((g) => g.some((e) => e.approssimata));
+    el.notaMappa.textContent = conIndicative ? 'Puntine con il bordo tratteggiato e leggere: posizione indicativa (centro del paese), il luogo esatto non è noto.' : '';
   }
 
   /** Scheda con l'elenco degli eventi che stanno nello stesso punto. */

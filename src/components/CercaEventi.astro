@@ -47,7 +47,7 @@ const totale = prossimi().length;
     <button type="button" class="chip" data-raggio="0" aria-pressed="false">Tutta Italia</button>
   </div>
 
-  <p class="cerca__stato" aria-live="polite"><span data-stato>{totale} eventi in programma</span> <button type="button" class="cerca__azzera solo-js" data-azzera hidden>Azzera filtri</button></p>
+  <p class="cerca__stato" aria-live="polite"><span data-stato>{totale.toLocaleString('it-IT')} eventi in programma</span> <button type="button" class="cerca__azzera solo-js" data-azzera hidden>Azzera filtri</button></p>
   <ul class="elenco" data-risultati>{iniziali.map((e) => <SchedaEvento evento={e} />)}</ul>
   <p><button type="button" class="bottone bottone--secondario solo-js" data-altri hidden>Mostra altri</button></p>
 </div>
