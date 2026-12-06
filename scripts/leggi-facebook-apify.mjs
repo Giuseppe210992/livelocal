@@ -48,14 +48,21 @@ const scelte = [...elenco.entries()]
 console.log(`Pagine di questo lancio: ${scelte.map(([, p]) => p.nome).join(', ')}`);
 
 const url = `https://api.apify.com/v2/acts/apify~facebook-posts-scraper/run-sync-get-dataset-items?maxTotalChargeUsd=${TETTO_USD_LANCIO}&timeout=280`;
-const r = await fetch(url, {
-  method: 'POST',
-  headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' },
-  body: JSON.stringify({ startUrls: scelte.map(([, p]) => ({ url: p.nome.startsWith('http') ? p.nome : `https://www.facebook.com/${p.nome}` })), resultsLimit: POST_PER_PAGINA }),
-  signal: AbortSignal.timeout(295000),
-});
-if (!r.ok) { console.log('Apify ha risposto HTTP', r.status, (await r.text()).slice(0, 300)); writeFileSync(USCITA, '[]'); process.exit(0); }
-const dati = await r.json();
+// Le pagine prioritarie (che pubblicano molto, come la Pro Loco di Telese) si leggono più a fondo: 6 post invece di 3.
+const POST_PRIORITARIE = Number(process.env.FB_POST_PRIORITARIE || 6);
+const dati = [];
+for (const [gruppo, limite] of [[scelte.filter(([, p]) => p.livello === 0), POST_PRIORITARIE], [scelte.filter(([, p]) => p.livello !== 0), POST_PER_PAGINA]]) {
+  if (!gruppo.length) continue;
+  const r = await fetch(url, {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ startUrls: gruppo.map(([, p]) => ({ url: p.nome.startsWith('http') ? p.nome : `https://www.facebook.com/${p.nome}` })), resultsLimit: limite }),
+    signal: AbortSignal.timeout(295000),
+  });
+  if (!r.ok) { console.log('Apify ha risposto HTTP', r.status, (await r.text()).slice(0, 300)); continue; }
+  dati.push(...(await r.json()));
+}
+if (!dati.length) { writeFileSync(USCITA, '[]'); process.exit(0); }
 stato.postMese += dati.length;
 stato.spesaStimataUsd = Math.round((stato.spesaStimataUsd + dati.length * 0.005) * 1000) / 1000;
 for (const [k] of scelte) stato.pagine[k] = { ultima: OGGI };
