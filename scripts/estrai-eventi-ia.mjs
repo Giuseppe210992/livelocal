@@ -36,7 +36,10 @@ const MAX_FONTI = Number(opz('--max') ?? process.env.MAX_FONTI ?? 60);
 
 const BASE = (process.env.FREELLMAPI_URL || 'https://ai.roomandrelax.it/v1').replace(/\/$/, '');
 const CHIAVE = process.env.FREELLMAPI_KEY || '';
-const MODELLO = process.env.FREELLMAPI_MODEL || 'auto';
+// Modelli in ordine di preferenza (separati da virgola): il primo che risponde vince. «auto» (il router sceglie) è l'ultima spiaggia:
+// il 6/12/2026 sceglieva spesso un modello debole (agnes-3.0-flash) che non trovava gli eventi nei post con date e orari su righe diverse.
+const MODELLI = (process.env.FREELLMAPI_MODEL || 'gpt-oss-120b,gemini-3.8-flash,qwen3.8-27b,auto').split(',').map((m) => m.trim()).filter(Boolean);
+const MODELLO = MODELLI[0];
 const UA = 'LiveLocalBot/1.0 (+https://livelocal.roomandrelax.it)';
 const MAX_TESTO = 22000;      // caratteri della pagina principale mandati al modello
 const MAX_DETTAGLI = 10;
@@ -153,6 +156,7 @@ function costruisciPrompt(pagine, hint = '') {
 
 Regole:
 - Un evento si scrive solo se la pagina riporta già la data di inizio (con giorno e mese) e un luogo preciso (un posto con un nome; «Centro storico» va bene). Altrimenti saltalo. Mai dedurre date da «ogni sabato» o simili, mai indovinare.
+- Se la pagina ha titoli di giorno (es. «MARTEDÌ 8 DICEMBRE») seguiti da più righe con orari e appuntamenti, scrivi UN evento per ogni appuntamento, e come "citazione_data" copia il titolo del giorno. Se un appuntamento ha solo un luogo generico («in piazza»), usa il luogo più preciso scritto nel post.
 - Compila "citazione_data" e "citazione_luogo" COPIANDO ESATTAMENTE dal testo della pagina (stessi caratteri) la frase in cui sono scritti. Se non puoi citarli, non scrivere l'evento.
 - "fonte_url" è l'indirizzo della PAGINA da cui hai letto l'evento (uno di quelli indicati).
 - Se la pagina riporta l'ora, scrivila in inizio (e in fine se c'è). Prezzo: «gratuito» se è scritto gratuito o ingresso libero; «12 euro» se c'è l'importo; altrimenti «non indicato». L'organizzatore è chi organizza (ente, associazione, compagnia), non chi ospita né chi patrocina; se non c'è, stringa vuota.
@@ -171,17 +175,20 @@ ${testo}`;
 async function chiediAlModello(prompt) {
   if (simula) return JSON.parse(readFileSync(simula, 'utf8'));
   if (!CHIAVE) throw new Error('manca FREELLMAPI_KEY');
-  for (let tentativo = 1; tentativo <= 3; tentativo++) {
-    const corpo = { model: MODELLO, temperature: 0, max_tokens: 6000, messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
-    if (tentativo === 3) delete corpo.response_format;
-    const r = await fetch(`${BASE}/chat/completions`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${CHIAVE}` }, body: JSON.stringify(corpo), signal: AbortSignal.timeout(90000) });
-    if (r.status === 429 || r.status >= 500) { await pausa(25000 * tentativo); continue; }
-    if (!r.ok) { if (r.status === 400 && tentativo < 3) continue; throw new Error(`modello: HTTP ${r.status}`); }
+  for (let tentativo = 1; tentativo <= MODELLI.length + 1; tentativo++) {
+    const modello = MODELLI[Math.min(tentativo - 1, MODELLI.length - 1)]; // a ogni nuovo tentativo si passa al modello successivo
+    const corpo = { model: modello, temperature: 0, max_tokens: 6000, messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
+    if (tentativo === MODELLI.length + 1) delete corpo.response_format;
+    let r;
+    try { r = await fetch(`${BASE}/chat/completions`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${CHIAVE}` }, body: JSON.stringify(corpo), signal: AbortSignal.timeout(90000) }); }
+    catch { await pausa(5000); continue; }
+    if (r.status === 429 || r.status >= 500 || r.status === 403) { await pausa(r.status === 429 ? 15000 : 3000); continue; }
+    if (!r.ok) { if (r.status === 400 && tentativo <= MODELLI.length) continue; throw new Error(`modello: HTTP ${r.status}`); }
     const j = await r.json();
     let t = (j.choices?.[0]?.message?.content ?? '').trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
     const a = t.indexOf('{'), b = t.lastIndexOf('}');
-    if (a < 0 || b < 0) throw new Error('risposta senza JSON');
-    return JSON.parse(t.slice(a, b + 1));
+    if (a < 0 || b < 0) continue;
+    try { return JSON.parse(t.slice(a, b + 1)); } catch { continue; }
   }
   throw new Error('modello non raggiungibile o troppo occupato');
 }
