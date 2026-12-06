@@ -2,7 +2,7 @@
 
 File generato da `scripts/fonti.mjs`: non modificarlo a mano. I dati grezzi sono in `ricerca/fonti.json` (una riga per pagina) e `ricerca/fonti-consultate.json` (pagine aperte e ricerche fatte).
 
-Aggiornato il 2026-12-06. **9407 pagine di 1532 siti** hanno dato eventi; 1598 fonti sono post di Instagram o Facebook; 36 pagine non si sono lette (bloccate, vuote o errore); 366 ricerche già fatte.
+Aggiornato il 2026-12-06. **9408 pagine di 1533 siti** hanno dato eventi; 1598 fonti sono post di Instagram o Facebook; 36 pagine non si sono lette (bloccate, vuote o errore); 366 ricerche già fatte.
 
 ## Come usarlo per aggiornare senza ricominciare
 
@@ -790,6 +790,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | InArzignano (portale del Comune) | ufficiale | 4 | https://www.inarzignano.it/2026/11/mondovisioni2026 (+1 altre pagine) | 2026-11-04 |
 | Occhi Eventi - Eventi a Cassola | aggregatore | 4 | https://www.occhi.it/eventi/cassola/intrattenimento?srsltid=AYCX9vKdPi8EHyTz9t4YftJOjax4YiIiBnP4EsiL0W5lsWK8cYBBBz6O | 2026-11-04 |
 | Comune di Marano Vicentino | ufficiale | 3 | https://www.comune.marano.vi.it/vivere-il-comune/eventi/sopra-la-panca-copy (+2 altre pagine) | 2026-11-30 |
+| Comune di Vicenza | ufficiale | 3 | https://comune.vicenza.it/Novita/Comunicati/Natale-a-Vicenza-con-Le-luci-Babbo-Natale-i-sassi-e-centinaia-di-eventi | 2026-12-06 |
 | Comune di Creazzo | ufficiale | 2 | https://www.comune.creazzo.vi.it/vivere-il-comune/eventi/luci-in-scena-creazzo-a-teatro-2026-2027 | 2026-11-27 |
 | Fondazione Aida - Auditorium Vivaldi Cassola | organizzatore | 2 | https://www.fondazioneaida.it/auditorium-a-vivaldi-di-cassola | 2026-11-04 |
 | Piazza in Festa - Natale a Malo 2026 | aggregatore | 2 | https://veneto.piazzainfesta.it/malo/natale-a-malo-2026-118367 | 2026-11-05 |

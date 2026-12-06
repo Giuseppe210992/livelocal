@@ -2,7 +2,7 @@
 
 File generato da `scripts/copertura.mjs`: non modificarlo a mano.
 
-**16321 eventi pubblicati, 6530 in programma.** Province con almeno un evento in programma: **109 su 110**.
+**16321 eventi pubblicati, 6528 in programma.** Province con almeno un evento in programma: **109 su 110**.
 
 ## Per regione
 
@@ -10,10 +10,10 @@ File generato da `scripts/copertura.mjs`: non modificarlo a mano.
 |---|---:|---:|---:|
 | Lombardia | 4434 | 1542 | 12 / 12 |
 | Emilia-Romagna | 1844 | 752 | 9 / 9 |
-| Veneto | 1563 | 668 | 7 / 7 |
+| Veneto | 1566 | 668 | 7 / 7 |
 | Lazio | 1412 | 566 | 5 / 5 |
 | Piemonte | 1336 | 537 | 8 / 8 |
-| Toscana | 1300 | 484 | 10 / 10 |
+| Toscana | 1299 | 483 | 10 / 10 |
 | Campania | 708 | 322 | 5 / 5 |
 | Puglia | 529 | 274 | 6 / 6 |
 | Marche | 623 | 232 | 5 / 5 |
@@ -24,7 +24,7 @@ File generato da `scripts/copertura.mjs`: non modificarlo a mano.
 | Trentino-Alto Adige | 250 | 103 | 2 / 2 |
 | Friuli-Venezia Giulia | 241 | 96 | 4 / 4 |
 | Abruzzo | 162 | 73 | 4 / 4 |
-| Sardegna | 191 | 73 | 8 / 8 |
+| Sardegna | 189 | 72 | 8 / 8 |
 | Valle d'Aosta | 121 | 46 | 1 / 1 |
 | Basilicata | 52 | 21 | 2 / 2 |
 | Molise | 27 | 13 | 2 / 2 |
@@ -36,6 +36,6 @@ File generato da `scripts/copertura.mjs`: non modificarlo a mano.
 ## Instagram
 
 - Account leggibili ogni giorno: **1335**
-- Candidati in attesa di essere valutati: 76
-- Account provati e non adatti o non leggibili: 1219
-- Link a post in attesa di controllo: 6559
+- Candidati in attesa di essere valutati: 23
+- Account provati e non adatti o non leggibili: 1279
+- Link a post in attesa di controllo: 6685
