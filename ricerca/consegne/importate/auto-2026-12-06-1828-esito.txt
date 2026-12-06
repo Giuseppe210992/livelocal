@@ -1,0 +1,15 @@
+Consegna auto-2026-12-06-1828.txt: 14 eventi letti, 7 validi, 7 scartati.
+  ok   2026-12-11 uffic Latina Film Fest – Il cinema nelle città di Fondazione
+  ok   2026-12-12 uffic Tombola Scostumata con il Femmeniello
+  ok   2026-12-06 organ Racconto di Natale in vagone
+  ok   2026-12-06 organ Inseguendo gli elfi di Babbo Natale
+  ok   2026-12-08 uffic Jingle Pop
+  ok   2026-12-08 uffic Teatro di strada
+  ok   2026-12-08 uffic Accensione Albero di Natale e Luminarie
+  KO   Traditional Irish Session → doppione di «Traditional Irish Music Session - Doolin» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Aspettando il Natale → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto Aspettando il Natale» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Serata al Borgo dei Formali → troppo lontano
+  KO   Mercatini di Natale → inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Racconto di Natale in vagone → doppione di «Racconto di Natale in vagone» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Inaugurazione Presepe a Palazzo → inizio e fine: o tutti e due con l'ora o tutti e due senza; doppione di un evento già presente (stesso titolo e data); doppione di «Inaugurazione presepe a Palazzo» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Nel Mondo di Babbo Natale → doppione di «Inaugurazione "Mondo di Babbo Natale"» (stesso comune, giorno e luogo, titolo molto simile)

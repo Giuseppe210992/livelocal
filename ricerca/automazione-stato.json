@@ -1947,20 +1947,38 @@
   },
   "facebook:proloco.telesia": {
    "ultima": "2026-12-06",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "eventi": 3,
+   "esito": "ok: 3 proposti, 3 superano il controllo",
    "falliti": 0
   },
   "facebook:comunedilatina": {
    "ultima": "2026-12-06",
-   "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "facebook:doolinlatina": {
    "ultima": "2026-12-06",
    "eventi": 1,
    "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0
+  },
+  "facebook:comunemaddaloni": {
+   "ultima": "2026-12-06",
+   "eventi": 3,
+   "esito": "ok: 6 proposti, 3 superano il controllo",
+   "falliti": 0
+  },
+  "facebook:marcianiseofficial": {
+   "ultima": "2026-12-06",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0
+  },
+  "facebook:comunecisternalt": {
+   "ultima": "2026-12-06",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
    "falliti": 0
   }
  }
