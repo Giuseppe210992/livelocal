@@ -1396,6 +1396,42 @@
    "tipo": "stampa",
    "dettagli": true,
    "hint": "Fonte: agenda eventi della testata di Firenze. Gli eventi sono per lo più a Firenze e dintorni. Scrivi come comune quello indicato nella pagina dell'evento; se la pagina cita solo il locale e la città compare nel titolo o nel testo, usa Firenze; se il comune non è chiaro, salta l'evento. Ignora cronaca, comunicati senza data, offerte commerciali e aperture di negozi."
+  },
+  {
+   "url": "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi",
+   "nome": "Comune di Cassino",
+   "tipo": "ufficiale",
+   "dettagli": true
+  },
+  {
+   "url": "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/natale-a-cassino-gli-eventi-da-non-perdere-fino-al-21-dicembre-108798-1-e950e9df8be1ae8639aaa66fee4d3c0a",
+   "nome": "Comune di Cassino - Natale a Cassino",
+   "tipo": "ufficiale",
+   "dettagli": false
+  },
+  {
+   "url": "https://visitciociaria.com/eventi/natale-di-luce-in-abbazia-a-montecassino-dal-29-novembre-al-6-gennaio",
+   "nome": "Visit Ciociaria - Natale di Luce a Montecassino",
+   "tipo": "ufficiale",
+   "dettagli": false
+  },
+  {
+   "url": "https://tuttocassino.it/",
+   "nome": "TuttoCassino",
+   "tipo": "aggregatore",
+   "dettagli": true
+  },
+  {
+   "url": "https://campania.piazzainfesta.it/en/telese-terme",
+   "nome": "Piazza in Festa - Telese Terme",
+   "tipo": "aggregatore",
+   "dettagli": true
+  },
+  {
+   "url": "https://festivalinitalia.it/festival/magico-natale-telese-terme",
+   "nome": "Magico Natale a Telese Terme",
+   "tipo": "aggregatore",
+   "dettagli": false
   }
  ]
 }
