@@ -138,7 +138,7 @@ Metodo:
 1. **Scopri**: `search` con `include_domains` `facebook.com,instagram.com` e il nome di un organizzatore o di un comune più il mese (per esempio «Pro Loco Riardo novembre 2026»). Parti dall'elenco qui sotto.
 2. **Apri sempre il post** con `fetch_content`. Le anteprime della ricerca sui social sono inaffidabili: un reel del 2025 è comparso come se fosse del 2026.
 3. **Controlla la data del post e l'anno scritto nel testo.** Se l'evento è dell'anno scorso, scartalo.
-4. **Classifica la fonte**: post dell'account dell'organizzatore (Pro Loco, Comune, associazione, teatro, museo) → `organizzatore`; account di giornali o TV locali → `stampa`; promotori e siti di biglietti → `aggregatore`. Gruppi Facebook e post di privati o attività commerciali **non sono una fonte**: servono solo a scoprire.
+4. **Classifica la fonte**: post dell'account dell'organizzatore (Pro Loco, Comune, associazione, teatro, museo) → `organizzatore`; account di giornali o TV locali → `stampa`; promotori e siti di biglietti → `aggregatore`. Dal 6/12/2026 (decisione di Giuseppe, privacy policy aggiornata) **anche i post pubblici di privati e i post pubblici nei gruppi, letti solo dai risultati di ricerca e mai accedendo con un account, sono una fonte** (tipo `aggregatore`), solo per eventi aperti a tutti. Regole: niente nomi di privati, contatti, foto o commenti (`organizzatore` vuoto se a organizzare è una persona); se l'autore chiede di toglierlo, si toglie subito. Restano esclusi feste private e promozioni commerciali.
 5. **Locandina** (immagine con poco o niente testo): **leggi l'immagine**, vedi la sezione «Locandine: leggere le immagini» qui sotto. Se non riesci a leggerla bene, cerca la stessa notizia in una fonte scritta, altrimenti scarta.
 
 Regole:
