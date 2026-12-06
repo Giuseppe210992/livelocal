@@ -1,0 +1,31 @@
+# Prova (a mano) della lettura di pagine Facebook con Apify. Non salva nulla nel repository: stampa un riassunto nel registro.
+name: Prova Apify
+
+on:
+  workflow_dispatch:
+    inputs:
+      pagine:
+        description: 'Pagine Facebook separate da virgola (nome della pagina)'
+        default: 'proloco.telesia'
+      post:
+        description: 'Post per pagina'
+        default: '5'
+      tetto:
+        description: 'Spesa massima in dollari'
+        default: '1'
+
+jobs:
+  prova:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/prova-apify.mjs
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          PAGINE: ${{ inputs.pagine }}
+          POST_PER_PAGINA: ${{ inputs.post }}
+          TETTO_USD: ${{ inputs.tetto }}
