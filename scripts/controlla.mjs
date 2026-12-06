@@ -61,6 +61,7 @@ for (const p of pagine) {
   }
 
   const blocchi = [...html.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].map((m) => {
+    if (m[1].includes('<')) errori.push(`${nome}: JSON-LD con «<» grezzo (rischio chiusura dello script: va scritto \\u003c)`);
     try { return JSON.parse(m[1]); } catch { errori.push(`${nome}: JSON-LD non leggibile`); return {}; }
   });
   if (nome.startsWith('evento/')) {

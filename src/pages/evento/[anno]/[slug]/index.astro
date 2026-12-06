@@ -68,7 +68,7 @@ const titoloPagina = `${e.titolo} · ${dataCorta(e.inizio, e.fine)} | ${SITO.nom
       </div>
       <div><dt>Ingresso</dt><dd>{testoPrezzo(e)}</dd></div>
       {e.organizzatore && <div><dt>Organizza</dt><dd>{e.organizzatore}</dd></div>}
-      {e.prenotazione && <div><dt>Prenota</dt><dd><a href={e.prenotazione} rel="noopener">{e.prenotazione}</a></dd></div>}
+      {e.prenotazione && <div><dt>Prenota</dt><dd>{/^https?:\/\//.test(e.prenotazione) ? <a href={e.prenotazione} rel="noopener nofollow ugc">{e.prenotazione}</a> : e.prenotazione}</dd></div>}
     </dl>
 
     {!e.concluso && e.stato !== 'annullato' && (

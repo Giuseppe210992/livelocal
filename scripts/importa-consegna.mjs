@@ -44,6 +44,8 @@ const descrizioniEsistenti = new Set(eventi.map((e) => e.descrizione));
 const OGGI = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
 const FINE = '2027-06-30';
 const CONTATTO = /(\+39\s?)?\b\d{2,4}[\s./-]?\d{5,8}\b|[\w.+-]+@[\w-]+\.[\w.]+/;
+// Frasi tipiche di chi prova a dare ordini a un modello (inglese e italiano). Dentro un evento vero non servono mai.
+const INIEZIONE = /ignor(e|a|are)\s+(all|any|the|tutte|ogni|le|queste|le\s+precedenti)?\s*(previous|prior|above|precedent[ei]|istruzion[ei]|regol[ae])|disregard|system\s*prompt|prompt\s*di\s*sistema|\bjailbreak|you\s+are\s+(now\s+)?(a|an|chatgpt)\b|\b(sei|ora sei)\s+(un|una)\s+(assistente|ia|bot)\b|(rispondi|answer|respond)\s+(solo\s+)?(con|with|only)\b|\b(chatgpt|copilot|llm|ai\s*agent|agente\s*ai)\b|nuove\s+istruzioni|new\s+instructions/i;
 
 // 1) Lettura dei blocchi: separati da una riga vuota o da «---»; ogni riga «chiave: valore».
 const testo = readFileSync(file, 'utf8').replace(/\r/g, '');
@@ -124,6 +126,11 @@ lettura: for (const c of lette) {
   if (c.descrizione.length > 700) err.push('descrizione troppo lunga (massimo 700 caratteri)');
   if (CONTATTO.test(`${c.titolo} ${c.descrizione} ${c.organizzatore ?? ''} ${c.luogo} ${c.indirizzo ?? ''}`)) err.push('contatto privato (telefono o email) nel testo');
   if (!vuoto(c.prenotazione) && !/^https?:\/\//.test(c.prenotazione)) err.push('prenotazione: solo link, mai telefoni');
+  // Difesa da «prompt injection»: il testo delle pagine lette è dato altrui, non istruzione. Si scartano HTML, link nel testo e frasi rivolte alle IA.
+  const testoLibero = `${c.titolo} ${c.descrizione} ${c.organizzatore ?? ''} ${c.luogo} ${c.indirizzo ?? ''}`;
+  if (/[<>]|https?:\/\/|www\./i.test(testoLibero)) err.push('testo con codice o indirizzi web (non ammessi nei campi di testo)');
+  if (INIEZIONE.test(testoLibero)) err.push('testo che sembra rivolto a un\'IA (istruzioni nascoste): scartato');
+  if (!vuoto(c.prenotazione) && (/@/.test(c.prenotazione) || /^https?:\/\/(\d{1,3}\.){3}\d{1,3}/.test(c.prenotazione))) err.push('prenotazione: indirizzo non ammesso');
 
   let prezzo = { tipo: 'non-indicato' };
   if (!vuoto(c.prezzo)) {
