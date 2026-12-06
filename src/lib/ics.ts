@@ -80,3 +80,27 @@ export function calendario(lista: Evento[], nome = `${SITO.nome} – eventi`): s
   ];
   return righe.map(piega).join('\r\n') + '\r\n';
 }
+
+/** Indirizzo che apre Google Calendar già compilato (nessun file da scaricare). */
+export function linkGoogleCalendar(e: Evento): string {
+  let date: string;
+  if (leggi(e.inizio).ora === null) {
+    date = `${soloData(e.inizio)}/${soloData(e.fine ?? e.inizio, 1)}`;
+  } else {
+    const inizio = istante(e.inizio);
+    const fine = e.fine ? istante(e.fine) : new Date(inizio.getTime() + 2 * 3600 * 1000);
+    date = `${utc(inizio)}/${utc(fine)}`;
+  }
+  const dove = [e.luogo, e.indirizzo, e.frazioneDati?.nome, `${e.comuneDati.nome} (${e.provinciaDati.sigla})`]
+    .filter((v, i, a) => v && a.indexOf(v) === i)
+    .join(', ');
+  const p = new URLSearchParams({
+    action: 'TEMPLATE',
+    text: e.titolo,
+    dates: date,
+    details: `${e.descrizione}\n\nDettagli e aggiornamenti: ${urlAssoluto(e.percorso)}`,
+    location: dove,
+    ctz: 'Europe/Rome',
+  });
+  return `https://calendar.google.com/calendar/render?${p.toString()}`;
+}
