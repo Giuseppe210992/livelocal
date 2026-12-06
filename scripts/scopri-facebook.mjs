@@ -11,7 +11,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 
 const FILE = 'ricerca/facebook-pagine.json';
-const PER_LANCIO = Number(process.env.FB_PER_LANCIO || 500);
+const PER_LANCIO = Number(process.env.FB_PER_LANCIO || 2000);
 const PARALLELE = Number(process.env.FB_PARALLELE || 8);
 const TIMEOUT_MS = 8000;
 const GIORNI_TRA_GIRI = 45;
@@ -29,7 +29,7 @@ export function estraiPagine(html) {
     const primo = parti[0].toLowerCase();
     if (primo === 'pages' && parti.length >= 3 && /^\d+$/.test(parti[parti.length - 1])) { aggiungi(`pages/${parti[1]}/${parti[parti.length - 1]}`, 'pagina'); continue; }
     if (primo === 'people') continue; // profili di persone
-    if (RISERVATI.has(primo) || /\.(php|js|css|png|jpe?g|gif|svg|ico)$/i.test(primo) || primo.length < 3) continue;
+    if (RISERVATI.has(primo) || /\.(php|js|css|png|jpe?g|gif|svg|ico)$/i.test(primo) || primo.length < 3 || /^\d{1,8}$/.test(primo)) continue;
     if (parti[1] && ['posts', 'photos', 'videos', 'events', 'about', 'photos_by'].includes(parti[1].toLowerCase()) === false && parti.length > 1) { /* sottopagina: si tiene solo il nome */ }
     aggiungi(parti[0], 'pagina');
   }

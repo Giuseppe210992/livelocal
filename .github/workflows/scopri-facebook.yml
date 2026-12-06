@@ -1,11 +1,11 @@
 # Scoperta delle pagine Facebook pubbliche di Comuni, Pro Loco e locali dai loro siti ufficiali.
-# Salva l'elenco in ricerca/facebook-pagine.json (solo pagine, mai profili di persone). Ogni 6 ore, 500 siti per lancio.
+# Salva l'elenco in ricerca/facebook-pagine.json (solo pagine, mai profili di persone). Ogni 3 ore, 2000 siti per lancio.
 # Si può lanciare anche a mano: scheda Actions → «Scopri pagine Facebook» → Run workflow.
 name: Scopri pagine Facebook
 
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 
 permissions:
