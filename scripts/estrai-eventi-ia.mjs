@@ -723,6 +723,12 @@ async function lavora(fonte) {
         const org = String(e.organizzatore ?? '').trim();
         if (org && !fonte.locale && (/^\S{15,}$/.test(org) || /@|\.(it|com|org)\b/i.test(org))) e.organizzatore = '';
       }
+      // Anno dimenticato: se la citazione non scrive l'anno e la data è già passata, è l'anno dopo (es. «sabato 10 gennaio» letto a dicembre).
+      // Il controllo del giorno della settimana, subito dopo, scarta l'evento se la correzione non torna.
+      if (/^\d{4}-\d{2}-\d{2}/.test(String(e.inizio)) && !/\b20\d\d\b/.test(String(e.citazione_data ?? '')) && String(e.inizio).slice(0, 10) < OGGI) {
+        const piuUno = (d) => d ? String(Number(String(d).slice(0, 4)) + 1) + String(d).slice(4) : d;
+        if (piuUno(String(e.inizio)).slice(0, 10) >= OGGI) { e.inizio = piuUno(e.inizio); if (e.fine) e.fine = piuUno(e.fine); }
+      }
       const motivi = controlla(e, mappa, !!fonte.locale);
       // Il comune è quello in cui l'evento SI SVOLGE (lo scrive il modello dalla scheda): gite e partenze da questo comune verso altre città non valgono.
       if ((fonte.codiceRicerca || fonte.codicePortale) && norm(String(e.comune ?? '')) !== norm(fonte.comuneNome)) motivi.push(`il comune non è ${fonte.comuneNome}`);
