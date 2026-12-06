@@ -54,10 +54,11 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           TITOLO="Rapporto giornaliero LiveLocal"
-          NUM=$(gh issue list --state open --search "\"$TITOLO\" in:title" --json number,title --jq ".[] | select(.title==\"$TITOLO\") | .number" | head -1)
+          # Elenco senza --search: la ricerca di GitHub vede gli avvisi nuovi solo dopo qualche minuto.
+          NUM=$(gh issue list --state open --limit 200 --json number,title --jq ".[] | select(.title==\"$TITOLO\") | .number" | head -1)
           if [ -z "$NUM" ]; then
-            gh issue create --title "$TITOLO" --body "Qui ogni sera arriva il riepilogo automatico di LiveLocal (eventi, nuovi, posizioni, Action fallite, scadenze). Non chiudere questo avviso: per non ricevere le email basta togliere «Iscriviti» qui a destra." > /dev/null
-            NUM=$(gh issue list --state open --search "\"$TITOLO\" in:title" --json number,title --jq ".[] | select(.title==\"$TITOLO\") | .number" | head -1)
+            URL=$(gh issue create --title "$TITOLO" --body "Qui ogni sera arriva il riepilogo automatico di LiveLocal (eventi, nuovi, posizioni, Action fallite, scadenze). Non chiudere questo avviso: per non ricevere le email basta togliere «Iscriviti» qui a destra.")
+            NUM="${URL##*/}"
           fi
           gh issue comment "$NUM" --body-file rapporto.md
           node -e '
@@ -66,7 +67,7 @@ jobs:
           ' | while read -r riga; do
             NOME=$(echo "$riga" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).nome))')
             T="Da fare: rinnovare — $NOME"
-            ESISTE=$(gh issue list --state open --search "\"$T\" in:title" --json title --jq ".[] | select(.title==\"$T\") | .title" | head -1)
+            ESISTE=$(gh issue list --state open --limit 200 --json title --jq ".[] | select(.title==\"$T\") | .title" | head -1)
             if [ -z "$ESISTE" ]; then
               CORPO=$(echo "$riga" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const x=JSON.parse(s);console.log(`Scade il ${x.data} (${x.giorni >= 0 ? "tra " + x.giorni + " giorni" : "già scaduto"}).\n\nCome fare: ${x.come}\n\nQuando hai finito, chiudi questo avviso e aggiorna la data in ricerca/scadenze.json.`)})')
               gh issue create --title "$T" --body "$CORPO" > /dev/null
