@@ -424,6 +424,12 @@ async function preparaLocali(quanti) {
     const visti = new Set(locali.map((l) => l.instagram).filter(Boolean));
     for (const l of JSON.parse(readFileSync('ricerca/locali-segnalati.json', 'utf8')).locali ?? []) if (!l.instagram || !visti.has(l.instagram)) locali.push(l);
   }
+  // Account Instagram di enti e associazioni (Comuni, Pro Loco, teatri…): prima li leggeva Claude a mano dalla coda di controlla-instagram;
+  // ora passano dallo stesso giro dei locali, ma senza un luogo fisso: il luogo e il comune devono essere scritti nel post (controllo severo).
+  if (existsSync('ricerca/instagram-account.json')) {
+    const visti = new Set(locali.map((l) => l.instagram).filter(Boolean));
+    for (const h of JSON.parse(readFileSync('ricerca/instagram-account.json', 'utf8')).account ?? []) if (h && !visti.has(h)) locali.push({ id: `ig:${h}`, nome: `@${h}`, instagram: h, ente: true });
+  }
   const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
   const comuneDi = new Map(territorio.comuni.map((c) => [c.codiceIstat, c]));
   const siglaDi = new Map(territorio.province.map((p) => [p.codiceIstat, p.sigla]));
@@ -442,12 +448,16 @@ async function preparaLocali(quanti) {
   async function cerca() {
     while (i < coda.length) {
       const l = coda[i++];
-      const c = comuneDi.get(l.comune);
-      if (!c) { statoLocali[l.id] = { ultima: OGGI, esito: 'senza-fonti', eventi: 0 }; continue; }
-      const sigla = siglaDi.get(c.provincia) ?? '';
+      const c = l.ente ? null : comuneDi.get(l.comune);
+      if (!c && !l.ente) { statoLocali[l.id] = { ultima: OGGI, esito: 'senza-fonti', eventi: 0 }; continue; }
+      const sigla = c ? siglaDi.get(c.provincia) ?? '' : '';
       const tipo = TIPI_LOCALE[l.tipo] ?? 'locale';
-      const hint = `LOCALE: «${l.nome}» (${tipo}) a ${c.nome} (${sigla})${l.indirizzo ? ', ' + l.indirizzo : ''}. Le pagine qui sotto sono post Instagram o pagine del sito di questo locale. Regole speciali: il luogo è SEMPRE questo locale (scrivi il suo nome in "luogo" e lascia "citazione_luogo" vuota); comune: ${c.nome}, provincia: ${sigla}. La data può essere scritta senza anno («sabato 15 novembre»): l'anno è quello più vicino a oggi nel futuro. Scrivi un evento per ogni serata distinta; ignora menù, offerte, promozioni senza una serata, feste private, eventi su invito e post vecchi. fonte_url è l'indirizzo del post (o della pagina) da cui hai letto la data.`;
-      const base = { nome: l.nome, tipo: 'organizzatore', dettagli: false, codiceLocale: l.id, hint, hash: statoLocali[l.id]?.hash, locale: { nome: l.nome, comune: c.nome, sigla, indirizzo: l.indirizzo ?? '', lat: l.lat, lon: l.lon } };
+      const hint = l.ente
+        ? `ACCOUNT INSTAGRAM di un ente o di un'associazione (@${l.instagram}). Le pagine qui sotto sono i suoi post recenti. Scrivi SOLO eventi pubblici con data, luogo preciso (piazza, teatro, chiesa, sala…) e comune scritti nel post o nella locandina; "citazione_luogo" deve essere copiata dal post. Se il comune non è scritto e non si capisce con certezza, salta l'evento. La data può essere scritta senza anno («sabato 15 novembre»): l'anno è quello più vicino a oggi nel futuro. Ignora avvisi, bandi, consigli comunali, auguri, eventi passati e post senza una data. fonte_url è l'indirizzo del post.`
+        : `LOCALE: «${l.nome}» (${tipo}) a ${c.nome} (${sigla})${l.indirizzo ? ', ' + l.indirizzo : ''}. Le pagine qui sotto sono post Instagram o pagine del sito di questo locale. Regole speciali: il luogo è SEMPRE questo locale (scrivi il suo nome in "luogo" e lascia "citazione_luogo" vuota); comune: ${c.nome}, provincia: ${sigla}. La data può essere scritta senza anno («sabato 15 novembre»): l'anno è quello più vicino a oggi nel futuro. Scrivi un evento per ogni serata distinta; ignora menù, offerte, promozioni senza una serata, feste private, eventi su invito e post vecchi. fonte_url è l'indirizzo del post (o della pagina) da cui hai letto la data.`;
+      const base = l.ente
+        ? { nome: l.nome, tipo: 'organizzatore', dettagli: false, codiceLocale: l.id, hint, hash: statoLocali[l.id]?.hash }
+        : { nome: l.nome, tipo: 'organizzatore', dettagli: false, codiceLocale: l.id, hint, hash: statoLocali[l.id]?.hash, locale: { nome: l.nome, comune: c.nome, sigla, indirizzo: l.indirizzo ?? '', lat: l.lat, lon: l.lon } };
       let fatto = false;
       if (l.instagram && !igFermo && igChiamate < MAX_IG) {
         igChiamate++;
@@ -703,6 +713,16 @@ async function lavora(fonte) {
     let buoni = 0;
     for (const e of trovati) {
       if (fonte.locale) { e.luogo = fonte.locale.nome; e.comune = fonte.locale.comune; e.provincia = fonte.locale.sigla; e.organizzatore = fonte.locale.nome; }
+      // Prezzo e organizzatore solo se la pagina li scrive davvero (controllo a campione del 6/12/2026: «gratuito» dedotto e organizzatore preso da un'email).
+      {
+        const tp = norm(mappa.get(normUrl(e.fonte_url)) ?? '');
+        const pz = norm(String(e.prezzo ?? ''));
+        if (/gratuit|gratis|libero/.test(pz) && !/gratuit|gratis|ingresso libero|entrata libera|ingresso gratuito|free entry|ad offerta|offerta libera/.test(tp)) e.prezzo = 'non indicato';
+        const importo = pz.match(/(\d+(?:[.,]\d+)?)/);
+        if (importo && !/gratuit|gratis|libero/.test(pz) && !tp.includes(importo[1].replace('.', ',')) && !tp.includes(importo[1].replace(',', '.'))) e.prezzo = 'non indicato';
+        const org = String(e.organizzatore ?? '').trim();
+        if (org && !fonte.locale && (/^\S{15,}$/.test(org) || /@|\.(it|com|org)\b/i.test(org))) e.organizzatore = '';
+      }
       const motivi = controlla(e, mappa, !!fonte.locale);
       // Il comune è quello in cui l'evento SI SVOLGE (lo scrive il modello dalla scheda): gite e partenze da questo comune verso altre città non valgono.
       if ((fonte.codiceRicerca || fonte.codicePortale) && norm(String(e.comune ?? '')) !== norm(fonte.comuneNome)) motivi.push(`il comune non è ${fonte.comuneNome}`);

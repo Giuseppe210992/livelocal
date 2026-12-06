@@ -38,6 +38,9 @@ jobs:
         run: node scripts/controlla-instagram.mjs
         env:
           META_TOKEN: ${{ secrets.META_TOKEN }}
+          # 100 invece di 150: dal 6/12/2026 i post degli enti li legge anche il giro dei locali (estrai-locali.yml, fino a 60 chiamate),
+          # e Meta ne tollera circa 200 all'ora in tutto. Qui restano soprattutto la scoperta di nuovi profili e la coda dei link.
+          MAX_CHIAMATE: '100'
       - name: Salva i link nuovi nel repository
         if: always()
         run: |

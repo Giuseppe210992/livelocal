@@ -1,0 +1,7 @@
+{
+  "_nota": "Scadenze da ricordare a Giuseppe. Le controlla ogni giorno scripts/rapporto.mjs: 14 giorni prima apre un avviso su GitHub (arriva per email). Dopo il rinnovo aggiorna qui la data.",
+  "scadenze": [
+    { "nome": "Token di Meta (segreto META_TOKEN) per leggere Instagram", "data": "2027-01-02", "come": "Guida in docs/collegamento-facebook-instagram.md, sezione sul rinnovo del token. Poi aggiorna tokenScade in ricerca/instagram-nuovi.json e la data qui." },
+    { "nome": "Token GitHub del Worker per avviare le ricerche dalla chat di giot.ai", "data": "2027-02-07", "come": "Guida in docs/avvio-da-chat.md: crea un nuovo token fine-grained (solo Actions su livelocal) e incollalo nel Worker di Cloudflare." }
+  ]
+}

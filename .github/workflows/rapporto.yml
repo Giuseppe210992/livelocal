@@ -1,0 +1,75 @@
+# Rapporto giornaliero, senza Claude: ogni sera alle 20:13 circa (ora italiana) aggiorna docs/copertura.md e docs/fonti.md,
+# scrive un riepilogo (eventi, nuovi delle ultime 24 ore, posizioni esatte, Action fallite, scadenze) come commento
+# sull'avviso GitHub «Rapporto giornaliero LiveLocal» — GitHub lo manda per email a Giuseppe — e, se una scadenza
+# (token di Meta, token del Worker) è a meno di 14 giorni, apre un avviso a parte. Scadenze in ricerca/scadenze.json.
+# A mano: Actions → «Rapporto giornaliero» → Run workflow.
+name: Rapporto giornaliero
+
+on:
+  schedule:
+    - cron: '13 19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: read
+
+concurrency:
+  group: rapporto
+  cancel-in-progress: false
+
+jobs:
+  rapporto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Aggiorna copertura e registro delle fonti
+        run: |
+          node scripts/copertura.mjs > /dev/null
+          node scripts/fonti.mjs > /dev/null
+      - name: Salva copertura e fonti
+        run: |
+          git config user.name "livelocal-bot"
+          git config user.email "livelocal-bot@users.noreply.github.com"
+          git add docs/copertura.md docs/fonti.md ricerca/fonti.json
+          if git diff --cached --quiet; then echo "Niente da salvare."; exit 0; fi
+          git commit -m "Copertura e registro delle fonti: $(date +%F)"
+          for i in 1 2 3 4; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "Salvataggio non riuscito: il rapporto parte comunque."
+      - name: Scrivi il rapporto
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/rapporto.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Pubblica il rapporto e gli avvisi di scadenza
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITOLO="Rapporto giornaliero LiveLocal"
+          NUM=$(gh issue list --state open --search "\"$TITOLO\" in:title" --json number,title --jq ".[] | select(.title==\"$TITOLO\") | .number" | head -1)
+          if [ -z "$NUM" ]; then
+            gh issue create --title "$TITOLO" --body "Qui ogni sera arriva il riepilogo automatico di LiveLocal (eventi, nuovi, posizioni, Action fallite, scadenze). Non chiudere questo avviso: per non ricevere le email basta togliere «Iscriviti» qui a destra." > /dev/null
+            NUM=$(gh issue list --state open --search "\"$TITOLO\" in:title" --json number,title --jq ".[] | select(.title==\"$TITOLO\") | .number" | head -1)
+          fi
+          gh issue comment "$NUM" --body-file rapporto.md
+          node -e '
+            const v = JSON.parse(require("fs").readFileSync("scadenze-vicine.json","utf8"));
+            for (const s of v) console.log(JSON.stringify(s));
+          ' | while read -r riga; do
+            NOME=$(echo "$riga" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s).nome))')
+            T="Da fare: rinnovare — $NOME"
+            ESISTE=$(gh issue list --state open --search "\"$T\" in:title" --json title --jq ".[] | select(.title==\"$T\") | .title" | head -1)
+            if [ -z "$ESISTE" ]; then
+              CORPO=$(echo "$riga" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const x=JSON.parse(s);console.log(`Scade il ${x.data} (${x.giorni >= 0 ? "tra " + x.giorni + " giorni" : "già scaduto"}).\n\nCome fare: ${x.come}\n\nQuando hai finito, chiudi questo avviso e aggiorna la data in ricerca/scadenze.json.`)})')
+              gh issue create --title "$T" --body "$CORPO" > /dev/null
+              echo "Aperto avviso: $T"
+            fi
+          done
