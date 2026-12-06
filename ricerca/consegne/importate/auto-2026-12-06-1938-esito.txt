@@ -1,0 +1,9 @@
+Consegna auto-2026-12-06-1938.txt: 8 eventi letti, 5 validi, 3 scartati.
+  ok   2026-12-31 organ Ultimo Aperitivo
+  ok   2026-12-23 organ Bunny‑Ski
+  ok   2026-12-10 organ Winter Bunny University
+  ok   2026-12-18 organ Stand‑Up Comedy Night
+  ok   2026-12-11 organ Kanta Game
+  KO   Pranzo dell'Immacolata → doppione di un evento già presente (stesso titolo e data)
+  KO   Scarpinocc Artigianali e Arrosto Irlandese con Polenta Tarag → doppione di un evento già presente (stesso titolo e data); doppione di «Scarpinocc Artigianali e Arrosto Irlandese con Polenta Taragna» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Traditional Irish Session → doppione di «Traditional Irish Music Session - Doolin» (stesso comune, giorno e luogo, titolo molto simile)
