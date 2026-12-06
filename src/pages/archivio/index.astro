@@ -1,0 +1,37 @@
+---
+// Archivio degli eventi finiti da più di 30 giorni: la pagina del singolo evento non esiste più, resta l'elenco per mese e regione.
+// Le pagine dell'archivio hanno noindex e non sono in sitemap: servono a chi vuole ritrovare un evento, non ai motori di ricerca.
+import Base from '../../layouts/Base.astro';
+import Briciole from '../../components/Briciole.astro';
+import { archivio, GIORNI_ARCHIVIO } from '../../lib/eventi';
+import { href, SITO } from '../../lib/sito';
+
+const nomeMese = (m: string) => new Date(`${m}-15T12:00:00Z`).toLocaleDateString('it-IT', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const mesi = new Map<string, Map<string, { nome: string; slug: string; n: number }>>();
+for (const e of archivio) {
+  const m = e.inizio.slice(0, 7);
+  const regioni = mesi.get(m) ?? mesi.set(m, new Map()).get(m)!;
+  const r = regioni.get(e.regioneDati.slug) ?? regioni.set(e.regioneDati.slug, { nome: e.regioneDati.nome, slug: e.regioneDati.slug, n: 0 }).get(e.regioneDati.slug)!;
+  r.n++;
+}
+const elenco = [...mesi.entries()].sort(([a], [b]) => b.localeCompare(a));
+const voci = [{ nome: 'Archivio', percorso: '/archivio/' }];
+---
+<Base titolo={`Archivio degli eventi passati | ${SITO.nome}`} descrizione="Elenco degli eventi finiti da più di 30 giorni, per mese e regione." percorso="/archivio/" noindex={true}>
+  <Briciole voci={voci} />
+  <section class="apertura">
+    <h1>Archivio degli eventi</h1>
+    <p class="apertura__testo">Qui trovi gli eventi finiti da più di {GIORNI_ARCHIVIO} giorni, per mese e regione. Sono solo elenchi: la pagina di ogni evento si toglie dopo {GIORNI_ARCHIVIO} giorni dalla fine. <a href={href('/')}>Torna ai prossimi eventi</a>.</p>
+  </section>
+  {elenco.length === 0 && <p>Per ora l'archivio è vuoto.</p>}
+  {elenco.map(([m, regioni]) => (
+    <section>
+      <h2>{nomeMese(m)}</h2>
+      <ul class="pastiglie">
+        {[...regioni.values()].sort((a, b) => a.nome.localeCompare(b.nome, 'it')).map((r) => (
+          <li><a href={href(`/archivio/${m}/${r.slug}/`)}>{r.nome} ({r.n.toLocaleString('it-IT')})</a></li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>

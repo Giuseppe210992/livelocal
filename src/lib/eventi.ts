@@ -53,6 +53,8 @@ export interface Evento extends EventoGrezzo {
   inizioIstante: Date;
   fineIstante: Date; // quando l'evento si considera finito
   concluso: boolean;
+  /** Concluso da più di GIORNI_ARCHIVIO giorni: la sua pagina non si costruisce più, resta solo nell'archivio per mese (/archivio/). */
+  archiviato: boolean;
   /** Pagina da far indicizzare ai motori di ricerca: evento in corso o che inizia entro GIORNI_INDICE giorni. */
   indicizzabile: boolean;
   etichettaStato: string | null; // "Concluso", "Nuove date", "Annullato", "Rinviato"
@@ -60,6 +62,8 @@ export interface Evento extends EventoGrezzo {
 
 export const categorie: Categoria[] = categorieDati;
 
+/** Dopo questi giorni dalla fine, la pagina di un evento non si costruisce più (alleggerisce il sito: restano l'elenco dell'archivio e i dati grezzi). */
+export const GIORNI_ARCHIVIO = 30;
 const ORA = new Date(); // momento della costruzione del sito (si rigenera ogni ora)
 
 function errore(e: Partial<EventoGrezzo>, messaggio: string): never {
@@ -127,6 +131,7 @@ function arricchisci(e0: EventoGrezzo): Evento {
     inizioIstante,
     fineIstante,
     concluso,
+    archiviato: concluso && fineIstante.getTime() < ORA.getTime() - GIORNI_ARCHIVIO * 86400000,
     indicizzabile: GIORNI_INDICE > 0 && !concluso && inizioIstante.getTime() <= ORA.getTime() + GIORNI_INDICE * 86400000,
     etichettaStato,
   };
@@ -147,7 +152,11 @@ function carica(): Evento[] {
   return lista.map(arricchisci).sort((a, b) => a.inizioIstante.getTime() - b.inizioIstante.getTime());
 }
 
-export const eventi: Evento[] = carica();
+const tuttiGliEventi: Evento[] = carica();
+/** Eventi con una pagina: quelli non ancora finiti e quelli finiti da meno di GIORNI_ARCHIVIO giorni. */
+export const eventi: Evento[] = tuttiGliEventi.filter((e) => !e.archiviato);
+/** Eventi finiti da più di GIORNI_ARCHIVIO giorni: senza pagina, solo negli elenchi di /archivio/. */
+export const archivio: Evento[] = tuttiGliEventi.filter((e) => e.archiviato);
 
 /** Eventi non ancora finiti, dal più vicino. */
 export const prossimi = (lista: Evento[] = eventi) => lista.filter((e) => !e.concluso);
@@ -158,7 +167,7 @@ export const eventiDelComune = (c: Comune) => eventi.filter((e) => e.comune === 
 
 /** Comuni che hanno una pagina: quelli con almeno un evento (anche passato) o con frazioni descritte. */
 export const comuniConPagina = (lista: Comune[]) =>
-  lista.filter((c) => c.frazioni.length > 0 || eventi.some((e) => e.comune === c.codiceIstat));
+  lista.filter((c) => c.frazioni.length > 0 || eventi.some((e) => e.comune === c.codiceIstat) || archivio.some((e) => e.comune === c.codiceIstat));
 
 /** CAP per i dati strutturati: dell'evento, della frazione o del comune (può mancare). */
 export const capEvento = (e: Evento) => e.cap ?? e.frazioneDati?.cap ?? e.comuneDati.cap ?? null;

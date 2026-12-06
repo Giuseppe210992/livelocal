@@ -1,0 +1,36 @@
+---
+// Elenco semplice (senza collegamenti ai singoli eventi, che non hanno più una pagina) degli eventi archiviati di un mese in una regione.
+import Base from '../../../../layouts/Base.astro';
+import Briciole from '../../../../components/Briciole.astro';
+import { archivio } from '../../../../lib/eventi';
+import type { Evento } from '../../../../lib/eventi';
+import { quandoBreve } from '../../../../lib/date';
+import { SITO } from '../../../../lib/sito';
+
+export function getStaticPaths() {
+  const gruppi = new Map<string, { mese: string; regione: string; nomeRegione: string; lista: Evento[] }>();
+  for (const e of archivio) {
+    const chiave = `${e.inizio.slice(0, 7)}/${e.regioneDati.slug}`;
+    const g = gruppi.get(chiave) ?? gruppi.set(chiave, { mese: e.inizio.slice(0, 7), regione: e.regioneDati.slug, nomeRegione: e.regioneDati.nome, lista: [] }).get(chiave)!;
+    g.lista.push(e);
+  }
+  return [...gruppi.values()].map((g) => ({ params: { mese: g.mese, regione: g.regione }, props: { nomeRegione: g.nomeRegione, lista: g.lista.sort((a, b) => a.inizioIstante.getTime() - b.inizioIstante.getTime()) } }));
+}
+
+const { mese, regione } = Astro.params;
+const { nomeRegione, lista } = Astro.props as { nomeRegione: string; lista: Evento[] };
+const titoloMese = new Date(`${mese}-15T12:00:00Z`).toLocaleDateString('it-IT', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+const voci = [{ nome: 'Archivio', percorso: '/archivio/' }, { nome: `${nomeRegione}, ${titoloMese}`, percorso: `/archivio/${mese}/${regione}/` }];
+---
+<Base titolo={`Archivio ${nomeRegione}, ${titoloMese} | ${SITO.nome}`} descrizione={`Eventi finiti in ${nomeRegione} a ${titoloMese}.`} percorso={`/archivio/${mese}/${regione}/`} noindex={true}>
+  <Briciole voci={voci} />
+  <section class="apertura">
+    <h1>{nomeRegione}, {titoloMese}</h1>
+    <p class="apertura__testo">{lista.length.toLocaleString('it-IT')} eventi finiti.</p>
+  </section>
+  <ul class="elenco-archivio">
+    {lista.map((e) => (
+      <li><b>{e.titolo}</b> — {quandoBreve(e.inizio, e.fine)}, {e.luogo}, {e.comuneDati.nome} ({e.provinciaDati.sigla})</li>
+    ))}
+  </ul>
+</Base>

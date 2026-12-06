@@ -542,3 +542,4 @@ main li { margin-bottom: .35rem; }
 
 /* Posizione indicativa (centro del paese): puntina più leggera con bordo tratteggiato */
 .puntina--approssimata span { opacity: .72; border-style: dashed; }
+.elenco-archivio { padding-left: 1.1rem; display: grid; gap: .45rem; font-size: .95rem; }
