@@ -1,41 +1,41 @@
-# Copertura degli eventi (generato il 2026-11-06)
+# Copertura degli eventi (generato il 2026-12-06)
 
 File generato da `scripts/copertura.mjs`: non modificarlo a mano.
 
-**2921 eventi pubblicati, 2797 in programma.** Province con almeno un evento in programma: **110 su 110**.
+**16321 eventi pubblicati, 6530 in programma.** Province con almeno un evento in programma: **109 su 110**.
 
 ## Per regione
 
 | Regione | Pubblicati | In programma | Province con eventi |
 |---|---:|---:|---:|
-| Lombardia | 507 | 495 | 12 / 12 |
-| Lazio | 501 | 488 | 5 / 5 |
-| Emilia-Romagna | 284 | 261 | 9 / 9 |
-| Toscana | 236 | 231 | 10 / 10 |
-| Campania | 216 | 198 | 5 / 5 |
-| Veneto | 180 | 170 | 7 / 7 |
-| Piemonte | 163 | 153 | 8 / 8 |
-| Puglia | 148 | 143 | 6 / 6 |
-| Sicilia | 130 | 127 | 9 / 9 |
-| Liguria | 106 | 101 | 4 / 4 |
-| Marche | 97 | 91 | 5 / 5 |
-| Umbria | 73 | 69 | 2 / 2 |
-| Calabria | 57 | 56 | 5 / 5 |
-| Abruzzo | 54 | 53 | 4 / 4 |
-| Friuli-Venezia Giulia | 42 | 39 | 4 / 4 |
-| Sardegna | 39 | 38 | 8 / 8 |
-| Trentino-Alto Adige | 33 | 32 | 2 / 2 |
-| Valle d'Aosta | 24 | 23 | 1 / 1 |
-| Molise | 16 | 15 | 2 / 2 |
-| Basilicata | 15 | 14 | 2 / 2 |
+| Lombardia | 4434 | 1542 | 12 / 12 |
+| Emilia-Romagna | 1844 | 752 | 9 / 9 |
+| Veneto | 1563 | 668 | 7 / 7 |
+| Lazio | 1412 | 566 | 5 / 5 |
+| Piemonte | 1336 | 537 | 8 / 8 |
+| Toscana | 1300 | 484 | 10 / 10 |
+| Campania | 708 | 322 | 5 / 5 |
+| Puglia | 529 | 274 | 6 / 6 |
+| Marche | 623 | 232 | 5 / 5 |
+| Sicilia | 453 | 208 | 9 / 9 |
+| Liguria | 449 | 205 | 4 / 4 |
+| Umbria | 350 | 188 | 2 / 2 |
+| Calabria | 276 | 127 | 5 / 5 |
+| Trentino-Alto Adige | 250 | 103 | 2 / 2 |
+| Friuli-Venezia Giulia | 241 | 96 | 4 / 4 |
+| Abruzzo | 162 | 73 | 4 / 4 |
+| Sardegna | 191 | 73 | 8 / 8 |
+| Valle d'Aosta | 121 | 46 | 1 / 1 |
+| Basilicata | 52 | 21 | 2 / 2 |
+| Molise | 27 | 13 | 2 / 2 |
 
 ## Province senza eventi in programma (da cercare per prime)
 
-Nessuna: tutte le province hanno almeno un evento.
+- Ogliastra (OG), Sardegna
 
 ## Instagram
 
-- Account leggibili ogni giorno: **208**
-- Candidati in attesa di essere valutati: 1631
-- Account provati e non adatti o non leggibili: 27
-- Link a post in attesa di controllo: 507
+- Account leggibili ogni giorno: **1335**
+- Candidati in attesa di essere valutati: 76
+- Account provati e non adatti o non leggibili: 1219
+- Link a post in attesa di controllo: 6559
