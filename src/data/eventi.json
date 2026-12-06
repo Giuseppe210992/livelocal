@@ -411220,7 +411220,7 @@
     "titolo": "Argentario Trail",
     "categoria": "sport",
     "inizio": "2026-12-13",
-    "fine": null,
+    "fine": "2026-12-13",
     "luogo": "Monte Argentario",
     "indirizzo": "Monte Argentario",
     "cap": null,
@@ -411234,13 +411234,19 @@
       "tipo": "gratuito"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Comune di Monte Argentario",
     "fonti": [
       {
         "nome": "Comune di Monte Argentario",
         "tipo": "ufficiale",
         "url": "https://www.comune.monteargentario.gr.it/it-it/vivere-il-comune/eventi/argentario-trail-130324-1-be29cf85e3f79a3584206e63886dc2d5",
         "consultata": "2026-11-29"
+      },
+      {
+        "nome": "La Nazione",
+        "tipo": "stampa",
+        "url": "https://www.lanazione.it/grosseto/cronaca/natale-luminarie-accese-sinni-pronto-f92f2b58",
+        "consultata": "2026-12-05"
       }
     ],
     "stato": "pubblicato",
@@ -491178,40 +491184,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "mercatino-di-natale-in-piazza-castello-e-piazza-d-italia-a-sassari-2026-12-05",
-    "titolo": "Mercatino di Natale in piazza Castello e piazza d'Italia a Sassari",
-    "categoria": "mercatino",
-    "inizio": "2026-12-05T17:00",
-    "fine": null,
-    "luogo": "Piazza Castello e piazza d'Italia",
-    "indirizzo": "Piazza Castello e piazza d'Italia, Sassari",
-    "cap": null,
-    "comune": "112050",
-    "frazione": null,
-    "lat": 40.74467,
-    "lon": 8.36425,
-    "coordinateApprossimate": true,
-    "descrizione": "Apre il mercatino con 38 casette in legno, parte del cartellone «Sassari: Destinazione Natale!» del Comune.",
-    "prezzo": {
-      "tipo": "non-indicato",
-      "importo": null
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Sassari",
-    "fonti": [
-      {
-        "nome": "ANSA",
-        "tipo": "stampa",
-        "url": "https://www.ansa.it/sardegna/notizie/2026/12/02/sassari-si-accende-per-il-natale-piu-di-200-eventi-dal-centro-alle_ad5ab5fd-bc94-4e05-8324-3bc9a3b0d783.html",
-        "consultata": "2026-12-04"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-04",
-    "inseritoDa": "ia"
-  },
-  {
     "slug": "accensione-del-grande-albero-di-natale-a-sassari-2026-12-05",
     "titolo": "Accensione del grande albero di Natale a Sassari",
     "categoria": "cerimonia",
@@ -491272,6 +491244,12 @@
         "tipo": "stampa",
         "url": "https://www.ansa.it/sardegna/notizie/2026/12/02/sassari-si-accende-per-il-natale-piu-di-200-eventi-dal-centro-alle_ad5ab5fd-bc94-4e05-8324-3bc9a3b0d783.html",
         "consultata": "2026-12-04"
+      },
+      {
+        "nome": "L'Unione Sarda",
+        "tipo": "stampa",
+        "url": "https://www.unionesarda.it/news-sardegna/sassari-provincia/destinazione-natale-200-appuntamenti-a-sassari-fino-allepifania-veu2jars",
+        "consultata": "2026-12-06"
       }
     ],
     "stato": "pubblicato",
@@ -528241,40 +528219,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "argentario-trail-porto-santo-stefano-2026-12-13",
-    "titolo": "Argentario Trail del 13 dicembre: corsa sui sentieri del promontorio",
-    "categoria": "sport",
-    "inizio": "2026-12-13",
-    "fine": "2026-12-13",
-    "luogo": "Monte Argentario",
-    "indirizzo": "Monte Argentario",
-    "cap": null,
-    "comune": "053016",
-    "frazione": null,
-    "lat": 42.4375,
-    "lon": 11.1189,
-    "coordinateApprossimate": true,
-    "descrizione": "Corsa podistica sui sentieri del promontorio nella giornata di domenica 13 dicembre. Orario non ancora indicato.",
-    "prezzo": {
-      "tipo": "non-indicato",
-      "importo": null
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Monte Argentario",
-    "fonti": [
-      {
-        "nome": "La Nazione",
-        "tipo": "stampa",
-        "url": "https://www.lanazione.it/grosseto/cronaca/natale-luminarie-accese-sinni-pronto-f92f2b58",
-        "consultata": "2026-12-05"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-05",
-    "inseritoDa": "ia"
-  },
-  {
     "slug": "concerto-di-erminio-sinni-e-dj-set-capodanno-piazzale-dei-rioni-porto-santo-stefano-2026-12-31",
     "titolo": "Capodanno con il concerto di Erminio Sinni e dj set",
     "categoria": "concerto",
@@ -534041,40 +533985,12 @@
         "tipo": "stampa",
         "url": "https://www.unionesarda.it/news-sardegna/sassari-provincia/destinazione-natale-200-appuntamenti-a-sassari-fino-allepifania-veu2jars",
         "consultata": "2026-12-06"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-06",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "villaggio-di-babbo-natale-sassari-2026-12-08",
-    "titolo": "Villaggio di Babbo Natale e trenino natalizio a Sassari",
-    "categoria": "bambini",
-    "inizio": "2026-12-08",
-    "fine": "2027-01-06",
-    "luogo": "Centro cittadino",
-    "indirizzo": "Sassari",
-    "cap": null,
-    "comune": "112050",
-    "frazione": null,
-    "lat": 40.727,
-    "lon": 8.559,
-    "coordinateApprossimate": true,
-    "descrizione": "Villaggio di Babbo Natale che con il nuovo anno diventa quello della Befana, più un trenino da 50 posti per scoprire la città.",
-    "prezzo": {
-      "tipo": "non-indicato",
-      "importo": null
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Sassari",
-    "fonti": [
+      },
       {
-        "nome": "L'Unione Sarda",
+        "nome": "ANSA",
         "tipo": "stampa",
-        "url": "https://www.unionesarda.it/news-sardegna/sassari-provincia/destinazione-natale-200-appuntamenti-a-sassari-fino-allepifania-veu2jars",
-        "consultata": "2026-12-06"
+        "url": "https://www.ansa.it/sardegna/notizie/2026/12/02/sassari-si-accende-per-il-natale-piu-di-200-eventi-dal-centro-alle_ad5ab5fd-bc94-4e05-8324-3bc9a3b0d783.html",
+        "consultata": "2026-12-04"
       }
     ],
     "stato": "pubblicato",
