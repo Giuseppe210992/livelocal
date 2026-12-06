@@ -16,9 +16,17 @@ on:
         description: 'Solo prova: mostra cosa troverebbe, senza salvare'
         type: boolean
         default: false
+      catena:
+        description: 'Catena: a fine giro ne riparte un altro finché restano luoghi (al massimo 12 giri)'
+        type: boolean
+        default: false
+      giro:
+        description: 'Numero del giro nella catena (lo scrive il flusso)'
+        default: '1'
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: geocodifica
@@ -27,7 +35,7 @@ concurrency:
 jobs:
   geocodifica:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 55
     steps:
       - name: Decide se partire
         id: decide
@@ -47,7 +55,7 @@ jobs:
         if: steps.decide.outputs.run == 'true'
         env:
           GEO_PER_GIRO: ${{ inputs.quanti || '450' }}
-          BUDGET_MINUTI: '25'
+          BUDGET_MINUTI: '40'
         run: |
           if [ "${{ inputs.prova }}" = "true" ]; then
             node scripts/geocodifica.mjs --prova | tee giro.txt
@@ -68,3 +76,15 @@ jobs:
             sleep $((i * 5))
           done
           echo "Salvataggio non riuscito dopo 4 tentativi."; exit 1
+      - name: Rilancia il giro successivo (solo in catena)
+        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova && inputs.catena == true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIRO: ${{ inputs.giro || '1' }}
+        run: |
+          RIMASTI=$(grep -o 'RIMASTI=[0-9]*' giro.txt | tail -1 | cut -d= -f2)
+          PROVATI=$(grep -o 'PROVATI=[0-9]*' giro.txt | tail -1 | cut -d= -f2)
+          echo "Rimasti: ${RIMASTI:-?}, provati in questo giro: ${PROVATI:-?}, giro ${GIRO}."
+          if [ -z "$RIMASTI" ] || [ "$RIMASTI" -le 0 ] || [ "${PROVATI:-0}" -le 0 ]; then echo "Catena finita."; exit 0; fi
+          if [ "$GIRO" -ge 12 ]; then echo "Raggiunti 12 giri: mi fermo."; exit 0; fi
+          gh workflow run geocodifica.yml --ref main -f quanti=1500 -f catena=true -f giro=$((GIRO + 1))

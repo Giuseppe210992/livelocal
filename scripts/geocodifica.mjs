@@ -101,6 +101,7 @@ for (const [k, c] of daFare) {
   else { archivio.luoghi[k] = null; nulla++; if (prova) console.log(`  --   ${c.luogo} · ${c.indirizzo} · ${comune.nome}`); }
 }
 console.log(`Giro finito: provati ${provati}, trovati ${trovati}, senza esito ${nulla}.`);
+console.log(`RIMASTI=${Math.max(0, daFare.length - provati)} PROVATI=${provati}`);
 if (!prova) {
   archivio.aggiornato = new Date().toISOString().slice(0, 10);
   writeFileSync(FILE, JSON.stringify(archivio));
