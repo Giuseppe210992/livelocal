@@ -5232,7 +5232,7 @@
     "titolo": "Mercatino di Natale di Merano",
     "categoria": "mercatino",
     "inizio": "2026-11-26",
-    "fine": null,
+    "fine": "2027-01-06",
     "luogo": "Mercatino di Natale di Merano (lungo il Passirio, vicino a piazza Terme)",
     "indirizzo": "Merano",
     "cap": null,
@@ -42879,8 +42879,8 @@
     "slug": "mercatino-di-natale-brunico-2026-11-27",
     "titolo": "Mercatino di Natale a Brunico",
     "categoria": "mercatino",
-    "inizio": "2026-11-27T10:00",
-    "fine": "2026-11-27T19:00",
+    "inizio": "2026-11-27",
+    "fine": "2027-01-06",
     "luogo": "Bastioni, Ragen di Sopra, P. P. Tschurtschenthaler",
     "indirizzo": "Bastioni, Ragen di Sopra, P. P. Tschurtschenthaler",
     "cap": null,
@@ -574857,6 +574857,40 @@
         "nome": "APT Rovereto Vallagarina e Monte Baldo - Calendario eventi dicembre 2026",
         "tipo": "ufficiale",
         "url": "https://visitrovereto.it/wp-content/uploads/2026/12/12-Eventi-dicembre-2026-1.pdf",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "light-music-show-hofburg-bressanone",
+    "titolo": "Light & Music Show alla Hofburg di Bressanone",
+    "categoria": "mostra",
+    "inizio": "2026-11-26",
+    "fine": "2027-01-09",
+    "luogo": "Hofburg",
+    "indirizzo": "Bressanone",
+    "cap": null,
+    "comune": "021011",
+    "frazione": null,
+    "lat": 46.69971,
+    "lon": 11.68399,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di luci e musica sulla facciata della Hofburg, con due repliche ogni sera alle 17.30 e alle 18.30 (replica in più alle 19.30 il sabato e il 6 e 7 dicembre).",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Bressanone Turismo",
+    "fonti": [
+      {
+        "nome": "Bressanone Turismo - Light & Music Show",
+        "tipo": "ufficiale",
+        "url": "https://brixen.org/it/natale",
         "consultata": "2026-12-07"
       }
     ],
