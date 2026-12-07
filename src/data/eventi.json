@@ -563601,5 +563601,39 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-07",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-giardino-del-natale-villa-nuova-cosenza",
+    "titolo": "Il Giardino del Natale nella Villa Nuova di Cosenza",
+    "categoria": "mercatino",
+    "inizio": "2026-11-14",
+    "fine": "2027-01-06",
+    "luogo": "Villa Nuova, piazza della Vittoria",
+    "indirizzo": "Piazza della Vittoria, Cosenza",
+    "cap": null,
+    "comune": "078045",
+    "frazione": null,
+    "lat": 39.27837,
+    "lon": 16.27127,
+    "coordinateApprossimate": true,
+    "descrizione": "Villaggio natalizio urbano con espositori di articoli a tema, artigianato e specialità gastronomiche, attrazioni per i bambini e un programma di animazione, spettacoli e musica, con le scuole coinvolte. Aperto fino al 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato",
+      "importo": null
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cosenza",
+    "fonti": [
+      {
+        "nome": "Comune di Cosenza - Cosenza accende il suo Natale",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cosenza.it/it/novita/page/cosenza-accende-il-suo-natale-sabato-14-novembre-la-presentazione-a-palazzo-dei-bruzi-del-programma-delle-iniziative-promosse-per-la-festa-piu-importante-dell-anno",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "ia"
   }
 ]
