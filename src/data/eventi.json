@@ -570933,5 +570933,170 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-07",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-villaggio-degli-omini-pan-di-zenzero-e-mercatino-di-natale-trecate",
+    "titolo": "Il Villaggio degli Omini Pan di Zenzero e Mercatino di Natale",
+    "categoria": "mercatino",
+    "inizio": "2026-12-13T10:00",
+    "fine": "2026-12-13T18:00",
+    "luogo": "Piazza Cavour",
+    "indirizzo": "Piazza Cavour, 24, 28069 Trecate NO",
+    "cap": null,
+    "comune": "003149",
+    "frazione": null,
+    "lat": 45.4322,
+    "lon": 8.73977,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di Natale con musica, animazione e laboratori a tema. Alle ore 15:00 è prevista l'esibizione del Coro Don Milani e un rinfresco offerto dal Comune.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Trecate",
+    "fonti": [
+      {
+        "nome": "Comune di Trecate",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.trecate.no.it/it/eventi/il-villaggio-degli-omini-pan-di-zenzero-e-mercatino-di-natale",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-galliate-2026-galliate",
+    "titolo": "Natale a Galliate 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-21",
+    "fine": "2026-12-18",
+    "luogo": "Piazza Vittorio Veneto",
+    "indirizzo": "Galliate",
+    "cap": null,
+    "comune": "003068",
+    "frazione": null,
+    "lat": 45.48527,
+    "lon": 8.71211,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di eventi natalizi che comprende l'allestimento di un grande albero di Natale in Piazza Vittorio Veneto e l'installazione di luminarie per le vie della città. La manifestazione include anche una pista di pattinaggio a pagamento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Galliate",
+        "tipo": "ufficiale",
+        "url": "https://comune.galliate.no.it/eventi/3689416/natale-galliate-2026",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "atmosfere-natalizie-vimodrone",
+    "titolo": "Atmosfere Natalizie",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-03",
+    "fine": "2027-01-06",
+    "luogo": "Vimodrone",
+    "indirizzo": "Vimodrone",
+    "cap": null,
+    "comune": "015242",
+    "frazione": null,
+    "lat": 45.51541,
+    "lon": 9.28807,
+    "coordinateApprossimate": true,
+    "descrizione": "Programma di appuntamenti natalizi a Vimodrone che include mercatini, spettacoli, musica, attività per bambini, una camminata non competitiva e momenti di aggregazione per tutte le età.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Vimodrone",
+    "fonti": [
+      {
+        "nome": "Comune di Vimodrone",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.vimodrone.milano.it/",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "vimo-christmas-walk-vimodrone",
+    "titolo": "Vimo Christmas Walk",
+    "categoria": "sport",
+    "inizio": "2026-12-13",
+    "fine": null,
+    "luogo": "Piazza Unità d'Italia",
+    "indirizzo": "Vimodrone",
+    "cap": null,
+    "comune": "015242",
+    "frazione": null,
+    "lat": 45.51541,
+    "lon": 9.28807,
+    "coordinateApprossimate": true,
+    "descrizione": "Camminata non competitiva aperta a tutti, organizzata come appuntamento per stare insieme nella piazza centrale del comune di Vimodrone.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Vimodrone",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.vimodrone.milano.it/",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-da-vivere-fermignano-2026-fermignano",
+    "titolo": "Natale da vivere – Fermignano 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-01",
+    "fine": "2026-12-31",
+    "luogo": "Fermignano",
+    "indirizzo": "Fermignano",
+    "cap": null,
+    "comune": "041014",
+    "frazione": null,
+    "lat": 43.6669,
+    "lon": 12.66163,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario di appuntamenti natalizi che comprende spettacoli, musica, tradizioni e iniziative per tutta la comunità. Un percorso di luci e eventi per celebrare le festività insieme.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Fermignano",
+    "fonti": [
+      {
+        "nome": "Comune di Fermignano",
+        "tipo": "ufficiale",
+        "url": "https://comune.fermignano.pu.it/eventi/3688700/natale-vivere-fermignano-2026",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "consegna"
   }
 ]
