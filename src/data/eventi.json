@@ -559981,5 +559981,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-07",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "presentazione-del-libro-l-aquila-e-il-lupo-stradella",
+    "titolo": "Presentazione del libro L'Aquila e il Lupo",
+    "categoria": "conferenza",
+    "inizio": "2026-12-12T16:00",
+    "fine": null,
+    "luogo": "Sala della Cultura",
+    "indirizzo": "Stradella",
+    "cap": null,
+    "comune": "018153",
+    "frazione": null,
+    "lat": 45.0759,
+    "lon": 9.30513,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro di Bruno Civardi. L'evento è programmato per il 12 dicembre alle ore 16:00 presso la Sala della Cultura.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Stradella",
+    "fonti": [
+      {
+        "nome": "Comune di Stradella",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.stradella.pv.it/",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-the-heart-of-gaza-stradella",
+    "titolo": "Mostra The HeART of Gaza",
+    "categoria": "mostra",
+    "inizio": "2026-12-06",
+    "fine": "2026-12-13",
+    "luogo": "Sala Cultura",
+    "indirizzo": "Stradella",
+    "cap": null,
+    "comune": "018153",
+    "frazione": null,
+    "lat": 45.0759,
+    "lon": 9.30513,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra espositiva intitolata The HeART of Gaza. L'evento è in corso e proseguirà fino al 13 dicembre, con sede nella Sala Cultura.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Stradella",
+    "fonti": [
+      {
+        "nome": "Comune di Stradella",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.stradella.pv.it/",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-cinema-torna-a-incontrare-la-citta-al-via-la-programmazione-al-cent-rionero-in-vulture",
+    "titolo": "Il Cinema torna a incontrare la città: al via la programmazione al Centro Sociale P. Sacco",
+    "categoria": "mostra",
+    "inizio": "2026-11-12",
+    "fine": "2027-01-24",
+    "luogo": "Centro Sociale P. Sacco",
+    "indirizzo": "Rionero in Vulture",
+    "cap": null,
+    "comune": "076066",
+    "frazione": null,
+    "lat": 40.92409,
+    "lon": 15.61578,
+    "coordinateApprossimate": true,
+    "descrizione": "Nuova rassegna cinematografica che riporta il grande schermo a Rionero in Vulture. La programmazione si svolge al Centro Sociale P. Sacco con proiezioni aperte al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Rionero in Vulture",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rioneroinvulture.pz.it/allevents",
+        "consultata": "2026-12-07"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-07",
+    "inseritoDa": "consegna"
   }
 ]
