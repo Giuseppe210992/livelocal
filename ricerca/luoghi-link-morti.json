@@ -1,0 +1,8 @@
+{
+  "_nota": "Siti ufficiali dell'elenco Wikidata che non rispondono più. Lo aggiorna scripts/controlla-link-luoghi.mjs (Action «Controlla i link dei luoghi»). Il sito, al posto di questi indirizzi, mostra la scheda di Wikidata.",
+  "aggiornato": "2026-12-07",
+  "morti": [
+    { "url": "http://www.regione.lazio.it/musei/diocesanovalvisciolo/", "motivo": "404 visto a mano il 2026-12-07 (portale musei della Regione Lazio dismesso)" },
+    { "url": "http://www.regione.lazio.it/musei/maglianosabina/index.php", "motivo": "stesso portale dismesso (regione.lazio.it/musei); da riconfermare al primo controllo automatico" }
+  ]
+}

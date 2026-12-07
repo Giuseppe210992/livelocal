@@ -49,6 +49,10 @@ function caricaBase(): LuogoBase[] {
   const file = 'ricerca/luoghi-elenco.json';
   if (!existsSync(file)) return [];
   const elenco: { id: string; nome: string; classe: string; comune: string; sito: string; lat?: number; lon?: number }[] = JSON.parse(readFileSync(file, 'utf8')).luoghi ?? [];
+  // Indirizzi che oggi non rispondono più (404/410 o dominio sparito): li trova scripts/controlla-link-luoghi.mjs.
+  // Al posto del sito ufficiale rotto si rimanda alla scheda di Wikidata, che esiste sempre.
+  const fileMorti = 'ricerca/luoghi-link-morti.json';
+  const morti = new Set<string>(existsSync(fileMorti) ? (JSON.parse(readFileSync(fileMorti, 'utf8')).morti ?? []).map((m: { url: string }) => m.url) : []);
   const idCompleti = new Set(luoghi.map((l) => (l as unknown as { origine?: string }).origine).filter(Boolean));
   const chiavi = new Set(luoghi.map((l) => `${l.comune}|${normNome(l.nome)}`));
   const out: LuogoBase[] = [];
@@ -65,7 +69,8 @@ function caricaBase(): LuogoBase[] {
     let preciso = Number.isFinite(e.lat) && Number.isFinite(e.lon);
     let lat = preciso ? (e.lat as number) : c.lat, lon = preciso ? (e.lon as number) : c.lon;
     if (!preciso) { senzaCoord++; const o = cercaCoordinate(e.nome, c.codiceIstat); if (o) { lat = o.lat; lon = o.lon; preciso = true; trovateCoord++; } }
-    out.push({ id: e.id, nome: e.nome.trim(), tipo: TIPO_BASE[e.classe] ?? 'Monumento', comuneDati: c, provinciaDati: p, regioneDati: regione(p.regione), lat, lon, coordinateApprossimate: !preciso, sito: e.sito });
+    const sito = morti.has(e.sito) && /^Q\d+$/.test(e.id) ? `https://www.wikidata.org/wiki/${e.id}` : e.sito;
+    out.push({ id: e.id, nome: e.nome.trim(), tipo: TIPO_BASE[e.classe] ?? 'Monumento', comuneDati: c, provinciaDati: p, regioneDati: regione(p.regione), lat, lon, coordinateApprossimate: !preciso, sito });
   }
   // Doppioni tra le voci di Wikidata (es. «Palazzo Vecchio» e «Museo di Palazzo Vecchio»): stesso comune, nome molto simile
   // e, se le posizioni sono esatte, a meno di 300 m. Si tiene la voce con il sito ufficiale più breve (di solito la principale).
