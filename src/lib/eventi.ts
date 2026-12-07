@@ -7,6 +7,7 @@ import { cercaGeocodificata } from './geocodifica';
 import grezzi from '../data/eventi.json';
 import { GIORNI_INDICE } from './indicizzazione';
 import categorieDati from '../data/categorie.json';
+import reindirizzamenti from '../data/reindirizzamenti.json';
 import { comune as trovaComune, provincia, regione, regioni, provinceDi, percorsoComune, percorsoFrazione } from './luoghi';
 import type { Comune, Frazione, Provincia, Regione } from './luoghi';
 import { istante, fineGiornata, haOrario, leggi } from './date';
@@ -142,7 +143,9 @@ function carica(): Evento[] {
   // approvato più tardi non può rompere la costruzione del sito.
   const tutti = grezzi as EventoGrezzo[];
   tutti.forEach(controlla);
-  const lista = tutti.filter((e) => e.stato !== 'in-revisione');
+  // Un indirizzo che è già un reindirizzamento (scheda doppia unita) non può essere anche una pagina evento: se per un momento
+  // restano tutti e due (ricerca e unione dei doppioni in contemporanea), vince il reindirizzamento e la scheda si salta.
+  const lista = tutti.filter((e) => e.stato !== 'in-revisione' && !(`/evento/${leggi(e.inizio).anno}/${e.slug}/` in (reindirizzamenti as Record<string, string>)));
   const visti = new Set<string>();
   for (const e of lista) {
     const chiave = `${leggi(e.inizio).anno}/${e.slug}`;
