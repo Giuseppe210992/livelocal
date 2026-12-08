@@ -1,0 +1,57 @@
+---
+// Elenco di eventi di un tema, raggruppati per regione (come /oggi/ e /weekend/), con testo introduttivo e link alle altre raccolte.
+import Base from '../layouts/Base.astro';
+import SchedaEvento from './SchedaEvento.astro';
+import InvitoSegnala from './InvitoSegnala.astro';
+import { jsonLdBriciole } from '../lib/jsonld';
+import { SITO, href, urlAssoluto } from '../lib/sito';
+import { percorsoRegione } from '../lib/luoghi';
+import { TEMI, GIORNI_TEMA, eventiDelTema } from '../lib/temi';
+import type { Tema } from '../lib/temi';
+import type { Evento } from '../lib/eventi';
+
+interface Props { tema: Tema }
+const { tema } = Astro.props;
+const lista = eventiDelTema(tema);
+const PER_REGIONE = 12;
+const gruppi = new Map<string, Evento[]>();
+for (const e of lista) gruppi.set(e.regioneDati.codiceIstat, [...(gruppi.get(e.regioneDati.codiceIstat) ?? []), e]);
+const regioni = [...gruppi.values()].sort((a, b) => b.length - a.length).map((ev) => ({ regione: ev[0].regioneDati, eventi: ev }));
+const mostrati = regioni.flatMap((r) => r.eventi.slice(0, PER_REGIONE));
+const elencoLd = {
+  '@context': 'https://schema.org', '@type': 'ItemList', name: tema.h1,
+  itemListElement: mostrati.slice(0, 100).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: urlAssoluto(e.percorso), name: e.titolo })),
+};
+---
+<Base
+  titolo={`${tema.h1}: ${tema.breve} | ${SITO.nome}`.slice(0, 90)}
+  descrizione={`${lista.length.toLocaleString('it-IT')} eventi nei prossimi ${GIORNI_TEMA} giorni: ${tema.breve}, divisi per regione. Aggiornato ogni ora.`}
+  percorso={tema.percorso}
+  jsonLd={[jsonLdBriciole([{ nome: tema.nome, percorso: tema.percorso }]), elencoLd]}
+>
+  <section class="apertura">
+    <h1>{tema.h1}</h1>
+    <p class="apertura__testo">{tema.intro} {lista.length > 0 ? `${lista.length.toLocaleString('it-IT')} eventi nei prossimi ${GIORNI_TEMA} giorni.` : 'Per ora non abbiamo eventi: il calendario si aggiorna ogni ora.'}</p>
+    <div class="scorciatoie">
+      {TEMI.filter((t) => t.percorso !== tema.percorso).map((t) => <a class="bottone bottone--secondario" href={href(t.percorso)}>{t.nome}</a>)}
+      <a class="bottone bottone--secondario" href={href('/weekend/')}>Questo weekend</a>
+      <a class="bottone" href={href('/vicino-a-me/')}>Vicino a me</a>
+    </div>
+  </section>
+  {regioni.length > 1 && (
+    <nav class="pastiglie" aria-label="Regioni">
+      {regioni.map((r) => <a class="pastiglia" href={`#${r.regione.slug}`}>{r.regione.nome} <small>{r.eventi.length}</small></a>)}
+    </nav>
+  )}
+  {regioni.map((r) => (
+    <section aria-labelledby={r.regione.slug}>
+      <h2 id={r.regione.slug}>{r.regione.nome} <small>({r.eventi.length})</small></h2>
+      <ul class="elenco">{r.eventi.slice(0, PER_REGIONE).map((e) => <SchedaEvento evento={e} />)}</ul>
+      {r.eventi.length > PER_REGIONE && (
+        <p><a class="bottone bottone--secondario" href={href(percorsoRegione(r.regione))}>Tutti gli eventi in {r.regione.nome}</a> <small>e altri {r.eventi.length - PER_REGIONE}: cercali anche con «Vicino a me»</small></p>
+      )}
+    </section>
+  ))}
+  <p class="nota">Gli eventi sono raccolti da fonti pubbliche e possono esserci errori: controlla sempre la fonte indicata nella scheda.</p>
+  <InvitoSegnala luogo="in Italia" />
+</Base>

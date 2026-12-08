@@ -1,0 +1,10 @@
+---
+// Raccolte per categoria: per ora solo mercatini e sagre (si aggiungono in src/lib/temi.ts quando Google ha indicizzato le prime).
+import PaginaTema from '../../../components/PaginaTema.astro';
+import { TEMI } from '../../../lib/temi';
+export function getStaticPaths() {
+  return TEMI.filter((t) => t.percorso.startsWith('/categoria/')).map((t) => ({ params: { slug: t.percorso.split('/')[2] }, props: { tema: t } }));
+}
+const { tema } = Astro.props;
+---
+<PaginaTema tema={tema} />

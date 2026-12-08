@@ -23,7 +23,7 @@ const MINIMO_REGIONE = { Lombardia: 15, Lazio: 15, Campania: 15, Toscana: 15, Ve
 const MINIMO_PROVINCIA = { LT: 3 }; // Latina: zona pilota (Minturno)
 const MINIMO_DATI_MAPPA = 1000;     // eventi nel file della mappa
 
-const PAGINE = ['/', '/oggi/', '/domani/', '/weekend/', '/mappa/', '/luoghi/', '/chi-siamo/', '/sitemap.xml', '/robots.txt'];
+const PAGINE = ['/', '/oggi/', '/domani/', '/weekend/', '/natale/', '/categoria/mercatino/', '/categoria/sagra/', '/mappa/', '/luoghi/', '/chi-siamo/', '/sitemap.xml', '/robots.txt'];
 
 const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
 const regioneDi = new Map(territorio.regioni.map((r) => [r.codiceIstat, r.nome]));

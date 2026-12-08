@@ -1,0 +1,5 @@
+---
+import PaginaTema from '../../components/PaginaTema.astro';
+import { TEMI } from '../../lib/temi';
+---
+<PaginaTema tema={TEMI.find((t) => t.percorso === '/natale/')!} />

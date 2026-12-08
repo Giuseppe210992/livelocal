@@ -18,7 +18,7 @@ export function gruppo(nome: NomeSitemap): VocePagina[] {
 }
 function tutte(nome: NomeSitemap): VocePagina[] {
   if (nome === 'principali') return [
-    { percorso: '/', lastmod: ultima(eventi) }, { percorso: '/oggi/' }, { percorso: '/domani/' }, { percorso: '/weekend/' },
+    { percorso: '/', lastmod: ultima(eventi) }, { percorso: '/oggi/' }, { percorso: '/domani/' }, { percorso: '/weekend/' }, { percorso: '/natale/' }, { percorso: '/categoria/mercatino/' }, { percorso: '/categoria/sagra/' },
     { percorso: '/mappa/', lastmod: ultima(eventi) }, { percorso: '/vicino-a-me/', lastmod: ultima(eventi) },
     { percorso: '/luoghi/', lastmod: ultimaLuoghi }, { percorso: '/luoghi/mappa/' }, { percorso: '/luoghi/europa/' },
     { percorso: '/chi-siamo/' }, { percorso: '/sponsor/' }, { percorso: '/segnala/' }, { percorso: '/segnala/modulo/' }, { percorso: '/privacy/' },

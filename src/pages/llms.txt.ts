@@ -23,6 +23,8 @@ export const GET: APIRoute = () => {
     `- [Luoghi da visitare](${urlAssoluto('/luoghi/')}): musei, aree archeologiche e monumenti con orari e prezzi ufficiali (fonte e data del controllo su ogni scheda); [mappa dei luoghi](${urlAssoluto('/luoghi/mappa/')}) e dati leggeri in ${urlAssoluto('/luoghi.json')}`,
     `- [Eventi di domani](${urlAssoluto('/domani/')}): eventi di domani in tutta Italia`,
     `- [Eventi di questo weekend](${urlAssoluto('/weekend/')}): sabato e domenica`,
+    `- [Eventi di Natale](${urlAssoluto('/natale/')}): mercatini, concerti, presepi e luminarie dei prossimi 60 giorni`,
+    `- [Mercatini](${urlAssoluto('/categoria/mercatino/')}) e [sagre](${urlAssoluto('/categoria/sagra/')}): raccolte per tipo, prossimi 60 giorni`,
     `Queste pagine si rigenerano ogni ora.`,
     '',
     '## Dati',
