@@ -594080,5 +594080,269 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-08",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-sabina-commedia-poggio-mirteto-2026-12-12",
+    "titolo": "La Sabina Commedia – tappa a Poggio Mirteto",
+    "categoria": "teatro",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Poggio Mirteto",
+    "cap": null,
+    "comune": "057053",
+    "frazione": null,
+    "lat": 42.26341,
+    "lon": 12.67062,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale e musicale itinerante che rilegge il mito del Ratto delle Sabine con voce femminile: il pubblico segue gli attori tra vicoli e piazze. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Birignao APS",
+    "fonti": [
+      {
+        "nome": "AmeVe Blog (da Rieti Life)",
+        "tipo": "stampa",
+        "url": "https://ameve.eu/teatro-itinerante-in-sabina-5-borghi-diventano-palcoscenico/",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-sabina-commedia-poggio-catino-2026-12-13",
+    "titolo": "La Sabina Commedia – tappa a Poggio Catino",
+    "categoria": "teatro",
+    "inizio": "2026-12-13",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Poggio Catino",
+    "cap": null,
+    "comune": "057052",
+    "frazione": null,
+    "lat": 42.29282,
+    "lon": 12.68498,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale e musicale itinerante che rilegge il mito del Ratto delle Sabine con voce femminile: il pubblico segue gli attori tra vicoli e piazze. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Birignao APS",
+    "fonti": [
+      {
+        "nome": "AmeVe Blog (da Rieti Life)",
+        "tipo": "stampa",
+        "url": "https://ameve.eu/teatro-itinerante-in-sabina-5-borghi-diventano-palcoscenico/",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-sabina-commedia-castelnuovo-di-farfa-2026-12-20",
+    "titolo": "La Sabina Commedia – tappa a Castelnuovo di Farfa",
+    "categoria": "teatro",
+    "inizio": "2026-12-20",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Castelnuovo di Farfa",
+    "cap": null,
+    "comune": "057014",
+    "frazione": null,
+    "lat": 42.23315,
+    "lon": 12.73142,
+    "coordinateApprossimate": true,
+    "descrizione": "Ultima tappa gratuita dello spettacolo itinerante che rilegge il mito del Ratto delle Sabine, tra le vie del borgo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Birignao APS",
+    "fonti": [
+      {
+        "nome": "AmeVe Blog (da Rieti Life)",
+        "tipo": "stampa",
+        "url": "https://ameve.eu/teatro-itinerante-in-sabina-5-borghi-diventano-palcoscenico/",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-sabina-commedia-finale-rieti",
+    "titolo": "La Sabina Commedia – serata finale",
+    "categoria": "teatro",
+    "inizio": "2026-12-30T21:00",
+    "fine": null,
+    "luogo": "Teatro Flavio Vespasiano",
+    "indirizzo": "Teatro Flavio Vespasiano, Rieti",
+    "cap": null,
+    "comune": "057059",
+    "frazione": null,
+    "lat": 42.40556,
+    "lon": 12.85055,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata conclusiva del viaggio teatrale nei borghi della Sabina, con Stefano Pozzovivo nel ruolo di Nettuno. Biglietti a pagamento su prenotazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Birignao APS",
+    "fonti": [
+      {
+        "nome": "AmeVe Blog (da Rieti Life)",
+        "tipo": "stampa",
+        "url": "https://ameve.eu/teatro-itinerante-in-sabina-5-borghi-diventano-palcoscenico/",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "aria-della-terra-suoni-e-soffi-della-tradizione-leonessa",
+    "titolo": "Aria della terra: suoni e soffi della tradizione",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T15:30",
+    "fine": null,
+    "luogo": "Piazza 7 Aprile",
+    "indirizzo": "Piazza 7 Aprile, Leonessa",
+    "cap": null,
+    "comune": "057033",
+    "frazione": null,
+    "lat": 42.56812,
+    "lon": 13.00034,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di musica tradizionale in piazza, nel calendario «Natale a Leonessa», a cura della Comunità Montana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comunità Montana",
+    "fonti": [
+      {
+        "nome": "Festorum",
+        "tipo": "aggregatore",
+        "url": "https://festorum.it/evento/natale-a-leonessa-2026",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "escursione-natalizia-albaneto-cai-leonessa",
+    "titolo": "Escursione natalizia da Albaneto",
+    "categoria": "sport",
+    "inizio": "2026-12-19T09:30",
+    "fine": null,
+    "luogo": "Albaneto",
+    "indirizzo": "Albaneto, Leonessa",
+    "cap": null,
+    "comune": "057033",
+    "frazione": null,
+    "lat": 42.56812,
+    "lon": 13.00034,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione con partenza da Albaneto seguita dal pranzo sociale alla Tana del Lupo, a cura del CAI sezione di Leonessa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "CAI sezione di Leonessa",
+    "fonti": [
+      {
+        "nome": "Festorum",
+        "tipo": "aggregatore",
+        "url": "https://festorum.it/evento/natale-a-leonessa-2026",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "fuocone-di-leonessa-leonessa",
+    "titolo": "Tradizionale Fuocone",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-27T17:30",
+    "fine": null,
+    "luogo": "Piazza 7 Aprile",
+    "indirizzo": "Piazza 7 Aprile, Leonessa",
+    "cap": null,
+    "comune": "057033",
+    "frazione": null,
+    "lat": 42.56812,
+    "lon": 13.00034,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale falò natalizio in piazza, a cura della Pro Loco Città di Leonessa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Città di Leonessa",
+    "fonti": [
+      {
+        "nome": "Festorum",
+        "tipo": "aggregatore",
+        "url": "https://festorum.it/evento/natale-a-leonessa-2026",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "fiaccolata-di-fine-anno-leonessa-leonessa",
+    "titolo": "Fiaccolata di fine anno",
+    "categoria": "sport",
+    "inizio": "2026-12-30T13:30",
+    "fine": null,
+    "luogo": "Piazza 7 Aprile",
+    "indirizzo": "Piazza 7 Aprile, Leonessa",
+    "cap": null,
+    "comune": "057033",
+    "frazione": null,
+    "lat": 42.56812,
+    "lon": 13.00034,
+    "coordinateApprossimate": true,
+    "descrizione": "Fiaccolata di fine anno con partenza da Piazza 7 Aprile e arrivo alle 19:00, a cura del CAI sezione di Leonessa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "CAI sezione di Leonessa",
+    "fonti": [
+      {
+        "nome": "Festorum",
+        "tipo": "aggregatore",
+        "url": "https://festorum.it/evento/natale-a-leonessa-2026",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "ia"
   }
 ]
