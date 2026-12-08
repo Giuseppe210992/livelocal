@@ -1,0 +1,48 @@
+# Ogni settimana controlla che i siti ufficiali dei luoghi da visitare rispondano ancora.
+# Gli indirizzi morti (404, dominio sparito) vanno in ricerca/luoghi-link-morti.json e il sito li sostituisce con la scheda di Wikidata.
+# Non usa Claude né FreeLLMAPI. A mano da Actions → «Controlla i link dei luoghi» → Run workflow.
+name: Controlla i link dei luoghi
+
+on:
+  schedule:
+    - cron: '23 3 * * 1'
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: 'Solo prova: mostra i morti senza salvare'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: controlla-link-luoghi
+  cancel-in-progress: false
+
+jobs:
+  controlla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Controlla i link
+        run: |
+          if [ "${{ inputs.prova }}" = "true" ]; then node scripts/controlla-link-luoghi.mjs --prova; else node scripts/controlla-link-luoghi.mjs; fi
+      - name: Salva
+        if: ${{ !inputs.prova }}
+        run: |
+          git config user.name "livelocal-bot"
+          git config user.email "livelocal-bot@users.noreply.github.com"
+          git add ricerca/luoghi-link-morti.json
+          if git diff --cached --quiet; then echo "Niente da salvare."; exit 0; fi
+          git commit -m "Link dei luoghi non più raggiungibili: $(date +%F)"
+          for i in 1 2 3 4; do
+            if git pull --rebase origin main && git push origin HEAD:main; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            sleep $((i * 5))
+          done
+          echo "Salvataggio non riuscito dopo 4 tentativi."; exit 1
