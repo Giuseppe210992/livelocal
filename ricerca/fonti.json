@@ -1,6 +1,6 @@
 {
  "_nota": "Generato da scripts/fonti.mjs: non modificare a mano. Una riga per pagina: dove ha dato eventi, quanti, in quali province, quando è stata letta. Il testo delle pagine non è salvato.",
- "generato": "2026-12-07",
+ "generato": "2026-12-08",
  "fonti": [
   {
    "url": "https://aboutsorrento.com/cosa-vedere/santagnello/natale-sant-agnello-2026-viviamo-il-natale-programma",
@@ -32,6 +32,38 @@
     "BS"
    ],
    "consultata": "2026-11-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://abruzzo24ore.tv/news/Avezzano-il-Canto-di-Natale-di-Dickens-va-in-scena-al-Castello-Orsini/215819.htm",
+   "dominio": "abruzzo24ore.tv",
+   "nome": "Abruzzo24ore",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "AQ"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
+   "url": "https://abruzzo24ore.tv/news/Avezzano-il-concerto-di-fine-anno-ricorda-Alessandro-Giancarli-e-le-vittime-della-strada/215763.htm",
+   "dominio": "abruzzo24ore.tv",
+   "nome": "Abruzzo24ore",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "AQ"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -1173,6 +1205,23 @@
    "titolo": ""
   },
   {
+   "url": "https://ansa.it/sardegna/notizie/2026/12/07/il-gospel-in-sardegna-per-natale-con-vincent-bohanan-the-victorious-army_58b144c8-d5f0-4855-bbd2-18f47e69abde.html",
+   "dominio": "ansa.it",
+   "nome": "ANSA",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Sardegna"
+   ],
+   "province": [
+    "CA",
+    "SS"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://ansa.it/sito/notizie/cultura/arte/2026/11/30/cuoghi-corsello-tra-le-nuvole-secondo-atto-della-mostra-a-bologna_e9922f55-ab31-44c2-8e30-8d6688320b96.html",
    "dominio": "ansa.it",
    "nome": "ANSA",
@@ -1338,6 +1387,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.antennasud.com/media/2026/11/Programma-Natale_2026-27.pdf",
+   "dominio": "antennasud.com",
+   "nome": "Programma «Natale in Città 2026-27» del Comune di Potenza (PDF)",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 40,
+   "regioni": [
+    "Basilicata"
+   ],
+   "province": [
+    "PZ"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://anticabirreria.it/event",
    "dominio": "anticabirreria.it",
    "nome": "Antica Birreria Wuhrer",
@@ -1367,6 +1432,22 @@
     "AG"
    ],
    "consultata": "2026-11-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://aosta.notizie.it/natale-ad-aosta-2026-marche-vert-noel-e-appuntamenti-fino-allepifania",
+   "dominio": "aosta.notizie.it",
+   "nome": "notizie.it Aosta",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Valle d'Aosta"
+   ],
+   "province": [
+    "AO"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -3341,6 +3422,22 @@
    "titolo": ""
   },
   {
+   "url": "https://belvederenews.net/xxi-mostra-darte-presepiale-si-rinnova-la-tradizione-del-presepe-con-un-ricco-programma-di-eventi-inserito-nel-programma-del-natale-a-maddaloni",
+   "dominio": "belvederenews.net",
+   "nome": "BelvedereNews",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 7,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "CE"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://beneventocentro.it/eventi/presepe-vivente-di-pietrelcina-2026-date-biglietti-e-guida",
    "dominio": "beneventocentro.it",
    "nome": "Benevento Centro",
@@ -3614,14 +3711,14 @@
    "nome": "Blah Blah",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 23,
+   "eventi": 26,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -3790,14 +3887,14 @@
    "nome": "Borderline Club",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 17,
+   "eventi": 20,
    "regioni": [
     "Toscana"
    ],
    "province": [
     "PI"
    ],
-   "consultata": "2026-11-28",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -3827,6 +3924,22 @@
    "province": [],
    "consultata": "2026-11-03",
    "titolo": "Mostre e Eventi - Fondazione Brescia Musei"
+  },
+  {
+   "url": "https://brixen.org/it/natale",
+   "dominio": "brixen.org",
+   "nome": "Bressanone Turismo - Light & Music Show",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Trentino-Alto Adige"
+   ],
+   "province": [
+    "BZ"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
   },
   {
    "url": "https://www.broeatdrink.it/eventi.html",
@@ -4758,6 +4871,22 @@
    "titolo": ""
   },
   {
+   "url": "https://catanzaro.notizie.it/eventi",
+   "dominio": "catanzaro.notizie.it",
+   "nome": "notizie.it Catanzaro",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Calabria"
+   ],
+   "province": [
+    "CZ"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.catanzarochannel.it/eventi/amaroni-un-natale-diverso-luci-sorrisi-tradizioni-e-solidarieta-yns3lflc",
    "dominio": "catanzarochannel.it",
    "nome": "Catanzaro Channel",
@@ -5311,6 +5440,22 @@
     "LT"
    ],
    "consultata": "2026-12-01",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-80s-never-die-la-festa-anni-80-molfetta-eremo-club",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Molfetta",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Puglia"
+   ],
+   "province": [
+    "BA"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -6450,6 +6595,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-antonio-ornano-ingrato-cuneo-teatro-toselli-cn",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cuneo",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "CN"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-antonio-ornano-ingrato-gallarate-va",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Gallarate",
@@ -6674,6 +6835,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-arianueva-il-martedi-latino-di-udine-ud",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Udine",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "UD"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-aromata-viaggio-nei-profumi-antichi-forlimpopoli-fc",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Forlimpopoli",
@@ -6831,6 +7008,22 @@
     "PD"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-asti-suona-buena-vista-social-club-sesion-cubana-al-teatro-alfieri-at",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Asti",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "AT"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -7295,6 +7488,22 @@
     "TO"
    ],
    "consultata": "2026-11-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-blascokom-central-park-resort-grugliasco-to",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Grugliasco",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -8930,6 +9139,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-cine-di-cime-rassegna-di-cinema-e-culture-di-montagna-sesta-edizione-savona-sv",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Savona",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "SV"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-cinquanta-minuti-a-gaza-bagno-a-ripoli-fi",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Bagno a Ripoli",
@@ -9442,6 +9667,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-corrado-rustici-tour-villafranca-di-verona-vr",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Villafranca di Verona",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VR"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-corso-di-risveglio-preganziol-tv-lezione-1",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Preganziol",
@@ -9666,6 +9907,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-cristina-davena-ospite-live-a-sesto-san-giovanni-mi",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Sesto San Giovanni",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-cuore-di-pane-teatrino-dei-fondi-cassola-vi",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Cassola",
@@ -9807,6 +10064,22 @@
     "TV"
    ],
    "consultata": "2026-11-24",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-davide-van-de-sfroos-folkestra-asti-13022027-at",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Asti",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "AT"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -10207,6 +10480,22 @@
     "VI"
    ],
    "consultata": "2026-12-02",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-disco-party-con-radio-nostalgia-matera-mt",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Matera",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Basilicata"
+   ],
+   "province": [
+    "MT"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -10930,6 +11219,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-eskarma-live-dubliners-irish-pub-villafranca-di-verona-vr",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Villafranca di Verona",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VR"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-esotika-pet-show-fermo-2122-novembre-fm",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Fermo",
@@ -11250,6 +11555,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-festa-del-radicchio-variegato-di-castelfranco-igp-castelfranco-veneto-tv",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Castelfranco Veneto",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-festa-del-torrone-7-22-novembre-cremona-cr",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Cremona",
@@ -11263,6 +11584,22 @@
     "CR"
    ],
    "consultata": "2026-11-21",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-festa-della-madonna-live-cul-zag-djset-le-luride-trash-crew-magazzino-parallelo-cesena-fc",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cesena",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FC"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -11311,6 +11648,22 @@
     "BS"
    ],
    "consultata": "2026-11-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-festival-del-gioco-e-del-giocattolo-foligno-pg",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Foligno",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Umbria"
+   ],
+   "province": [
+    "PG"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -12610,6 +12963,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-gubbio-la-vetta-al-monte-foce-e-lalbero-di-natale-piu-grande-del-mondo-pg",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Gubbio",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Umbria"
+   ],
+   "province": [
+    "PG"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-gunsn-roses-tribute-full-band-ponsacco-pi",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Ponsacco",
@@ -13186,6 +13555,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-il-decameron-a-villa-campolieto-ercolano-na",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Ercolano",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "NA"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-il-famoso-canto-di-natale-del-sig-charles-dickens-bussolengo-a-teatro-20262027-vr",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Bussolengo",
@@ -13282,6 +13667,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-il-gruppo-di-lettura-di-dicembre-rovereto-tn",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Rovereto",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Trentino-Alto Adige"
+   ],
+   "province": [
+    "TN"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-il-ladro-di-sole-fondazione-aida-ets-icc-e-la-botte-e-il-cilindro-cassola-vi",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Cassola",
@@ -13311,6 +13712,22 @@
     "MN"
    ],
    "consultata": "2026-12-02",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-il-lago-dei-cigni-russian-classical-ballet-conegliano-tv",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Conegliano",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -13359,6 +13776,22 @@
     "PD"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-il-natale-che-vorrei-pranzo-conviviale-con-la-musica-di-dennis-destro-pavia-pv",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Pavia",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "PV"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -13791,6 +14224,22 @@
     "FI"
    ],
    "consultata": "2026-12-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-inaugurazione-mostra-lorenzo-accarezza-il-colore-la-spezia-sp",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: La Spezia",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "SP"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -14482,6 +14931,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-la-citta-dei-vivi-giovedi-10-dicembre-ore-21-cuneo-cn",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cuneo",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "CN"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-la-citta-del-disco-cassino-fr-sabato-21-domenica-22-novembre-centro-comm-gli-archi",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Cassino",
@@ -14527,6 +14992,22 @@
     "RO"
    ],
    "consultata": "2026-11-21",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-la-country-night-christmas-che-ci-piace-dj-nadia-cdt-pinerolo-to",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Pinerolo",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -15250,6 +15731,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-le-forme-del-segno-workshop-rovereto-tn",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Rovereto",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Trentino-Alto Adige"
+   ],
+   "province": [
+    "TN"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-le-grandi-maratone-di-natale-25-26-27-dicembre-3-maratone-di-musica-lonigo-vi",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Lonigo",
@@ -15663,6 +16160,22 @@
     "SR"
    ],
    "consultata": "2026-11-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-litania-doom-hindustan-psych-band-from-italy-serbia-tv-eye-treviso",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Treviso",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -16098,6 +16611,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-luisa-corna-concerto-di-natale-augusta-sr",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Augusta",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "SR"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-lum-te-paes-e-de-ad-santa-lucia-riccione-rn",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Riccione",
@@ -16127,6 +16656,22 @@
     "MO"
    ],
    "consultata": "2026-11-29",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-lunedi-inedito-live-sul-palco-raw-swan-wife-material-in-la-grooveria-fiumicino-rm",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Fiumicino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -16831,6 +17376,38 @@
     "BA"
    ],
    "consultata": "2026-12-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-menu-di-scena-film-al-buio-lafestadeifollinola-nola-na",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Nola",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "NA"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-mercatini-di-natale-a-carpi-magic-market-mo",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Carpi",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "MO"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -18066,6 +18643,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-natale-al-museo-cosenza-cs",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cosenza",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 11,
+   "regioni": [
+    "Calabria"
+   ],
+   "province": [
+    "CS"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-natale-al-vidia-con-duo-bucolico-lennon-kelly-cesena-fc",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cesena",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FC"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-natale-con-i-tuoi-rioni-villa-santa-lucia-fr",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Villa Santa Lucia",
@@ -18463,6 +19072,22 @@
     "BG"
    ],
    "consultata": "2026-11-24",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-non-farcela-party-vidia-club-cesena-fc",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cesena",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FC"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -20354,6 +20979,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-regina-delle-nevi-cremona-cr",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cremona",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "CR"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-remedy-acoustic-duo-live-beer-stop-maranello-mo",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Maranello",
@@ -21071,6 +21712,22 @@
     "LE"
    ],
    "consultata": "2026-11-29",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-sandmen-metallica-tribute-band-live-at-canterville-potenza-pz",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Potenza",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Basilicata"
+   ],
+   "province": [
+    "PZ"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -23202,6 +23859,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-tombolata-matera-mt-2",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Matera",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Basilicata"
+   ],
+   "province": [
+    "MT"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-torneo-501-bar-il-santa-lucia-di-piave-tv",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Santa Lucia di Piave",
@@ -23586,6 +24259,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-treno-folk-13-febbraio-san-lazzaro-di-savena-bo",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: San Lazzaro di Savena",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-treno-folk-16-gennaio-san-lazzaro-di-savena-bo",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: San Lazzaro di Savena",
@@ -23647,6 +24336,22 @@
     "TO"
    ],
    "consultata": "2026-11-24",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-triplete-al-dubliners-villafranca-di-verona-vr",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Villafranca di Verona",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VR"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -25602,6 +26307,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2027-les-virtuoses-lamezia-terme-cz",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Lamezia Terme",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Calabria"
+   ],
+   "province": [
+    "CZ"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2027-maccio-capatonda-240127-senigallia-teatro-la-fenice-an",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Senigallia",
@@ -26274,6 +26995,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/calabria/cosenza/cosenza",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cosenza",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Calabria"
+   ],
+   "province": [
+    "CS"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/calabria/cosenza/rende",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Rende",
@@ -26322,6 +27059,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/campania/salerno/eboli",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Eboli",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "SA"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/bologna",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Bologna",
@@ -26338,9 +27091,41 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/casalecchio-di-reno",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Casalecchio di Reno",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 7,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/imola",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Imola",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/san-lazzaro-di-savena",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: San Lazzaro di Savena",
    "tipo": "aggregatore",
    "esito": "letta",
    "eventi": 1,
@@ -26350,7 +27135,23 @@
    "province": [
     "BO"
    ],
-   "consultata": "2026-12-03",
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/regioni/emilia-romagna/ferrara/cento",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cento",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FE"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -26530,19 +27331,35 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/friuli-venezia-giulia/udine/udine",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Udine",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "UD"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/lazio/latina/aprilia",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Aprilia",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 2,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "LT"
    ],
-   "consultata": "2026-12-04",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -26559,6 +27376,22 @@
     "RM"
    ],
    "consultata": "2026-12-02",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/regioni/lazio/roma/fiumicino",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Fiumicino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -26623,6 +27456,22 @@
     "RM"
    ],
    "consultata": "2026-12-01",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/regioni/lazio/viterbo/viterbo",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Viterbo",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "VT"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -26722,6 +27571,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/lombardia/cremona/cremona",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cremona",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "CR"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/lombardia/lodi/lodi",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Lodi",
@@ -26775,14 +27640,14 @@
    "nome": "cheventi.it: Legnano",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 10,
+   "eventi": 12,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MI"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -26839,14 +27704,14 @@
    "nome": "cheventi.it: Pavia",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 5,
+   "eventi": 9,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "PV"
    ],
-   "consultata": "2026-11-21",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -26962,6 +27827,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/marche/fermo/fermo",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Fermo",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "FM"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/marche/macerata/civitanova-marche",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Civitanova Marche",
@@ -27031,14 +27912,14 @@
    "nome": "cheventi.it: Casale Monferrato",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 3,
+   "eventi": 5,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "AL"
    ],
-   "consultata": "2026-12-04",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -27071,6 +27952,22 @@
     "CN"
    ],
    "consultata": "2026-12-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/regioni/piemonte/cuneo/cuneo",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cuneo",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "CN"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -27426,6 +28323,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/toscana/grosseto/grosseto",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Grosseto",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "GR"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/toscana/livorno/livorno",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Livorno",
@@ -27437,6 +28350,22 @@
    ],
    "province": [
     "LI"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/regioni/toscana/lucca/camaiore",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Camaiore",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "LU"
    ],
    "consultata": "2026-12-07",
    "titolo": ""
@@ -27479,14 +28408,14 @@
    "nome": "cheventi.it: Pistoia",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 4,
+   "eventi": 6,
    "regioni": [
     "Toscana"
    ],
    "province": [
     "PT"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -27554,6 +28483,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/veneto/belluno/belluno",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Belluno",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "BL"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/veneto/padova/fontaniva",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Fontaniva",
@@ -27581,6 +28526,22 @@
    ],
    "province": [
     "PD"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/regioni/veneto/treviso/conegliano",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Conegliano",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
    ],
    "consultata": "2026-12-07",
    "titolo": ""
@@ -27775,14 +28736,14 @@
    "nome": "Circolo Quarto Stato",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 3,
+   "eventi": 6,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "VA"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -27847,6 +28808,22 @@
     "BO"
    ],
    "consultata": "2026-11-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://cittadellamusica.comune.bologna.it/lang/it/objects/festivamente-2026-2027",
+   "dominio": "cittadellamusica.comune.bologna.it",
+   "nome": "Comune di Bologna - Festivamente 2026-2027",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 6,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -27927,6 +28904,22 @@
     "RM"
    ],
    "consultata": "2026-12-03",
+   "titolo": ""
+  },
+  {
+   "url": "https://citynow.it/reggio-s-accende-programma-comune-natale-2026",
+   "dominio": "citynow.it",
+   "nome": "CityNow - Reggio s'accende, il programma del Comune per il Natale 2026 (comunicato)",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 26,
+   "regioni": [
+    "Calabria"
+   ],
+   "province": [
+    "RC"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -28192,14 +29185,14 @@
    "nome": "Civonline",
    "tipo": "stampa",
    "esito": "letta",
-   "eventi": 6,
+   "eventi": 11,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -28612,6 +29605,22 @@
     "BS"
    ],
    "consultata": "2026-11-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.adro.bs.it/vivere-il-comune/eventi/natale-paese-2026",
+   "dominio": "comune.adro.bs.it",
+   "nome": "Comune di Adro",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 6,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "BS"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -29911,6 +30920,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.alessandria.it/media/1835",
+   "dominio": "comune.alessandria.it",
+   "nome": "Comune di Alessandria - Natale 2026, programma degli eventi (Ufficio stampa)",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 37,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "AL"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.almenno-san-salvatore.bg.it/vivere-il-comune/eventi/due-autrici-il-giovedi-dautore-cinzia-rota-ed-eleonora-ghezzi",
    "dominio": "comune.almenno-san-salvatore.bg.it",
    "nome": "Comune di Almenno San Salvatore",
@@ -30844,14 +31869,14 @@
    "nome": "Comune di Ancona",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 14,
+   "eventi": 21,
    "regioni": [
     "Marche"
    ],
    "province": [
     "AN"
    ],
-   "consultata": "2026-12-04",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -54849,17 +55874,17 @@
   {
    "url": "https://www.comune.catanzaro.it/novita/natale-a-catanzaro-2026-27-dal-5-dicembre-al-6-gennaio-oltre-quaranta-appuntamenti-in-tutta-la-citta",
    "dominio": "comune.catanzaro.it",
-   "nome": "Comune di Catanzaro",
+   "nome": "Comune di Catanzaro - Natale a Catanzaro 2026-27, calendario",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 5,
+   "eventi": 29,
    "regioni": [
     "Calabria"
    ],
    "province": [
     "CZ"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -63099,6 +64124,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.cosenza.it/it/novita/page/cosenza-accende-il-suo-natale-sabato-14-novembre-la-presentazione-a-palazzo-dei-bruzi-del-programma-delle-iniziative-promosse-per-la-festa-piu-importante-dell-anno",
+   "dominio": "comune.cosenza.it",
+   "nome": "Comune di Cosenza - Cosenza accende il suo Natale",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Calabria"
+   ],
+   "province": [
+    "CS"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.cosenza.it/it/novita/page/teatro-rendano-presentata-la-nuova-stagione-2026-2027",
    "dominio": "comune.cosenza.it",
    "nome": "Comune di Cosenza - nuova stagione del Teatro Rendano",
@@ -63956,6 +64997,22 @@
     "CN"
    ],
    "consultata": "2026-12-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://comune.cuneo.it/wp-content/uploads/2026/11/Programma-ILLUMINATALE-2026.pdf",
+   "dominio": "comune.cuneo.it",
+   "nome": "Comune di Cuneo - Programma IllumiNatale 2026 (PDF)",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 27,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "CN"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -67299,6 +68356,22 @@
    "titolo": ""
   },
   {
+   "url": "https://comune.fermignano.pu.it/eventi/3688700/natale-vivere-fermignano-2026",
+   "dominio": "comune.fermignano.pu.it",
+   "nome": "Comune di Fermignano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "PU"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.ferno.va.it/it/eventi/accendiamo-il-natale-in-piazza-dante",
    "dominio": "comune.ferno.va.it",
    "nome": "Comune di Ferno",
@@ -68272,6 +69345,22 @@
     "PG"
    ],
    "consultata": "2026-12-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://comune.foligno.pg.it/natale2026/programma",
+   "dominio": "comune.foligno.pg.it",
+   "nome": "Comune di Foligno - Natale 2026, il programma",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 13,
+   "regioni": [
+    "Umbria"
+   ],
+   "province": [
+    "PG"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -70336,6 +71425,22 @@
     "NO"
    ],
    "consultata": "2026-11-20",
+   "titolo": ""
+  },
+  {
+   "url": "https://comune.galliate.no.it/eventi/3689416/natale-galliate-2026",
+   "dominio": "comune.galliate.no.it",
+   "nome": "Comune di Galliate",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "NO"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -92503,6 +93608,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.novara.it/vivere-comune/eventi/natale-2026",
+   "dominio": "comune.novara.it",
+   "nome": "Comune di Novara - Natale 2026",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 18,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "NO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
    "dominio": "comune.noventa-vicentina.vi.it",
    "nome": "Comune di Noventa Vicentina",
@@ -105183,6 +106304,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.rioneroinvulture.pz.it/allevents",
+   "dominio": "comune.rioneroinvulture.pz.it",
+   "nome": "Comune di Rionero in Vulture",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Basilicata"
+   ],
+   "province": [
+    "PZ"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.riosaliceto.re.it/it/eventi/mercatino-del-passato-arti-e-ingegno",
    "dominio": "comune.riosaliceto.re.it",
    "nome": "Comune di Rio Saliceto",
@@ -114660,14 +115797,14 @@
    "nome": "Comune di Stradella",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 3,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "PV"
    ],
-   "consultata": "2026-12-01",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -116063,6 +117200,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.trecate.no.it/it/eventi/il-villaggio-degli-omini-pan-di-zenzero-e-mercatino-di-natale",
+   "dominio": "comune.trecate.no.it",
+   "nome": "Comune di Trecate",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "NO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.treia.mc.it/vivere-il-comune/eventi/fierucola-delle-eccellenze-bioregionali-2",
    "dominio": "comune.treia.mc.it",
    "nome": "Comune di Treia",
@@ -116084,14 +117237,14 @@
    "nome": "Comune di Trento",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 9,
+   "eventi": 16,
    "regioni": [
     "Trentino-Alto Adige"
    ],
    "province": [
     "TN"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -117068,6 +118221,22 @@
     "CO"
    ],
    "consultata": "2026-11-18",
+   "titolo": ""
+  },
+  {
+   "url": "https://comune.udine.it/Novita/Comunicati/NATALE-A-UDINE-OLTRE-230-APPUNTAMENTI-TRA-CULTURA-SPETTACOLI-LUCI-E-TRADIZIONI",
+   "dominio": "comune.udine.it",
+   "nome": "Comune di Udine - Natale a Udine, oltre 230 appuntamenti",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 15,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "UD"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -121940,14 +123109,14 @@
    "nome": "Comune di Vimodrone",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 3,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MI"
    ],
-   "consultata": "2026-11-11",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -124071,6 +125240,22 @@
    "titolo": ""
   },
   {
+   "url": "https://corrieredinovara.it/novara/novara-si-accende-per-natale-10-chilometri-di-luminarie-maxi-installazioni-e-una-grande-nevicata-al-broletto",
+   "dominio": "corrieredinovara.it",
+   "nome": "Corriere di Novara - Novara, Città del Natale 2026",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 18,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "NO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://corriereirpinia.it/torre-le-nocelle-si-accende-con-la-magia-dei-mercatini-di-natale",
    "dominio": "corriereirpinia.it",
    "nome": "Corriere dell'Irpinia",
@@ -124233,6 +125418,22 @@
    "titolo": ""
   },
   {
+   "url": "https://cortinaforus.it/natale",
+   "dominio": "cortinaforus.it",
+   "nome": "Cortina For Us",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 17,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "BL"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://cortonamaec.org/eventi-maec",
    "dominio": "cortonamaec.org",
    "nome": "",
@@ -124347,14 +125548,14 @@
    "nome": "Cross Roads Live Club",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 16,
+   "eventi": 17,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -124883,14 +126084,14 @@
    "nome": "Calendario del Comune di Bologna (culturabologna.it)",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 59,
+   "eventi": 61,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "BO"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -125267,14 +126468,14 @@
    "nome": "Demodè Club",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 10,
+   "eventi": 14,
    "regioni": [
     "Puglia"
    ],
    "province": [
     "BA"
    ],
-   "consultata": "2026-11-23",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -126415,14 +127616,14 @@
    "nome": "Fabbrica in Pedavena Verona",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 11,
+   "eventi": 15,
    "regioni": [
     "Veneto"
    ],
    "province": [
     "VR"
    ],
-   "consultata": "2026-11-24",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -128595,14 +129796,14 @@
    "nome": "Fonclea",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 47,
+   "eventi": 50,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -129184,6 +130385,22 @@
    ],
    "consultata": "2026-11-03",
    "titolo": "Mostre in corso al Forte di Bard | Arte e cultura in Valle d’Aosta"
+  },
+  {
+   "url": "https://forvmboutiquehotel.it/natale-a-trieste-2026-il-calendario-degli-eventi",
+   "dominio": "forvmboutiquehotel.it",
+   "nome": "Forvm Boutique Hotel - Natale a Trieste 2026, il calendario (programma «A Trieste per le feste»)",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 10,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "TS"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
   },
   {
    "url": "https://francavillafontana.comune.digital/eventi",
@@ -131307,6 +132524,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.ilmuretto.org/prossimi-eventi",
+   "dominio": "ilmuretto.org",
+   "nome": "il Muretto",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VE"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.ilparioli.it/mec-category/stagione-teatrale-2026-27",
    "dominio": "ilparioli.it",
    "nome": "Teatro Parioli Costanzo - Stagione 2026-27",
@@ -131547,6 +132780,38 @@
     "AN"
    ],
    "consultata": "2026-12-01",
+   "titolo": ""
+  },
+  {
+   "url": "https://ilrestodelcarlino.it/macerata/cronaca/dai-mercatini-ai-concerti-ecco-30561550",
+   "dominio": "ilrestodelcarlino.it",
+   "nome": "il Resto del Carlino",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 22,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "MC"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
+   "url": "https://ilrestodelcarlino.it/macerata/cronaca/mercatini-concerti-e-volo-in-a7160bfa",
+   "dominio": "ilrestodelcarlino.it",
+   "nome": "il Resto del Carlino",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 8,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "MC"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -132478,6 +133743,22 @@
     "VR"
    ],
    "consultata": "2026-11-15",
+   "titolo": ""
+  },
+  {
+   "url": "https://informamolise.com/post/appuntamenti-del-dicembre-del-fuoco-di-agnone-ricco-calendario-tra-cultura-musica-ed-enogastronomi",
+   "dominio": "informamolise.com",
+   "nome": "Informamolise",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Molise"
+   ],
+   "province": [
+    "IS"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -148666,6 +149947,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgaDtx9OeKS",
+   "dominio": "instagram.com",
+   "nome": "New Age Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/Dgadz1hCCCp",
    "dominio": "instagram.com",
    "nome": "Casa Azul",
@@ -148938,6 +150235,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgayeA3B-_F",
+   "dominio": "instagram.com",
+   "nome": "Brahma",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "FM"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgAZYQxEe-S",
    "dominio": "instagram.com",
    "nome": "Instagram Cineteca di Bologna",
@@ -149162,6 +150475,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgcjvSciD47",
+   "dominio": "instagram.com",
+   "nome": "Viper",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgcLo2aImR_",
+   "dominio": "instagram.com",
+   "nome": "Rock Centrale",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "CO"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgCmaAuCNs0",
    "dominio": "instagram.com",
    "nome": "Instagram Torino Film Festival",
@@ -149375,14 +150720,30 @@
    "nome": "Covo Club",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 2,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "BO"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgcZi9BO0H6",
+   "dominio": "instagram.com",
+   "nome": "New Age Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -149527,6 +150888,22 @@
     "BS"
    ],
    "consultata": "2026-11-23",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgdIgYnADgn",
+   "dominio": "instagram.com",
+   "nome": "Rock Centrale",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "CO"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -150010,6 +151387,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/Dgf18OUjw4J",
+   "dominio": "instagram.com",
+   "nome": "Live Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgF2sW0I9eO",
    "dominio": "instagram.com",
    "nome": "Magazzini Generali",
@@ -150191,14 +151584,14 @@
    "nome": "Gartén",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 2,
    "regioni": [
     "Marche"
    ],
    "province": [
     "MC"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -151071,14 +152464,30 @@
    "nome": "Covo Club",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 2,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "BO"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/Dgh0d0yDnHy",
+   "dominio": "instagram.com",
+   "nome": "Dorian Gray",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VR"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -151175,6 +152584,22 @@
     "VR"
    ],
    "consultata": "2026-11-24",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/Dgh2s2rFIJm",
+   "dominio": "instagram.com",
+   "nome": "New Age Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -151306,6 +152731,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DghfkwDESNE",
+   "dominio": "instagram.com",
+   "nome": "Bissò",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "PN"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/Dghh4fztA6X",
    "dominio": "instagram.com",
    "nome": "@comune.gricignanodiaversa",
@@ -151327,14 +152768,14 @@
    "nome": "Circolo Magnolia",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 2,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MI"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -151546,6 +152987,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DghsnmNH6-s",
+   "dominio": "instagram.com",
+   "nome": "Dorian Gray",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VR"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgHtCWnih5E",
    "dominio": "instagram.com",
    "nome": "Urban House",
@@ -151687,6 +153144,22 @@
     "CN"
    ],
    "consultata": "2026-12-06",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/Dgi-el5oko9",
+   "dominio": "instagram.com",
+   "nome": "NoLoSo",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -151887,14 +153360,14 @@
    "nome": "Circolo Magnolia",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 2,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MI"
    ],
-   "consultata": "2026-11-26",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -151946,6 +153419,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgiIwxBICcX",
+   "dominio": "instagram.com",
+   "nome": "Nobody",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgIJC6UNhbZ",
    "dominio": "instagram.com",
    "nome": "Shed Club",
@@ -151975,6 +153464,22 @@
     "BS"
    ],
    "consultata": "2026-11-25",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgIl4QhNDsH",
+   "dominio": "instagram.com",
+   "nome": "Miami Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -152023,6 +153528,22 @@
     "MI"
    ],
    "consultata": "2026-12-06",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgioGnmo8ec",
+   "dominio": "instagram.com",
+   "nome": "Maden Events",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sardegna"
+   ],
+   "province": [
+    "SS"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -152103,6 +153624,22 @@
     "LT"
    ],
    "consultata": "2026-12-06",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgiU5ajjG1v",
+   "dominio": "instagram.com",
+   "nome": "Fuga Pub",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -152295,6 +153832,22 @@
     "NA"
    ],
    "consultata": "2026-11-26",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/Dgk8ZJIx0zQ",
+   "dominio": "instagram.com",
+   "nome": "Nox&Hop",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -152543,14 +154096,30 @@
    "nome": "Covo Club",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 2,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "BO"
    ],
-   "consultata": "2026-11-26",
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgKmJHljZuE",
+   "dominio": "instagram.com",
+   "nome": "Amnesia",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -152842,6 +154411,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/Dgm1Z95tGDk",
+   "dominio": "instagram.com",
+   "nome": "Bar Pertini",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgM4KRZBx9l",
    "dominio": "instagram.com",
    "nome": "Comune di Russi su Instagram",
@@ -152887,6 +154472,22 @@
     "BO"
    ],
    "consultata": "2026-11-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgM8uANgret",
+   "dominio": "instagram.com",
+   "nome": "Covo Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -153146,6 +154747,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgndBAuN58R",
+   "dominio": "instagram.com",
+   "nome": "BOHÉMIA",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgNDEJbCHsC",
    "dominio": "instagram.com",
    "nome": "Bronson Club",
@@ -153159,6 +154776,22 @@
     "RA"
    ],
    "consultata": "2026-11-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgNDjn-lZEV",
+   "dominio": "instagram.com",
+   "nome": "New Age Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -153239,6 +154872,22 @@
     "RM"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgnF0GNMeYX",
+   "dominio": "instagram.com",
+   "nome": "G.ice Lounge Bar",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "FR"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -153418,6 +155067,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgnqZKYDzaA",
+   "dominio": "instagram.com",
+   "nome": "Ciro Caffè",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Trentino-Alto Adige"
+   ],
+   "province": [
+    "TN"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgNrctdCmFq",
    "dominio": "instagram.com",
    "nome": "Cineteca di Bologna su Instagram",
@@ -153434,6 +155099,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgnsFZQNdXo",
+   "dominio": "instagram.com",
+   "nome": "Nox&Hop",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgNtDoKAvxY",
    "dominio": "instagram.com",
    "nome": "Central Club",
@@ -153447,6 +155128,22 @@
     "FI"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgnV4CPgFd3",
+   "dominio": "instagram.com",
+   "nome": "Boccaccio",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PI"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -153783,6 +155480,22 @@
     "LT"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/Dgp83dQCFrn",
+   "dominio": "instagram.com",
+   "nome": "Circolo Magnolia",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -154170,6 +155883,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/Dgpj-oeGCr0",
+   "dominio": "instagram.com",
+   "nome": "Dorian Gray",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VR"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgPj3ttiIaG",
    "dominio": "instagram.com",
    "nome": "Comune di Vigevano su Instagram",
@@ -154426,6 +156155,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgpN89zFGwR",
+   "dominio": "instagram.com",
+   "nome": "Bissò",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "PN"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgpNDL3DR7r",
+   "dominio": "instagram.com",
+   "nome": "Raval",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgPnGEJgfon",
    "dominio": "instagram.com",
    "nome": "Comune di Borgosatollo su Instagram",
@@ -154455,6 +156216,22 @@
     "RG"
    ],
    "consultata": "2026-11-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgpOb20jcs3",
+   "dominio": "instagram.com",
+   "nome": "Gartén",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "MC"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -154602,6 +156379,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgpR4GZsTco",
+   "dominio": "instagram.com",
+   "nome": "Gartén",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "MC"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgPrvBhAfTQ",
    "dominio": "instagram.com",
    "nome": "Instagram @comunediquistello",
@@ -154615,6 +156408,22 @@
     "MN"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgpRYhgAXA9",
+   "dominio": "instagram.com",
+   "nome": "Magazzini Generali",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -154767,14 +156576,30 @@
    "nome": "BOHÉMIA",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 2,
    "regioni": [
     "Marche"
    ],
    "province": [
     "AN"
    ],
-   "consultata": "2026-11-29",
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgpVolBoOLQ",
+   "dominio": "instagram.com",
+   "nome": "Gianca Murazzi",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -155178,6 +157003,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgqJlaQiSqu",
+   "dominio": "instagram.com",
+   "nome": "Shed Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "VA"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgQKPkmoqXG",
    "dominio": "instagram.com",
    "nome": "Instagram @comune.formia.lt.it",
@@ -155239,6 +157080,22 @@
     "GE"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgqO9iBCuF5",
+   "dominio": "instagram.com",
+   "nome": "Albert Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "CO"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -156442,6 +158299,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgX2_rVxTN7",
+   "dominio": "instagram.com",
+   "nome": "Nobody",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgX4q_RI9rP",
    "dominio": "instagram.com",
    "nome": "Drop Club",
@@ -156471,6 +158344,22 @@
     "LO"
    ],
    "consultata": "2026-12-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgX6361kfNK",
+   "dominio": "instagram.com",
+   "nome": "Pooka",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "PE"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -156527,14 +158416,14 @@
    "nome": "Covo Club",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 2,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "BO"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -156634,6 +158523,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DgXtrX4oIYh",
+   "dominio": "instagram.com",
+   "nome": "New Age Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DgXyNm0iBFm",
    "dominio": "instagram.com",
    "nome": "BB Disco",
@@ -156647,6 +158552,22 @@
     "AP"
    ],
    "consultata": "2026-12-02",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DgXynwvAYwv",
+   "dominio": "instagram.com",
+   "nome": "Covo Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -157890,6 +159811,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/reel/DfreDF_tlN7",
+   "dominio": "instagram.com",
+   "nome": "Alchemica Music Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/reel/DfrJz3hsLzP",
    "dominio": "instagram.com",
    "nome": "Instagram Noir in Festival",
@@ -158226,6 +160163,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/reel/DgaafcEoNZA",
+   "dominio": "instagram.com",
+   "nome": "Alcatraz",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/reel/DgaoPLToW42",
    "dominio": "instagram.com",
    "nome": "Roof Club",
@@ -158391,14 +160344,14 @@
    "nome": "Magazzino sul Po",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 4,
+   "eventi": 11,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -158415,6 +160368,38 @@
     "IS"
    ],
    "consultata": "2026-11-25",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgjKP1JAYfV",
+   "dominio": "instagram.com",
+   "nome": "Boccaccio",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PI"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/reel/DgkVkHWuA4c",
+   "dominio": "instagram.com",
+   "nome": "Amnesia",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -158591,6 +160576,22 @@
     "PO"
    ],
    "consultata": "2026-11-29",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/reel/Dgnqe04yRfI",
+   "dominio": "instagram.com",
+   "nome": "Boccaccio",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PI"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -159022,6 +161023,22 @@
    "titolo": "Isernia, presentata la stagione 2026-2027 dell'Auditorium '10 Settembre 1943' - isNews - Molise"
   },
   {
+   "url": "https://www.isnews.it/2026/12/04/al-via-la-gioia-del-natale-oltre-cento-appuntamenti-per-le-feste-natalizie-e-di-fine-anno",
+   "dominio": "isnews.it",
+   "nome": "isNews",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Molise"
+   ],
+   "province": [
+    "CB"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://it.wikipedia.org/wiki/Minturno",
    "dominio": "it.wikipedia.org",
    "nome": "",
@@ -159110,6 +161127,22 @@
     "SI"
    ],
    "consultata": "2026-11-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://iterbar.it/eventi",
+   "dominio": "iterbar.it",
+   "nome": "Iter Bar",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VR"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -159439,14 +161472,14 @@
    "nome": "La Divina Commedia",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 18,
+   "eventi": 23,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "TO"
    ],
-   "consultata": "2026-11-28",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -159543,6 +161576,22 @@
     "BZ"
    ],
    "consultata": "2026-11-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://laltraribalta.it/2026/11/19/sassari-e-to-be-in-jazz-nozze-dargento-per-i-concerti-aperitivo",
+   "dominio": "laltraribalta.it",
+   "nome": "laltra ribalta",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Sardegna"
+   ],
+   "province": [
+    "SS"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -160670,6 +162719,38 @@
    "titolo": ""
   },
   {
+   "url": "https://laquila.notizie.it/eventi",
+   "dominio": "laquila.notizie.it",
+   "nome": "notizie.it L'Aquila",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "AQ"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://laquilablog.it/mercatini-di-natale-2026-a-laquila-e-provincia",
+   "dominio": "laquilablog.it",
+   "nome": "LaquilaBlog",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "AQ"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.laquilacongressi.it/evento",
    "dominio": "laquilacongressi.it",
    "nome": "L'Aquila Congressi",
@@ -160803,14 +162884,14 @@
    "nome": "Birreria Las Vegas",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 2,
+   "eventi": 6,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MI"
    ],
-   "consultata": "2026-11-17",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -160925,17 +163006,17 @@
   {
    "url": "https://lavocedeltrentino.it/eventi/ala-natale-nei-palazzi-barocchi-quattro-giorni-tra-mozart-arte-e-magia-delle-feste",
    "dominio": "lavocedeltrentino.it",
-   "nome": "La voce del Trentino",
+   "nome": "La voce del Trentino - Ala, Natale nei Palazzi Barocchi",
    "tipo": "stampa",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 6,
    "regioni": [
     "Trentino-Alto Adige"
    ],
    "province": [
     "TN"
    ],
-   "consultata": "2026-12-02",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -161390,6 +163471,38 @@
    "titolo": ""
   },
   {
+   "url": "https://letsgo.gorizia.it/events/dicembre-goriziano-2026",
+   "dominio": "letsgo.gorizia.it",
+   "nome": "Let's Go Gorizia (Comune di Gorizia)",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "GO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://letsgo.gorizia.it/events/evaristo-cian-di-segni-e-di-temi",
+   "dominio": "letsgo.gorizia.it",
+   "nome": "Let's Go Gorizia (Comune di Gorizia)",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "GO"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://letsgo.gorizia.it/events/ex-tram-riscritture-tra-infrastrutture-citta-e-storia-per-lex-deposito-tram-di-gorizia",
    "dominio": "letsgo.gorizia.it",
    "nome": "Let's Go Gorizia (Comune di Gorizia)",
@@ -161419,6 +163532,22 @@
     "GO"
    ],
    "consultata": "2026-11-14",
+   "titolo": ""
+  },
+  {
+   "url": "https://letsgo.gorizia.it/events/italia-settanta-attivita-di-dicembre",
+   "dominio": "letsgo.gorizia.it",
+   "nome": "Let's Go Gorizia (Comune di Gorizia)",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "GO"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -161819,6 +163948,22 @@
     "VE"
    ],
    "consultata": "2026-11-15",
+   "titolo": ""
+  },
+  {
+   "url": "https://live.comune.venezia.it/it/2026/12/le-citta-festa-gli-appuntamenti-dal-4-al-10-dicembre",
+   "dominio": "live.comune.venezia.it",
+   "nome": "Comune di Venezia - Le Città in Festa: gli appuntamenti dal 4 al 10 dicembre",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VE"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -163548,14 +165693,14 @@
    "nome": "Magazzino sul Po",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 25,
+   "eventi": 27,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-04",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -163744,6 +165889,22 @@
     "FE"
    ],
    "consultata": "2026-11-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://media.larampa.news/2026/12/Natale_ad_Aversa_2026_revisionato-1.docx.pdf",
+   "dominio": "media.larampa.news",
+   "nome": "Comune di Aversa – calendario «Natale ad Aversa 2026»",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 36,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "CE"
+   ],
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -165141,6 +167302,22 @@
    "titolo": ""
   },
   {
+   "url": "https://mynews.it/natale-a-termoli-2026-oltre-un-mese-di-eventi-luci-musica-e-novita-tra-il-borgo-e-il-centro",
+   "dominio": "mynews.it",
+   "nome": "MyNews - Natale a Termoli 2026, il programma completo",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 38,
+   "regioni": [
+    "Molise"
+   ],
+   "province": [
+    "CB"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.napolidavivere.it/2026/09/24/concerti-conservatorio-san-pietro-a-majella",
    "dominio": "napolidavivere.it",
    "nome": "Napoli da Vivere - Concerti d'Autunno al Conservatorio",
@@ -165385,6 +167562,38 @@
    "titolo": ""
   },
   {
+   "url": "https://news-umbria.tuttoggi.info/articolo/1477/gubbio-gia-si-accende-per-natale-tutti-gli-eventi-delle-festivita",
+   "dominio": "news-umbria.tuttoggi.info",
+   "nome": "Tuttoggi Umbria",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 12,
+   "regioni": [
+    "Umbria"
+   ],
+   "province": [
+    "PG"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
+   "url": "https://news-umbria.tuttoggi.info/articolo/1705/natale-2026-ad-assisi-un-esperienza-unica-tra-arte-ed-eventi-il-programma",
+   "dominio": "news-umbria.tuttoggi.info",
+   "nome": "Tuttoggi Umbria",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Umbria"
+   ],
+   "province": [
+    "PG"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.newsabruzzo.it/2026/12/pescara-appuntamenti-natalizi-dal-4-dicembre-a-pescara",
    "dominio": "newsabruzzo.it",
    "nome": "NewsAbruzzo",
@@ -165582,14 +167791,14 @@
    "nome": "Circolo dei lettori di Novara",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 29,
+   "eventi": 30,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "NO"
    ],
-   "consultata": "2026-12-04",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -165782,14 +167991,14 @@
    "nome": "Olimpo Club",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 17,
+   "eventi": 20,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-11-28",
+   "consultata": "2026-12-08",
    "titolo": ""
   },
   {
@@ -166701,6 +168910,22 @@
    "titolo": "“Parco aperto”: gli eventi di novembre - Parco Maremma"
   },
   {
+   "url": "https://www.parmatoday.it/eventi/dall-mmacolata-all-epifania-cinque-concerti-per-celebrare-il-natale-a-parma.html",
+   "dominio": "parmatoday.it",
+   "nome": "ParmaToday - Cinque concerti per celebrare il Natale a Parma",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "PR"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://parmawelcome.it/evento/marilyn-monroe-fragments",
    "dominio": "parmawelcome.it",
    "nome": "Parma Welcome (portale turistico di Parma)",
@@ -167338,6 +169563,22 @@
     "GE"
    ],
    "consultata": "2026-12-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://primopianomolise.it/citta/campobasso/160132/oltre-100-eventi-per-stare-insieme-e-fare-comunita-ecco-il-cartellone-per-le-feste",
+   "dominio": "primopianomolise.it",
+   "nome": "PrimoPiano Molise - Il cartellone «La gioia del Natale» di Campobasso",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Molise"
+   ],
+   "province": [
+    "CB"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -168169,6 +170410,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.prolococolleferro.it/event-details/mercatini-dell-artigianato-natalizi-lepiart-2026-12-13-09-00",
+   "dominio": "prolococolleferro.it",
+   "nome": "Pro Loco Città di Colleferro, agenda eventi",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.prolococolleferro.it/event-details/mercatini-dellartigianato-a-colleferro-1",
    "dominio": "prolococolleferro.it",
    "nome": "Pro Loco Città di Colleferro, agenda eventi",
@@ -168905,6 +171162,38 @@
    "titolo": ""
   },
   {
+   "url": "https://radiotsn.tv/senza-categoria/2026/11/19/a-bormio-il-natale-comincia-sugli-sci-e-finisce-tra-le-luci-dei-mercatini",
+   "dominio": "radiotsn.tv",
+   "nome": "Radio TSN",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "SO"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
+   "url": "https://ragusa.lasicilia.it/news/attualita/3095570/ibla-magia-del-natale-il-ponte-dell-immacolata-accende-il-cuore-della-citta-antica.html",
+   "dominio": "ragusa.lasicilia.it",
+   "nome": "La Sicilia",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "RG"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.ragusawelcome.com/it/eventi-ed-esperienze/calendario-eventi",
    "dominio": "ragusawelcome.com",
    "nome": "",
@@ -169143,17 +171432,17 @@
   {
    "url": "https://www.reggioemiliawelcome.it/it/eventi/eventi-multipli/buon-natale-reggio",
    "dominio": "reggioemiliawelcome.it",
-   "nome": "Reggio Emilia Welcome",
+   "nome": "Reggio Emilia Welcome - Buon Natale Reggio (Comune di Reggio Emilia)",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 8,
+   "eventi": 25,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "RE"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -169442,6 +171731,22 @@
     "TO"
    ],
    "consultata": "2026-12-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://riviera.rimini.it/it/offerta/eventi/12177",
+   "dominio": "riviera.rimini.it",
+   "nome": "Riviera di Rimini - Natale a Cesena (Comune di Cesena)",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 14,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FC"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -172355,6 +174660,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.stresaturismo.it/it/eventi/lo-schiacciasogni-il-musical",
+   "dominio": "stresaturismo.it",
+   "nome": "Stresa Turismo (Pro Loco / Comune di Stresa)",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "VB"
+   ],
+   "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
    "url": "https://www.stresaturismo.it/it/eventi/mercatini-di-natale-sul-lungolago",
    "dominio": "stresaturismo.it",
    "nome": "Stresa Turismo (Pro Loco / Comune di Stresa)",
@@ -173636,14 +175957,14 @@
    "nome": "Teatro Guglielmi (Comune di Massa)",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 31,
+   "eventi": 33,
    "regioni": [
     "Toscana"
    ],
    "province": [
     "MS"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-07",
    "titolo": "Spettacoli | Teatro Guglielmi"
   },
   {
@@ -176059,6 +178380,22 @@
    "titolo": "Voce Triennale | Triennale Milano"
   },
   {
+   "url": "https://trieste.notizie.it/natale-a-tavagnacco-quindici-appuntamenti-tra-frazioni-e-concerti",
+   "dominio": "trieste.notizie.it",
+   "nome": "notizie.it Trieste",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "UD"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://triestecafe.it/eventi/trieste-organo-tromba-e-voci-corali-per-il-natale-concerto-meditativo-alla-beata-vergine-del-soccorso-2026-11-30",
    "dominio": "triestecafe.it",
    "nome": "Trieste Cafe",
@@ -176172,14 +178509,14 @@
    "nome": "Vivi Terni – Comune di Terni",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 6,
+   "eventi": 7,
    "regioni": [
     "Umbria"
    ],
    "province": [
     "TR"
    ],
-   "consultata": "2026-11-03",
+   "consultata": "2026-12-07",
    "titolo": "Eventi | Vivi Terni"
   },
   {
@@ -177068,6 +179405,22 @@
    "titolo": "Novembre in Maremma - eventi e sagre di Novembre"
   },
   {
+   "url": "https://www.tviweb.it/vicenza-il-natale-si-accende-con-lo-schiaccianoci-spettacoli-di-luci-mercatini-e-musica-fino-al-6-gennaio",
+   "dominio": "tviweb.it",
+   "nome": "TVI Web - Vicenza, il Natale si accende con Lo Schiaccianoci",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VI"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://umanitanova.org/events",
    "dominio": "umanitanova.org",
    "nome": "Umanità Nova",
@@ -177478,6 +179831,22 @@
     "SS"
    ],
    "consultata": "2026-12-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.unionesarda.it/news-sardegna/provincia-cagliari/al-via-natale-a-quartu-un-mese-di-appuntamenti-fra-luci-teatro-e-musica-lfip9jod",
+   "dominio": "unionesarda.it",
+   "nome": "L'Unione Sarda - Al via «Natale a Quartu»",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Sardegna"
+   ],
+   "province": [
+    "CA"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -182209,6 +184578,22 @@
    "titolo": ""
   },
   {
+   "url": "https://visitrovereto.it/wp-content/uploads/2026/12/12-Eventi-dicembre-2026-1.pdf",
+   "dominio": "visitrovereto.it",
+   "nome": "APT Rovereto Vallagarina e Monte Baldo - Calendario eventi dicembre 2026",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 77,
+   "regioni": [
+    "Trentino-Alto Adige"
+   ],
+   "province": [
+    "TN"
+   ],
+   "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
    "url": "https://www.visitrovereto.it/vivi/eventi",
    "dominio": "visitrovereto.it",
    "nome": "Visit Rovereto e Vallagarina",
@@ -182558,6 +184943,22 @@
     "TN"
    ],
    "consultata": "2026-11-16",
+   "titolo": ""
+  },
+  {
+   "url": "https://visitsacile.it/wp-content/uploads/2026/11/Programma.pdf",
+   "dominio": "visitsacile.it",
+   "nome": "Comune di Sacile e Pro Sacile - Programma «Sacile illumina il Natale» (PDF)",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 25,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "PN"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
@@ -183237,6 +185638,22 @@
     "LO"
    ],
    "consultata": "2026-12-02",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.vivienna.it/2026/12/04/enna-un-natale-di-eventi-e-una-stagione-teatrale-alle-stelle-ecco-tutti-gli-appuntamenti",
+   "dominio": "vivienna.it",
+   "nome": "ViviEnna",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 12,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "EN"
+   ],
+   "consultata": "2026-12-07",
    "titolo": ""
   },
   {
