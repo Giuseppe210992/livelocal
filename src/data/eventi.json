@@ -588497,5 +588497,733 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-08",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "gran-roda-de-samba-amor-pela-roda-galera-de-rua-al-macadam-san-giorgio-a-cremano",
+    "titolo": "Gran Roda de Samba Amor pela Roda & Galera de Rua Al Macadam",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T22:00",
+    "fine": "2026-12-12T00:00",
+    "luogo": "Macadam",
+    "indirizzo": "Via Castagnola 11",
+    "cap": null,
+    "comune": "063067",
+    "frazione": null,
+    "lat": 40.83403,
+    "lon": 14.33921,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata dedicata alla roda de samba con le formazioni Amor pela Roda e Galera de Rua. L'evento include uno stage bus theater e cocktail, con inizio alle 22:00 dopo l'apertura dei cancelli alle 21:30.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Macadam",
+    "fonti": [
+      {
+        "nome": "cheventi.it: San Giorgio a Cremano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-gran-roda-de-samba-amor-pela-roda-galera-de-rua-al-macadam-san-giorgio-a-cremano-na",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "magico-natale-a-villa-reale-capannori",
+    "titolo": "Magico Natale a Villa Reale",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08T14:00",
+    "fine": "2026-12-08T20:00",
+    "luogo": "Villa Reale",
+    "indirizzo": "Capannori",
+    "cap": null,
+    "comune": "046007",
+    "frazione": null,
+    "lat": 43.83525,
+    "lon": 10.5773,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio presso Villa Reale a Marlia, con attività festive dedicate alle famiglie e al tema del Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Capannori",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/toscana/lucca/capannori",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "avvento-a-oropa-biella",
+    "titolo": "Avvento a Oropa",
+    "categoria": "conferenza",
+    "inizio": "2026-12-11T21:00",
+    "fine": "2026-12-11T22:30",
+    "luogo": "Santuario di Oropa",
+    "indirizzo": "13814 Biella",
+    "cap": null,
+    "comune": "096004",
+    "frazione": null,
+    "lat": 45.59264,
+    "lon": 8.01986,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro pubblico dedicato alla situazione in Terra Santa con Elia Milani, corrispondente Mediaset da Gerusalemme. La serata si tiene nella Sala Frassati del Santuario e approfondisce le storie delle comunità locali coinvolte nel conflitto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Santuario di Oropa - Official",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Biella",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-avvento-a-oropa-biella-bi",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-oropa-e-i-suoi-tesori-biella-13-12",
+    "titolo": "Visita guidata \"Oropa e i suoi Tesori\"",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-13T11:00",
+    "fine": "2026-12-13T12:30",
+    "luogo": "Biella",
+    "indirizzo": "Biella",
+    "cap": null,
+    "comune": "096004",
+    "frazione": null,
+    "lat": 45.59264,
+    "lon": 8.01986,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata che esplora i tesori della Santuario di Oropa, con partenza alle 11:00. L'itinerario permette di scoprire gli aspetti culturali e religiosi del luogo attraverso una passeggiata di un ora e mezza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Biella",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/biella/biella",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "escursione-all-alba-nella-conca-di-oropa-biella",
+    "titolo": "Escursione all'alba nella Conca di Oropa",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-19T06:00",
+    "fine": "2026-12-19T08:00",
+    "luogo": "Conca di Oropa",
+    "indirizzo": "Biella",
+    "cap": null,
+    "comune": "096004",
+    "frazione": null,
+    "lat": 45.59264,
+    "lon": 8.01986,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione guidata all'alba alla scoperta della Conca di Oropa. L'attività prevede una passeggiata di due ore per ammirare il paesaggio in un momento di luce particolare, adatto ai visitatori interessati alla natura.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Biella",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/biella/biella",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-alla-biblioteca-storica-di-oropa-biella",
+    "titolo": "Visita alla Biblioteca Storica di Oropa",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-04T11:00",
+    "fine": "2027-01-04T12:30",
+    "luogo": "Biblioteca Storica di Oropa",
+    "indirizzo": "Biella",
+    "cap": null,
+    "comune": "096004",
+    "frazione": null,
+    "lat": 45.59264,
+    "lon": 8.01986,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita alla Biblioteca Storica del Santuario di Oropa. L'appuntamento prevede la scoperta dei fondi documentali e degli arredi storici conservati nella biblioteca, con una durata di un ora e mezza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Biella",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/biella/biella",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-sera-dei-miracoli-omaggio-a-lucio-dalla-biella",
+    "titolo": "La sera dei miracoli - omaggio a Lucio Dalla",
+    "categoria": "concerto",
+    "inizio": "2027-03-17T20:45",
+    "fine": "2027-03-17T23:00",
+    "luogo": "Teatro Odeon",
+    "indirizzo": "Biella",
+    "cap": null,
+    "comune": "096004",
+    "frazione": null,
+    "lat": 45.59264,
+    "lon": 8.01986,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto omaggiato a Lucio Dalla intitolato \"La sera dei miracoli\". La serata si svolge al Teatro Odeon e propone un repertorio di canzoni dell'artista, con ingresso a pagamento e biglietti disponibili.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Biella",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/biella/biella",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-lago-dei-cigni-russian-classical-ballet-bassano-del-grappa",
+    "titolo": "Il lago dei Cigni - Russian Classical Ballet",
+    "categoria": "teatro",
+    "inizio": "2026-12-11T21:00",
+    "fine": "2026-12-11T23:00",
+    "luogo": "Jacopo Da Ponte",
+    "indirizzo": "Via San Tommaso d'Aquino",
+    "cap": null,
+    "comune": "024012",
+    "frazione": null,
+    "lat": 45.77409,
+    "lon": 11.70721,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di balletto classico russo con musiche di Čajkovskij e coreografie di Petipa, proposto dalla compagnia Russian Classical Ballet.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Produzioni Teatro Verdi",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bassano del Grappa",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-il-lago-dei-cigni-russian-classical-ballet-bassano-del-grappa-vi",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sleepy-swingmas-bassano-del-grappa",
+    "titolo": "Sleepy Swingmas",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T21:30",
+    "fine": "2026-12-12T23:30",
+    "luogo": "Bassano del Grappa",
+    "indirizzo": "Bassano del Grappa",
+    "cap": null,
+    "comune": "024012",
+    "frazione": null,
+    "lat": 45.77409,
+    "lon": 11.70721,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica swing natalizio in programma a Bassano del Grappa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bassano del Grappa",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/vicenza/bassano-del-grappa",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-rainbow-show-bassano-del-grappa",
+    "titolo": "The Rainbow Show",
+    "categoria": "teatro",
+    "inizio": "2026-12-13T17:30",
+    "fine": "2026-12-13T19:30",
+    "luogo": "Teatro Remondini",
+    "indirizzo": "Bassano del Grappa",
+    "cap": null,
+    "comune": "024012",
+    "frazione": null,
+    "lat": 45.77409,
+    "lon": 11.70721,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale intitolato The Rainbow Show, in programma al Teatro Remondini di Bassano del Grappa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bassano del Grappa",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/vicenza/bassano-del-grappa",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "doremenica-milonga-all-hangar-cristianell-m-emme-bassano-del-grappa",
+    "titolo": "Doremenica Milonga all'hangar - Cristianell M emme",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T15:30",
+    "fine": "2026-12-20T21:30",
+    "luogo": "Hangar",
+    "indirizzo": "Bassano del Grappa",
+    "cap": null,
+    "comune": "024012",
+    "frazione": null,
+    "lat": 45.77409,
+    "lon": 11.70721,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento di tango e milonga con Cristianell M emme, presso l'hangar di Bassano del Grappa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bassano del Grappa",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/vicenza/bassano-del-grappa",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-civitanova-alta-civitanova-marche",
+    "titolo": "Concerto di Capodanno Civitanova Alta",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T21:30",
+    "fine": "2026-12-30T23:30",
+    "luogo": "Teatro Annibal Caro",
+    "indirizzo": "Via Nazario Sauro",
+    "cap": null,
+    "comune": "043013",
+    "frazione": null,
+    "lat": 43.31338,
+    "lon": 13.68494,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Capodanno con l'Orchestra Sinfonica dell'Adriatico diretta dal maestro Alfredo Sorichetti. Il programma include pagine dalle opere più celebri del repertorio lirico e musiche di J. Strauss.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Marche all'Opera, Orchestra Sinfonica dell'Adriatico, Stagione Lirica Civitanova all'Opera",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Civitanova Marche",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-concerto-di-capodanno-civitanova-alta-civitanova-marche-mc",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "allo-zoosafari-di-fasano-wonderland-christmas-village-fa-brillare-il-n-fasano-08-12",
+    "titolo": "Allo ZooSafari di Fasano, Wonderland Christmas Village fa brillare il Natale",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08T11:00",
+    "fine": "2026-12-08T19:00",
+    "luogo": "ZooSafari di Fasano",
+    "indirizzo": "Fasano",
+    "cap": null,
+    "comune": "074007",
+    "frazione": null,
+    "lat": 40.82512,
+    "lon": 17.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio presso lo ZooSafari di Fasano, parte della manifestazione Wonderland Christmas Village. L'evento è aperto al pubblico con orario continuato dalle 11:00 alle 19:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Fasano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/puglia/brindisi/fasano",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pizzarci-salviamo-il-mondo-delle-uova-cantu",
+    "titolo": "PIZZARCI – Salviamo il mondo… delle uova!",
+    "categoria": "sagra",
+    "inizio": "2026-12-12T19:30",
+    "fine": "2026-12-12T21:30",
+    "luogo": "Circolo ARCI Mirabello",
+    "indirizzo": "Via Tiziano 5, Cantù",
+    "cap": null,
+    "comune": "013041",
+    "frazione": null,
+    "lat": 45.73917,
+    "lon": 9.13982,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata conviviale al Circolo ARCI Mirabello per sostenere l'associazione Mondo delle Uova. Il menù prevede pizza, birr",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Arci - circolo di Mirabello",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Cantù",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-pizzarci-salviamo-il-mondo-delle-uova-cantu-co",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "buenas-tardes-senora-presidenta-cantu",
+    "titolo": "Buenas Tardes Señora Presidenta",
+    "categoria": "teatro",
+    "inizio": "2026-12-12T21:00",
+    "fine": "2026-12-12T23:00",
+    "luogo": "Teatro San Teodoro",
+    "indirizzo": "Via Corbetta 7, Cantù",
+    "cap": null,
+    "comune": "013041",
+    "frazione": null,
+    "lat": 45.73917,
+    "lon": 9.13982,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale della Stagione Teatro che racconta la storia di Francisca González, una donna cilena che testimonia in parlame",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro San Teodoro",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Cantù",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-buenas-tardes-senora-presidenta-cantu-co",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "duo-tubi-corde-cantu",
+    "titolo": "Duo Tubi & Corde",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T17:00",
+    "fine": "2026-12-13T19:00",
+    "luogo": "Teatro San Teodoro",
+    "indirizzo": "Via Corbetta 7, Cantù",
+    "cap": null,
+    "comune": "013041",
+    "frazione": null,
+    "lat": 45.73917,
+    "lon": 9.13982,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della Stagione Musica con Guido Boselli al violoncello e Marco Bonetti al sassofono. Lo spettacolo vede un dialogo tra",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro San Teodoro",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Cantù",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-duo-tubi-corde-cantu-co",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alla-scoperta-di-morricone-parte-3-saronno",
+    "titolo": "Alla Scoperta Di Morricone - Parte 3",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T17:45",
+    "fine": "2026-12-13T19:45",
+    "luogo": "Teatro Giuditta Pasta",
+    "indirizzo": "Tranvia Saronno-Tradate",
+    "cap": null,
+    "comune": "012119",
+    "frazione": null,
+    "lat": 45.62707,
+    "lon": 9.03614,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell'Ensemble Symphony Orchestra diretta da Giacomo Loprieno, dedicato alla musica di Ennio Morricone. Il programma include colonne sonore e brani celebri del Maestro in un mix di parole e performance solistiche.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "MyNina Spettacoli",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Saronno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-alla-scoperta-di-morricone-parte-3-saronno-13122026-va",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "club-del-libro-la-nostra-giovinezza-di-andrea-oriente-sellerio-saronno",
+    "titolo": "CLUB DEL LIBRO - La nostra giovinezza di Andrea Oriente, Sellerio",
+    "categoria": "conferenza",
+    "inizio": "2026-12-12T10:00",
+    "fine": "2026-12-12T12:00",
+    "luogo": "Saronno",
+    "indirizzo": "Saronno",
+    "cap": null,
+    "comune": "012119",
+    "frazione": null,
+    "lat": 45.62707,
+    "lon": 9.03614,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro del club del libro dedicato al romanzo \"La nostra giovinezza\" di Andrea Oriente, edito da Sellerio. Sessione di discussione e condivisione tra i lettori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Saronno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/varese/saronno",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-lupo-che-non-amava-il-natale-saronno",
+    "titolo": "Il lupo che non amava il Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-12T10:00",
+    "fine": "2026-12-12T12:00",
+    "luogo": "Saronno",
+    "indirizzo": "Saronno",
+    "cap": null,
+    "comune": "012119",
+    "frazione": null,
+    "lat": 45.62707,
+    "lon": 9.03614,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività per bambini a tema natalizio, che combina letture animate con un laboratorio pratico. Iniziativa dedicata al divertimento dei più piccoli durante le festività.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Saronno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/varese/saronno",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ale-e-franz-capitol-ho-saronno",
+    "titolo": "Ale E Franz - Capitol'ho",
+    "categoria": "teatro",
+    "inizio": "2027-03-16T20:40",
+    "fine": "2027-03-16T22:40",
+    "luogo": "Saronno",
+    "indirizzo": "Saronno",
+    "cap": null,
+    "comune": "012119",
+    "frazione": null,
+    "lat": 45.62707,
+    "lon": 9.03614,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale della combricola comica formata da Alessandro e Franz, con lo show \"Capitol'ho\". Performance dal vivo prevista per la primavera 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Saronno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/varese/saronno",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "whitesnake-night-saronno",
+    "titolo": "Whitesnake Night",
+    "categoria": "concerto",
+    "inizio": "2027-04-10T21:30",
+    "fine": "2027-04-10T23:30",
+    "luogo": "Saronno",
+    "indirizzo": "Saronno",
+    "cap": null,
+    "comune": "012119",
+    "frazione": null,
+    "lat": 45.62707,
+    "lon": 9.03614,
+    "coordinateApprossimate": true,
+    "descrizione": "Tribute show dedicato alla band rock Whitesnake. Serata musicale per gli appassionati del genere, in programma per l'aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Saronno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/varese/saronno",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-villa-widmann-mira",
+    "titolo": "Natale a Villa Widmann",
+    "categoria": "mostra",
+    "inizio": "2026-12-01",
+    "fine": "2027-01-06",
+    "luogo": "Villa Widmann Rezzonico Foscari",
+    "indirizzo": "Via Nazionale 420",
+    "cap": null,
+    "comune": "027023",
+    "frazione": null,
+    "lat": 45.41284,
+    "lon": 12.18556,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario natalizio con luci, racconti, sapori d'inverno, esperienze immersive, musica e aperture straordinarie nella dimora storica del Settecento sulla Riviera del Brenta.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Villa Widmann Rezzonico Foscari",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Mira",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-natale-a-villa-widmann-mira-ve-2",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
   }
 ]
