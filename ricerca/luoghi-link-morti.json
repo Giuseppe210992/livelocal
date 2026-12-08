@@ -1,8 +1,2592 @@
 {
   "_nota": "Siti ufficiali dell'elenco Wikidata che non rispondono più. Lo aggiorna scripts/controlla-link-luoghi.mjs (Action «Controlla i link dei luoghi»). Il sito, al posto di questi indirizzi, mostra la scheda di Wikidata.",
-  "aggiornato": "2026-12-07",
+  "aggiornato": "2026-12-08",
+  "ultimo_giro": {
+    "data": "2026-12-08",
+    "controllati": 3167,
+    "morti": 645,
+    "quota": 0.2037
+  },
   "morti": [
-    { "url": "http://www.regione.lazio.it/musei/diocesanovalvisciolo/", "motivo": "404 visto a mano il 2026-12-07 (portale musei della Regione Lazio dismesso)" },
-    { "url": "http://www.regione.lazio.it/musei/maglianosabina/index.php", "motivo": "stesso portale dismesso (regione.lazio.it/musei); da riconfermare al primo controllo automatico" }
+    {
+      "url": "http://www.musei.campania.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://musei.beniculturali.it/musei?mid=857&nome=carcere-mamertino",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.ragusa.gov.it/turismo/castello/index.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.lazio.it/musei/maglianosabina/index.php",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comitatotreottobre.it/museo-della-fiducia-e-del-dialogo-per-il-mediterraneo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoartetipograficaportoghese.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.lazio.it/musei/diocesanovalvisciolo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://museometaponto.beniculturali.it/il-parco-archeologico-di-metaponto/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.verona.it/castelvecchio/cvsito/",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museomaad.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/sitepda/pagina_musei.asp?ID=55&IdSito=75&IdC=&IdS=&IdAS=&Prov=E",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.palazzodeipittori.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.societaeconomica.it/la-collezione/musei/museo-palazzo-ravaschieri/la-collezione",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.oristano.it/it/vivioristano/citta/luoghi-della-cultura/pinacoteca-carlo-contini/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.curtatone.it/index.php/madonnari/il-museo-dei-madonnari",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://museonazionaleromano.beniculturali.it/palazzo-altemps/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellodipaterno.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.trento.it/Aree-tematiche/Cultura-e-turismo/Visitare/Edifici-storici/Palazzo-Calepini",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.bellaria-igea-marina.rn.it/cultura/cms/page/noimuseo-noimuseo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://culturalimentare.beniculturali.it/sources/museo-etnico-della-civilta-salentina-agrilandia-museum",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeoabruzzo.beniculturali.it/amiternum.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoeleousa.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.torresatriano.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.fondazionegbvico.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.macctorgiano.it/home.php",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.ecomuseodelbiellese.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://retecivicacomunemo.wixsite.com/website",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.virtual.diocesiditricarico.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museonazionaleromano.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.palazzodeipio.it/imusei",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.museoacademievitti.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.seminariomassa.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://galleriaborghese.beniculturali.it/it/il-museo/la-villa",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.mostreinbasilica.it/it/musei/area-archeologica-di-corte-dei-bissari",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.pinerolo.to.it/web/index.php/servizi/aree-tematiche/arte-e-cultura/33-musei/84-museo-civico-di-arte-preistorica",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.museomudit.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.provincia.siena.it/La-provincia/Beni-Storici/Palazzo-del-governo",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museiseui.com/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=25&IdSito=120",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://santuarioemuseo.dongnocchi.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.artecultura.fe.it/159/museo-schifanoia",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeoferrara.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=7&IdSito=54",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.accadromania.it/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.cittametropolitana.bo.it/cultura/guidaMusei/Indice_Temi/tarcheologia/Sito_etrusco_di_Monteacuto_Ragazza",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.santagatafeltria.rn.it/c041055/zf/index.php/musei-monumenti/index/dettaglio-museo/museo/4",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei-altoadige.it/it/musei.asp?muspo_id=640",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museorientale.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.musei.emiliaromagna.beniculturali.it/musei/castello-di-torrechiara",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.museodellassicurazione.com/en",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.bargellomusei.beniculturali.it/index.php?it/268/museo-delle-cappelle-medicee",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.montessu.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://archeoroma.beniculturali.it/siti-archeologici/ostia/basilica-sippolito-antiquarium",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=182&IdSito=82",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.messina.it/turismo/itinerari-turistici/palazzi/monte-di-pieta.aspx",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=35&IdSito=9",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.anemos-arzachena.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sardegnacultura.it/j/v/253?s=24785&v=2&c=2488&c1=2123&t=1",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.cerveteri.beniculturali.it/index.php?it/194/museo-archeologico-nazionale-tarquiniense",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/186/cerreto-guidi-fi-villa-medicea-di-cerreto-guidi-e-museo-storico-della-caccia-e-del-territorio-firenze",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/palazzoabatellis/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeosa.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.soprintendenzaspecialeroma.it/schede/mausoleo-di-sant-elena_2979/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sardegnacultura.it/j/v/253?s=22223&v=2&c=2488&c1=2130&t=1",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://musei.sardegna.beniculturali.it/musei/museo-archeologico-nazionale-antiquarium-turritano-e-area-archeologica/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.marciana.li.it/index.php?option=com_inform&view=article&id=20&Itemid=997&lang=en",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://villacagnola.com/la-collezione-darte/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.casalinodelcastagno.altervista.org/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.follonica.gr.it/ferro",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.follonica.gr.it/pinacoteca/",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellettocorbetta.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.fondazionelonghi.it/home.php",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesipescara.it/diocesi/monumenti/cattedrale_sancetteo",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.chiantivaldarno.it/musei/museo-giuliano-ghelli-di-san-casciano-val-di-pesa.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=96&IdSito=117",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://maam.comune.grosseto.it/index.php/il-percorso-espositivo/museo-d-arte-sacra-della-diocesi-di-grosseto",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.spoleto.pg.it/turismoecultura/la-citta/musei/museo-del-tessuto-e-del-costume/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealeumbria.beniculturali.it/?page_id=3685",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealeemiliaromagna.beniculturali.it/index.php/i-musei-del-polo/palazzo-di-teodorico.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.cattedralepatti.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.msn.unifi.it/CMpro-l-s-7.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.chiantisculpturepark.it/it-index.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://musei.emiliaromagna.beniculturali.it/en/our-museums/museo-nazionale-etrusco-pompeo-aria-and-archaeological-area-of-kainua",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeocalabria.beniculturali.it/archeovirtualtour/calabriaweb/laos1.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeoabruzzo.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.squillaceonline.it/castello.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://archeologicamolise.beniculturali.it/index.php?it/185/sepino-la-citt-romana",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealelazio.beniculturali.it/index.php?it/608/comprensorio-archeologico-e-antiquarium-di-minturnae",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei.puglia.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/bbccaa/museopepoli/MuseoPepoli.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castelloviscontidisanvito.it/cvisconti.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museidigenova.it/spip.php?rubrique27",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://musei.comune.feltre.bl.it/MuseoCivico/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.patriarcatovenezia.it/curia/settore-per-i-servizi-generali-e-gli-affari-economici/museo-d",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.colosseo.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://musei.sardegna.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museicivicivicenza.it/en/mcp/palazzo_chiericati.php",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museosartorio.trieste/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.sardegnacultura.it/j/v/258?s=20776&v=2&c=2489&t=1",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.ordinemauriziano.it/palazzina-caccia-stupinigi/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=11&IdSito=56",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.chiesamadrealcamo.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://museicivicifiorentini.comune.fi.it/en/brancacci/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.rosignano.livorno.it/site4/pages/home.php?tipop=vis_pagina&visualizza=left&id=304&idpadre=13429#.VV2m_mahj5E5",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.atestino.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://sabapancona.cultura.gov.it/luoghi_cultura/area-archeologica-potentia/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.capuaonline.it/storiadicapua/museodiocesano/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.terni.it/anfiteatro-romano",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.palazzogulinelli.com/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.gemeinde.bozen.it/schulmuseum",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.bnpz.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museonepi.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodellagentesenzastoria.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museiditaverna.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.xaipe.it/musei.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museocavoti.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://museicivicifiorentini.comune.fi.it/de/romano/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.oltreilchiostro.org/museale.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.altamuraweb.it/cosavisitare/museocivico.asp",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunediarsoli.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museilecco.org/galleriaarte.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.scuderiealdobrandini.org/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://comune.formello.rm.it/museo",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://cultura.comune.fano.ps.it/museo",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.musei.molise.beniculturali.it/musei?mid=6691&nome=santuario-italico",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealecampania.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealecampania.beniculturali.it/index.php/museo-delle-carrozze",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sabap-rm-met.beniculturali.it/it/304/il-santuario-di-portonaccio",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://sutempieru.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sardegnaturismo.it/it/punto-di-interesse/area-di-santa-vittoria",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www2.comune.marsala.tp.it/marsala_tour/it/sc_complesso.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museibologna.it/archeologico",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museisenesi.org/musei/oratorio-di-san-bernardino-e-museo-diocesano-darte.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeoetnos.com/siti/nolza.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.novacivitas.info/index.php?option=com_content&view=article&id=116&Itemid=327",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.amedeomodigliani.eu/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.cavazza.it/museoanteros",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.castellodicarovigno.it/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://pininfarina.it/en/museo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.grafica.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.monticelli.pc.it/sottolivello.asp?idsa=158",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealeveneto.beniculturali.it/musei/galleria-giorgio-franchetti-alla-ca-doro",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://cult.riqua.eu/pinacoteca-enrico-mattei/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeoge.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/177/cenacolo-di-andrea-del-sarto-firenze",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=164&IdSito=25",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.bisceglie.bt.it/pagine/museo-civico-archeologico",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://portalecultura.egov.regione.abruzzo.it/abruzzocultura/loadcard.do?id_card=115462&force=1",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.gaglianoaterno.gov.it/da-visitare/48-museo-dellorso.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellopandone.beniculturali.it/project/il-castello-di-capua-a-gambatesa",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.bolzano.net/museocivico.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.mtsn.tn.it/rete/museo_geologico.asp",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.veneziaubc.org/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/179/firenze-cenacolo-di-santapollonia",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://museicivicifiorentini.comune.fi.it/bigallo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.quadriennalediroma.org/?page_id=3552",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.alcamo.tp.it/it/page/maca-homepage",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sardegnacultura.it/j/v/253?s=20737&v=2&c=2488&c1=2130&t=1",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeona.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.ambientesa.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sabap.fvg.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.operadellemura.it/parcodellemura/botanico_presentazione.asp",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.filadelfoenerasimipittori.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.san-pietro-in-casale.bo.it/musei/museo-casa-frabboni",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealecampania.beniculturali.it/index.php/il-museo-pignatelli",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.beniculturali.it/mibac/export/MiBAC/sito-MiBAC/Contenuti/MibacUnif/Eventi/visualizza_asset.html_1714780648.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealeveneto.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museocasasiviero.it/ww4_siviero/illuogo.page?country=en",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.lanciano.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.parrocchie.it/ales/santipietropaolo/index.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesidigrosseto.it/parrocchie/san-lorenzo-nella-cattedrale/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/156/cenacolo-del-fuligno-firenze",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.spalletticolonnadipaliano.com/it/castello-ribano",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealeumbria.beniculturali.it/?page_id=3682",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://leccoheritage.it/torre-di-orezia-e-percorso-borgo-medioevale-di-corenno-plinio/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeologica.lombardia.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museonazionaleromano.beniculturali.it/it/169/crypta-balbi",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.teatrodelpopologallarate.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/184/sala-del-perugino-firenze",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://ambientesa.beniculturali.it/BAP/?q=luoghi&ID=59",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeobologna.beniculturali.it/galeata/mevaniola.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://musei.beniculturali.it/musei?mid=368&nome=antiquarium-e-area-archeologica-di-lucus-feroniae",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://musei.emiliaromagna.beniculturali.it/musei/museo-nazionale-etrusco-pompeo-aria-e-area-archeologica-di-kainua",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealeumbria.beniculturali.it/?page_id=153",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoeroli.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodellamarsica.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealecampania.beniculturali.it/index.php/certosa-e-museo",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/227/orbetello-gr-museo-archeologico-nazionale-e-antica-citt-di-cosa",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoarcheologicodelchianti.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://archeoroma.beniculturali.it/musei/museo-ostiense-porta-spaolo",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museonazionaleromano.beniculturali.it/it/163/terme-di-diocleziano",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoleonardiano.it/ita/i-luoghi-di-leonardo/casa-natale-anchiano",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_nazionale_di_villa_guinigi/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://musei.beniculturali.it/musei?mid=401&nome=necropoli-madonna-dellolivo",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealeumbria.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.santacroceopera.it/it/Opera_ChiSiamo.aspx",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealeumbria.beniculturali.it/?page_id=3679",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.mantova.gov.it/index.php/cultura/musei-e-monumenti/teatro-scientifico-bibiena",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.nervia.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeomarche.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sabap-rm-met.beniculturali.it/it/293/anfiteatro",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.artibasilicata.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeobo.arti.beniculturali.it/veleia/ANTIQUARIUM.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://cir.campania.beniculturali.it/archeoalife/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.palazzoviti.it/palazzo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.san-miniato.pi.it/cultura-e-musei/il-sistema-museale/41-uffici-e-servizi/settore-4-servizi-alla-persona-e-politiche-di-solidarieta/turismo-e-gemellaggi/1319-l-accademia-degli-euteleti.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.visitbrindisi.it/itinerari/area-archeologica/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://pascoli.archivi.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.castellodilusa.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.centrobusoni.org/museo.asp",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.bobbio.pc.it/sottolivello.asp?idsa=10&idam=&idbox=20&idvocebox=166",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.vigevano.pv.it/turismo/it/cosa-vedere/il-castello-e-il-palazzo-ducale/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellodicaccuri.it/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellodicopertino.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.villas-andrea.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellodiburonzo.it/sito/home.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellodimontecchioemilia.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sbappsaessnu.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellodiriva.it/pages/it/home.php",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.fiumefreddobruzio.cs.it/index.php?action=index&p=1",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.ristorantecastellodisalle.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.manfredonia.fg.it/aast/castello.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.musei.liguria.beniculturali.it/musei?mid=5054&nome=castello-di-san-terenzo",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sbap-fi.beniculturali.it/index.php?it/329/castello-di-torregalli",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castelloditrani.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellogabbiano.it/desktop.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.cattedraleacquinews.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.petroia.it/pagine/il-castello-di-petroia",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.zavattarello.online/vivere-il-castello/castello-dal-verme-pagina-principale",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/216/pistoia-ex-chiesa-del-tau",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/146/istituti-e-luoghi-della-cultura",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeobo.arti.beniculturali.it/bo_ozzano_emilia/claterna.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.mastcastelgoffredo.it/museo/sagrestia/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museicastiglionfiorentino.it/la-pinacoteca/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.sovana.info/chiesa-di-san-mamiliano/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museilecco.org/museomanzoniano.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/212/monteriggioni-si-eremo-di-san-leonardo-al-lago",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sba-fvg.beniculturali.it/index.php?it/172/provincia-di-udine",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://cir.campania.beniculturali.it/salerno",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://galleriaspada.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.trauttmansdorff.it/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei.it/lazio/latina/galleria-civica-d-arte-moderna-e-contemporanea.asp",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://web.tiscali.it/ecomuseocalabria/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.gallerianazionaledellapuglia.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.palazzospinola.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.museiciviciloretoaprutino.it/museo-acerbo-delle-ceramiche-di-castelli/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://museicivicifiorentini.comune.fi.it/en/carnielo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.piemonte.beniculturali.it/index.php/it/i-luoghi-della-cultura/aree-archeologiche/industria",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunemirabellaeclano.gov.it/parco-archeologico.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.liceoannibalcaro.edu.it/site/it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sardegnacultura.it/j/v/253?s=21284&v=2&c=2488&c1=1983&t=1",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealetoscana.beniculturali.it/index.php?it/175/castelfranco-piandisc-ar-abbazia-di-s-salvatore-a-soffena",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museogolgi.it/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.po-net.prato.it/musei/opera/home.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.savigliano.cn.it/servizi/menu/dinamica.aspx?idArea=16540&idCat=16662&ID=16662",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealelazio.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei.it/lazio/roma/museo-d_-agostinelli.asp",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei.it/toscana/siena/museo---bologna-buonsignori--.asp",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.soprintendenzaspecialeroma.it/schede/mitreo-di-santa-prisca_3024/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.soprintendenzaspecialeroma.it/schede/mitreo-barberini_2980/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museopraz.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.pesaromusei.it/palazzo-mosca-musei-civici/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealenapoli.beniculturali.it/index.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.archivio-storico-torrini1369.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.casapisanidossi.com/1/il_museo_2326308.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://comune.bagheria.pa.it/museo-guttuso/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealelazio.beniculturali.it/index.php?it/561/museo-archeologico-nazionale-g-carettoni-e-area-archeologica-di-casinum",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://-www.museoarcheologicocividale.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeoabruzzo.beniculturali.it/manda1.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealetoscana.beniculturali.it/index.php?it/207/siena-museo-archeologico-nazionale",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealeemiliaromagna.beniculturali.it/musei",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://luni.cultura.gov.it/museo-nazionale-e-parco-archeologico-di-luni",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://mai.museum.com/welcome.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://pugliamusei.it/item/museo-provinciale-sigismondo-castromediano-lecce/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://cultura.legnano.org/musei/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://comunetreviglio.bg.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.centrostudioraziani.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.osimo.an.it/museo_civico/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.villacolloredomels.it/home",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.bologna.it/iperbole/MuseiCivici/museicivici2000ita/collezionimed.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.troia.fg.it/cms/cms_arg.php?idarg=13",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.empoli.fi.it/museocivicodipaleontologia/default.htm",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.todi.pg.it/uffici_e_servizi_2/museo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.colle-di-val-d-elsa.si.it/servizi/carta_servizi/musei.htm#civico",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.santa-maria-capua-vetere.ce.it/index.php/museo-civico",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.cir.campania.beniculturali.it/luoghi-della-cultura/museo-dei-gladiatori",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.galleriaaccademia.firenze.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.turismo.intoscana.it/intoscana2/export/TurismoRT/sito-TurismoRT/Contenuti/Elementi-interesse/Musei/visualizza_asset.html_760406048.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodelmaiale.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.atzara.nu.it/www/Sinistra/ScopriAtzara/Atzara_Cultura/Il_museo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.mambo-bologna.org/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://icpal.beniculturali.it/larea-espositiva/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://meseiecclesiastici.it/umbria",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.bussoleno.to.it/it-it/vivere-il-comune/cosa-vedere/museo-del-trasporto-ferroviario-attraverso-le-alpi-28852-1-13f0bc190203921f5a3a7bd2f3d8e70e",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.brescia.it/servizi/arteculturaeturismo/museiartestoria/Pagine/MuseoRisorgimento.aspx",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.pistoia.it/museibiblioteche/museo",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museidigenova.it/it/content/museo-del-tesoro",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.valdimontone.it/contrada/museo/index.asp",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodellacitta.mn.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museiscientifici.it/museo_pipa.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodellecerecaserta.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://web.tiscali.it/arcicogenovesica/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealetoscana.beniculturali.it/index.php?it/224/monsummano-terme-pt-museo-di-casa-giusti",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.capresemichelangelo.net/costume/museo_tradizioni_popolari/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoterritorio.it/index.asp",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.alexala.it/ita/risorse/museo/scheda/20545f9e76129a448b71e11517013bf1/museo-della-cultura-popolare-alta-val-borbera-a-carbuninn-a.pdf",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museiartesacra.net/massa.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.munaf.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.treninoverde.com/il%20museo%20delle%20ferrovie.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.castelfiorentino.fi.it/castelfiorentino/benvenuti.jsp?IdDoc=277&IsEle=0&Where=IdDoc%3D17&Titolo=MUSEI+E+GALLERIE&idExt=11",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.piccoligrandimusei.it/publish/puDetail.asp?Family=C&Museo_id=28",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.montespertoli.fi.it/index.php/servizi-al-cittadino/cultura-sport-e-tempo-libero/2900-museo-di-arte-sacra-di-montespertoli-pieve-di-san-piero-in-mercato",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.ameipuglia.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.centroculturalediocesano.it/museo-di-melezet.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesi.re.it/reggioemilia/allegati/22483/folder%20Museodiocesano2010.pdf",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.arcidiocesipotenza.it/museo-diocesano-blog/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museiartesacra.net/piombino.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.bovino.fg.it/bovino/zf/index.php/servizi-aggiuntivi/index/index/idtesto/20075",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.centroculturalediocesano.it/museo-di-giaglione.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesicesena.it/M02.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.centroculturalediocesano.it/museo-di-novalesa.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=153186&pagename=57",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.coopculture.it/heritage.cfm?id=198",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.db.ofmcap.org/pls/ofmcap/redirect.alias?url=istcap%2Fmusei&tipo=p&rifi=&rifp=",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.basilicadisanpetronio.org/basilica/museo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.coopmajella.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunepofi.fr.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeocalabria.beniculturali.it/archeovirtualtour/calabriaweb/locrimuseo1.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://musei.emiliaromagna.beniculturali.it/musei/museo-nazionale-di-ravenna",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://museoarcheologicoaquileia.beniculturali.it/il-museo-paleocristiano/#page-content",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunederuta.gov.it/cultura-e-territorio/museo-regionale-della-ceramica/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musmi.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.lascuolamedicasalernitana.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei.molise.beniculturali.it/musei?mid=208&nome=museo-sannitico",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museocansano.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.basilicasannicola.it/museonicolaiano/it/home",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.piemonte.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.piacenza.it/benvenuti/citta/cosavedere/citta-storica/palazzo-gotico",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://teatro.pattoagro.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://comune.bagheria.pa.it/biblioteca/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.messina.it/turismo/itinerari-turistici/palazzi/palazzo-calapaj-d-alcontres.aspx",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.bargellomusei.beniculturali.it/index.php?it/173/museo-di-casa-martelli",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://museonazionaleromano.beniculturali.it/palazzo-massimo/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.taormina.me.it/la-citt/monumenti/palazzo-duchi-di-santo-stefano.aspx",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=156338&pagename=157031",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeopuglia.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museo-miniscalchi.it/intro.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.montevergine.librari.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.brindisi.it/brindisi/zf/index.php/musei-monumenti/index/dettaglio-museo/museo/7&sa=U&ved=0ahUKEwi2hfPYpLHsAhUNhXIEHf0-ANIQ61gIICgOMAA&usg=AOvVaw3ZpvEo4KfODtLIMLIFfIen",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.ambientesa.beniculturali.it;http//www.volcei.net",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.vicenza.it/amministrazione/palazzotrissino.php",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.amossola.it/musei_ossola/it/museo/civico-museo-palazzo-silva",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=147&IdSito=29",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://cultura.comune.salerno.it/it/luogo/Pinacoteca-Provinciale",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.lasalerniana.it/index.php",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.civitascamunnorum.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://cir.campania.beniculturali.it/museoarcheologiconazionale/percorso/nel-museo/P_RA42",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://museometaponto.beniculturali.it/tempio-delle-tavole-palatine/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sanfantino.org/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://musei.beniculturali.it/musei?mid=370&nome=terme-taurine-o-di-traiano",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.fontanellato.org/la-rocca/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeologia.beniculturali.it/pages/atlante/S211.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.isolani.it/it/la-rocca-introduzione-e-storia.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.carmignano.po.it/turismo/?act=i&fid=5760&id=20130205100023684",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/188/villa-carducci-pandolfini-a-legnaia-firenze",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/189/villa-corsini-a-castello-firenze",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.provincia.milano.it/cultura/spazi/spaziooberdan/index.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.san-miniato.pi.it/ospiti/smsm/home.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.amossola.it/MuseiOssola/index.php/DomodossolaSalaResistenza.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.palermo.it/musei/palatina/index.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://musei.beniculturali.it/musei?mid=5219&nome=villa-di-orazio",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeobologna.beniculturali.it/russi/index.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.portogruaro.ve.it/it/page/i-palazzi-di-portogruaro",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.villalago.aq.it/borgo/museo.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei.liguria.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.fondoambiente.it/beni/villa-e-collezione-panza.asp",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museocapodimonte.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://polomusealeveneto.beniculturali.it/musei/museo-nazionale-e-area-archeologica-di-altino",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.istitutoellenico.org/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archiviodistatooristano.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sandomenicodifiesole.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.thapsos.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sangroaventino.it/sezioni/-Quadri/pagine.asp?idn=2091",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://musei.beniculturali.it/musei?mid=5345&nome=museo-archeologico-nazionale-di-castiglioncello",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.ecomuseoterredacqua.it/documenti/atti-ufficiali.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www2.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=53&IdSito=83",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://ecomuseopostumia.wixsite.com/agrocenturiato",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://archeoroma.beniculturali.it/musei/museo-nazionale-romano-palazzo-massimo",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeomarche.beniculturali.it.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archemarche.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.venezia.it/museicivici",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.teatroallascala.org/it/scopri/museo-teatrale/museo-teatrale.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museivittorioveneto.gov.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=154635&",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.beniculturali.it/mibac/opencms/MiBAC/sito-MiBAC/Luogo/MibacUnif/Luoghi-della-Cultura/visualizza_asset.html?id=152648&pagename=57",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_archeologico_nazionale_e_area_archeologica_di_cosa/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.artenorcia.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoitticocapriotti.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museiciviciediocesanimarche.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.montesangiusto.sinp.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.portorecanati.turismo.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sanginesio.sinp.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.smppolesine.it/sbasilio/pagine/home.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.serrapetrona.sinp.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museobeltrami.it/fondatore.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.treia.sinp.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sarnano.com/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museionline.info/tipologia/item/pinacoteca-civica-di-corridonia.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://turismo.comune.morrovalle.mc.it/musei-cms/museo-civico-pinacoteca-palazzo-lazzarini/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.cultura.pesarourbino.it/elenco/musei/mombaroccio-museo-darte-sacra-della-chiesa-di-san-marco-muse.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodelcappello.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.caldarola.sinp.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museidiocesanimarche.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.provincia.pu.it/cultura/musei/el-paternal-mio-nido-colbordolo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.provincia.pu.it/cultura/musei/museo-della-civilta-contadina-mombaroccio/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comunedisanremo.it/pagina54_museo-civico.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museisistini.it/museo-rotella.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museisistini.it/museo-castignano.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://turismo.comune.mogliano.mc.it/musei-cms/pinacoteca-e-museo-comunale/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://turismo.comune.pollenza.mc.it/musei-cms/museo-civico-di-palazzo-cento/?n=31709",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunesbt.it/Engine/RAServePG.php/P/929510010119",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://palazzoroncioni.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.pesaromusei.it/palazzo-mosca-musei-civici/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/museoadrano/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.chiesasannicolalannciano/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museopalmolimuben.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.melfigasp.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.lanuvio.rm.it/home/esplorare/cosa-vedere/il-tempio-dercole/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://maissana.ifo/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.simolise.com/scheda_itinerario.php?id_prodotto_itinerario=44",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://digilander.libero.it/jelsicultura/home1.htm",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.visitalassio.eu/west-memorial-gallery/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei-altoadige.it/it/musei.asp?muspo_id=622",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei-altoadige.it/it/musei.asp?muspo_id=637",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.annuariotrentino.it/musei/museo-garibaldino/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei-altoadige.it/it/musei.asp?muspo_id=681",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei-altoadige.it/it/musei.asp?muspo_id=675",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.grifanidonati.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei-altoadige.it/it/musei.asp?muspo_id=612",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunitamontanavalnerina.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunecalvidellumbria.tr.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.touringclub.com/museo/valle-d-aosta/aostaaoste/museo-parrocchiale-di-saint-roch.aspx",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.portogruaro.ve.it/it/page/museo-della-citta-torre-di-sant-agnese",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.caltagirone.ci.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunedifumone.it/turismo/44-museo-ada-giuseppe-marchetti.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.mubam.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://icpal.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei.uniroma1.it/museoetruscologia/index.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesipatti.it/musei03.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.palazzodoriavalmontone.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.percorsifrancigena.eu/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodellaceramicadellatuscia.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.bolsenaturismo.com/viterbo%20musei.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.scuolaoppido.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.santuariosangiuseppesposo.it/museo/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.bologna.it/iperbole/museicivici/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.parrocchiaroncofreddo.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.medicina.bo.it/uffici/museo-e-pinacoteca/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodellestoriedipieve.it/www.comune.pievedicento.bo.it",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.ribera.ag.it/flex/cm/pages/ServeBLOB.php/L/IT/IDPagina/3713",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.fondazionecarispcesena.it/pinacoteca/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.ferraraterraeacqua.it/it/fiscaglia/scopri-il-territorio/arte-e-cultura/musei-gallerie/centro-del-trotto",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.pianetabari.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.amicidelmuseo.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunemombercelli.at.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.liceoartisticocalo.edu.it/museo_didattico",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellomasazza.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.lacabalesta.it/testi/comuni/soglio.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.natura.ra.it/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.amicidipiazza.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.spaziopermanente.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.alessandria.it/htm/musei/musei_civici/percorsi_civico.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.novara.it/it/aree-tematiche/cultura-e-tempo-libero/musei/palazzo-faraggiana",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://parrocchiaornavasso.it/wp/museo/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.centroartecultura.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.pinerolo.to.it/web/index.php/turismo/visitare-pinerolo/musei/33-turismo/musei/83-collezione-civica-d-arte-di-palazzo-vittone",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.cm-mugello.fi.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://comune.sesto-fiorentino.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeogr.unisi.it/ccgba/lam/museolab.html",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.badiaprataglia.net/parco-nazionale1/l-arboreto-ed-il-museo-forestale",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.cavriglia.ar.it/museominiera",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://carducciecastagneto.wordpress.com/i-musei-2/museo-archivio-giosue-carducci/",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunecamporgiano.it/res",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.cribecu.sns.it/lucca/ita/mus/mus50008",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://liceo-machiavelli.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodelcastagno.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.firenze.it/servizi_pubblici/tempo-libero/museosport.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museidelvaldarno.it/musei/montevarchi/museo-di-arte-sacra-della-collegiata-di-san-lorenzo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoicone.it/museo-merlini/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://picasaweb.google.com/casacordati",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.cultura.prato.it/musei/badia",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.fi.it/servizi_pubblici/arte/musei",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellobanti.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.parco-poggibonsi.org/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://paleopatologia.it/museo",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museisenesi.org/musei/museo-del-paesaggio.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.san-miniato.pi.it/ospiti/scrittura/informazioni.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.biblitecadiocesana.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museisenesi.org/musei/antiquarium-di-poggio-civitate-museo-archeologico.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.san-miniato.pi.it/ospiti/smsm/htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://web.tiscali.it/museocarbonaio",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.ponte-buggianese.pt.it/il-territorio/monumentieitinerari",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.weagoo.com/it/card/18289/museo-del-monastero-di-san-giacomo-maggiore",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://web.tiscali.it/mutseu",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesidicremona.it-http//www.cattedraledicremona.it",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.weagoo.com/it/card/11005/museo-diocesano-di-arte-sacra",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.brescia.it/museoscienenaturali",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.gp.terra.unimi.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.cm.valletrompia.it/musei",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.zavattarello.org/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.simarch.org/mw/index.php?it/168/gallarate",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museodiocesanomonopoli.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.mn.camcom.it/",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.benedettinisubiaco.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comitatocittadinoventurina.li.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museobotanico.univpm.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://comune.mondavio.pu.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunesantangeloinvado.it/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.prolocosantacrocedelsannio.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunediboves.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.romaepiu.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=10&IdSito=55",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.arte.diocesicuneo./",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.ttstour.org/musei",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.anghiari.it/new/italiano/sistema_museale.asp?pag=musei2",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoscienzesgt.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.fondazionebreda.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.digilander.libero.it/sessano",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.novara.it/citt%C3%A0/musei",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.santagatafeltria.rn.it/c041055/zf/index.php/musei-monumenti/index/dettaglio-museo/museo/2",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.piemonteitalia.eu/it/gestoredati/dettaglio/1/musei/485/museo-etnografico-della-scuola-qdefendente-ferrariq-avigliana.htmll",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.web.tiscali.it/montezemolo",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museosorrentini.altervista.org/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.asti.it/cultura/pinacoteca.shtml",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.cismus.uniba.it/fisica.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castello-montiglio.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.chiusadipesio.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.enotecamoscato.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.arte.diocesicuneo.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.menir.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.postumia-mam.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeobasi.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.lonato.bs.it/museo_ornitologico",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeobasilicata.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunesaliceto.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.parcoanfiteatromilano.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.lionmorosinipalace.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comuneacqui.com/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.mariobuccellati.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.leini.to.it/Home/Guida-al-paese?IDDettaglio=17276",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sardegnacultura.it/j/v/253?s=19512&v=2&c=2487&c1=2126&t=1",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.tiscalinet.it/castellopeschici",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.maci.art/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunedialberona.fg.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comunedisanremo.it/museocivico/palazzo-borea-dolmo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museisenesi.org/categorie/murlo-antiquarium-di-poggio-civitate-museo-archeol-000",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.fondazionecrtortona.it/index.php/info-e-orari",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.pavullo-nel-frignano.mo.it/aree-tematiche/arte-e-cultura/arte-a-pavullo/mostre-e-collezioni-al-castello-di-montecuccolo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.versandotorgiano.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://musei.puglia.beniculturali.it/musei/palazzo-sinesi-canosa-di-puglia/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.reggiadicaserta.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.musei.molise.beniculturali.it/musei?mid=5212&nome=museo-palazzo-pistilli",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comuesorianello.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoantoniomanzi.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.laboratoriotintori.prato.it/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.alfonsine.ra.it/Citta-e-territorio/Cultura-e-Tempo-Libero/Musei/Museo-della-battaglia-del-Senio",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.lafumarala.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.vibovalentia.vv.it/_ns/?q=node/237",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://arte.castellodiama.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sinagoga-archeoderi.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museorabainisia.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museumcenter.eu/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museomagliano.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.ecomuseoraganello.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/233/siena-villa-brandi",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.fontecchio.gov.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.musei.molise.beniculturali.it/musei?mid=934&nome=castello-di-civitacampomarano",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://quadreria.aspbologna.it/it/quadreria/quadreria",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://archeo.piemonte.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.alcamaglie.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://sabap-rc.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://sabap-rm-met.beniculturali.it/it/294/mitreo",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://sabap-rm-met.beniculturali.it/it/300/la-villa-dei-volusii",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeologialazio.beniculturali.it/musei-aree-archeologiche/bolsena",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/174/giardino-della-villa-a-castello-firenze",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.musei.molise.beniculturali.it/musei?mid=214&nome=museo-nazionale-di-castello-pandone",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/191/parco-di-villa-il-ventaglio-firenze",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealetoscana.beniculturali.it/index.php?it/194/anghiari-ar-museo-delle-arti-e-tradizioni-popolari-dellalta-valle-del-tevere-palazzo-taglieschi",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://musei.beniculturali.it/musei?mid=84&nome=",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://museoarcheologicocalatia.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://archeona.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/192/museo-di-casa-vasari-arezzo",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeopd.beniculturali.it/index.php?it/202/aree-archeologiche",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://sabap-rm-met.beniculturali.it/it/289/pyrgi",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://soprintendenza.liguria.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.musei.liguria.beniculturali.it/musei?mid=5031&nome=area-archeologica-di-nervia",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sabap-rm-met.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.archeobologna.beniculturali.it/veleia/index.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.bsts.librari.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://ambientesa.beniculturali.it/BAP/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sustinenteonline.it/sacchetta/parrannunciacastello.htm",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.museoascolisatriano.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.tavernalamiacitta.it/?option=com_content&view=article&id=19",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.colosseo.beniculturali.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://museo-civico-beata-diana-giuntini.business.site/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.palazzobernardinimatera.it/it/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.istitutoellenico.org/english/museo/index.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://musei.puglia.beniculturali.it/musei/parco-archeologico-di-monte-sannace/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://polomusealetoscana.beniculturali.it/index.php?it/198/firenze-maf-museo-archeologico-nazionale",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.pescara.it/internet/index.php?codice=147&idnews=7166",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.regione.sicilia.it/beniculturali/dirbenicult/database/page_musei/pagina_musei.asp?ID=51&IdSito=62",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sardegnacultura.it/j/v/253?s=20719&v=2&c=2565&c1=2617&t=1",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.comune.pievedicento.bo.it/scoprire-pieve/museo-della-canapa",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.fondazionecarifano.it/Progetti/palazzo_bracci_pagani/palazzo_bracci_pagani_fano.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.coptur.net/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sabap.fvg.beniculturali.it/soprintendenza/aree-archeologiche/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.dersut.it/museo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.castellodisancristoforo.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://sites.smu.edu/abroad/poggio/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.amicidelgondolin.it/museo/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.sardegnacultura.it/j/v/253?s=20945&v=2&c=2658&c1=2628&t=1",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.palazzogattini.it/it/home/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.fondazionecarifano.it/Quadreria/Quadreria.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.querinistampalia.org/eng/museum.php",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.soprintendenzaspecialeroma.it/schede/casa-bellezza_2973/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesipinerolo.it/Parrocchie.asp?src=D&nId=999&nTab=5&id=30",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesimessina.it/duomo/index.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.capitolium.org/eng/fori/cesare.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.clarissegrosseto.it/gianfranco-luzzetti-collezione",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.tombesitrecci.it/it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesialessandria.it/DynamicPage.aspx?id=91",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.palazzocolombi.com/home.php",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.museomontelupo.it/villa-romana-del-vergigno-parco-archeologico-naturalistico/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www2.museodiocesanovicenza.it/it/museo/museo-e-territorio/area-archeologica-della-cattedrale/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.operaduomo.siena.it/museo.htm",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.asf.toscana.it/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.palazzodeipio.it/imusei/Sezione.jsp?idSezione=33",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://cir.campania.beniculturali.it/archeocalatia/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.coopistelai.com/",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.polomusealetoscana.beniculturali.it/index.php?it/185/firenze-villa-medicea-della-petraia",
+      "motivo": "dominio inesistente (confermato da Google e Cloudflare) (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://museitoscana.cultura.gov.it/luoghi_della_cultura/museo_nazionale_di_palazzo_reale/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.marina.difesa.it/cosa-facciamo/per-la-cultura/musei/SalaStorica/Pagine/default.aspx",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.comune.francofonte.sr.it/Turismo%20e%20Cultura_file/page0002.htm",
+      "motivo": "HTTP 410 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "https://www.museicastiglionfiorentino.it/la-pinacoteca/",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    },
+    {
+      "url": "http://www.diocesimassamarittima.it/home_diocesi/diocesi/00000048_Cattedrale_di_San_Cerbone.html",
+      "motivo": "HTTP 404 (controllo automatico 2026-12-08)"
+    }
   ]
 }
