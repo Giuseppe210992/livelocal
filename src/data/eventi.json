@@ -586382,5 +586382,437 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-08",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "magia-nel-borgo-itri",
+    "titolo": "Magia nel Borgo",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T15:00",
+    "fine": "2026-12-13T18:00",
+    "luogo": "Cavea del Castello Medievale",
+    "indirizzo": "Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio dedicato ai bambini e alle famiglie con show di bolle di sapone, animazione, Castello di Ghiaccio in stile Frozen, personaggi delle favole e truccabimbi gratuito.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "SAI",
+    "fonti": [
+      {
+        "nome": "@comune_itri",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgpubaKjo6Q",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "realizzazione-quadro-floreale-per-le-infiorate-itri",
+    "titolo": "Realizzazione quadro floreale per le infiorate",
+    "categoria": "mostra",
+    "inizio": "2026-12-13T07:00",
+    "fine": null,
+    "luogo": "Corte del Comune",
+    "indirizzo": "Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "La Pro Loco di Itri realizzerà un quadro floreale per celebrare il riconoscimento UNESCO delle infiorate, tradizione locale legata al Corpus Domini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco di Itri",
+    "fonti": [
+      {
+        "nome": "@comune_itri",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgpDp01iI1c",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-di-solidarieta-5-edizione-leverano",
+    "titolo": "Natale di Solidarietà – 5ª edizione",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-11T16:30",
+    "fine": null,
+    "luogo": "Piazza della Costituzione",
+    "indirizzo": "Leverano",
+    "cap": null,
+    "comune": "075037",
+    "frazione": null,
+    "lat": 40.29083,
+    "lon": 17.97069,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di festa dedicato alla comunità con mercatini di solidarietà, laboratori creativi, letture, spettacoli di giocoleria e magia, danza e mascotte. Lo spettacolo si conclude con il mago e ventriloquo Eros.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Leverano",
+    "fonti": [
+      {
+        "nome": "@comune_leverano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgpnPhtjZfP",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lugi-mariano-guarda-che-non-sono-io-leverano",
+    "titolo": "Lugi Mariano – Guarda che non sono io",
+    "categoria": "concerto",
+    "inizio": "2026-12-10T20:00",
+    "fine": null,
+    "luogo": "Teatro Comunale",
+    "indirizzo": "Leverano",
+    "cap": null,
+    "comune": "075037",
+    "frazione": null,
+    "lat": 40.29083,
+    "lon": 17.97069,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto-omaggio di Lugi Mariano all’universo musicale e poetico di Francesco De Gregori. Un viaggio attraverso canzoni che hanno attraversato generazioni e segnato la cultura musicale italiana.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comune_leverano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgpSai7CCmR",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "inaugurazione-pista-di-pattinaggio-sul-ghiaccio-cesano-boscone",
+    "titolo": "Inaugurazione pista di pattinaggio sul ghiaccio",
+    "categoria": "sport",
+    "inizio": "2026-12-08T16:00",
+    "fine": null,
+    "luogo": "Giardini della Costituzione",
+    "indirizzo": "Cesano Boscone",
+    "cap": null,
+    "comune": "015074",
+    "frazione": null,
+    "lat": 45.44125,
+    "lon": 9.08719,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione della pista di pattinaggio sul ghiaccio con festa e merenda per celebrare l'apertura della stagione invernale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cesano Boscone",
+    "fonti": [
+      {
+        "nome": "@comune.cesano.boscone",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgpIM-pgGNj",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bancarelle-di-hobbisti-artigiani-e-street-food-cesano-boscone",
+    "titolo": "Bancarelle di hobbisti, artigiani e street food",
+    "categoria": "mercatino",
+    "inizio": "2026-12-08T10:00",
+    "fine": "2026-12-08T18:30",
+    "luogo": "Centro storico",
+    "indirizzo": "via Dante e via Pogliani",
+    "cap": null,
+    "comune": "015074",
+    "frazione": null,
+    "lat": 45.44125,
+    "lon": 9.08719,
+    "coordinateApprossimate": true,
+    "descrizione": "Bancarelle di hobbisti, artigiani e street food nel centro storico, parte delle iniziative natalizie organizzate dall'associazione Rione La Corte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Rione La Corte",
+    "fonti": [
+      {
+        "nome": "@comune.cesano.boscone",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgkS8IXABhA",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-di-natale-casalpoglio-castel-goffredo",
+    "titolo": "Mercatino di Natale - Casalpoglio",
+    "categoria": "mercatino",
+    "inizio": "2026-12-13T09:00",
+    "fine": "2026-12-13T18:00",
+    "luogo": "Casalpoglio",
+    "indirizzo": "Castel Goffredo",
+    "cap": null,
+    "comune": "020015",
+    "frazione": null,
+    "lat": 45.29613,
+    "lon": 10.47835,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di Natale nella frazione di Casalpoglio. Nel pomeriggio è prevista la Camminata dei Babbi Natale con partenza alle 15:00 e rientro alle 15:45. La partecipazione alla camminata è gratuita e include la merenda all'arrivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Castel Goffredo",
+    "fonti": [
+      {
+        "nome": "@comune.castelgoffredo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgnjhHDBimz",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-magica-stanza-di-natale-laboratorio-ed-ufficio-postale-di-babbo-nat-minturno",
+    "titolo": "La magica stanza di Natale. Laboratorio ed ufficio postale di Babbo Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-08T16:30",
+    "fine": null,
+    "luogo": "Castello di Minturno, Corte",
+    "indirizzo": "Castello di Minturno, Corte",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per bambini e ufficio postale di Babbo Natale nel contesto del calendario natalizio al Castello. Ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comune.di.minturno",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgr0flfCPJV",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "creiamo-il-portacandele-natalizio-minturno",
+    "titolo": "Creiamo il portacandele Natalizio",
+    "categoria": "bambini",
+    "inizio": "2026-12-08T17:00",
+    "fine": "2026-12-08T19:00",
+    "luogo": "Castello di Minturno, Aula Lab",
+    "indirizzo": "Castello di Minturno, Aula Lab",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio di ceramica a cura di Alessandra Fedele per creare portacandele natalizi. Ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Alessandra Fedele",
+    "fonti": [
+      {
+        "nome": "@comune.di.minturno",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgr0flfCPJV",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "maddaloni-ricorda-franco-lombardi-a-vent-anni-dalla-scomparsa-maddaloni",
+    "titolo": "Maddaloni ricorda Franco Lombardi – A vent'anni dalla scomparsa",
+    "categoria": "conferenza",
+    "inizio": "2026-12-19T17:00",
+    "fine": null,
+    "luogo": "Convitto Nazionale Giordano Bruno",
+    "indirizzo": "Via San Francesco d'Assisi, 119",
+    "cap": null,
+    "comune": "061048",
+    "frazione": null,
+    "lat": 41.02567,
+    "lon": 14.39128,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro commemorativo dedicato alla figura di Franco Lombardi a vent'anni dalla sua scomparsa, con testimonianze di familiari, istituzioni e protagonisti della vita politica locale per ricordare il suo impegno civile.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Maddaloni",
+    "fonti": [
+      {
+        "nome": "@comune.maddaloni.ce",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgpd_3aFouK",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bertu-di-san-lorenzo-e-arrosto-irlandese-con-polenta-taragna-fara-gera-d-adda",
+    "titolo": "Bertù di San Lorenzo e Arrosto Irlandese con Polenta Taragna",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-12T20:30",
+    "fine": null,
+    "luogo": "Pora Cà",
+    "indirizzo": "Via Abele Crespi 1225",
+    "cap": null,
+    "comune": "016096",
+    "frazione": null,
+    "lat": 45.539307,
+    "lon": 9.530256,
+    "coordinateApprossimate": false,
+    "descrizione": "Cena della tradizione bergamasca con Bertù di San Lorenzo, burro fuso, salvia e pancetta, seguita da arrosto di manzo irlandese con polenta taragna. Bevande incluse.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 24
+    },
+    "prenotazione": null,
+    "organizzatore": "Pora Cà",
+    "fonti": [
+      {
+        "nome": "Pora Cà",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgo_A5Ml7yL",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bertu-di-san-lorenzo-e-arrosto-irlandese-con-polenta-taragna-fara-gera-d-adda-13-12",
+    "titolo": "Bertù di San Lorenzo e Arrosto Irlandese con Polenta Taragna",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-13T12:30",
+    "fine": null,
+    "luogo": "Pora Cà",
+    "indirizzo": "Via Abele Crespi 1225",
+    "cap": null,
+    "comune": "016096",
+    "frazione": null,
+    "lat": 45.539307,
+    "lon": 9.530256,
+    "coordinateApprossimate": false,
+    "descrizione": "Pranzo della tradizione bergamasca con Bertù di San Lorenzo, burro fuso, salvia e pancetta, seguita da arrosto di manzo irlandese con polenta taragna. Bevande incluse.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 24
+    },
+    "prenotazione": null,
+    "organizzatore": "Pora Cà",
+    "fonti": [
+      {
+        "nome": "Pora Cà",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgo_A5Ml7yL",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "casonsei-artigianali-e-arrosto-irlandese-con-polenta-taragna-fara-gera-d-adda",
+    "titolo": "Casonsei Artigianali e Arrosto Irlandese con Polenta Taragna",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-11T20:30",
+    "fine": null,
+    "luogo": "Pora Cà",
+    "indirizzo": "Via Abele Crespi 1225",
+    "cap": null,
+    "comune": "016096",
+    "frazione": null,
+    "lat": 45.539307,
+    "lon": 9.530256,
+    "coordinateApprossimate": false,
+    "descrizione": "Cena con casonsei artigianali al burro fuso, salvia, pancetta e grana, e arrosto di manzo irlandese con polenta taragna. Bevande incluse.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 24
+    },
+    "prenotazione": null,
+    "organizzatore": "Pora Cà",
+    "fonti": [
+      {
+        "nome": "Pora Cà",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgo-_eLjpbi",
+        "consultata": "2026-12-08"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-08",
+    "inseritoDa": "consegna"
   }
 ]
