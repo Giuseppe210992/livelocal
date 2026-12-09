@@ -603922,5 +603922,601 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-09",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "una-notte-per-faber-teatro-tenda-arezzo-arezzo",
+    "titolo": "Una Notte Per Faber Teatro Tenda - Arezzo",
+    "categoria": "concerto",
+    "inizio": "2027-02-26T21:00",
+    "fine": "2027-02-26T23:00",
+    "luogo": "Teatro Tenda",
+    "indirizzo": "Arezzo",
+    "cap": null,
+    "comune": "051002",
+    "frazione": null,
+    "lat": 43.44506,
+    "lon": 11.90426,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento musicale dedicato a Fabrizio De André, intitolato 'Una Notte Per Faber'. Si terrà al Teatro Tenda di Arezzo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Arezzo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/toscana/arezzo/arezzo",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-importanza-di-chiamarsi-ernesto-udine",
+    "titolo": "L'Importanza Di Chiamarsi Ernesto",
+    "categoria": "teatro",
+    "inizio": "2026-12-18T20:30",
+    "fine": "2026-12-18T22:30",
+    "luogo": "Udine",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale tratto dall'opera di Eduardo De Filippo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Udine",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/friuli-venezia-giulia/udine/udine",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "viii-rassegna-biennale-libro-d-artista-udine",
+    "titolo": "VIII Rassegna Biennale Libro D'artista",
+    "categoria": "mostra",
+    "inizio": "2026-12-12T10:00",
+    "fine": "2026-12-12T18:00",
+    "luogo": "Udine",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata al libro d'artista, con esposizione di opere e pubblicazioni artistiche.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Udine",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/friuli-venezia-giulia/udine/udine",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "viktoria-mullova-alasdair-beatson-pesaro",
+    "titolo": "Viktoria Mullova & Alasdair Beatson",
+    "categoria": "concerto",
+    "inizio": "2026-12-10T21:00",
+    "fine": "2026-12-10T23:00",
+    "luogo": "Teatro Rossini",
+    "indirizzo": "61121 Pesaro (PU) - Italia",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Viktoria Mullova (violino) e Alasdair Beatson (pianoforte) con musiche di Beethoven, in occasione del bicentenario della morte del compositore. Tappa del tour dell'integrale delle sonate per violino e pianoforte.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 23
+    },
+    "prenotazione": null,
+    "organizzatore": "Ente Concerti di Pesaro",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Pesaro",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-viktoria-mullova-alasdair-beatson-pesaro-pu",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "kizomba-connection-day-alessandria",
+    "titolo": "Kizomba connection day",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T15:30",
+    "fine": "2026-12-13T17:30",
+    "luogo": "Discoteca The Garden",
+    "indirizzo": "Via Casale 2, San Michele",
+    "cap": null,
+    "comune": "006003",
+    "frazione": null,
+    "lat": 44.90901,
+    "lon": 8.64441,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento dedicato alla kizomba con la presenza di maestri e ospiti speciali. Include selezioni musicali a cura di DJ Drew e DJ G, offrendo un'esperienza di ballo e socialità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Discoteca The Garden",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Alessandria",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-kizomba-connection-day-alessandria-al",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "salone-italiano-delle-riviste-2026-pistoia",
+    "titolo": "Salone Italiano delle Riviste 2026",
+    "categoria": "mostra",
+    "inizio": "2026-12-11T09:00",
+    "fine": "2026-12-13T22:00",
+    "luogo": "La Cattedrale Ex Breda",
+    "indirizzo": "Via Sandro Pertini",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione dedicata al mondo editoriale riviste, organizzata dal Centro per il Libro e la Lettura. Include stand di case editrici, istituzioni culturali e redazioni, con focus su riviste digitali e testate pistoiesi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Edizioni Solfanelli",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Pistoia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-salone-italiano-delle-riviste-pistoia-11-12-13-dicembre-pt",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "candlelight-coldplay-imagine-dragons-lucca",
+    "titolo": "Candlelight: Coldplay & Imagine Dragons",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T17:30",
+    "fine": "2026-12-12T20:30",
+    "luogo": "Istituto Musicale Luigi Boccherini",
+    "indirizzo": "Via del Suffragio",
+    "cap": null,
+    "comune": "046017",
+    "frazione": null,
+    "lat": 43.86468,
+    "lon": 10.47352,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto tributo in stile candlelight che propone un repertorio misto di brani di Coldplay e Imagine Dragons, suonato da un pianista solista in un ambiente illuminato a candele. L'evento si svolge all'interno dell'auditorium dell'Istituto Musicale Luigi Boccherini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fever",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lucca",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-candlelight-coldplay-vs-imagine-dragons-3-2",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "candlelight-dalla-vasco-battisti-e-altri-cantautori-italiani-lucca",
+    "titolo": "Candlelight: Dalla, Vasco, Battisti e altri cantautori italiani",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T19:30",
+    "fine": "2026-12-12T20:30",
+    "luogo": "Istituto Musicale Luigi Boccherini",
+    "indirizzo": "Via del Suffragio",
+    "cap": null,
+    "comune": "046017",
+    "frazione": null,
+    "lat": 43.86468,
+    "lon": 10.47352,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacle musicale candlelight dedicato ai classici della canzone italiana, con un programma che include brani di Lucio Dalla, Vasco Rossi, Fabrizio De André e altri cantautori. L'esibizione è affidata a un pianista solista e si svolge nell'auditorium dell'istituto musicale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fever",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lucca",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-candlelight-dalla-vasco-battisti-e-altri-cantautori-italiani",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "candlelight-ennio-morricone-e-altre-colonne-sonore-lucca",
+    "titolo": "Candlelight: Ennio Morricone e altre colonne sonore",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T19:30",
+    "fine": "2026-12-13T22:30",
+    "luogo": "Istituto Musicale Luigi Boccherini",
+    "indirizzo": "Via del Suffragio",
+    "cap": null,
+    "comune": "046017",
+    "frazione": null,
+    "lat": 43.86468,
+    "lon": 10.47352,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto candlelight dedicato alla musica per il cinema, con particolare focus sulle colonne sonore di Ennio Morricone. Il programma include temi celebri come quelli de Il Buono, il Brutto e il Cattivo, Cinema Paradiso e Novecento, eseguiti al pianoforte solista.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fever",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lucca",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-candlelight-tributo-a-ennio-morricone-2",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "passeggiata-inclusiva-accessibile-lungo-l-acquedotto-nottolini-alla-sc-lucca",
+    "titolo": "Passeggiata inclusiva accessibile Lungo l'Acquedotto Nottolini alla scoperta delle erbe spontanee",
+    "categoria": "bambini",
+    "inizio": "2026-12-19T10:00",
+    "fine": "2026-12-19T12:00",
+    "luogo": "Lungo l'Acquedotto Nottolini",
+    "indirizzo": "Lucca",
+    "cap": null,
+    "comune": "046017",
+    "frazione": null,
+    "lat": 43.86468,
+    "lon": 10.47352,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata inclusiva e accessibile lungo l'Acquedotto Nottolini dedicata alla scoperta delle erbe spontanee. L'attività è pensata per essere fruibile da tutti, con un focus sulla natura e sull'educazione ambientale nel contesto urbano di Lucca.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lucca",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/toscana/lucca/lucca",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "normale-in-jazz-il-cantico-delle-creature-con-giovanni-guidi-e-annibal-pisa",
+    "titolo": "Normale in Jazz Il Cantico delle Creature - Con Giovanni Guidi e Annibale Pavone",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T21:00",
+    "fine": "2026-12-11T23:00",
+    "luogo": "Sala Azzurra, Palazzo della Carovana",
+    "indirizzo": "Piazza dei Cavalieri, 3",
+    "cap": null,
+    "comune": "050026",
+    "frazione": null,
+    "lat": 43.67225,
+    "lon": 10.35417,
+    "coordinateApprossimate": true,
+    "descrizione": "Reading musicale ideato da Giovanni Guidi che intreccia composizioni originali al pianoforte con la voce recitante di Annibale Pavone. Il percorso esplora il Cantico delle Creature e testi di altri autori, affrontando temi come la natura, la fraternità e l'armonia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Toscana Produzione",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Pisa",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-normale-in-jazz-il-cantico-delle-creature-con-giovanni-guidi-e-annibale-pavone-pisa-pi",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "richie-hawtin-duel-club-pozzuoli",
+    "titolo": "Richie Hawtin - Duel Club",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T20:00",
+    "fine": "2026-12-13T22:00",
+    "luogo": "Suits & Residence Hotel",
+    "indirizzo": "Via Antiniana, 19",
+    "cap": null,
+    "comune": "063060",
+    "frazione": null,
+    "lat": 40.85018,
+    "lon": 14.10241,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica elettronica con Richie Hawtin, figura influente della club culture mondiale. Il live set unisce ricerca sonora, tecnologia e visione in prima serata presso il Duel Club.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Duel Club",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Pozzuoli",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-richie-hawtin-duel-club-pozzuoli-na",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "treviso-suona-mia-martini-gran-concerto-al-teatro-sant-anna-treviso",
+    "titolo": "Treviso suona Mia Martini Gran Concerto al Teatro Sant'Anna",
+    "categoria": "concerto",
+    "inizio": "2027-03-19T21:00",
+    "fine": "2027-03-19T23:00",
+    "luogo": "Teatro Sant'Anna",
+    "indirizzo": "Viale Brigata Treviso, 16",
+    "cap": null,
+    "comune": "026086",
+    "frazione": null,
+    "lat": 45.66365,
+    "lon": 12.22761,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dedicato a Mia Martini, con una rilettura che esplora il suo repertorio, dai grandi successi alle canzoni meno note, per riscoprire le storie e le emozioni raccontate dalla cantante romana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Temporary Band",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Treviso",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/treviso",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gdf-with-herba-mate-rudhen-tv-eye-treviso-treviso",
+    "titolo": "Gdf With Herba Mate Rudhen - Tv Eye Treviso",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T21:00",
+    "fine": "2026-12-11T23:00",
+    "luogo": "Tv Eye Treviso",
+    "indirizzo": "Treviso",
+    "cap": null,
+    "comune": "026086",
+    "frazione": null,
+    "lat": 45.66365,
+    "lon": 12.22761,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della serata Gdf featuring Herba Mate e Rudhen. Appuntamento musicale in un locale di Treviso durante la serata di venerdì.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Tv Eye Treviso",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Treviso",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/treviso",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "letture-di-natale-e-accensione-dell-albero-treviso",
+    "titolo": "Letture di Natale e accensione dell'albero",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-09T17:00",
+    "fine": "2026-12-09T19:00",
+    "luogo": "Centro storico",
+    "indirizzo": "Treviso",
+    "cap": null,
+    "comune": "026086",
+    "frazione": null,
+    "lat": 45.66365,
+    "lon": 12.22761,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia di lettura natalizia seguita dall'accensione dell'albero di Natale. Momento pubblico che apre il periodo delle festività a Treviso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Treviso",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Treviso",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/treviso",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-esclusiva-alle-aule-storiche-dell-universita-di-pavia-pavia-13-12",
+    "titolo": "Visita esclusiva alle AULE STORICHE dell'UNIVERSITÀ di Pavia",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-13T15:00",
+    "fine": "2026-12-13T17:00",
+    "luogo": "Cortile delle Statue",
+    "indirizzo": "27100 Pavia (PV)",
+    "cap": null,
+    "comune": "018110",
+    "frazione": null,
+    "lat": 45.19776,
+    "lon": 9.16492,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alle aule storiche settecentesche del Palazzo centrale dell'Università di Pavia, tra cui Aula Volta, Aula Scarpa e Aula Foscolo, con guida turistica abilitata.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 13
+    },
+    "prenotazione": null,
+    "organizzatore": "Lombardia Segreta",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Pavia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-visita-esclusiva-alle-aule-storiche-delluniversita-di-pavia-pv-4",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "exciter-s-depeche-mode-tribute-fiumicino",
+    "titolo": "Exciter's - Depeche Mode Tribute",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T22:15",
+    "fine": "2026-12-12T00:15",
+    "luogo": "La Grooveria",
+    "indirizzo": "Pista ciclabile Ponte della Scafa - mare - 00054 Fiumicino (RM)",
+    "cap": null,
+    "comune": "058120",
+    "frazione": null,
+    "lat": 41.88765,
+    "lon": 12.22823,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo live del tributo Exciter's dedicato alla Depeche Mode, con ingresso libero. La location La Grooveria offre servizio food con panini e frittura di calamari.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Rockin'Lovers, EXCITER'S (Official), La Grooveria",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Fiumicino",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-exciters-depeche-mode-tribute-live-in-la-grooveria-fiumicino-rm",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rocket-queen-guns-n-roses-tribute-band-fiumicino",
+    "titolo": "Rocket Queen - Guns N' Roses Tribute Band",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T22:00",
+    "fine": "2026-12-13T00:00",
+    "luogo": "La Grooveria",
+    "indirizzo": "Pista ciclabile Ponte della Scafa - mare - 00054 Fiumicino (RM)",
+    "cap": null,
+    "comune": "058120",
+    "frazione": null,
+    "lat": 41.88765,
+    "lon": 12.22823,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del tributo Rocket Queen dedicato ai Guns N' Roses, con ingresso libero. La serata si tiene presso La Grooveria, con possibilità di cenare panini e frittura di mare.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Rockin'Lovers, La Grooveria",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Fiumicino",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-rocket-queen-guns-n-roses-tribute-band-fiumicino-rm",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
   }
 ]
