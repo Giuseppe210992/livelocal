@@ -600254,5 +600254,467 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-09",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gospel-melodees-santa-margherita-ligure",
+    "titolo": "Concerto gospel dei Gospel Melodees",
+    "categoria": "concerto",
+    "inizio": "2026-12-11",
+    "fine": null,
+    "luogo": "Chiesa di San Siro",
+    "indirizzo": "Chiesa di San Siro, Santa Margherita Ligure",
+    "cap": null,
+    "comune": "010054",
+    "frazione": null,
+    "lat": 44.32972,
+    "lon": 9.19646,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel nella rassegna natalizia di Santa Margherita Ligure.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Santa Margherita Ligure",
+    "fonti": [
+      {
+        "nome": "Prima il Levante (programma del Comune di Santa Margherita Ligure)",
+        "tipo": "stampa",
+        "url": "https://primaillevante.it/tempo-libero/natale-a-santa-oltre-90-eventi-tra-magia-musica-e-tradizione/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "pancoscultura-fernanda-pivano-santa-margherita-ligure",
+    "titolo": "Inaugurazione della «pancoscultura» dedicata a Fernanda Pivano",
+    "categoria": "mostra",
+    "inizio": "2026-12-23",
+    "fine": null,
+    "luogo": "Passeggiata Fernanda Pivano",
+    "indirizzo": "Passeggiata Fernanda Pivano, Santa Margherita Ligure",
+    "cap": null,
+    "comune": "010054",
+    "frazione": null,
+    "lat": 44.32972,
+    "lon": 9.19646,
+    "coordinateApprossimate": true,
+    "descrizione": "Opera permanente con installazione luminosa a cura di Marco Nereo Rotelli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Santa Margherita Ligure",
+    "fonti": [
+      {
+        "nome": "Prima il Levante (programma del Comune di Santa Margherita Ligure)",
+        "tipo": "stampa",
+        "url": "https://primaillevante.it/tempo-libero/natale-a-santa-oltre-90-eventi-tra-magia-musica-e-tradizione/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "confeugo-santa-margherita-ligure",
+    "titolo": "Confeugo",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-28",
+    "fine": null,
+    "luogo": "Santa Margherita Ligure",
+    "indirizzo": "Santa Margherita Ligure",
+    "cap": null,
+    "comune": "010054",
+    "frazione": null,
+    "lat": 44.32972,
+    "lon": 9.19646,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale Confeugo ligure.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Santa Margherita Ligure",
+    "fonti": [
+      {
+        "nome": "Prima il Levante (programma del Comune di Santa Margherita Ligure)",
+        "tipo": "stampa",
+        "url": "https://primaillevante.it/tempo-libero/natale-a-santa-oltre-90-eventi-tra-magia-musica-e-tradizione/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "santa-s-christmas-parade-santa-margherita-ligure",
+    "titolo": "Santa's Christmas Parade",
+    "categoria": "bambini",
+    "inizio": "2026-12-29",
+    "fine": null,
+    "luogo": "Santa Margherita Ligure",
+    "indirizzo": "Santa Margherita Ligure",
+    "cap": null,
+    "comune": "010054",
+    "frazione": null,
+    "lat": 44.32972,
+    "lon": 9.19646,
+    "coordinateApprossimate": true,
+    "descrizione": "Parata con il Grande Elfo su un sidecar, Cigni Giganti e Snowballs colorate.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Santa Margherita Ligure",
+    "fonti": [
+      {
+        "nome": "Prima il Levante (programma del Comune di Santa Margherita Ligure)",
+        "tipo": "stampa",
+        "url": "https://primaillevante.it/tempo-libero/natale-a-santa-oltre-90-eventi-tra-magia-musica-e-tradizione/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-capodanno-bacchetti-bidoli-santa-margherita-ligure",
+    "titolo": "Concerto di Capodanno con Andrea Bacchetti e Alessio Bidoli",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Villa Durazzo",
+    "indirizzo": "Villa Durazzo, Santa Margherita Ligure",
+    "cap": null,
+    "comune": "010054",
+    "frazione": null,
+    "lat": 44.32972,
+    "lon": 9.19646,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto per pianoforte e violino a Villa Durazzo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Santa Margherita Ligure",
+    "fonti": [
+      {
+        "nome": "Prima il Levante (programma del Comune di Santa Margherita Ligure)",
+        "tipo": "stampa",
+        "url": "https://primaillevante.it/tempo-libero/natale-a-santa-oltre-90-eventi-tra-magia-musica-e-tradizione/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "befana-s-day-santa-margherita-ligure",
+    "titolo": "Befana's Day",
+    "categoria": "bambini",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Santa Margherita Ligure",
+    "indirizzo": "Santa Margherita Ligure",
+    "cap": null,
+    "comune": "010054",
+    "frazione": null,
+    "lat": 44.32972,
+    "lon": 9.19646,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa della Befana a chiusura del programma natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Santa Margherita Ligure",
+    "fonti": [
+      {
+        "nome": "Prima il Levante (programma del Comune di Santa Margherita Ligure)",
+        "tipo": "stampa",
+        "url": "https://primaillevante.it/tempo-libero/natale-a-santa-oltre-90-eventi-tra-magia-musica-e-tradizione/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-partita-fantasma-fulvio-damele-diano-marina",
+    "titolo": "Presentazione del libro «La partita fantasma»",
+    "categoria": "conferenza",
+    "inizio": "2026-12-10T16:00",
+    "fine": null,
+    "luogo": "Sala «Margherita Drago», Biblioteca Civica",
+    "indirizzo": "Sala «Margherita Drago», Biblioteca Civica, Diano Marina",
+    "cap": null,
+    "comune": "008027",
+    "frazione": null,
+    "lat": 43.90871,
+    "lon": 8.06954,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro di Fulvio Damele, in dialogo con Gianni Rossi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico del Lucus Bormani",
+    "fonti": [
+      {
+        "nome": "Oggi Cronaca (Museo Civico del Lucus Bormani)",
+        "tipo": "stampa",
+        "url": "https://www.oggicronaca.it/2026/12/diano-marina-sabato-5-al-via-natale-a-palazzo-del-parco-2026-un-mese-tra-accensione-delle-luci-mostre-libri-e-visite-guidate/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "oltremare-raffaele-rossi-diano-marina",
+    "titolo": "«Oltremare» di Raffaele Rossi",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-09",
+    "luogo": "Sala Mostre «Rodolfo Falchi», Palazzo del Parco",
+    "indirizzo": "Sala Mostre «Rodolfo Falchi», Palazzo del Parco, Diano Marina",
+    "cap": null,
+    "comune": "008027",
+    "frazione": null,
+    "lat": 43.90871,
+    "lon": 8.06954,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dell'artista Raffaele Rossi a cura della Civiero Art Gallery; inaugurazione il 12 dicembre alle 17.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Civiero Art Gallery",
+    "fonti": [
+      {
+        "nome": "Oggi Cronaca (Museo Civico del Lucus Bormani)",
+        "tipo": "stampa",
+        "url": "https://www.oggicronaca.it/2026/12/diano-marina-sabato-5-al-via-natale-a-palazzo-del-parco-2026-un-mese-tra-accensione-delle-luci-mostre-libri-e-visite-guidate/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-natale-dei-romani-diano-marina",
+    "titolo": "«Il Natale dei Romani»",
+    "categoria": "mostra",
+    "inizio": "2026-12-18",
+    "fine": "2027-01-09",
+    "luogo": "Palazzo del Parco",
+    "indirizzo": "Palazzo del Parco, Diano Marina",
+    "cap": null,
+    "comune": "008027",
+    "frazione": null,
+    "lat": 43.90871,
+    "lon": 8.06954,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione sulle tradizioni natalizie nell'antica Roma, con «Auguri a Palazzo del Parco» il 18 dicembre alle 15:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico del Lucus Bormani",
+    "fonti": [
+      {
+        "nome": "Oggi Cronaca (Museo Civico del Lucus Bormani)",
+        "tipo": "stampa",
+        "url": "https://www.oggicronaca.it/2026/12/diano-marina-sabato-5-al-via-natale-a-palazzo-del-parco-2026-un-mese-tra-accensione-delle-luci-mostre-libri-e-visite-guidate/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "visita-guidata-sezione-archeologica-diano-marina",
+    "titolo": "Visita guidata alla Sezione Archeologica del Museo",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-23T15:00",
+    "fine": null,
+    "luogo": "Museo Civico del Lucus Bormani",
+    "indirizzo": "Museo Civico del Lucus Bormani, Diano Marina",
+    "cap": null,
+    "comune": "008027",
+    "frazione": null,
+    "lat": 43.90871,
+    "lon": 8.06954,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla Sezione Archeologica; informazioni e prenotazioni al museo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico del Lucus Bormani",
+    "fonti": [
+      {
+        "nome": "Oggi Cronaca (Museo Civico del Lucus Bormani)",
+        "tipo": "stampa",
+        "url": "https://www.oggicronaca.it/2026/12/diano-marina-sabato-5-al-via-natale-a-palazzo-del-parco-2026-un-mese-tra-accensione-delle-luci-mostre-libri-e-visite-guidate/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "extra-omnes-visita-al-centro-storico-diano-marina",
+    "titolo": "«Extra Omnes»: visita al centro storico",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02T15:00",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Diano Marina",
+    "cap": null,
+    "comune": "008027",
+    "frazione": null,
+    "lat": 43.90871,
+    "lon": 8.06954,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla scoperta del centro storico di Diano Marina.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico del Lucus Bormani",
+    "fonti": [
+      {
+        "nome": "Oggi Cronaca (Museo Civico del Lucus Bormani)",
+        "tipo": "stampa",
+        "url": "https://www.oggicronaca.it/2026/12/diano-marina-sabato-5-al-via-natale-a-palazzo-del-parco-2026-un-mese-tra-accensione-delle-luci-mostre-libri-e-visite-guidate/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "miti-al-museo-diano-marina",
+    "titolo": "«Miti al Museo»",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T15:00",
+    "fine": null,
+    "luogo": "Museo Civico del Lucus Bormani",
+    "indirizzo": "Museo Civico del Lucus Bormani, Diano Marina",
+    "cap": null,
+    "comune": "008027",
+    "frazione": null,
+    "lat": 43.90871,
+    "lon": 8.06954,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio didattico per ragazzi e famiglie sul mondo dei miti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico del Lucus Bormani",
+    "fonti": [
+      {
+        "nome": "Oggi Cronaca (Museo Civico del Lucus Bormani)",
+        "tipo": "stampa",
+        "url": "https://www.oggicronaca.it/2026/12/diano-marina-sabato-5-al-via-natale-a-palazzo-del-parco-2026-un-mese-tra-accensione-delle-luci-mostre-libri-e-visite-guidate/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-musica-degli-angeli-e-dei-pastori-lucca",
+    "titolo": "«La musica degli Angeli e dei Pastori»",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T17:00",
+    "fine": null,
+    "luogo": "Museo Nazionale di Villa Guinigi",
+    "indirizzo": "Museo Nazionale di Villa Guinigi, Lucca",
+    "cap": null,
+    "comune": "046017",
+    "frazione": null,
+    "lat": 43.86468,
+    "lon": 10.47352,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso di immagini e musiche della tradizione natalizia con Michela Aliberti e Michele Orsi; ingresso incluso nel biglietto del museo, prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Concentus Lucensis",
+    "fonti": [
+      {
+        "nome": "La Nazione",
+        "tipo": "stampa",
+        "url": "https://www.lanazione.it/lucca/cronaca/la-meraviglia-del-natale-nei-a6a2435e",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "natale-a-palazzo-concentus-lucensis-lucca",
+    "titolo": "«Natale a Palazzo»: concerto barocco",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T16:00",
+    "fine": null,
+    "luogo": "Palazzo Mansi",
+    "indirizzo": "Palazzo Mansi, Lucca",
+    "cap": null,
+    "comune": "046017",
+    "frazione": null,
+    "lat": 43.86468,
+    "lon": 10.47352,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell'ensemble barocco Concentus Lucensis nelle sale di Palazzo Mansi; ingresso incluso nel biglietto del museo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Concentus Lucensis",
+    "fonti": [
+      {
+        "nome": "La Nazione",
+        "tipo": "stampa",
+        "url": "https://www.lanazione.it/lucca/cronaca/la-meraviglia-del-natale-nei-a6a2435e",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
   }
 ]
