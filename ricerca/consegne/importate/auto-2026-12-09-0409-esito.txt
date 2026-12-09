@@ -1,0 +1,7 @@
+Consegna auto-2026-12-09-0409.txt: 6 eventi letti, 3 validi, 3 scartati.
+  ok   2026-12-08 uffic Festività Natalizie 2026
+  ok   2026-11-27 uffic Arriva il Natale a Piombino
+  ok   2026-12-07 uffic Natale prime
+  KO   Mercatino della Solidarietà 2026 → già finito; doppione di un evento già presente (stesso titolo e data)
+  KO   Omaggio floreale alla Colonna Mariana in Largo Margherita → già finito; doppione di un evento già presente (stesso titolo e data); doppione di «Omaggio floreale alla Colonna Mariana in Largo Margherita» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   La Pesca: ieri, oggi, domani → durata oltre 13 mesi: controlla gli anni; inizio di oltre 13 mesi fa: controlla l'anno
