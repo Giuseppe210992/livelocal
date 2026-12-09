@@ -604684,5 +604684,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-09",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "babbo-natale-nelle-scuole-mendicino",
+    "titolo": "Babbo Natale nelle scuole",
+    "categoria": "bambini",
+    "inizio": "2026-12-19",
+    "fine": "2026-12-19",
+    "luogo": "Scuole del territorio comunale di Mendicino",
+    "indirizzo": "Scuole del territorio comunale di Mendicino",
+    "cap": null,
+    "comune": "078079",
+    "frazione": null,
+    "lat": 39.25373,
+    "lon": 16.17475,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata di animazione dedicata a circa 600 alunni, con la partecipazione di Babbo Natale e altri personaggi fantastici, organizzata dall'Amministrazione Comunale per le scuole del territorio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione Comunale di Mendicino",
+    "fonti": [
+      {
+        "nome": "Comune di Mendicino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.mendicino.cs.it/vivere-il-comune/eventi",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-a-cefalu-e-castelbuono-torregrotta",
+    "titolo": "Visita a Cefalù e Castelbuono",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Polo Servizi",
+    "indirizzo": "via Verga",
+    "cap": null,
+    "comune": "083098",
+    "frazione": null,
+    "lat": 38.20072,
+    "lon": 15.3519,
+    "coordinateApprossimate": true,
+    "descrizione": "Gita organizzata dal Comune per ragazzi e adulti alla volta di Cefalù e Castelbuono, dedicata alla scoperta di arte, storia e tradizioni siciliane.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Torregrotta",
+    "fonti": [
+      {
+        "nome": "Comune di Torregrotta",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.torregrotta.me.it/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
   }
 ]
