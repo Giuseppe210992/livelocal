@@ -605015,5 +605015,139 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-09",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-al-pin-karaoke-e-festa-la-spezia",
+    "titolo": "Capodanno al PIN – Karaoke e festa",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "PIN La Spezia",
+    "indirizzo": "Viale Italia",
+    "cap": null,
+    "comune": "011015",
+    "frazione": null,
+    "lat": 44.103026,
+    "lon": 9.824165,
+    "coordinateApprossimate": false,
+    "descrizione": "Serata di Capodanno con karaoke collettivo condotto da Ariele Frizzante, accompagnato da Chiara Vergassola e il Corpo di ballo del PIN, seguita da DJ Momo. Cena e pacchetti disponibili.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "PIN La Spezia",
+    "fonti": [
+      {
+        "nome": "PIN La Spezia",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgI23ayDQdS",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "weld-tributo-a-neil-young-brescia",
+    "titolo": "WELD – TRIBUTO A NEIL YOUNG",
+    "categoria": "concerto",
+    "inizio": "2026-12-10T20:00",
+    "fine": "2026-12-10T23:00",
+    "luogo": "Antica Birreria Wuhrer",
+    "indirizzo": "Viale della Bornata 46",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.528084,
+    "lon": 10.255906,
+    "coordinateApprossimate": false,
+    "descrizione": "Spettacolo musicale tributo a Neil Young a cura della formazione Weld, in programma giovedì 10 dicembre presso il locale. L'apertura della sala è prevista per le ore 20:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Antica Birreria Wuhrer",
+    "fonti": [
+      {
+        "nome": "Antica Birreria Wuhrer",
+        "tipo": "organizzatore",
+        "url": "https://anticabirreria.it/event",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aperifilm-al-nox-capraia-e-limite",
+    "titolo": "AperiFilm al Nox",
+    "categoria": "mostra",
+    "inizio": "2026-12-13T19:00",
+    "fine": null,
+    "luogo": "Nox&Hop",
+    "indirizzo": "Viale Ivo Montagni 190",
+    "cap": null,
+    "comune": "048008",
+    "frazione": null,
+    "lat": 43.736858,
+    "lon": 10.963938,
+    "coordinateApprossimate": false,
+    "descrizione": "Serata cinematografica con aperitivo a tema e drink a scelta. La proiezione è accompagnata da un rinfresco legato al film scelto, organizzato in collaborazione con Il Culturale e altri enti culturali.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 12
+    },
+    "prenotazione": null,
+    "organizzatore": "Nox&Hop",
+    "fonti": [
+      {
+        "nome": "Nox&Hop",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgnsFZQNdXo",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cena-e-quizzone-capodanno-capraia-e-limite",
+    "titolo": "Cena e Quizzone Capodanno",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31T19:30",
+    "fine": null,
+    "luogo": "Nox&Hop",
+    "indirizzo": "Viale Ivo Montagni 190",
+    "cap": null,
+    "comune": "048008",
+    "frazione": null,
+    "lat": 43.736858,
+    "lon": 10.963938,
+    "coordinateApprossimate": false,
+    "descrizione": "Cena tematica con cinque portate ispirate agli arcani maggiori. Include entree, drink di benvenuto, acqua, vino e spumante a mezzanotte. Segue un quizzone per ricapitolare l'anno 2026.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 60
+    },
+    "prenotazione": null,
+    "organizzatore": "Nox&Hop",
+    "fonti": [
+      {
+        "nome": "Nox&Hop",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgX88--tdxl",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "consegna"
   }
 ]
