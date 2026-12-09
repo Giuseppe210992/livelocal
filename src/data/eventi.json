@@ -597182,5 +597182,236 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-09",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "lucia-che-porta-i-doni-altamura",
+    "titolo": "Lucia che porta i doni",
+    "categoria": "bambini",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Chiesa di Santa Croce",
+    "indirizzo": "Chiesa di Santa Croce, Altamura",
+    "cap": null,
+    "comune": "072004",
+    "frazione": null,
+    "lat": 40.85973,
+    "lon": 16.55034,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo per bambini e famiglie di e con Roberto Corradino, nel programma «Un Magico Natale 2026».",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roberto Corradino",
+    "fonti": [
+      {
+        "nome": "AltamuraLive (programma «Un Magico Natale 2026»)",
+        "tipo": "stampa",
+        "url": "https://altamuralive.it/2026/12/04/un-magico-natale-2026-il-programma-delle-feste-ad-altamura/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "canti-d-avvento-e-d-allegrezza-altamura",
+    "titolo": "Canti d'Avvento e d'Allegrezza",
+    "categoria": "concerto",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Chiesa di Santa Chiara",
+    "indirizzo": "Chiesa di Santa Chiara, Altamura",
+    "cap": null,
+    "comune": "072004",
+    "frazione": null,
+    "lat": 40.85973,
+    "lon": 16.55034,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto con Maria Moramarco, Luigi Bolognese, Francesco Marcello Sette e Nico Berardi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Altamura",
+    "fonti": [
+      {
+        "nome": "AltamuraLive (programma «Un Magico Natale 2026»)",
+        "tipo": "stampa",
+        "url": "https://altamuralive.it/2026/12/04/un-magico-natale-2026-il-programma-delle-feste-ad-altamura/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "racconti-dell-avvento-altamura",
+    "titolo": "Racconti dell'Avvento",
+    "categoria": "bambini",
+    "inizio": "2026-12-20",
+    "fine": null,
+    "luogo": "Chiesa di Santa Croce",
+    "indirizzo": "Chiesa di Santa Croce, Altamura",
+    "cap": null,
+    "comune": "072004",
+    "frazione": null,
+    "lat": 40.85973,
+    "lon": 16.55034,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di racconti per bambini e famiglie di Roberto Corradino.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roberto Corradino",
+    "fonti": [
+      {
+        "nome": "AltamuraLive (programma «Un Magico Natale 2026»)",
+        "tipo": "stampa",
+        "url": "https://altamuralive.it/2026/12/04/un-magico-natale-2026-il-programma-delle-feste-ad-altamura/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "christmas-in-gospel-vox-libera-altamura",
+    "titolo": "Christmas in Gospel",
+    "categoria": "concerto",
+    "inizio": "2026-12-24T18:00",
+    "fine": null,
+    "luogo": "Piazza Duomo",
+    "indirizzo": "Piazza Duomo, Altamura",
+    "cap": null,
+    "comune": "072004",
+    "frazione": null,
+    "lat": 40.85973,
+    "lon": 16.55034,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale in piazza a cura di Vox Libera.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Vox Libera",
+    "fonti": [
+      {
+        "nome": "AltamuraLive (programma «Un Magico Natale 2026»)",
+        "tipo": "stampa",
+        "url": "https://altamuralive.it/2026/12/04/un-magico-natale-2026-il-programma-delle-feste-ad-altamura/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-della-nativita-theatre-s-shadows-altamura",
+    "titolo": "Concerto della Natività",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T20:30",
+    "fine": null,
+    "luogo": "Chiesa di Santa Maria della Consolazione",
+    "indirizzo": "Chiesa di Santa Maria della Consolazione, Altamura",
+    "cap": null,
+    "comune": "072004",
+    "frazione": null,
+    "lat": 40.85973,
+    "lon": 16.55034,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto a cura di Theatre's Shadows.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Theatre's Shadows",
+    "fonti": [
+      {
+        "nome": "AltamuraLive (programma «Un Magico Natale 2026»)",
+        "tipo": "stampa",
+        "url": "https://altamuralive.it/2026/12/04/un-magico-natale-2026-il-programma-delle-feste-ad-altamura/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "natale-e-amore-murgia-music-festival-altamura",
+    "titolo": "«Natale è Amore»",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T20:30",
+    "fine": null,
+    "luogo": "Auditorium della Chiesa della SS. Trasfigurazione",
+    "indirizzo": "Auditorium della Chiesa della SS. Trasfigurazione, Altamura",
+    "cap": null,
+    "comune": "072004",
+    "frazione": null,
+    "lat": 40.85973,
+    "lon": 16.55034,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto a cura dell'Associazione Murgia Music Festival.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Murgia Music Festival",
+    "fonti": [
+      {
+        "nome": "AltamuraLive (programma «Un Magico Natale 2026»)",
+        "tipo": "stampa",
+        "url": "https://altamuralive.it/2026/12/04/un-magico-natale-2026-il-programma-delle-feste-ad-altamura/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "magica-casa-degli-elfi-altamura",
+    "titolo": "La Magica Casa degli Elfi",
+    "categoria": "bambini",
+    "inizio": "2026-12-16",
+    "fine": "2027-01-06",
+    "luogo": "Villa Comunale",
+    "indirizzo": "Villa Comunale, Altamura",
+    "cap": null,
+    "comune": "072004",
+    "frazione": null,
+    "lat": 40.85973,
+    "lon": 16.55034,
+    "coordinateApprossimate": true,
+    "descrizione": "Ogni giorno laboratori creativi e photobooth; animazioni speciali il 16, 19, 20 e 24 dicembre, con trucchi, mascotte, marionette, trampolieri e Bubble Room Experience.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Altamura",
+    "fonti": [
+      {
+        "nome": "AltamuraLive (programma «Un Magico Natale 2026»)",
+        "tipo": "stampa",
+        "url": "https://altamuralive.it/2026/12/04/un-magico-natale-2026-il-programma-delle-feste-ad-altamura/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
   }
 ]
