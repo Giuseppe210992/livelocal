@@ -600716,5 +600716,137 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-09",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatino-di-natale-di-vipiteno",
+    "titolo": "Mercatino di Natale di Vipiteno (Natale delle Campane)",
+    "categoria": "mercatino",
+    "inizio": "2026-11-27",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Città",
+    "indirizzo": "Piazza Città, Vipiteno",
+    "cap": null,
+    "comune": "021115",
+    "frazione": null,
+    "lat": 46.91418,
+    "lon": 11.42284,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino ai piedi della Torre delle Dodici, tutti i giorni 10–19; 24 dicembre 10–13.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Vipiteno Turismo",
+    "fonti": [
+      {
+        "nome": "Aspettando Natale (guida ai mercatini del Trentino-Alto Adige)",
+        "tipo": "stampa",
+        "url": "https://www.aspettandonatale.it/mercatini-di-natale-trentino-alto-adige-2026-date-e-orari/",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatino-solidale-piazza-del-grano-bolzano",
+    "titolo": "Mercatino della Solidarietà in piazza del Grano",
+    "categoria": "mercatino",
+    "inizio": "2026-11-26",
+    "fine": "2026-12-23",
+    "luogo": "Piazza del Grano",
+    "indirizzo": "Piazza del Grano, Bolzano",
+    "cap": null,
+    "comune": "021008",
+    "frazione": null,
+    "lat": 46.48576,
+    "lon": 11.34862,
+    "coordinateApprossimate": true,
+    "descrizione": "22ª edizione del mercatino solidale dell'Assessorato alle Politiche Sociali: il ricavato finanzia progetti umanitari e associazioni; 10–19.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Assessorato alle Politiche Sociali del Comune di Bolzano",
+    "fonti": [
+      {
+        "nome": "Mercatino di Natale di Bolzano",
+        "tipo": "organizzatore",
+        "url": "https://www.mercatinodinatalebz.it/highlights.htm",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "spettacolo-di-luci-sul-duomo-bolzano",
+    "titolo": "Proiezioni di luci sulla facciata del Duomo",
+    "categoria": "mostra",
+    "inizio": "2026-12-09",
+    "fine": "2027-01-06",
+    "luogo": "Duomo di Bolzano",
+    "indirizzo": "Duomo di Bolzano, Bolzano",
+    "cap": null,
+    "comune": "021008",
+    "frazione": null,
+    "lat": 46.48576,
+    "lon": 11.34862,
+    "coordinateApprossimate": true,
+    "descrizione": "Novità del 35° anniversario del Mercatino: proiezioni ogni 30 minuti dalle 17:30 alle 21:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Mercatino di Natale di Bolzano",
+    "fonti": [
+      {
+        "nome": "Mercatino di Natale di Bolzano",
+        "tipo": "organizzatore",
+        "url": "https://www.mercatinodinatalebz.it/highlights.htm",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "boclassic-corsa-di-san-silvestro-bolzano",
+    "titolo": "BOclassic – Corsa internazionale di San Silvestro",
+    "categoria": "sport",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Bolzano",
+    "cap": null,
+    "comune": "021008",
+    "frazione": null,
+    "lat": 46.48576,
+    "lon": 11.34862,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale corsa per le vie del centro storico; in città sono previste chiusure stradali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Mercatino di Natale di Bolzano",
+    "fonti": [
+      {
+        "nome": "Mercatino di Natale di Bolzano",
+        "tipo": "organizzatore",
+        "url": "https://www.mercatinodinatalebz.it/highlights.htm",
+        "consultata": "2026-12-09"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-09",
+    "inseritoDa": "ia"
   }
 ]
