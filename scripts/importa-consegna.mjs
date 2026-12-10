@@ -126,6 +126,8 @@ lettura: for (const c of lette) {
   if (c.descrizione.length > 700) err.push('descrizione troppo lunga (massimo 700 caratteri)');
   if (CONTATTO.test(`${c.titolo} ${c.descrizione} ${c.organizzatore ?? ''} ${c.luogo} ${c.indirizzo ?? ''}`)) err.push('contatto privato (telefono o email) nel testo');
   if (!vuoto(c.prenotazione) && !/^https?:\/\//.test(c.prenotazione)) err.push('prenotazione: solo link, mai telefoni');
+  // Lo stesso controllo della costruzione del sito (src/lib/eventi.ts): un «@» (o un telefono) in descrizione o organizzatore la fa fallire. Meglio scartare l'evento qui che bloccare tutta la pubblicazione.
+  if (/@|\b\d{3}[\s.]?\d{6,7}\b/.test(`${c.descrizione} ${c.organizzatore ?? ''}`)) err.push('descrizione o organizzatore con «@» o con un numero di telefono: non ammesso');
   // Difesa da «prompt injection»: il testo delle pagine lette è dato altrui, non istruzione. Si scartano HTML, link nel testo e frasi rivolte alle IA.
   const testoLibero = `${c.titolo} ${c.descrizione} ${c.organizzatore ?? ''} ${c.luogo} ${c.indirizzo ?? ''}`;
   if (/[<>]|https?:\/\/|www\./i.test(testoLibero)) err.push('testo con codice o indirizzi web (non ammessi nei campi di testo)');
