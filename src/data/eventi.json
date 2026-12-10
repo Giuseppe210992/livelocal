@@ -606043,5 +606043,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-10",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-concorso-presepi-2026-san-giorgio-su-legnano",
+    "titolo": "Mostra-concorso \"Presepi 2026\"",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2026-12-19",
+    "luogo": "Laboratorio Hobbisti al piano terra del palazzo comunale",
+    "indirizzo": "Piazza IV Novembre, 7, 20034 San Giorgio su Legnano MI, Italia",
+    "cap": null,
+    "comune": "015194",
+    "frazione": null,
+    "lat": 45.57075,
+    "lon": 8.90903,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra-concorso di presepi 2026, aperta dal 12 al 19 dicembre. Orari: 10‑12 e 15‑18, presso il Laboratorio Hobbisti al piano terra del palazzo comunale. I visitatori possono esprimere due preferenze; ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Socio Culturale Hobbisti",
+    "fonti": [
+      {
+        "nome": "Comune di San Giorgio su Legnano",
+        "tipo": "ufficiale",
+        "url": "https://comune.sangiorgiosulegnano.mi.it/eventi/3689756/mostra-fotografica-villa-pallavicino-ed-suoi",
+        "consultata": "2026-12-10"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-10",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "libera-mescolanza-none",
+    "titolo": "Libera Mescolanza",
+    "categoria": "mostra",
+    "inizio": "2026-12-04",
+    "fine": "2026-12-11",
+    "luogo": "Biblioteca di None",
+    "indirizzo": "None",
+    "cap": null,
+    "comune": "001168",
+    "frazione": null,
+    "lat": 44.94015,
+    "lon": 7.54886,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra delle opere degli artisti del centro diurno Pegaso di Vigone e del Ciao di Torre Pellice. L'evento è parte delle iniziative per la Giornata Internazionale delle Persone con Disabilità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di None",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.none.to.it/Eventi",
+        "consultata": "2026-12-10"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-10",
+    "inseritoDa": "consegna"
   }
 ]
