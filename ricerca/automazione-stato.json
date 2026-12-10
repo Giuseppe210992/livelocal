@@ -644,10 +644,10 @@
    "falliti": 1
   },
   "https://www.italia.it/it/friuli-venezia-giulia/udine/cosa-fare": {
-   "ultima": "2026-11-26",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: HTTP 404",
-   "falliti": 4
+   "falliti": 5
   },
   "https://www.fortedibard.it/eventi": {
    "ultima": "2026-12-08",
@@ -656,10 +656,10 @@
    "falliti": 1
   },
   "https://www.mudec.it/eventi": {
-   "ultima": "2026-11-26",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: HTTP 403",
-   "falliti": 4
+   "falliti": 5
   },
   "https://www.lozac.it/programmazione": {
    "ultima": "2026-12-08",
@@ -764,16 +764,16 @@
    "falliti": 3
   },
   "https://www.comune.merate.lc.it/vivere_il_comune/eventi": {
-   "ultima": "2026-11-26",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: vietato da robots.txt",
-   "falliti": 4
+   "falliti": 5
   },
   "https://www.comune.mortara.pv.it/vivere_il_comune/eventi": {
-   "ultima": "2026-11-26",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: vietato da robots.txt",
-   "falliti": 4
+   "falliti": 5
   },
   "https://www.comune.grezzana.vr.it/it/eventi": {
    "ultima": "2026-12-09",
@@ -884,10 +884,10 @@
    "falliti": 1
   },
   "https://barberinicorsini.org/evento": {
-   "ultima": "2026-11-26",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: HTTP 404",
-   "falliti": 4
+   "falliti": 5
   },
   "https://cannetosabino.it/event": {
    "ultima": "2026-12-09",
@@ -896,10 +896,10 @@
    "falliti": 0
   },
   "https://cartellone.emiliaromagnacultura.it/it/evento": {
-   "ultima": "2026-11-26",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: HTTP 404",
-   "falliti": 4
+   "falliti": 5
   },
   "https://www.alexala.it/it/eventi": {
    "ultima": "2026-12-09",
@@ -908,10 +908,10 @@
    "falliti": 1
   },
   "https://www.cittametropolitanaroma.it/events": {
-   "ultima": "2026-11-26",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: HTTP 404",
-   "falliti": 4
+   "falliti": 5
   },
   "https://www.canellieventi.it/eventi": {
    "ultima": "2026-12-09",
@@ -1004,10 +1004,10 @@
    "falliti": 1
   },
   "https://www.comune.massalombarda.ra.it/Vivere-il-comune/Eventi": {
-   "ultima": "2026-11-26",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: vietato da robots.txt",
-   "falliti": 4
+   "falliti": 5
   },
   "https://comune.melito.na.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-09",
@@ -1040,10 +1040,10 @@
    "falliti": 0
   },
   "https://www.comune.montopoli.pi.it/eventi": {
-   "ultima": "2026-11-26",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: HTTP 404",
-   "falliti": 4
+   "falliti": 5
   },
   "https://www.comune.montegrottoterme.pd.it/eventi": {
    "ultima": "2026-12-06",
@@ -1322,7 +1322,7 @@
    "falliti": 1
   },
   "https://www.corriere.it/giochi/prima-o-dopo/?intcmp=fascia-giochi-hpcor": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1334,27 +1334,27 @@
    "falliti": 0
   },
   "https://corrierelivornese.it/livorno/cultura-ed-eventi/diritto-allo-studio-e-programmazione-di-eventi-il-conservatorio-mascagni-incassa-promesse-da-regione-e-comune/": {
-   "ultima": "2026-12-06",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-10",
+   "eventi": 5,
+   "esito": "ok: 6 proposti, 5 superano il controllo",
    "falliti": 0
   },
   "https://www.sora24.it/eventi": {
-   "ultima": "2026-12-06",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "ultima": "2026-12-10",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce": {
-   "ultima": "2026-12-06",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "ultima": "2026-12-10",
+   "eventi": 3,
+   "esito": "ok: 4 proposti, 3 superano il controllo",
    "falliti": 0
   },
   "https://www.ilmattino.it/primopiano/esteri/francia_scontri_oggi_manifestazioni_diretta_oggi-9889729.html": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "ok: 1 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.fsnews.it/it/eventi.html": {
@@ -1364,15 +1364,15 @@
    "falliti": 1
   },
   "https://www.gazzetta.it/turismo-sportivo/eventi/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.ilmessaggero.it/roma/eventi/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "ok: 1 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.latinatoday.it/eventi/": {
@@ -1382,51 +1382,51 @@
    "falliti": 1
   },
   "https://www.ilsole24ore.com/art/l-agenda-lunedi-16-novembre-AJWUmIGC": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.liberta.it/eventi": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 15 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.ilroma.net/sezioni/736/eventi": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.ilgazzettino.it/esteri/francia_scontri_oggi_manifestazioni_cosa_succede-9889732.html": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://qds.it/cultura/": {
-   "ultima": "2026-12-06",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.ilfattoquotidiano.it/partecipa/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
+  "https://www.ilfattoquotidiano.it/partecipa/": {
+   "ultima": "2026-12-10",
+   "eventi": 0,
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
+  },
   "https://www.sbircialanotizia.it/articoli/2026/11/14/processo-stasiuk-sjk8e/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://umanitanova.org/events/": {
-   "ultima": "2026-12-06",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-10",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
    "falliti": 0
   },
   "https://www.cronachemaceratesi.it/category/archivi/eventi-spettacoli/": {
@@ -1436,43 +1436,43 @@
    "falliti": 4
   },
   "https://www.ilrestodelcarlino.it/cosa-fare": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.legnanonews.com/category/eventi/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.stampaitaliana.online/eventi/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.ilpescara.it/eventi/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.corrieredellascienza.it//category/eventi/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.rinnovabili.it/eventi/": {
-   "ultima": "2026-12-06",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-10",
+   "eventi": 0,
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.gazzettadimantova.it/media/eventi-athesis": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1490,67 +1490,67 @@
    "falliti": 1
   },
   "https://www.ilgiorno.it/cosa-fare": {
-   "ultima": "2026-12-06",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-10",
+   "eventi": 0,
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.affaritaliani.it/cronache/scontri-alle-manifestazioni-stretta-della-polizia-perquisizioni-in-tutta-italia-oggi-allerta-cortei.html": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "ok: 1 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.ilcrotonese.it/eventi-correnti/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.giornaledibrescia.it/italia-e-estero/nuovo-sabato-di-manifestazioni-in-francia-schierati-70000-agenti-ofd3yruv": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.lacnews24.it/lacalabriavisione/eventi": {
-   "ultima": "2026-12-06",
-   "eventi": 2,
-   "esito": "ok: 5 proposti, 2 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-10",
+   "eventi": 0,
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.prealpina.it/sezioni/1150/agenda": {
-   "ultima": "2026-12-06",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-10",
+   "eventi": 0,
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.ecodibergamo.it/eventi/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 2 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.osservatoriobilancisostenibilita.it/agenda/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.ildenaro.it/vedi-agenda/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://arabita.news/it/articolo/715/agenda-araba-ibrahim-maalouf-il-medfilm-festival-e-un-film-palestinese-a-roma": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.itiszuccante.edu.it/evento/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1646,81 +1646,81 @@
    "falliti": 1
   },
   "https://ru.spaziocrypto.com/events/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://zh.spaziocrypto.com/events/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.laprovinciadicomo.it/eventi/": {
-   "ultima": "2026-12-06",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-10",
+   "eventi": 0,
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://ja.spaziocrypto.com/events/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://ko.spaziocrypto.com/events/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://es.spaziocrypto.com/events/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://fr.spaziocrypto.com/events/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://de.spaziocrypto.com/events/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://en.spaziocrypto.com/events/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.spaziocrypto.com/eventi/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.ilreggino.it/eventi": {
-   "ultima": "2026-12-06",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-10",
+   "eventi": 0,
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.catanzarochannel.it/eventi": {
-   "ultima": "2026-12-06",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-10",
+   "eventi": 0,
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.citynow.it/eventi/": {
-   "ultima": "2026-12-06",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "ultima": "2026-12-10",
+   "eventi": 1,
+   "esito": "ok: 6 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://www.torresette.news/rubriche/eventi": {
@@ -1730,16 +1730,16 @@
    "falliti": 1
   },
   "https://www.ilvibonese.it/eventi": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.restoalsud.it/eventi-e-cultura/": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 0,
    "esito": "non letta: HTTP 500",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.milanotoday.it/eventi/": {
    "ultima": "2026-12-07",
@@ -1898,7 +1898,7 @@
    "falliti": 1
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/natale-di-luce-a-montecassino-l-abbazia-si-accende-di-magia-tra-luminarie-musica-e-tradizioni-133388-1-49b7640b944b17b0967637a8d953c43d": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 1,
    "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
@@ -1916,13 +1916,13 @@
    "falliti": 0
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/io-frate-francesco-a-cassino-un-viaggio-straordinario-tra-fede-storia-e-spiritualita-a-800-133724-1-d06f9f81e9a743fd8c03a59c43490fc7": {
-   "ultima": "2026-12-06",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "ultima": "2026-12-10",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/l-arte-della-bella-scrittura-rivive-a-montecassino-tre-giorni-alla-scoperta-della-magia-della-133396-1-fb8e97d5c7061f968defe338c1b432f9": {
-   "ultima": "2026-12-06",
+   "ultima": "2026-12-10",
    "eventi": 1,
    "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
