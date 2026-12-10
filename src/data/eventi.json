@@ -608825,5 +608825,138 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-10",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "notti-della-nativita-xix-edizione-alba",
+    "titolo": "Notti della Natività, 19ª edizione",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-10",
+    "fine": "2026-12-20",
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Alba",
+    "cap": null,
+    "comune": "004003",
+    "frazione": null,
+    "lat": 44.68794,
+    "lon": 8.03089,
+    "coordinateApprossimate": true,
+    "descrizione": "Eventi di Natale della Città di Alba, tutti gratuiti: proiezioni di luce, presepe nel palazzo del Comune e Casa Claus, la casa di Babbo Natale, fino al 20 dicembre.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Alba",
+    "fonti": [
+      {
+        "nome": "La Voce di Alba (comunicato del Comune di Alba)",
+        "tipo": "stampa",
+        "url": "https://www.lavocedialba.it/2026/12/03/leggi-notizia/argomenti/eventi-17/articolo/notti-della-nativita-2026-ad-alba-si-accende-il-natale-1.html",
+        "consultata": "2026-12-10"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-10",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presepe-vivente-borgo-san-lorenzo-alba",
+    "titolo": "Presepe vivente del Borgo San Lorenzo",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-13",
+    "fine": null,
+    "luogo": "Vie attorno alla Cattedrale",
+    "indirizzo": "Vie attorno alla Cattedrale, Alba",
+    "cap": null,
+    "comune": "004003",
+    "frazione": null,
+    "lat": 44.68794,
+    "lon": 8.03089,
+    "coordinateApprossimate": true,
+    "descrizione": "Presepe vivente del Borgo San Lorenzo nelle vie attorno alla Cattedrale, nelle Notti della Natività.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Borgo San Lorenzo",
+    "fonti": [
+      {
+        "nome": "La Voce di Alba (comunicato del Comune di Alba)",
+        "tipo": "stampa",
+        "url": "https://www.lavocedialba.it/2026/12/03/leggi-notizia/argomenti/eventi-17/articolo/notti-della-nativita-2026-ad-alba-si-accende-il-natale-1.html",
+        "consultata": "2026-12-10"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-10",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "christmas-voices-polifonici-del-marchesato-saluzzo",
+    "titolo": "«Christmas Voices»: concerto di Natale dei Polifonici del Marchesato",
+    "categoria": "concerto",
+    "inizio": "2026-12-17T21:00",
+    "fine": null,
+    "luogo": "Pala Crs",
+    "indirizzo": "Pala Crs, Saluzzo",
+    "cap": null,
+    "comune": "004203",
+    "frazione": null,
+    "lat": 44.67016,
+    "lon": 7.49021,
+    "coordinateApprossimate": true,
+    "descrizione": "Oltre 100 giovani musicisti con il Coro 4Joy e i gruppi del liceo Soleri Bertoni; biglietto simbolico di 3 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 3
+    },
+    "prenotazione": null,
+    "organizzatore": "Polifonici del Marchesato",
+    "fonti": [
+      {
+        "nome": "TargatoCn",
+        "tipo": "stampa",
+        "url": "https://www.targatocn.it/2026/12/07/leggi-notizia/argomenti/eventi/articolo/christmas-voices-cinque-gruppi-musicali-per-il-tradizionale-concerto-di-natale-a-saluzzo.html",
+        "consultata": "2026-12-10"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-10",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-coro-j4joy-brondello",
+    "titolo": "Concerto di Natale del Coro J4Joy",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T20:45",
+    "fine": null,
+    "luogo": "Salone Polivalente Comunale",
+    "indirizzo": "Salone Polivalente Comunale, Brondello",
+    "cap": null,
+    "comune": "004032",
+    "frazione": null,
+    "lat": 44.59862,
+    "lon": 7.39967,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Coro J4Joy della Diocesi di Saluzzo, con brani della tradizione natalizia e pop.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Brondello",
+    "fonti": [
+      {
+        "nome": "TargatoCn",
+        "tipo": "stampa",
+        "url": "https://www.targatocn.it/2026/12/10/leggi-notizia/argomenti/eventi/articolo/brondello-accende-il-natale-con-la-musica-venerdi-11-dicembre-il-concerto-del-coro-j4joy-della-dio.html",
+        "consultata": "2026-12-10"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-10",
+    "inseritoDa": "ia"
   }
 ]
