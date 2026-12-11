@@ -610942,5 +610942,302 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-11",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "appia-narrata-tra-passi-pietre-e-paesaggi",
+    "titolo": "Appia narrata: tra passi, pietre e paesaggi",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-11T09:00",
+    "fine": "2026-12-11T12:00",
+    "luogo": "Castello di Minturno, Sala Baronale",
+    "indirizzo": "Castello di Minturno, Sala Baronale, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro dell'Associazione Sagra delle Regne sull'antica via Appia, tra passi, pietre e paesaggi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Sagra delle Regne",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/natale-minturno-scauri/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "laboratori-del-gusto-slow-food-minturno",
+    "titolo": "Laboratori del gusto di Slow Food",
+    "categoria": "conferenza",
+    "inizio": "2026-12-11T16:30",
+    "fine": "2026-12-11T19:30",
+    "luogo": "Castello di Minturno, Aula Lab",
+    "indirizzo": "Castello di Minturno, Aula Lab, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratori del gusto a cura di Slow Food Golfo di Gaeta e Monti Aurunci.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Slow Food Golfo di Gaeta e Monti Aurunci",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/natale-minturno-scauri/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "l-arte-dell-ascolto-biblioteca-raus",
+    "titolo": "«L'arte dell'ascolto»: ascolto guidato dei classici",
+    "categoria": "conferenza",
+    "inizio": "2026-12-11T17:30",
+    "fine": null,
+    "luogo": "Biblioteca Luigi Raus",
+    "indirizzo": "Biblioteca Luigi Raus, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Ascolto guidato dei classici della musica a cura dell'Associazione Amici del Libro ODV.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Amici del Libro ODV",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/natale-minturno-scauri/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-magica-stanza-di-natale-minturno",
+    "titolo": "La Magica Stanza di Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-11",
+    "fine": "2026-12-13",
+    "luogo": "Castello di Minturno",
+    "indirizzo": "Castello di Minturno, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio e ufficio postale di Babbo Natale ogni giorno di festa dalle 16:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/natale-minturno-scauri/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "piccoli-elfi-all-opera",
+    "titolo": "«Piccoli elfi all'opera»: laboratorio di fumetto",
+    "categoria": "bambini",
+    "inizio": "2026-12-12T16:30",
+    "fine": null,
+    "luogo": "Castello di Minturno, Aula Lab",
+    "indirizzo": "Castello di Minturno, Aula Lab, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio di fumetto per bambini a cura dell'Associazione Amici del Libro ODV.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Amici del Libro ODV",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/natale-minturno-scauri/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "albero-del-dono-fontana-perrelli",
+    "titolo": "Albero del dono",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-12T17:00",
+    "fine": null,
+    "luogo": "Giardino Padre Pio, Fontana Perrelli",
+    "indirizzo": "Giardino Padre Pio, Fontana Perrelli, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa dell'AVIS Comunale di Minturno nel giardino Padre Pio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AVIS Comunale di Minturno",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/natale-minturno-scauri/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "ecco-a-voi-i-folletti",
+    "titolo": "«Ecco a voi i folletti»",
+    "categoria": "teatro",
+    "inizio": "2026-12-12T18:00",
+    "fine": null,
+    "luogo": "Castello di Minturno, Sala Baronale",
+    "indirizzo": "Castello di Minturno, Sala Baronale, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale a cura de La Mansarda – Teatro dell'Orco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "La Mansarda – Teatro dell'Orco",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/natale-minturno-scauri/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "laboratorio-creativo-e-merenda-per-bambini",
+    "titolo": "Laboratorio creativo e merenda per bambini",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T16:00",
+    "fine": "2026-12-13T18:30",
+    "luogo": "Castello di Minturno, Aula Lab",
+    "indirizzo": "Castello di Minturno, Aula Lab, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio creativo e merenda per bambini a cura de Le Capricciose.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Le Capricciose",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/natale-minturno-scauri/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "gennareniello-di-eduardo-de-filippo",
+    "titolo": "«Gennareniello» di Eduardo De Filippo",
+    "categoria": "teatro",
+    "inizio": "2026-12-13T19:30",
+    "fine": null,
+    "luogo": "Castello di Minturno, Sala Baronale",
+    "indirizzo": "Castello di Minturno, Sala Baronale, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale a cura de Il Setaccio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Setaccio",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/natale-minturno-scauri/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
   }
 ]
