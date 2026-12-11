@@ -41,7 +41,7 @@
    "motivo": "pagina vuota (probabile contenuto caricato con Jav"
   },
   "101009": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -74,7 +74,7 @@
    "motivo": "non letta: fetch failed"
   },
   "101019": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -90,7 +90,7 @@
    "eventi": 0
   },
   "102011": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -219,7 +219,7 @@
    "eventi": 3
   },
   "108015": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -411,7 +411,7 @@
    "eventi": 0
   },
   "109033": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -620,7 +620,7 @@
    "eventi": 0
   },
   "087002": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -996,7 +996,7 @@
    "eventi": 0
   },
   "067001": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1235,7 +1235,7 @@
    "eventi": 0
   },
   "039001": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1423,12 +1423,12 @@
    "motivo": "sito non trovato"
   },
   "024004": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "082005": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1449,7 +1449,7 @@
    "motivo": "sito non trovato"
   },
   "055004": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1482,7 +1482,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "037001": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1525,7 +1525,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "010001": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1546,7 +1546,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "064005": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1557,12 +1557,12 @@
    "motivo": "non letta: HTTP 500"
   },
   "015010": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "003008": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1606,12 +1606,12 @@
    "eventi": 0
   },
   "069005": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "067004": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1647,14 +1647,15 @@
    "eventi": 0
   },
   "001013": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "076007": {
-   "data": "2026-12-10",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "fonti-illeggibili",
+   "eventi": 0,
+   "motivo": "non letta: fetch failed"
   },
   "089002": {
    "data": "2026-12-11",
@@ -1728,7 +1729,7 @@
    "eventi": 0
   },
   "015012": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1745,12 +1746,12 @@
    "motivo": "sito non trovato"
   },
   "065013": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "086004": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1789,7 +1790,7 @@
    "eventi": 4
   },
   "065158": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1799,7 +1800,7 @@
    "eventi": 0
   },
   "082009": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1847,12 +1848,12 @@
    "motivo": "pagina vuota (probabile contenuto caricato con Jav"
   },
   "078017": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "072010": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1883,12 +1884,12 @@
    "motivo": "non letta: fetch failed"
   },
   "008008": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "001028": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -1991,7 +1992,7 @@
    "motivo": "non letta: The operation was aborted due to timeou"
   },
   "063010": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2037,12 +2038,12 @@
    "eventi": 0
   },
   "028016": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "035008": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2052,7 +2053,7 @@
    "eventi": 0
   },
   "063011": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2062,12 +2063,12 @@
    "eventi": 8
   },
   "017032": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "037009": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2109,7 +2110,7 @@
    "eventi": 0
   },
   "097013": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2143,7 +2144,7 @@
    "motivo": "sito non trovato"
   },
   "049002": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2267,12 +2268,12 @@
    "eventi": 0
   },
   "026008": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "082021": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2288,7 +2289,7 @@
    "eventi": 10
   },
   "075014": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "eventi",
    "eventi": 1
   },
@@ -2298,12 +2299,12 @@
    "eventi": 3
   },
   "074002": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "017039": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2357,7 +2358,7 @@
    "eventi": 0
   },
   "078156": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2378,7 +2379,7 @@
    "eventi": 0
   },
   "061020": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2423,7 +2424,7 @@
    "eventi": 0
   },
   "001063": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2439,14 +2440,15 @@
    "motivo": "non letta: fetch failed"
   },
   "063023": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "078029": {
-   "data": "2026-12-10",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "fonti-illeggibili",
+   "eventi": 0,
+   "motivo": "errore: modello: HTTP 413"
   },
   "015059": {
    "data": "2026-12-05",
@@ -2482,7 +2484,7 @@
    "eventi": 0
   },
   "015062": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2503,7 +2505,7 @@
    "eventi": 0
   },
   "017042": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2557,7 +2559,7 @@
    "eventi": 0
   },
   "081006": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2807,7 +2809,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "036006": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2828,7 +2830,7 @@
    "eventi": 0
   },
   "072017": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -2881,7 +2883,7 @@
    "motivo": "non letta: The operation was aborted due to timeou"
   },
   "082031": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -3948,9 +3950,10 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "076043": {
-   "data": "2026-12-10",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "fonti-illeggibili",
+   "eventi": 0,
+   "motivo": "non letta: fetch failed"
   },
   "075035": {
    "data": "2026-12-05",
@@ -4042,12 +4045,12 @@
    "motivo": "non letta: fetch failed"
   },
   "009034": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "072025": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -4080,7 +4083,7 @@
    "motivo": "non letta: fetch failed"
   },
   "042022": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -4151,7 +4154,7 @@
    "motivo": "non letta: fetch failed"
   },
   "012096": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -4172,7 +4175,7 @@
    "motivo": "sito non trovato"
   },
   "017103": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -4897,12 +4900,12 @@
    "eventi": 0
   },
   "073021": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "087032": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5047,7 +5050,7 @@
    "eventi": 0
   },
   "001171": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5085,7 +5088,7 @@
    "eventi": 0
   },
   "017125": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5105,12 +5108,12 @@
    "eventi": 0
   },
   "074012": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "063051": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5132,7 +5135,7 @@
    "motivo": "sito non trovato"
   },
   "089014": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5148,7 +5151,7 @@
    "motivo": "pagina vuota (probabile contenuto caricato con Jav"
   },
   "026055": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5158,14 +5161,15 @@
    "eventi": 1
   },
   "078091": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "015168": {
-   "data": "2026-12-10",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "fonti-illeggibili",
+   "eventi": 0,
+   "motivo": "errore: modello: HTTP 413"
   },
   "061054": {
    "data": "2026-12-05",
@@ -5185,17 +5189,17 @@
    "motivo": "sito non trovato"
   },
   "082054": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "087033": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "083066": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5220,12 +5224,12 @@
    "eventi": 1
   },
   "065090": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "068027": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5359,7 +5363,7 @@
    "motivo": "sito non trovato"
   },
   "072035": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5399,7 +5403,7 @@
    "eventi": 1
   },
   "001194": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5440,7 +5444,7 @@
    "motivo": "sito non trovato"
   },
   "065099": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5451,7 +5455,7 @@
    "motivo": "non letta: fetch failed"
   },
   "043043": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5519,7 +5523,7 @@
    "eventi": 0
   },
   "010046": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5530,7 +5534,7 @@
    "motivo": "sito non trovato"
   },
   "028065": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5600,7 +5604,7 @@
    "motivo": "non letta: terminated"
   },
   "020045": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5630,7 +5634,7 @@
    "eventi": 0
   },
   "075098": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5646,7 +5650,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "063062": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5663,12 +5667,12 @@
    "motivo": "pagina vuota (probabile contenuto caricato con Jav"
   },
   "063063": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "075063": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5685,7 +5689,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "084030": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5700,7 +5704,7 @@
    "eventi": 0
   },
   "043044": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5715,7 +5719,7 @@
    "eventi": 0
   },
   "087037": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5730,7 +5734,7 @@
    "eventi": 0
   },
   "017161": {
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "esito": "eventi",
    "eventi": 1
   },
@@ -5854,7 +5858,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "049017": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -5998,7 +6002,7 @@
    "eventi": 0
   },
   "061074": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6049,7 +6053,7 @@
    "motivo": "sito non trovato"
   },
   "063068": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6300,17 +6304,17 @@
    "eventi": 0
   },
   "098050": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "063072": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "035039": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6326,7 +6330,7 @@
    "eventi": 10
   },
   "082067": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6342,7 +6346,7 @@
    "motivo": "non letta: HTTP 504"
   },
   "063090": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6422,7 +6426,7 @@
    "motivo": "non letta: fetch failed"
   },
   "017174": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6452,9 +6456,10 @@
    "eventi": 2
   },
   "073026": {
-   "data": "2026-12-09",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "fonti-illeggibili",
+   "eventi": 0,
+   "motivo": "non letta: fetch failed"
   },
   "004215": {
    "data": "2026-12-10",
@@ -6479,7 +6484,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "078138": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6489,7 +6494,7 @@
    "eventi": 0
   },
   "048053": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6499,12 +6504,12 @@
    "eventi": 1
   },
   "084041": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "087049": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6524,7 +6529,7 @@
    "eventi": 0
   },
   "015206": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6550,7 +6555,7 @@
    "eventi": 1
   },
   "010059": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6600,7 +6605,7 @@
    "eventi": 0
   },
   "048044": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6621,7 +6626,7 @@
    "eventi": 0
   },
   "064101": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6654,12 +6659,12 @@
    "motivo": "non letta: The operation was aborted due to timeou"
   },
   "012123": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "036045": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6707,7 +6712,7 @@
    "eventi": 4
   },
   "016207": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6778,7 +6783,7 @@
    "motivo": "sito non trovato"
   },
   "026083": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6788,7 +6793,7 @@
    "eventi": 0
   },
   "008059": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6798,17 +6803,17 @@
    "eventi": 0
   },
   "080093": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "075084": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "075083": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "eventi",
    "eventi": 1
   },
@@ -6818,7 +6823,7 @@
    "eventi": 0
   },
   "082070": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6829,7 +6834,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "051039": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6839,7 +6844,7 @@
    "eventi": 0
   },
   "082071": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6856,7 +6861,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "024105": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6878,7 +6883,7 @@
    "eventi": 1
   },
   "063083": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6900,7 +6905,7 @@
    "eventi": 0
   },
   "015220": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6922,7 +6927,7 @@
    "motivo": "non letta: fetch failed"
   },
   "082073": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -6933,7 +6938,7 @@
    "motivo": "pagina vuota (probabile contenuto caricato con Jav"
   },
   "071056": {
-   "data": "2026-12-09",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8531,12 +8536,12 @@
    "eventi": 0
   },
   "023019": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "061103": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8558,12 +8563,12 @@
    "motivo": "sito non trovato"
   },
   "018034": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "069017": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8579,7 +8584,7 @@
    "eventi": 0
   },
   "044011": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8589,7 +8594,7 @@
    "eventi": 0
   },
   "058022": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8599,7 +8604,7 @@
    "eventi": 0
   },
   "018035": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8610,22 +8615,22 @@
    "motivo": "pagina vuota (probabile contenuto caricato con Jav"
   },
   "017041": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "058023": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "024028": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "067011": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8636,7 +8641,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "037017": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8646,7 +8651,7 @@
    "eventi": 0
   },
   "035015": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8656,7 +8661,7 @@
    "eventi": 0
   },
   "006053": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8886,27 +8891,27 @@
    "eventi": 0
   },
   "037022": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "053006": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "040005": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "017045": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "012047": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8922,7 +8927,7 @@
    "eventi": 0
   },
   "012048": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8938,22 +8943,22 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "036009": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "001070": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "035017": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "051013": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8964,12 +8969,12 @@
    "motivo": "non letta: fetch failed"
   },
   "061102": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "009022": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -8985,17 +8990,17 @@
    "eventi": 0
   },
   "060025": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "009024": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "074004": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9010,12 +9015,12 @@
    "eventi": 2
   },
   "060026": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "004066": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9041,12 +9046,12 @@
    "eventi": 0
   },
   "064025": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "063028": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9090,7 +9095,7 @@
    "eventi": 1
   },
   "017056": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9111,7 +9116,7 @@
    "eventi": 0
   },
   "068015": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9122,12 +9127,12 @@
    "motivo": "non letta: fetch failed"
   },
   "023027": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "017059": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9137,7 +9142,7 @@
    "eventi": 1
   },
   "034010": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9154,12 +9159,12 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "013251": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "036010": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9193,7 +9198,7 @@
    "eventi": 0
   },
   "028035": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9214,14 +9219,14 @@
    "eventi": 2
   },
   "024035": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "016086": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "eventi",
+   "eventi": 1
   },
   "026025": {
    "data": "2026-12-06",
@@ -9230,9 +9235,9 @@
    "motivo": "non letta: fetch failed"
   },
   "015096": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "eventi",
+   "eventi": 1
   },
   "002049": {
    "data": "2026-12-07",
@@ -9241,42 +9246,42 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "001097": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "044017": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "028036": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "079039": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "078047": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "015099": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "079042": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "017066": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9293,7 +9298,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "054017": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9487,7 +9492,7 @@
    "motivo": "sito non trovato"
   },
   "037025": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9503,7 +9508,7 @@
    "motivo": "sito non trovato"
   },
   "074006": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9526,7 +9531,7 @@
    "motivo": "sito non trovato"
   },
   "035021": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9541,12 +9546,12 @@
    "eventi": 1
   },
   "001101": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "034013": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9594,7 +9599,7 @@
    "eventi": 1
   },
   "017072": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9616,7 +9621,7 @@
    "eventi": 0
   },
   "044020": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9633,7 +9638,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "064034": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9644,7 +9649,7 @@
    "motivo": "pagina vuota (probabile contenuto caricato con Jav"
   },
   "069033": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9678,7 +9683,7 @@
    "motivo": "non letta: fetch failed"
   },
   "037027": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9695,7 +9700,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "037028": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9711,17 +9716,17 @@
    "eventi": 0
   },
   "016108": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "082036": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "018069": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9731,12 +9736,12 @@
    "eventi": 0
   },
   "035022": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "002061": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9769,9 +9774,10 @@
    "motivo": "non letta: fetch failed"
   },
   "076036": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "fonti-illeggibili",
+   "eventi": 0,
+   "motivo": "non letta: fetch failed"
   },
   "083032": {
    "data": "2026-12-10",
@@ -9807,7 +9813,7 @@
    "eventi": 0
   },
   "079059": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -9887,7 +9893,7 @@
    "eventi": 4
   },
   "013114": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -10772,9 +10778,9 @@
    "motivo": "sito non trovato"
   },
   "047013": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "eventi",
+   "eventi": 2
   },
   "061060": {
    "data": "2026-12-05",
@@ -10809,9 +10815,9 @@
    "eventi": 0
   },
   "024060": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "eventi",
+   "eventi": 1
   },
   "064059": {
    "data": "2026-12-10",
@@ -10988,7 +10994,7 @@
    "eventi": 2
   },
   "019062": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11048,7 +11054,7 @@
    "eventi": 0
   },
   "042035": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11059,7 +11065,7 @@
    "motivo": "non letta: HTTP 404"
   },
   "030068": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11070,9 +11076,10 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "076057": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "fonti-illeggibili",
+   "eventi": 0,
+   "motivo": "non letta: fetch failed"
   },
   "089015": {
    "data": "2026-12-07",
@@ -11099,17 +11106,17 @@
    "motivo": "pagina vuota (probabile contenuto caricato con Jav"
   },
   "016157": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "eventi",
+   "eventi": 2
   },
   "019067": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "081014": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11120,12 +11127,12 @@
    "motivo": "sito non trovato"
   },
   "075059": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "015167": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11136,7 +11143,7 @@
    "motivo": "sito non trovato"
   },
   "017136": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11158,9 +11165,9 @@
    "eventi": 1
   },
   "015172": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "eventi",
+   "eventi": 1
   },
   "041043": {
    "data": "2026-12-07",
@@ -11180,7 +11187,7 @@
    "motivo": "non letta: terminated"
   },
   "082057": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11191,7 +11198,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "060052": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11213,7 +11220,7 @@
    "motivo": "non letta: fetch failed"
   },
   "009049": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11236,12 +11243,12 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "017147": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "024078": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11335,7 +11342,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "022230": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11352,17 +11359,17 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "017163": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "078105": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "083076": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11423,7 +11430,7 @@
    "eventi": 1
   },
   "019076": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11438,7 +11445,7 @@
    "eventi": 3
   },
   "020042": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11461,7 +11468,7 @@
    "motivo": "non letta: fetch failed"
   },
   "065097": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11482,7 +11489,7 @@
    "eventi": 0
   },
   "015176": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11493,17 +11500,17 @@
    "motivo": "non letta: fetch failed"
   },
   "033037": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "016169": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "045014": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11570,12 +11577,12 @@
    "eventi": 0
   },
   "015179": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "015178": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11586,14 +11593,14 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "009052": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "024083": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "eventi",
+   "eventi": 1
   },
   "027031": {
    "data": "2026-12-02",
@@ -11601,7 +11608,7 @@
    "eventi": 0
   },
   "020047": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11618,14 +11625,15 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "036034": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "061067": {
-   "data": "2026-12-07",
-   "esito": "nessun-evento",
-   "eventi": 0
+   "data": "2026-12-11",
+   "esito": "fonti-illeggibili",
+   "eventi": 0,
+   "motivo": "non letta: fetch failed"
   },
   "026064": {
    "data": "2026-12-01",
@@ -11663,7 +11671,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "058081": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11673,12 +11681,12 @@
    "eventi": 3
   },
   "048036": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "039015": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11693,12 +11701,12 @@
    "eventi": 0
   },
   "035034": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
   "033038": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11715,7 +11723,7 @@
    "motivo": "non letta: fetch failed"
   },
   "080065": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11725,7 +11733,7 @@
    "eventi": 2
   },
   "065108": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11736,7 +11744,7 @@
    "motivo": "errore: modello: HTTP 413"
   },
   "063065": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
@@ -11746,7 +11754,7 @@
    "eventi": 0
   },
   "078104": {
-   "data": "2026-12-07",
+   "data": "2026-12-11",
    "esito": "nessun-evento",
    "eventi": 0
   },
