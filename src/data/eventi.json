@@ -621755,5 +621755,568 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-11",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-bottega-della-felicita-biella",
+    "titolo": "La Bottega Della Felicità",
+    "categoria": "sport",
+    "inizio": "2026-10-20",
+    "fine": "2027-07-20",
+    "luogo": "Via della Repubblica, 54",
+    "indirizzo": "Via della Repubblica, 54 - 13900 Biella (BI) - Italia",
+    "cap": null,
+    "comune": "096004",
+    "frazione": null,
+    "lat": 45.59264,
+    "lon": 8.01986,
+    "coordinateApprossimate": true,
+    "descrizione": "Serie mensile di incontri di yoga in Wonderland, combinando pratiche di yoga, handpan e arteterapia, per favorire benessere emotivo e creativo. Le sessioni si svolgono a Biella presso Via della Repubblica, 54.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Yoga in Wonderland",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Biella",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-la-bottega-della-felicita-biella-bi",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mai-dire-goku-mamamia-senigallia",
+    "titolo": "Mai Dire Goku - Mamamia",
+    "categoria": "teatro",
+    "inizio": "2027-02-06T22:30",
+    "fine": "2027-02-07T02:30",
+    "luogo": "Senigallia",
+    "indirizzo": "Senigallia",
+    "cap": null,
+    "comune": "042045",
+    "frazione": null,
+    "lat": 43.68177,
+    "lon": 13.20089,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico o teatrale intitolato 'Mai Dire Goku - Mamamia'. L'evento inizia in tarda serata e termina nelle prime ore del giorno successivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Senigallia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ancona/senigallia",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "museo-anatomico-paolo-gorini-viaggio-tra-corpi-pietrificati-e-antichi-lodi",
+    "titolo": "Museo Anatomico Paolo Gorini viaggio tra corpi pietrificati e antichi misteri a Lodi",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-27T15:00",
+    "fine": "2026-12-27T17:00",
+    "luogo": "Museo Paolo Gorini",
+    "indirizzo": "Tangenziale Lodi",
+    "cap": null,
+    "comune": "098031",
+    "frazione": null,
+    "lat": 45.31469,
+    "lon": 9.5037,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata nell'Ospedale Vecchio e alla loggia quattrocentesca, dedicata alla storia della medicina a Lodi, ai preparati anatomici e alle tecniche di conservazione del corpo umano. L'itinerario parte da Piazza Ospitale e termina all'interno del museo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "Lombardia Segreta",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lodi",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-museo-anatomico-paolo-gorini-viaggio-tra-corpi-pietrificati-e-antichi-misteri-a-lodi-lo",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-giallo-con-il-fantasma-di-venezia-bassano-del-grappa",
+    "titolo": "Natale in giallo con il Fantasma di Venezia",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-11T18:00",
+    "fine": "2026-12-11T19:00",
+    "luogo": "Bassano del Grappa",
+    "indirizzo": "Bassano del Grappa",
+    "cap": null,
+    "comune": "024012",
+    "frazione": null,
+    "lat": 45.77409,
+    "lon": 11.70721,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento a tema investigativo per le festività natalizie con la presenza del personaggio del Fantasma di Venezia. Si svolge a Bassano del Grappa in data 11 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bassano del Grappa",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/vicenza/bassano-del-grappa",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ghost-il-musical-bassano-del-grappa",
+    "titolo": "Ghost - Il Musical",
+    "categoria": "teatro",
+    "inizio": "2027-01-23T20:30",
+    "fine": "2027-01-23T22:30",
+    "luogo": "Bassano del Grappa",
+    "indirizzo": "Bassano del Grappa",
+    "cap": null,
+    "comune": "024012",
+    "frazione": null,
+    "lat": 45.77409,
+    "lon": 11.70721,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione teatrale del musical Ghost. Lo spettacolo è programmato per la serata del 23 gennaio 2027 a Bassano del Grappa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bassano del Grappa",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/vicenza/bassano-del-grappa",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mondo-litfiba-live-rock-on-the-road-desio",
+    "titolo": "Mondo Litfiba Live@rock on the road",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T22:00",
+    "fine": "2026-12-13T00:00",
+    "luogo": "Rock On The Road",
+    "indirizzo": "Via Pietro Mascagni, 83, Desio",
+    "cap": null,
+    "comune": "108023",
+    "frazione": null,
+    "lat": 45.61757,
+    "lon": 9.20336,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di tributo alla musica dei Litfiba con concerto dal vivo in un locale di Desio. Appuntamento dedicato ai fan del rock italiano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Mondo Litfiba, Rock On The Road Desio",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Desio",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-mondo-litfiba-liverock-on-the-road-desio-monza-e-brianza",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "step-real-tribute-band-moda-live-desio",
+    "titolo": "Step Real - Tribute Band Modà @Live",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T21:00",
+    "fine": "2026-12-13T23:00",
+    "luogo": "Rock On The Road",
+    "indirizzo": "Via P. Mascagni, 83/A, Desio",
+    "cap": null,
+    "comune": "108023",
+    "frazione": null,
+    "lat": 45.61757,
+    "lon": 9.20336,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo dal vivo con la tribute band Step Real che ripercorre i successi di Modà. Appuntamento musicale serale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "STEP REAL Tribute Band Modà, Stefano Step Governali",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Desio",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-step-real-tribute-band-moda-live-rock-on-the-road-desio-mb",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-ides-of-march-european-iron-maiden-experience-metal-x-mas-party-ro-desio",
+    "titolo": "The Ides Of March - European Iron Maiden Experience - Metal X - Mas Party - Rock On The Road, Desio",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T22:00",
+    "fine": "2026-12-20T00:00",
+    "luogo": "Rock On The Road",
+    "indirizzo": "Via Pietro Mascagni, 83, Desio",
+    "cap": null,
+    "comune": "108023",
+    "frazione": null,
+    "lat": 45.61757,
+    "lon": 9.20336,
+    "coordinateApprossimate": true,
+    "descrizione": "Party di Heavy Metal con la tribute band The Ides Of March che esegue i brani degli Iron Maiden. Ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "The Ides of March - Iron Maiden Tribute Band, Rock On The Road Desio",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Desio",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-the-ides-of-march-european-iron-maiden-experience-metal-x-mas-party-rock-on-the-road-desio-monza-e-brianza",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "reloaded-live-rock-on-the-road-desio-mb-desio",
+    "titolo": "Reloaded Live - Rock On The Road (Desio - Mb)",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T22:30",
+    "fine": "2026-12-27T00:30",
+    "luogo": "Rock On The Road",
+    "indirizzo": "Via Pietro Mascagni, 83, Desio",
+    "cap": null,
+    "comune": "108023",
+    "frazione": null,
+    "lat": 45.61757,
+    "lon": 9.20336,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto Rock On The Road in vista di Natale. La pagina elenca l'evento ma non fornisce dettagli sul gruppo o sul repertorio specifico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Desio",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/monza-e-della-brianza/desio",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-maschile-e-femminile-terzo-incontro-desio",
+    "titolo": "Corso Maschile E Femminile - Terzo Incontro",
+    "categoria": "conferenza",
+    "inizio": "2026-12-19T14:30",
+    "fine": "2026-12-19T18:30",
+    "luogo": "Desio",
+    "indirizzo": "Desio",
+    "cap": null,
+    "comune": "108023",
+    "frazione": null,
+    "lat": 45.61757,
+    "lon": 9.20336,
+    "coordinateApprossimate": true,
+    "descrizione": "Terza sessione di un corso aperto a uomini e donne. La pagina non specifica il tema esatto né la sede precisa all'interno del comune di Desio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Desio",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/monza-e-della-brianza/desio",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "management-del-dolore-post-operatorio-live-al-lizard-club-maddaloni",
+    "titolo": "Management Del Dolore Post Operatorio Live Al Lizard Club",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T22:00",
+    "fine": "2026-12-31T03:00",
+    "luogo": "Lizard Club",
+    "indirizzo": "SS7 - Via Caudina - 81024 Maddaloni (CE)",
+    "cap": null,
+    "comune": "061048",
+    "frazione": null,
+    "lat": 41.02567,
+    "lon": 14.39128,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della band Management Del Dolore Post Operatorio, gruppo indie italiano noto per la fusione di elettronica, cantautorato e punk. L'evento si terrà al Lizard Club di Maddaloni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Lizard Club",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Maddaloni",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-management-del-dolore-post-operatorio-live-al-lizard-club-maddaloni-ce",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "man-spettacolo-di-teatro-canzone-cantu",
+    "titolo": "Man Spettacolo Di Teatro Canzone",
+    "categoria": "teatro",
+    "inizio": "2026-12-11T21:00",
+    "fine": "2026-12-11T23:00",
+    "luogo": "Teatro San Teodoro",
+    "indirizzo": "Via Corbetta 7",
+    "cap": null,
+    "comune": "013041",
+    "frazione": null,
+    "lat": 45.73917,
+    "lon": 9.13982,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di teatro-canzone con un mosaico di canzoni e monologhi, ironia tagliente e riflessione civile. Interpreti: Daniele Fumagalli, Ivailo Corengia, Candida Croci e altri. Regia di Patrizio Colzani, canzoni di Daniele Fumagalli e Giovanni Iacono.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro San Teodoro, Daniele Fumagalli",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Cantù",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-man-spettacolo-di-teatro-canzone-cantu-co",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-night-of-the-obscure-rituals-live-schio",
+    "titolo": "The Night of the Obscure Rituals Live",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T20:30",
+    "fine": "2026-12-11T22:30",
+    "luogo": "Schio",
+    "indirizzo": "Schio",
+    "cap": null,
+    "comune": "024100",
+    "frazione": null,
+    "lat": 45.7264,
+    "lon": 11.34909,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dal vivo della band The Night of the Obscure Rituals. L'evento è aperto al pubblico e si svolge nella giornata odierna.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Schio",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/vicenza/schio",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spoleto-santuario-di-monteluco-e-vallecchia-spoleto",
+    "titolo": "Spoleto, Santuario di Monteluco e Vallecchia",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-12T10:00",
+    "fine": "2026-12-12T14:00",
+    "luogo": "Monteluco, Via dei Mestieri",
+    "indirizzo": "Via dei Mestieri, 06049 Spoleto (PG), Italia",
+    "cap": null,
+    "comune": "054051",
+    "frazione": null,
+    "lat": 42.73743,
+    "lon": 12.70796,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione guidata di mezza giornata tra il Santuario di Monteluco e la Vallecchia. Partenza da Spoleto, visita di eremi, grotte e boschi sacri, con ritorno a Spoleto verso le 14:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Spoleto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-spoleto-santuario-di-monteluco-e-vallecchia-pg",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-villa-widmann-mira-12-12",
+    "titolo": "Natale a Villa Widmann",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-12T14:30",
+    "fine": "2026-12-12T16:30",
+    "luogo": "Villa Widmann",
+    "indirizzo": "Mira",
+    "cap": null,
+    "comune": "027023",
+    "frazione": null,
+    "lat": 45.41284,
+    "lon": 12.18556,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio tenutosi presso la Villa Widmann, con biglietti disponibili per l'ingresso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Mira",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/venezia/mira",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "percorso-tantra-a-mira-ve-tantra-la-via-dell-essere-mira-16-12",
+    "titolo": "Percorso Tantra a Mira (VE) Tantra - La Via dell'Essere",
+    "categoria": "conferenza",
+    "inizio": "2026-12-16T20:00",
+    "fine": "2026-12-16T22:30",
+    "luogo": "Mira",
+    "indirizzo": "Mira",
+    "cap": null,
+    "comune": "027023",
+    "frazione": null,
+    "lat": 45.41284,
+    "lon": 12.18556,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso culturale e spirituale dedicato al Tantra, intitolato 'La Via dell'Essere', aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Mira",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/venezia/mira",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serenissimi-mira-mira",
+    "titolo": "Serenissimi Mira",
+    "categoria": "teatro",
+    "inizio": "2027-03-12T21:00",
+    "fine": "2027-03-12T22:30",
+    "luogo": "Teatro Villa dei Leoni",
+    "indirizzo": "Riviera Silvio Trentin, 5;6",
+    "cap": null,
+    "comune": "027023",
+    "frazione": null,
+    "lat": 45.41284,
+    "lon": 12.18556,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico di Carlo & Giorgio che racconta episodi della Serenissima Repubblica con un colpo di scena inaspettato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Carlo & Giorgio",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Mira",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-serenissimi-mira-ve",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
   }
 ]
