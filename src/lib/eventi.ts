@@ -58,6 +58,7 @@ export interface Evento extends EventoGrezzo {
   archiviato: boolean;
   /** Pagina da far indicizzare ai motori di ricerca: evento in corso o che inizia entro GIORNI_INDICE giorni. */
   indicizzabile: boolean;
+  conImmagine: boolean; // ha un'immagine PNG propria (solo eventi non conclusi che iniziano entro 30 giorni): le altre usano l'immagine comune
   etichettaStato: string | null; // "Concluso", "Nuove date", "Annullato", "Rinviato"
 }
 
@@ -133,6 +134,7 @@ function arricchisci(e0: EventoGrezzo): Evento {
     fineIstante,
     concluso,
     archiviato: concluso && fineIstante.getTime() < ORA.getTime() - GIORNI_ARCHIVIO * 86400000,
+    conImmagine: !concluso && inizioIstante.getTime() <= ORA.getTime() + 30 * 86400000,
     indicizzabile: GIORNI_INDICE > 0 && !concluso && inizioIstante.getTime() <= ORA.getTime() + GIORNI_INDICE * 86400000,
     etichettaStato,
   };

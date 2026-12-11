@@ -87,7 +87,7 @@ for (const p of pagine) {
 // 4b. Ogni pagina evento deve avere l'immagine indicata nei dati per Google (e nell'anteprima)
 for (const p of pagine.filter((x) => relative(DIST, x).startsWith('evento/'))) {
   const html = readFileSync(p, 'utf8');
-  const img = html.match(/<meta property="og:image" content="[^"]*?(\/evento\/[^"]+\.png)"/)?.[1];
+  const img = html.match(/<meta property="og:image" content="[^"]*?(\/evento\/[^"]+\.png|\/condivisione\.png)"/)?.[1];
   if (!img || !existsSync(join(DIST, img.replace(/^\//, '')))) errori.push(`${relative(DIST, p)}: immagine dell'evento mancante`);
 }
 

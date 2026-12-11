@@ -5,7 +5,7 @@ import type { Evento } from '../../../../lib/eventi';
 import { immagineEvento } from '../../../../lib/immagine';
 
 export function getStaticPaths() {
-  return eventi.map((e) => ({ params: { anno: String(e.anno), slug: e.slug }, props: { e } }));
+  return eventi.filter((e) => e.conImmagine).map((e) => ({ params: { anno: String(e.anno), slug: e.slug }, props: { e } }));
 }
 
 export const GET: APIRoute = async ({ props }) =>

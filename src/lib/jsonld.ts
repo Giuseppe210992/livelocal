@@ -33,7 +33,7 @@ export function jsonLdEvento(e: Evento) {
     name: e.titolo,
     description: e.descrizione,
     url,
-    image: [urlAssoluto(`${e.percorso}immagine.png`)],
+    image: [urlAssoluto(e.conImmagine ? `${e.percorso}immagine.png` : '/condivisione.png')],
     inLanguage: SITO.lingua,
     startDate: isoConFuso(e.inizio),
     // Fine: quella indicata; se l'evento è di un solo giorno senza orario finisce lo stesso giorno.

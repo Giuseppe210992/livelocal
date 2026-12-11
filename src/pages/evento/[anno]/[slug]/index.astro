@@ -37,7 +37,7 @@ const titoloPagina = `${e.titolo} · ${dataCorta(e.inizio, e.fine)} | ${SITO.nom
   percorso={e.percorso}
   noindex={!e.indicizzabile}
   tipoOg="article"
-  immagine={`${e.percorso}immagine.png`}
+  immagine={e.conImmagine ? `${e.percorso}immagine.png` : '/condivisione.png'}
   jsonLd={[jsonLdEvento(e), jsonLdBriciole(voci)]}
 >
   <Briciole voci={voci} />
