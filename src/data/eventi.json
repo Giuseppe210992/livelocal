@@ -616661,5 +616661,733 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-11",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "jingle-band-babbi-natale-musicisti",
+    "titolo": "Jingle Band: i Babbi Natale musicisti",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T17:30",
+    "fine": "2026-12-11T19:30",
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Babbi Natale musicisti con un repertorio di brani natalizi per le vie del centro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "il-cuore-degli-artigiani-imola",
+    "titolo": "«Il cuore degli artigiani»",
+    "categoria": "mercatino",
+    "inizio": "2026-12-12",
+    "fine": "2026-12-13",
+    "luogo": "Centro cittadino",
+    "indirizzo": "Centro cittadino, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra mercato di prodotti artigianali ed enogastronomici dell'imolese e di Macerata, dalle 9:30 alle 19; inaugurazione sabato alle 11:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "CNA e Pro Loco Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "motobabbi-imola",
+    "titolo": "Motobabbi: parata solidale di motociclisti",
+    "categoria": "sport",
+    "inizio": "2026-12-12T15:00",
+    "fine": null,
+    "luogo": "Autodromo – Piazza Matteotti",
+    "indirizzo": "Autodromo – Piazza Matteotti, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Motociclisti vestiti da Babbo Natale partono dall'Autodromo e arrivano in piazza Matteotti, con raccolta fondi per le famiglie in difficoltà.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Moto Club Imola e Associazione No Sprechi",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "orchestra-verdeggiante-casa-piani",
+    "titolo": "«Orchestra Verdeggiante: la musica della natura»",
+    "categoria": "bambini",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Casa Piani",
+    "indirizzo": "Casa Piani, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio di arte sonora per bambini dai 3 agli 8 anni e le loro famiglie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca comunale di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-santa-lucia-cripta-duomo-imola",
+    "titolo": "Concerto in onore di Santa Lucia",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T15:00",
+    "fine": null,
+    "luogo": "Cripta del Duomo di San Cassiano",
+    "indirizzo": "Cripta del Duomo di San Cassiano, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della Corale polifonica Laurentiana «Don Nello Mariani».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Corale polifonica Laurentiana",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "re-tutto-cancella-teatro-osservanza",
+    "titolo": "«Re tutto cancella»",
+    "categoria": "teatro",
+    "inizio": "2026-12-13T17:00",
+    "fine": null,
+    "luogo": "Teatro dell'Osservanza",
+    "indirizzo": "Teatro dell'Osservanza, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Storia sul valore della cultura e della conoscenza, per famiglie.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "expo-tuning-christmas-for-kids",
+    "titolo": "2° Expo Tuning Christmas for kids",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T10:30",
+    "fine": "2026-12-13T18:30",
+    "luogo": "Piazza Matteotti",
+    "indirizzo": "Piazza Matteotti, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione di auto decorate a tema natalizio e intrattenimento per i più piccoli, per raccogliere fondi per i bambini ricoverati all'Ospedale di Imola.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Imola Tuning Club ASD",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "laboratorio-albero-di-natale-minerale",
+    "titolo": "Laboratorio «Albero di Natale… minerale!»",
+    "categoria": "bambini",
+    "inizio": "2026-12-13",
+    "fine": null,
+    "luogo": "Museo San Domenico",
+    "indirizzo": "Museo San Domenico, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per bambini dai 3 ai 6 anni al Museo San Domenico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo San Domenico",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "fuori-copione-the-blues-fools",
+    "titolo": "«Fuori copione» con The Blues Fools",
+    "categoria": "concerto",
+    "inizio": "2026-12-18",
+    "fine": null,
+    "luogo": "Teatro Pedagna",
+    "indirizzo": "Teatro Pedagna, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto e talk show musicale con la band di giovanissimi The Blues Fools.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Realtà associative di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-gospel-we-sing-coro-santiago-s",
+    "titolo": "Concerto gospel «We Sing»",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T21:00",
+    "fine": null,
+    "luogo": "Chiesa di San Pio",
+    "indirizzo": "Chiesa di San Pio, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel del Coro Santiago's.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Coro Santiago's",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "canto-di-natale-lettura-spettacolo-dickens",
+    "titolo": "«Canto di Natale»: lettura-spettacolo da Dickens",
+    "categoria": "teatro",
+    "inizio": "2026-12-19T17:30",
+    "fine": null,
+    "luogo": "Sala video Fondazione Santa Caterina",
+    "indirizzo": "Sala video Fondazione Santa Caterina, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura-spettacolo tratta dal racconto di Charles Dickens.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Realtà associative di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "roberto-mercadini-galileo-osservanza",
+    "titolo": "Roberto Mercadini: «Galileo. Lo sconosciuto che sconvolse il mondo»",
+    "categoria": "teatro",
+    "inizio": "2026-12-19T21:00",
+    "fine": null,
+    "luogo": "Teatro dell'Osservanza",
+    "indirizzo": "Teatro dell'Osservanza, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Monologo per i quarant'anni dell'Osservatorio astronomico di Imola, con l'Associazione Astrofili imolesi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Astrofili imolesi",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-perpetua-innamureda-ponticelli",
+    "titolo": "«La perpetua innamureda»",
+    "categoria": "teatro",
+    "inizio": "2026-12-19T20:30",
+    "fine": null,
+    "luogo": "Sala polivalente Polisportiva Ponticelli",
+    "indirizzo": "Sala polivalente Polisportiva Ponticelli, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia dialettale della compagnia G.A.D. Città di Lugo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia G.A.D. Città di Lugo",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "santo-stefano-dei-ragazzi-55-edizione",
+    "titolo": "Santo Stefano dei Ragazzi, 55ª edizione",
+    "categoria": "sport",
+    "inizio": "2026-12-19T16:00",
+    "fine": null,
+    "luogo": "Palestra Cavina",
+    "indirizzo": "Palestra Cavina, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo non competitivo sui pattini a rotelle.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "accadde-a-betlemme-xxiii-edizione",
+    "titolo": "«Accadde a Betlemme», 23ª edizione",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-20T16:00",
+    "fine": null,
+    "luogo": "Piazza Matteotti",
+    "indirizzo": "Piazza Matteotti, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione della Natività con gli alunni delle Scuole San Giovanni Bosco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Scuole San Giovanni Bosco",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "apertura-straordinaria-teatro-stignani",
+    "titolo": "Il Teatro Ebe Stignani si svela: apertura straordinaria",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2026-12-20T15:00",
+    "fine": "2026-12-20T18:00",
+    "luogo": "Teatro Ebe Stignani",
+    "indirizzo": "Teatro Ebe Stignani, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura straordinaria della sala e del Ridotto del teatro del 1812; visita guidata gratuita alle 16:30, senza prenotazione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "elevazione-musicale-reed-quartet",
+    "titolo": "«Elevazione musicale per il Santo Natale» con il Reed Quartet",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T21:00",
+    "fine": null,
+    "luogo": "Chiesa di San Giacomo Maggiore",
+    "indirizzo": "Chiesa di San Giacomo Maggiore, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto natalizio del Reed Quartet.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "camminata-di-natale-imola-v-edizione",
+    "titolo": "Camminata di Natale, 5ª edizione",
+    "categoria": "sport",
+    "inizio": "2026-12-26T10:00",
+    "fine": null,
+    "luogo": "Piazza Matteotti",
+    "indirizzo": "Piazza Matteotti, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Camminata organizzata da Atletica Imola Sacmi Avis; iscrizioni dalle 9, contributo minimo 2 euro a favore di due associazioni per i bambini.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 2
+    },
+    "prenotazione": null,
+    "organizzatore": "Atletica Imola Sacmi Avis",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "natale-zero-pare-imola",
+    "titolo": "Natale Zero Pare",
+    "categoria": "concerto",
+    "inizio": "2026-12-24",
+    "fine": "2026-12-31",
+    "luogo": "Mercato Ortofrutticolo, via Rivalta",
+    "indirizzo": "Mercato Ortofrutticolo, via Rivalta, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Una settimana di concerti, spettacoli per bambini e musica dal vivo, con cena di beneficenza il 24 dicembre insieme a Caritas e Croce Rossa; tra gli ospiti Skiantos, Gem Boy e gli U2 Achtung Baby.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "manera-e-champagne-teatro-stignani",
+    "titolo": "«Manera e champagne» di Leonardo Manera",
+    "categoria": "teatro",
+    "inizio": "2026-12-31T22:00",
+    "fine": null,
+    "luogo": "Teatro Ebe Stignani",
+    "indirizzo": "Teatro Ebe Stignani, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico di Leonardo Manera per la notte di San Silvestro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "babyvolley-21-edizione-imola",
+    "titolo": "Babyvolley, 21ª edizione",
+    "categoria": "sport",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-03",
+    "luogo": "Pala Ruggi",
+    "indirizzo": "Pala Ruggi, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Torneo nazionale di pallavolo giovanile con oltre 60 squadre; premiazioni domenica alle 18.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Diffusione Sport Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "7-spose-per-7-fratelli-teatro-stignani",
+    "titolo": "Musical «7 spose per 7 fratelli»",
+    "categoria": "teatro",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Teatro Ebe Stignani",
+    "indirizzo": "Teatro Ebe Stignani, Imola",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Musical con la regia di Luciano Cannito, in scena dal 5 al 10 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Imola",
+    "fonti": [
+      {
+        "nome": "Comune di Imola – Imola a Natale",
+        "tipo": "ufficiale",
+        "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
   }
 ]
