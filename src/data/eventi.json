@@ -624067,5 +624067,236 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-11",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "isa-replay-gorizia",
+    "titolo": "ISA RePlay",
+    "categoria": "bambini",
+    "inizio": "2026-12-07",
+    "fine": "2026-12-23",
+    "luogo": "Palazzo Coronini Cronberg",
+    "indirizzo": "via Coronini 1",
+    "cap": null,
+    "comune": "031007",
+    "frazione": null,
+    "lat": 45.94416,
+    "lon": 13.59889,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa di sostenibilità e condivisione per dare una seconda vita ai giocattoli. I bambini possono scegliere gratuitamente un gioco tra quelli disponibili nello spazio RePlay, inaugurato il 16 dicembre. Accettati videogiochi, puzzle, libri e altri giochi in buono stato.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "ISA Isontina Ambiente",
+    "fonti": [
+      {
+        "nome": "Let's Go Gorizia (Comune di Gorizia)",
+        "tipo": "ufficiale",
+        "url": "https://letsgo.gorizia.it/events/isa-replay",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-della-sinagoga-gorizia",
+    "titolo": "Apertura straordinaria della Sinagoga",
+    "categoria": "visita-guidata",
+    "inizio": "2026-10-01",
+    "fine": "2026-12-31",
+    "luogo": "Sinagoga di Gorizia",
+    "indirizzo": "via Ascoli",
+    "cap": null,
+    "comune": "031007",
+    "frazione": null,
+    "lat": 45.94416,
+    "lon": 13.59889,
+    "coordinateApprossimate": true,
+    "descrizione": "Periodo di apertura della più antica sinagoga del Friuli Venezia Giulia. Il tempio è visitabile ogni domenica dalle 11 alle 16 con ingresso gratuito. Sono possibili accordi per gruppi in altri orari.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Let's Go Gorizia (Comune di Gorizia)",
+        "tipo": "ufficiale",
+        "url": "https://letsgo.gorizia.it/events/la-sinagoga-aperta-la-domenica-con-ingresso-gratuito",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-nozze-dell-orso-catania-13-01",
+    "titolo": "Le nozze dell’Orso",
+    "categoria": "teatro",
+    "inizio": "2027-01-13",
+    "fine": "2027-01-15",
+    "luogo": "Teatro Sangiorgi",
+    "indirizzo": "Via Antonino Di Sangiuliano, 233",
+    "cap": null,
+    "comune": "087015",
+    "frazione": null,
+    "lat": 37.44224,
+    "lon": 15.03593,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione teatrale in programma al Teatro Sangiorgi di Catania per tre serate a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Massimo Bellini",
+    "fonti": [
+      {
+        "nome": "Teatro Massimo Bellini di Catania",
+        "tipo": "ufficiale",
+        "url": "https://www.teatromassimobellini.it/eventi",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-notti-della-nativita-alba",
+    "titolo": "Le Notti della Natività",
+    "categoria": "bambini",
+    "inizio": "2026-12-05",
+    "fine": "2026-12-20",
+    "luogo": "Alba",
+    "indirizzo": "Piazza Risorgimento, Alba",
+    "cap": null,
+    "comune": "004003",
+    "frazione": null,
+    "lat": 44.68794,
+    "lon": 8.03089,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio con luci, proiezioni, Casa Claus, concerti gospel e spettacoli per famiglie, che anima le vie di Alba dal 5 al 20 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Langhe Monferrato Roero",
+        "tipo": "ufficiale",
+        "url": "https://www.visitlmr.it/it/eventi/eventi-top/langhe/dicembre/le-notti-della-nativita-alba",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-con-musica-dal-vivo-alba",
+    "titolo": "Presepe con musica dal vivo",
+    "categoria": "bambini",
+    "inizio": "2026-12-13T15:00",
+    "fine": null,
+    "luogo": "Piazza Risorgimento",
+    "indirizzo": "Piazza Risorgimento, Alba",
+    "cap": null,
+    "comune": "004003",
+    "frazione": null,
+    "lat": 44.68794,
+    "lon": 8.03089,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Presepe prende vita sotto i portici di piazza Risorgimento con musiche di zampogne, fisarmoniche e danze di angeli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Langhe Monferrato Roero",
+        "tipo": "ufficiale",
+        "url": "https://www.visitlmr.it/it/eventi/eventi-top/langhe/dicembre/le-notti-della-nativita-alba",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "christmas-dream-show-alba",
+    "titolo": "Christmas Dream Show",
+    "categoria": "concerto",
+    "inizio": "2026-12-20",
+    "fine": null,
+    "luogo": "Piazza Risorgimento",
+    "indirizzo": "Piazza Risorgimento, Alba",
+    "cap": null,
+    "comune": "004003",
+    "frazione": null,
+    "lat": 44.68794,
+    "lon": 8.03089,
+    "coordinateApprossimate": true,
+    "descrizione": "Grande finale con concerto che ripropone colonne sonore Disney e canzoni natalizie, in piazza Risorgimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Langhe Monferrato Roero",
+        "tipo": "ufficiale",
+        "url": "https://www.visitlmr.it/it/eventi/eventi-top/langhe/dicembre/le-notti-della-nativita-alba",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lagoon-nativity-e-paese-del-natale-a-cavallino-treporti-cavallino-treporti",
+    "titolo": "Lagoon Nativity e Paese del Natale a Cavallino-Treporti",
+    "categoria": "mercatino",
+    "inizio": "2026-12-01",
+    "fine": "2027-01-06",
+    "luogo": "Parco Urbano di Cavallino",
+    "indirizzo": "Cavallino-Treporti",
+    "cap": null,
+    "comune": "027044",
+    "frazione": null,
+    "lat": 45.47017,
+    "lon": 12.49643,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna natalizia che include il presepe galleggiante nella laguna e il villaggio natalizio al Parco Urbano, con oltre 120 appuntamenti per famiglie, musica e mercatini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cavallino-Treporti",
+    "fonti": [
+      {
+        "nome": "notizie.it Venezia",
+        "tipo": "stampa",
+        "url": "https://venezia.notizie.it/natale-a-cavallino-treporti-presepe-sullacqua-e-140-eventi",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
   }
 ]
