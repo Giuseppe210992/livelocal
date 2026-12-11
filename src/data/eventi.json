@@ -628488,5 +628488,404 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-11",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "santa-lucia-polignano-a-mare-2026-12-12",
+    "titolo": "Festa di Santa Lucia a Polignano a Mare",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-12",
+    "fine": "2026-12-13",
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Polignano a Mare",
+    "cap": null,
+    "comune": "072035",
+    "frazione": null,
+    "lat": 40.97237,
+    "lon": 17.19146,
+    "coordinateApprossimate": true,
+    "descrizione": "Due giorni di festa tradizionale con mercatini, concerti e fiaccolata.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Polignano a Mare",
+    "fonti": [
+      {
+        "nome": "Noi Notizie (comunicato del Comune)",
+        "tipo": "stampa",
+        "url": "https://noinotizie.it/10-12-2026/polignano-a-mare-accende-il-natale",
+        "consultata": "2026-12-11"
+      },
+      {
+        "nome": "Polignano a Mare eventi",
+        "tipo": "aggregatore",
+        "url": "https://www.polignanoamare.eu/eventi-polignano-a-mare.php?evento=natale-a-polignano-a-mare",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "orchestra-citta-metropolitana-bari-polignano-a-mare-2026-12-18",
+    "titolo": "Orchestra della Città Metropolitana di Bari a Polignano a Mare",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T20:00",
+    "fine": null,
+    "luogo": "Chiesa Matrice",
+    "indirizzo": "Chiesa Matrice, Polignano a Mare",
+    "cap": null,
+    "comune": "072035",
+    "frazione": null,
+    "lat": 40.97237,
+    "lon": 17.19146,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell'Orchestra della Città Metropolitana di Bari nella Chiesa Matrice, dentro il cartellone natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Polignano a Mare",
+    "fonti": [
+      {
+        "nome": "Noi Notizie (comunicato del Comune)",
+        "tipo": "stampa",
+        "url": "https://noinotizie.it/10-12-2026/polignano-a-mare-accende-il-natale",
+        "consultata": "2026-12-11"
+      },
+      {
+        "nome": "Polignano a Mare eventi",
+        "tipo": "aggregatore",
+        "url": "https://www.polignanoamare.eu/eventi-polignano-a-mare.php?evento=natale-a-polignano-a-mare",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatini-della-terra-slow-food-polignano-a-mare-2026-12-27",
+    "titolo": "Mercatini della Terra dei Presìdi Slow Food a Polignano a Mare",
+    "categoria": "mercatino",
+    "inizio": "2026-12-27T10:00",
+    "fine": null,
+    "luogo": "Polignano a Mare",
+    "indirizzo": "Polignano a Mare",
+    "cap": null,
+    "comune": "072035",
+    "frazione": null,
+    "lat": 40.97237,
+    "lon": 17.19146,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato dei produttori dei Presìdi Slow Food, nel programma «Natale a Polignano a Mare».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Polignano a Mare",
+    "fonti": [
+      {
+        "nome": "Noi Notizie (comunicato del Comune)",
+        "tipo": "stampa",
+        "url": "https://noinotizie.it/10-12-2026/polignano-a-mare-accende-il-natale",
+        "consultata": "2026-12-11"
+      },
+      {
+        "nome": "Polignano a Mare eventi",
+        "tipo": "aggregatore",
+        "url": "https://www.polignanoamare.eu/eventi-polignano-a-mare.php?evento=natale-a-polignano-a-mare",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "admirabile-signum-polignano-a-mare-2026-12-30",
+    "titolo": "Admirabile Signum, rito del presepe a Polignano a Mare",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-30",
+    "fine": null,
+    "luogo": "Chiesa Matrice",
+    "indirizzo": "Chiesa Matrice, Polignano a Mare",
+    "cap": null,
+    "comune": "072035",
+    "frazione": null,
+    "lat": 40.97237,
+    "lon": 17.19146,
+    "coordinateApprossimate": true,
+    "descrizione": "Rito del presepe nella Chiesa Matrice, nel programma natalizio del paese.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Polignano a Mare",
+    "fonti": [
+      {
+        "nome": "Polignano a Mare eventi",
+        "tipo": "aggregatore",
+        "url": "https://www.polignanoamare.eu/eventi-polignano-a-mare.php?evento=natale-a-polignano-a-mare",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "gran-concerto-di-capodanno-polignano-a-mare-2027-01-01",
+    "titolo": "Gran Concerto di Capodanno a Polignano a Mare",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T11:00",
+    "fine": null,
+    "luogo": "Piazza Aldo Moro",
+    "indirizzo": "Piazza Aldo Moro, Polignano a Mare",
+    "cap": null,
+    "comune": "072035",
+    "frazione": null,
+    "lat": 40.97237,
+    "lon": 17.19146,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Capodanno in piazza Aldo Moro, alle 11 del mattino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Polignano a Mare",
+    "fonti": [
+      {
+        "nome": "Noi Notizie (comunicato del Comune)",
+        "tipo": "stampa",
+        "url": "https://noinotizie.it/10-12-2026/polignano-a-mare-accende-il-natale",
+        "consultata": "2026-12-11"
+      },
+      {
+        "nome": "Polignano a Mare eventi",
+        "tipo": "aggregatore",
+        "url": "https://www.polignanoamare.eu/eventi-polignano-a-mare.php?evento=natale-a-polignano-a-mare",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "evviva-la-befana-polignano-a-mare-2027-01-06",
+    "titolo": "Evviva la Befana a Polignano a Mare",
+    "categoria": "bambini",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Piazza San Benedetto",
+    "indirizzo": "Piazza San Benedetto, Polignano a Mare",
+    "cap": null,
+    "comune": "072035",
+    "frazione": null,
+    "lat": 40.97237,
+    "lon": 17.19146,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa della Befana e dell'Epifania in piazza San Benedetto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Polignano a Mare",
+    "fonti": [
+      {
+        "nome": "Noi Notizie (comunicato del Comune)",
+        "tipo": "stampa",
+        "url": "https://noinotizie.it/10-12-2026/polignano-a-mare-accende-il-natale",
+        "consultata": "2026-12-11"
+      },
+      {
+        "nome": "Polignano a Mare eventi",
+        "tipo": "aggregatore",
+        "url": "https://www.polignanoamare.eu/eventi-polignano-a-mare.php?evento=natale-a-polignano-a-mare",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "casa-di-babbo-natale-polignano-a-mare-2026-12-08",
+    "titolo": "Casa di Babbo Natale a Polignano a Mare",
+    "categoria": "bambini",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Piazza San Benedetto",
+    "indirizzo": "Piazza San Benedetto, Polignano a Mare",
+    "cap": null,
+    "comune": "072035",
+    "frazione": null,
+    "lat": 40.97237,
+    "lon": 17.19146,
+    "coordinateApprossimate": true,
+    "descrizione": "Casetta di Babbo Natale aperta fino al 6 gennaio dalle 17 alle 21:30, con un laboratorio al giorno; Babbo Natale presente nei weekend.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Polignano a Mare",
+    "fonti": [
+      {
+        "nome": "Noi Notizie (comunicato del Comune)",
+        "tipo": "stampa",
+        "url": "https://noinotizie.it/10-12-2026/polignano-a-mare-accende-il-natale",
+        "consultata": "2026-12-11"
+      },
+      {
+        "nome": "Polignano a Mare eventi",
+        "tipo": "aggregatore",
+        "url": "https://www.polignanoamare.eu/eventi-polignano-a-mare.php?evento=natale-a-polignano-a-mare",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presepe-di-luce-castelmezzano-2026-12-13",
+    "titolo": "Il Presepe di luce a Castelmezzano",
+    "categoria": "mostra",
+    "inizio": "2026-12-13",
+    "fine": "2027-01-10",
+    "luogo": "Belvedere di piazza Emilio Caizzo",
+    "indirizzo": "Piazza Emilio Caizzo, Castelmezzano",
+    "cap": null,
+    "comune": "076024",
+    "frazione": null,
+    "lat": 40.53149,
+    "lon": 16.02342,
+    "coordinateApprossimate": true,
+    "descrizione": "Installazione di videomapping «Il respiro della luce»: tre episodi della Natività ispirati ai pittori lucani del primo Novecento. Dall'inaugurazione del 13 dicembre alle 19:30, proiezioni ogni sera alle 19, 20, 21 e 22.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "APT Basilicata e Comune di Castelmezzano",
+    "fonti": [
+      {
+        "nome": "Il Mattino di Basilicata",
+        "tipo": "stampa",
+        "url": "https://ilmattinoquotidiano.it/news/basilicata-free/304396/natale-nelle-dolomiti-lucane-castelmezzano-si-trasforma-in-un-presepe-a-cielo-aperto.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "natale-al-paese-rotonda-2026-12-12",
+    "titolo": "Rotonda, Natale al Paese – Suoni e sapori di una comunità",
+    "categoria": "sagra",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Vittorio Emanuele",
+    "indirizzo": "Piazza Vittorio Emanuele, Rotonda",
+    "cap": null,
+    "comune": "076070",
+    "frazione": null,
+    "lat": 39.9319,
+    "lon": 16.05489,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatini artigianali, degustazioni, musica dal vivo, Bosco Incantato, Babbo Natale e laboratori per bambini, con la Pro Loco Rotonda Eventi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Rotonda",
+    "fonti": [
+      {
+        "nome": "TravelNoStop",
+        "tipo": "stampa",
+        "url": "https://travelnostop.com/basilicata/eventi/a-rotonda-al-via-natale-al-paese-tra-suoni-sapori-e-tradizioni_707140",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mostra-dei-presepi-rotonda-2026-12-20",
+    "titolo": "Mostra di presepi al MUGEPA di Rotonda",
+    "categoria": "mostra",
+    "inizio": "2026-12-20",
+    "fine": null,
+    "luogo": "MUGEPA",
+    "indirizzo": "MUGEPA, Rotonda",
+    "cap": null,
+    "comune": "076070",
+    "frazione": null,
+    "lat": 39.9319,
+    "lon": 16.05489,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione della mostra di presepi al suono degli zampognari.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Rotonda",
+    "fonti": [
+      {
+        "nome": "TravelNoStop",
+        "tipo": "stampa",
+        "url": "https://travelnostop.com/basilicata/eventi/a-rotonda-al-via-natale-al-paese-tra-suoni-sapori-e-tradizioni_707140",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-banda-avigliano-rotonda-2027-01-02",
+    "titolo": "Concerto di Natale della Banda Città di Avigliano a Rotonda",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "CineTeatro Selene",
+    "indirizzo": "CineTeatro Selene, Rotonda",
+    "cap": null,
+    "comune": "076070",
+    "frazione": null,
+    "lat": 39.9319,
+    "lon": 16.05489,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale della Banda Musicale Città di Avigliano, diretta dal maestro Enzo Cerbino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Rotonda",
+    "fonti": [
+      {
+        "nome": "TravelNoStop",
+        "tipo": "stampa",
+        "url": "https://travelnostop.com/basilicata/eventi/a-rotonda-al-via-natale-al-paese-tra-suoni-sapori-e-tradizioni_707140",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
   }
 ]
