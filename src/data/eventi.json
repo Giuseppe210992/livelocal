@@ -610284,7 +610284,7 @@
   },
   {
     "slug": "a-christmas-carol-musical-como",
-    "titolo": "A Christmas Carol Musical",
+    "titolo": "A Christmas Carol Musical a Como",
     "categoria": "teatro",
     "inizio": "2026-12-30T17:00",
     "fine": "2026-12-30T19:00",
@@ -610513,5 +610513,368 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-11",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "albano-s-illumina-villaggio-di-natale-villa-doria",
+    "titolo": "Albano s'illumina: Villaggio di Natale a Villa Doria",
+    "categoria": "mercatino",
+    "inizio": "2026-11-29",
+    "fine": "2027-01-10",
+    "luogo": "Villa Doria",
+    "indirizzo": "Villa Doria, Albano Laziale",
+    "cap": null,
+    "comune": "058003",
+    "frazione": null,
+    "lat": 41.71022,
+    "lon": 12.633,
+    "coordinateApprossimate": true,
+    "descrizione": "Luminarie, casette in legno, mercatini artigianali, pista di pattinaggio sintetica, Casa di Babbo Natale, spettacoli e concerti nel parco storico, fino al 10 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Albano Laziale",
+    "fonti": [
+      {
+        "nome": "Comune di Albano Laziale",
+        "tipo": "ufficiale",
+        "url": "https://comune.albanolaziale.rm.it/albano-sillumina-il-natale-accende-la-citta-villa-doria-si-trasforma-in-un-grande-villaggio-di-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "natale-ad-anzio-un-mare-di-emozioni",
+    "titolo": "Natale ad Anzio: «Un mare di emozioni»",
+    "categoria": "mercatino",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Pia e Villa Adele",
+    "indirizzo": "Piazza Pia e Villa Adele, Anzio",
+    "cap": null,
+    "comune": "058007",
+    "frazione": null,
+    "lat": 41.50185,
+    "lon": 12.60788,
+    "coordinateApprossimate": true,
+    "descrizione": "Villaggio di Natale con albero, Casa di Babbo Natale, mercatini in casette di legno, laboratori, concerti e pista di ghiaccio, fino al 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Anzio",
+    "fonti": [
+      {
+        "nome": "Comune di Anzio",
+        "tipo": "ufficiale",
+        "url": "https://comune.anzio.roma.it/novita/natale-2026-ad-anzio-sara-ancora-un-mare-di-emozioni",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "casa-di-babbo-natale-corso-centocelle",
+    "titolo": "Casa di Babbo Natale a Civitavecchia",
+    "categoria": "bambini",
+    "inizio": "2026-12-08",
+    "fine": "2026-12-24",
+    "luogo": "Corso Centocelle",
+    "indirizzo": "Corso Centocelle, Civitavecchia",
+    "cap": null,
+    "comune": "058032",
+    "frazione": null,
+    "lat": 42.11631,
+    "lon": 11.81069,
+    "coordinateApprossimate": true,
+    "descrizione": "Casa di Babbo Natale in corso Centocelle, ogni giorno fino al 24 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Civitavecchia",
+    "fonti": [
+      {
+        "nome": "Civonline",
+        "tipo": "stampa",
+        "url": "https://civonline.it/news/cultura-e-spettacoli/1359331/natale-a-civitavecchia-tra-mercatini-nevicate-e-spettacoli-a-capodanno-festa-fino-alle-due-di-notte.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "carrozza-di-babbo-natale",
+    "titolo": "Carrozza di Babbo Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Centro città",
+    "indirizzo": "Centro città, Civitavecchia",
+    "cap": null,
+    "comune": "058032",
+    "frazione": null,
+    "lat": 42.11631,
+    "lon": 11.81069,
+    "coordinateApprossimate": true,
+    "descrizione": "Passaggio della carrozza di Babbo Natale nel calendario «Natale a Civitavecchia».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Civitavecchia",
+    "fonti": [
+      {
+        "nome": "Civonline",
+        "tipo": "stampa",
+        "url": "https://civonline.it/news/cultura-e-spettacoli/1359331/natale-a-civitavecchia-tra-mercatini-nevicate-e-spettacoli-a-capodanno-festa-fino-alle-due-di-notte.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "sfilata-dei-personaggi-disney",
+    "titolo": "Sfilata dei personaggi Disney",
+    "categoria": "bambini",
+    "inizio": "2026-12-13",
+    "fine": null,
+    "luogo": "Centro città",
+    "indirizzo": "Centro città, Civitavecchia",
+    "cap": null,
+    "comune": "058032",
+    "frazione": null,
+    "lat": 42.11631,
+    "lon": 11.81069,
+    "coordinateApprossimate": true,
+    "descrizione": "Sfilata dei personaggi Disney per i bambini nel calendario natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Civitavecchia",
+    "fonti": [
+      {
+        "nome": "Civonline",
+        "tipo": "stampa",
+        "url": "https://civonline.it/news/cultura-e-spettacoli/1359331/natale-a-civitavecchia-tra-mercatini-nevicate-e-spettacoli-a-capodanno-festa-fino-alle-due-di-notte.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "capodanno-in-piazza-fratti",
+    "titolo": "Capodanno in piazza Fratti",
+    "categoria": "mercatino",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "Piazza Fratti",
+    "indirizzo": "Piazza Fratti, Civitavecchia",
+    "cap": null,
+    "comune": "058032",
+    "frazione": null,
+    "lat": 42.11631,
+    "lon": 11.81069,
+    "coordinateApprossimate": true,
+    "descrizione": "Festeggiamenti di San Silvestro con appuntamenti per bambini e famiglie nel pomeriggio e spettacoli fino alle 2 di notte, con fuochi a basso impatto sonoro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Civitavecchia",
+    "fonti": [
+      {
+        "nome": "Civonline",
+        "tipo": "stampa",
+        "url": "https://civonline.it/news/cultura-e-spettacoli/1359331/natale-a-civitavecchia-tra-mercatini-nevicate-e-spettacoli-a-capodanno-festa-fino-alle-due-di-notte.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "accensione-natale-caerite-villaggio-piazza-aldo-moro",
+    "titolo": "Accensione del Natale Caerite e inaugurazione del villaggio",
+    "categoria": "mercatino",
+    "inizio": "2026-12-12T16:00",
+    "fine": null,
+    "luogo": "Piazza Aldo Moro",
+    "indirizzo": "Piazza Aldo Moro, Cerveteri",
+    "cap": null,
+    "comune": "058029",
+    "frazione": null,
+    "lat": 42.00891,
+    "lon": 12.09477,
+    "coordinateApprossimate": true,
+    "descrizione": "Accensione delle luminarie e inaugurazione del villaggio di Natale e dell'albero; animazione nel weekend dalle 15:30 alle 17:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerveteri",
+    "fonti": [
+      {
+        "nome": "Civonline",
+        "tipo": "stampa",
+        "url": "https://civonline.it/news/cultura-e-spettacoli/1360270/cerveteri-accende-il-natale-al-via-il-villaggio-tra-luminarie-spettacoli-e-pista-sul-ghiaccio.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "i-racconti-di-sammy-a-cerveteri",
+    "titolo": "«I racconti di Sammy» a Cerveteri",
+    "categoria": "teatro",
+    "inizio": "2026-12-22",
+    "fine": null,
+    "luogo": "Piazza Aldo Moro",
+    "indirizzo": "Piazza Aldo Moro, Cerveteri",
+    "cap": null,
+    "comune": "058029",
+    "frazione": null,
+    "lat": 42.00891,
+    "lon": 12.09477,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per bambini nella settimana di Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerveteri",
+    "fonti": [
+      {
+        "nome": "Civonline",
+        "tipo": "stampa",
+        "url": "https://civonline.it/news/cultura-e-spettacoli/1360270/cerveteri-accende-il-natale-al-via-il-villaggio-tra-luminarie-spettacoli-e-pista-sul-ghiaccio.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "arrivo-di-babbo-natale-a-cerveteri",
+    "titolo": "Arrivo di Babbo Natale a Cerveteri",
+    "categoria": "bambini",
+    "inizio": "2026-12-24",
+    "fine": null,
+    "luogo": "Piazza Aldo Moro",
+    "indirizzo": "Piazza Aldo Moro, Cerveteri",
+    "cap": null,
+    "comune": "058029",
+    "frazione": null,
+    "lat": 42.00891,
+    "lon": 12.09477,
+    "coordinateApprossimate": true,
+    "descrizione": "Arrivo di Babbo Natale in piazza Aldo Moro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerveteri",
+    "fonti": [
+      {
+        "nome": "Civonline",
+        "tipo": "stampa",
+        "url": "https://civonline.it/news/cultura-e-spettacoli/1360270/cerveteri-accende-il-natale-al-via-il-villaggio-tra-luminarie-spettacoli-e-pista-sul-ghiaccio.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mago-willy-a-cerveteri",
+    "titolo": "Mago Willy a Cerveteri",
+    "categoria": "bambini",
+    "inizio": "2026-12-27",
+    "fine": null,
+    "luogo": "Piazza Aldo Moro",
+    "indirizzo": "Piazza Aldo Moro, Cerveteri",
+    "cap": null,
+    "comune": "058029",
+    "frazione": null,
+    "lat": 42.00891,
+    "lon": 12.09477,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di animazione con il Mago Willy.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerveteri",
+    "fonti": [
+      {
+        "nome": "Civonline",
+        "tipo": "stampa",
+        "url": "https://civonline.it/news/cultura-e-spettacoli/1360270/cerveteri-accende-il-natale-al-via-il-villaggio-tra-luminarie-spettacoli-e-pista-sul-ghiaccio.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "arrivo-della-befana-a-cerveteri",
+    "titolo": "Arrivo della Befana a Cerveteri",
+    "categoria": "bambini",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Piazza Aldo Moro",
+    "indirizzo": "Piazza Aldo Moro, Cerveteri",
+    "cap": null,
+    "comune": "058029",
+    "frazione": null,
+    "lat": 42.00891,
+    "lon": 12.09477,
+    "coordinateApprossimate": true,
+    "descrizione": "Arrivo della Befana in piazza Aldo Moro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerveteri",
+    "fonti": [
+      {
+        "nome": "Civonline",
+        "tipo": "stampa",
+        "url": "https://civonline.it/news/cultura-e-spettacoli/1360270/cerveteri-accende-il-natale-al-via-il-villaggio-tra-luminarie-spettacoli-e-pista-sul-ghiaccio.html",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
   }
 ]
