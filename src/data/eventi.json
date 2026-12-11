@@ -610876,5 +610876,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-11",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "open-day-vaccinale-carnago",
+    "titolo": "Open Day Vaccinale",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-12T09:00",
+    "fine": "2026-12-12T15:00",
+    "luogo": "Municipio, Piazza Gramsci, 3",
+    "indirizzo": "Piazza Gramsci, 3",
+    "cap": null,
+    "comune": "012033",
+    "frazione": null,
+    "lat": 45.71742,
+    "lon": 8.83964,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata di vaccinazione organizzata da ASST Sette Laghi presso le sedi del territorio, con apertura straordinaria per somministrazioni gratuite.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "ASST Sette Laghi",
+    "fonti": [
+      {
+        "nome": "Comune di Carnago",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.carnago.va.it/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "regala-un-sorriso-raccolta-beni-alimentari-carnago",
+    "titolo": "Regala un Sorriso - Raccolta Benì Alimentari",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-12T09:00",
+    "fine": "2026-12-12T12:00",
+    "luogo": "Municipio",
+    "indirizzo": "Piazza Gramsci, 3",
+    "cap": null,
+    "comune": "012033",
+    "frazione": null,
+    "lat": 45.71742,
+    "lon": 8.83964,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa di solidarietà per la raccolta di beni alimentari da destinare alle famiglie in difficoltà sul territorio comunale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Carnago",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.carnago.va.it/",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "consegna"
   }
 ]
