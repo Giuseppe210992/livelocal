@@ -1,0 +1,24 @@
+Consegna auto-2026-12-11-2227.txt: 23 eventi letti, 13 validi, 10 scartati.
+  ok   2026-12-12 organ Babbo Natale in vagone
+  ok   2026-12-12 organ Magia del Natale
+  ok   2026-12-13 organ Magia del Natale
+  ok   2026-12-13 organ Babbo Natale in vagone
+  ok   2026-12-12 uffic Open Day Casa della Comunità
+  ok   2026-12-11 uffic Spettacolo di Magia
+  ok   2026-12-12 uffic Zampogna, Ciaramella, Canti Popolari e Repertori Natalizi
+  ok   2026-12-13 uffic Formia a Cielo Aperto
+  ok   2026-12-13 uffic Racconti tra i Borghi e il Mare: Borgo di Castellone
+  ok   2026-12-17 uffic Racconti tra i Borghi e il Mare: Borgo di Castellone
+  ok   2026-12-27 uffic Racconti tra i Borghi e il Mare: Borgo di Maranola
+  ok   2026-12-29 uffic Racconti tra i Borghi e il Mare: Borgo di Maranola
+  ok   2026-12-05 uffic Prossimi Eventi a Teatro
+  KO   Laboratorio Alla scoperta del meraviglioso mondo delle api → doppione di «Alla scoperta del meraviglioso mondo delle api» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Babbo Natale in vagone → doppione dentro lo stesso file
+  KO   Babbo Natale in vagone → doppione dentro lo stesso file
+  KO   Casa di Babbo Natale → inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Accordi di Luce: Racconti e suoni di speranza → doppione di «Accordi di Luce» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Christmas Walk → doppione di un evento già presente (stesso titolo e data); doppione di «Christmas Walk» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Il Signor Collodi racconta Pinocchio → già finito
+  KO   Smile Day → già finito
+  KO   Leave the Kids Alone → doppione di «Leave Kids Alone – spettacolo di varietà» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Processo a Giovanna → descrizione troppo corta (minimo 60 caratteri); doppione di «Spettacolo teatrale «Processo a Giovanna»» (stesso comune, giorno e luogo, titolo molto simile)
