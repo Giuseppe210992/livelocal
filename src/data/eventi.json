@@ -624298,5 +624298,236 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-11",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "accordion-meeting-arco",
+    "titolo": "«Accordion Meeting»: incontro musicale tra fisarmoniche e sax",
+    "categoria": "concerto",
+    "inizio": "2026-12-11T20:30",
+    "fine": null,
+    "luogo": "Salone delle feste del Casinò municipale",
+    "indirizzo": "Salone delle feste del Casinò municipale, Arco",
+    "cap": null,
+    "comune": "022006",
+    "frazione": null,
+    "lat": 45.92918,
+    "lon": 10.90593,
+    "coordinateApprossimate": true,
+    "descrizione": "Orchestra di fisarmoniche città di Arco e duo Ortles, nella rassegna «Musiche per il Natale».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Arco",
+    "fonti": [
+      {
+        "nome": "l'Adigetto",
+        "tipo": "stampa",
+        "url": "https://ladigetto.it/anche-quest-anno-arco-propone-le-musiche-per-il-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-ensemble-euritmus-bolognano",
+    "titolo": "Concerto di Natale dell'Ensemble Euritmus a Bolognano",
+    "categoria": "concerto",
+    "inizio": "2026-12-13T17:00",
+    "fine": null,
+    "luogo": "Chiesa dell'Addolorata, Bolognano",
+    "indirizzo": "Chiesa dell'Addolorata, Bolognano, Arco",
+    "cap": null,
+    "comune": "022006",
+    "frazione": null,
+    "lat": 45.92918,
+    "lon": 10.90593,
+    "coordinateApprossimate": true,
+    "descrizione": "Musiche di Mozart, Verdi, Puccini e della tradizione natalizia, con il Gruppo concerti Bolognano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gruppo concerti Bolognano",
+    "fonti": [
+      {
+        "nome": "l'Adigetto",
+        "tipo": "stampa",
+        "url": "https://ladigetto.it/anche-quest-anno-arco-propone-le-musiche-per-il-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "serata-classica-smag-arco",
+    "titolo": "Serata classica degli allievi della Smag",
+    "categoria": "concerto",
+    "inizio": "2026-12-16T20:45",
+    "fine": null,
+    "luogo": "Auditorium di Palazzo dei Panni",
+    "indirizzo": "Auditorium di Palazzo dei Panni, Arco",
+    "cap": null,
+    "comune": "022006",
+    "frazione": null,
+    "lat": 45.92918,
+    "lon": 10.90593,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto degli allievi della Scuola musicale Alto Garda.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Smag – Scuola musicale Alto Garda",
+    "fonti": [
+      {
+        "nome": "l'Adigetto",
+        "tipo": "stampa",
+        "url": "https://ladigetto.it/anche-quest-anno-arco-propone-le-musiche-per-il-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-corpo-bandistico-la-valletta-dei-liberi-falchi",
+    "titolo": "Concerto di Natale del Corpo bandistico «La valletta dei liberi falchi»",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T20:30",
+    "fine": null,
+    "luogo": "Salone delle feste del Casinò municipale",
+    "indirizzo": "Salone delle feste del Casinò municipale, Arco",
+    "cap": null,
+    "comune": "022006",
+    "frazione": null,
+    "lat": 45.92918,
+    "lon": 10.90593,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della banda nella rassegna «Musiche per il Natale».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Corpo bandistico La valletta dei liberi falchi",
+    "fonti": [
+      {
+        "nome": "l'Adigetto",
+        "tipo": "stampa",
+        "url": "https://ladigetto.it/anche-quest-anno-arco-propone-le-musiche-per-il-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "auguri-in-musica-smag-arco",
+    "titolo": "«Auguri in musica» della Smag",
+    "categoria": "concerto",
+    "inizio": "2026-12-22T20:30",
+    "fine": null,
+    "luogo": "Salone delle feste del Casinò municipale",
+    "indirizzo": "Salone delle feste del Casinò municipale, Arco",
+    "cap": null,
+    "comune": "022006",
+    "frazione": null,
+    "lat": 45.92918,
+    "lon": 10.90593,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della Scuola musicale Alto Garda.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Smag – Scuola musicale Alto Garda",
+    "fonti": [
+      {
+        "nome": "l'Adigetto",
+        "tipo": "stampa",
+        "url": "https://ladigetto.it/anche-quest-anno-arco-propone-le-musiche-per-il-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-tra-natale-e-capodanno-filarmonici-di-trento-bolognano",
+    "titolo": "Concerto tra Natale e Capodanno con I Filarmonici di Trento",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T17:00",
+    "fine": null,
+    "luogo": "Chiesa dell'Addolorata, Bolognano",
+    "indirizzo": "Chiesa dell'Addolorata, Bolognano, Arco",
+    "cap": null,
+    "comune": "022006",
+    "frazione": null,
+    "lat": 45.92918,
+    "lon": 10.90593,
+    "coordinateApprossimate": true,
+    "descrizione": "Con Elisa Cecchini al violino e direttore Alessandro Arnoldo; musiche di Debussy, Dvořák, Massenet e Čajkovskij.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gruppo concerti Bolognano",
+    "fonti": [
+      {
+        "nome": "l'Adigetto",
+        "tipo": "stampa",
+        "url": "https://ladigetto.it/anche-quest-anno-arco-propone-le-musiche-per-il-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "gran-concerto-di-capodanno-la-magia-dell-acqua-arco",
+    "titolo": "Gran Concerto di Capodanno: «La magia dell'acqua»",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:00",
+    "fine": null,
+    "luogo": "Salone delle feste del Casinò municipale",
+    "indirizzo": "Salone delle feste del Casinò municipale, Arco",
+    "cap": null,
+    "comune": "022006",
+    "frazione": null,
+    "lat": 45.92918,
+    "lon": 10.90593,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell'Orchestra delle Alpi che chiude la rassegna «Musiche per il Natale».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Orchestra delle Alpi",
+    "fonti": [
+      {
+        "nome": "l'Adigetto",
+        "tipo": "stampa",
+        "url": "https://ladigetto.it/anche-quest-anno-arco-propone-le-musiche-per-il-natale",
+        "consultata": "2026-12-11"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-11",
+    "inseritoDa": "ia"
   }
 ]
