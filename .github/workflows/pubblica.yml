@@ -52,6 +52,8 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+        with:
+          timeout: 1800000   # 30 minuti (prima 10): con oltre 50.000 file GitHub Pages impiega a volte più di 10 minuti a sincronizzare
       # Avvisa Bing e gli altri motori che usano IndexNow: le pagine nuove entrano nell'indice in poche ore.
       - uses: actions/checkout@v4
         with:
