@@ -643054,5 +643054,699 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-12",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "ora-o-mai-piu-alba",
+    "titolo": "ORA O MAI PIÙ",
+    "categoria": "teatro",
+    "inizio": "2027-01-08T21:00",
+    "fine": "2027-01-08T23:00",
+    "luogo": "Alba",
+    "indirizzo": "Alba",
+    "cap": null,
+    "comune": "004003",
+    "frazione": null,
+    "lat": 44.68794,
+    "lon": 8.03089,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Andrea Scanzi. L'evento è in programma per il venerdì 8 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Alba",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/cuneo/alba",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "awed-dadda-e-dose-a-teatro-alba",
+    "titolo": "Awed, Dadda e Dose a Teatro",
+    "categoria": "teatro",
+    "inizio": "2027-01-18T21:00",
+    "fine": "2027-01-18T23:00",
+    "luogo": "Teatro Sociale G.Busca - Sala Abbado",
+    "indirizzo": "Alba",
+    "cap": null,
+    "comune": "004003",
+    "frazione": null,
+    "lat": 44.68794,
+    "lon": 8.03089,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale con la partecipazione di Awed, Dadda e Dose. Si terrà al Teatro Sociale G.Busca, Sala Abbado, il 18 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Alba",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/cuneo/alba",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2026-12-14T21:00",
+    "fine": "2026-12-14T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-21-12",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2026-12-21T21:00",
+    "fine": "2026-12-21T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 21/12. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-28-12",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2026-12-28T21:00",
+    "fine": "2026-12-28T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 28/12. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-04-01",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-01-04T21:00",
+    "fine": "2027-01-04T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 04/01. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-11-01",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-01-11T21:00",
+    "fine": "2027-01-11T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 11/01. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-18-01",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-01-18T21:00",
+    "fine": "2027-01-18T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 18/01. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-25-01",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-01-25T21:00",
+    "fine": "2027-01-25T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 25/01. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-01-02",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-02-01T21:00",
+    "fine": "2027-02-01T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 01/02. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-08-02",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-02-08T21:00",
+    "fine": "2027-02-08T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 08/02. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-15-02",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-02-15T21:00",
+    "fine": "2027-02-15T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 15/02. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-22-02",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-02-22T21:00",
+    "fine": "2027-02-22T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 22/02. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-01-03",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-03-01T21:00",
+    "fine": "2027-03-01T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 01/03. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-08-03",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-03-08T21:00",
+    "fine": "2027-03-08T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 08/03. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-15-03",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-03-15T21:00",
+    "fine": "2027-03-15T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 15/03. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-ballo-rapallo-22-03",
+    "titolo": "Corsi di Ballo",
+    "categoria": "teatro",
+    "inizio": "2027-03-22T21:00",
+    "fine": "2027-03-22T22:00",
+    "luogo": "Via Castellino per San Quirico",
+    "indirizzo": "Via Castellino per San Quirico - 16044 Rapallo (GE) - Italia",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Via Castellino per San Quirico, Rapallo, 22/03. Lezioni settimanali di danza organizzate da Sara Dance Academy, gratuite, si svolgono ogni lunedì dalle 21:00 alle 22:00 presso Via Castellino per San Quirico a Rapallo, dal 5 ottobre 2026 fino al 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sara Dance Academy",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rapallo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corsi-di-ballo-rapallo-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tombola-di-natale-dei-bambini-2026-valsamoggia",
+    "titolo": "Tombola di Natale dei Bambini 2026",
+    "categoria": "bambini",
+    "inizio": "2026-12-18T16:30",
+    "fine": "2026-12-18T18:30",
+    "luogo": "Sala Polivalente, Piazza della Pace, Castelletto di Serravalle",
+    "indirizzo": "Castello di Serravalle - 40053 Valsamoggia (BO)",
+    "cap": null,
+    "comune": "037061",
+    "frazione": null,
+    "lat": 44.44408,
+    "lon": 11.09137,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di festa e gioco natalizio dedicato ai bambini, con tombola, consegna letterine a Babbo Natale, merenda e banchetto delle torte. Organizzato dal comitato genitori con Ascom Confcommercio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comitato Genitori Castello di Serravalle",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Valsamoggia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-tombola-di-natale-dei-bambini-valsamoggia-bo",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sulla-via-francigena-tra-san-miniato-e-gambassi-san-miniato",
+    "titolo": "Sulla Via Francigena tra San Miniato e Gambassi",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-19T08:45",
+    "fine": "2026-12-19T16:00",
+    "luogo": "Strada di Grande Comunicazione Firenze-Pisa-Livorno",
+    "indirizzo": "56024 San Miniato (PI)",
+    "cap": null,
+    "comune": "050032",
+    "frazione": null,
+    "lat": 43.66776,
+    "lon": 10.84132,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione di trekking lungo la Via Francigena di 18 km con dislivello di 590m. Il percorso attraversa la Val d'Elsa, passando per la Pieve di Coiano e la Pieve a Chianni. Ritrovo all'ostello Sigerico a Gambassi.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 17
+    },
+    "prenotazione": null,
+    "organizzatore": "OdiApiedi Escursioni e trekking",
+    "fonti": [
+      {
+        "nome": "cheventi.it: San Miniato",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-sulla-via-francigena-tra-san-miniato-e-gambassi-pi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-12-senorita-xmas-edition-pocoloco-assisi",
+    "titolo": "12.12 - SEÑORITA - XMas Edition - Pocoloco",
+    "categoria": "concerto",
+    "inizio": "2026-12-12T23:00",
+    "fine": "2026-12-13T01:00",
+    "luogo": "Pocoloco Club",
+    "indirizzo": "Via del Sacro Tugurio, 06081 Assisi (PG)",
+    "cap": null,
+    "comune": "054001",
+    "frazione": null,
+    "lat": 43.0861,
+    "lon": 12.62518,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata clubbing a tema reggaeton, hit, hip hop e latin house al Pocoloco Club. La one night include ingresso con consumazione e parcheggio interno a pagamento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pocoloco",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Assisi",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-senorita-xmas-edition-pocoloco-assisi-pg",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quando-gli-dei-erano-tanti-chiavari",
+    "titolo": "Quando gli Dei erano tanti",
+    "categoria": "teatro",
+    "inizio": "2027-01-15T21:00",
+    "fine": "2027-01-15T23:00",
+    "luogo": "Auditorium San Francesco",
+    "indirizzo": "Via Parma, 154",
+    "cap": null,
+    "comune": "010015",
+    "frazione": null,
+    "lat": 44.32919,
+    "lon": 9.3171,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale dedicato alle scritture di Roberto Calasso, interpretato e diretto da Marco Baliani con regia di Maria Maglietta. La produzione è della Casa degli Alfieri. L'evento si svolge in un'unica data.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Lunaria Teatro",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Chiavari",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-quando-gli-dei-erano-tanti-chiavari-ge",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
   }
 ]
