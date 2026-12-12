@@ -635525,5 +635525,203 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-12",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bassmat-for-miles-pippo-matino-celano-2026-12-12",
+    "titolo": "«Bassmat for Miles» con Pippo Matino a Celano",
+    "categoria": "concerto",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Auditorium Enrico Fermi",
+    "indirizzo": "Auditorium Enrico Fermi, Celano",
+    "cap": null,
+    "comune": "066032",
+    "frazione": null,
+    "lat": 42.07712,
+    "lon": 13.56639,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Marsi'n Jazz all'Auditorium Enrico Fermi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Celano",
+    "fonti": [
+      {
+        "nome": "laquila.notizie.it",
+        "tipo": "stampa",
+        "url": "https://laquila.notizie.it/celano-il-natale-tra-presepi-musica-e-tradizione",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "gemetflix-gemelli-di-guidonia-celano-2026-12-23",
+    "titolo": "«Gemetflix» dei Gemelli di Guidonia a Celano",
+    "categoria": "teatro",
+    "inizio": "2026-12-23T21:00",
+    "fine": null,
+    "luogo": "Auditorium Enrico Fermi",
+    "indirizzo": "Auditorium Enrico Fermi, Celano",
+    "cap": null,
+    "comune": "066032",
+    "frazione": null,
+    "lat": 42.07712,
+    "lon": 13.56639,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo del trio tra canto, imitazioni e comicità; è uno dei due spettacoli a pagamento del cartellone natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Celano",
+    "fonti": [
+      {
+        "nome": "Comune di Celano",
+        "tipo": "ufficiale",
+        "url": "https://comune.celano.aq.it/novita/celano-un-natale-di-musica-cultura-e-tradizioni-oltre-un-mese-di-eventi-per-tutte-le-generazioni",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "note-di-natale-sherrita-duran-celano-2026-12-27",
+    "titolo": "«Note di Natale» con Sherrita Duran e il Walter Gaeta Quintet a Celano",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T18:00",
+    "fine": null,
+    "luogo": "Auditorium Enrico Fermi",
+    "indirizzo": "Auditorium Enrico Fermi, Celano",
+    "cap": null,
+    "comune": "066032",
+    "frazione": null,
+    "lat": 42.07712,
+    "lon": 13.56639,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto che chiude il Marsi'n Jazz 2026.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Marsi'n Jazz",
+    "fonti": [
+      {
+        "nome": "Sherrita Duran",
+        "tipo": "organizzatore",
+        "url": "https://sherrita.com/concerti/celano-27-dicembre-2026",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "pensione-giustizia-teatro-savoia-campobasso-2026-12-27",
+    "titolo": "«Pensione Giustizia» al Teatro Savoia di Campobasso",
+    "categoria": "teatro",
+    "inizio": "2026-12-27T18:00",
+    "fine": null,
+    "luogo": "Teatro Savoia",
+    "indirizzo": "Teatro Savoia, Campobasso",
+    "cap": null,
+    "comune": "070006",
+    "frazione": null,
+    "lat": 41.56789,
+    "lon": 14.66211,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo della compagnia Avvocati senza Appello; replica l'8 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Campobasso",
+    "fonti": [
+      {
+        "nome": "Primonumero",
+        "tipo": "stampa",
+        "url": "https://www.primonumero.it/2026/12/la-gioia-del-natale-campobasso-accende-le-feste-un-mese-di-eventi-per-tutti-i-gusti/1530917857/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "maitunate-campobasso-2026-12-31",
+    "titolo": "Le Maitunate in piazza Pepe a Campobasso",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31T18:30",
+    "fine": null,
+    "luogo": "Piazza Pepe",
+    "indirizzo": "Piazza Pepe, Campobasso",
+    "cap": null,
+    "comune": "070006",
+    "frazione": null,
+    "lat": 41.56789,
+    "lon": 14.66211,
+    "coordinateApprossimate": true,
+    "descrizione": "Le tradizionali canzoni campobassane della vigilia di Capodanno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Campobasso",
+    "fonti": [
+      {
+        "nome": "Primonumero",
+        "tipo": "stampa",
+        "url": "https://www.primonumero.it/2026/12/la-gioia-del-natale-campobasso-accende-le-feste-un-mese-di-eventi-per-tutti-i-gusti/1530917857/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatino-di-natale-piazza-garibaldi-sulmona-2026-12-12",
+    "titolo": "Mercatini di Natale in piazza Garibaldi a Sulmona",
+    "categoria": "mercatino",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Garibaldi",
+    "indirizzo": "Piazza Garibaldi, Sulmona",
+    "cap": null,
+    "comune": "066098",
+    "frazione": null,
+    "lat": 42.06559,
+    "lon": 13.93436,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatini di Natale in piazza Garibaldi fino al 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sulmona",
+    "fonti": [
+      {
+        "nome": "AbruzzoABC",
+        "tipo": "aggregatore",
+        "url": "https://abruzzoabc.it/evento/treno-storico-dei-mercatini-di-natale-da-sulmona/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
   }
 ]
