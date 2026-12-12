@@ -636251,5 +636251,599 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-12",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ennatale-villaggio-di-babbo-natale-enna-2026-12-12",
+    "titolo": "EnNatale: Villaggio di Babbo Natale «EnnaTal Dream» a Enna",
+    "categoria": "bambini",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-10",
+    "luogo": "Belvedere Marconi",
+    "indirizzo": "Belvedere Marconi, Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "16 casette in legno con prodotti tipici e giostrine; in piazza Umberto I la pista di pattinaggio e dal 17 dicembre un trenino natalizio gratuito, nel programma «EnNatale 2026» (54 eventi, quasi tutti gratuiti).",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Enna",
+    "fonti": [
+      {
+        "nome": "SagraMap (da Radio Luce)",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/ennatale-a-enna",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "festa-del-panettone-fundrisi-enna-2026-12-12",
+    "titolo": "Festa del Panettone nel quartiere Fundrisi a Enna",
+    "categoria": "sagra",
+    "inizio": "2026-12-12T17:00",
+    "fine": null,
+    "luogo": "Quartiere Fundrisi",
+    "indirizzo": "Quartiere Fundrisi, Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura degli stand alle 17, dimostrazioni di maestri pasticceri ennesi e show cooking con gli chef Gaetano Pirrera e Colaleo; alle 18 la Tinto Brass Street Band.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Funnurisi APS",
+    "fonti": [
+      {
+        "nome": "La Gazzetta Ennese",
+        "tipo": "stampa",
+        "url": "https://lagazzettaennese.it/natale-fundrisi-2026-programma-eventi-quartiere",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "finc-festival-enna-2026-12-15",
+    "titolo": "Finc Festival a Enna",
+    "categoria": "teatro",
+    "inizio": "2026-12-15",
+    "fine": "2026-12-20",
+    "luogo": "Enna",
+    "indirizzo": "Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival internazionale di nouveau clown, con teatro per ragazzi e laboratori di clownterapia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Enna",
+    "fonti": [
+      {
+        "nome": "SagraMap (da Radio Luce)",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/ennatale-a-enna",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "cabaret-ernesto-maria-ponte-teatro-neglia-enna-2026-12-17",
+    "titolo": "Cabaret di Ernesto Maria Ponte al Teatro Neglia di Enna",
+    "categoria": "teatro",
+    "inizio": "2026-12-17",
+    "fine": null,
+    "luogo": "Teatro Francesco Paolo Neglia",
+    "indirizzo": "Teatro Francesco Paolo Neglia, Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di cabaret nel programma «EnNatale 2026».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Enna",
+    "fonti": [
+      {
+        "nome": "SagraMap (da Radio Luce)",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/ennatale-a-enna",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "coro-lirico-siciliano-duomo-enna-2026-12-18",
+    "titolo": "Coro Lirico Siciliano con il Conservatorio Bellini in Duomo a Enna",
+    "categoria": "concerto",
+    "inizio": "2026-12-18",
+    "fine": null,
+    "luogo": "Duomo",
+    "indirizzo": "Duomo, Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Coro Lirico Siciliano con il Conservatorio Vincenzo Bellini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Enna",
+    "fonti": [
+      {
+        "nome": "SagraMap (da Radio Luce)",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/ennatale-a-enna",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "dimostrazione-arte-del-restauro-fundrisi-enna-2026-12-18",
+    "titolo": "Dimostrazione dell'arte del restauro a Fundrisi (Enna)",
+    "categoria": "conferenza",
+    "inizio": "2026-12-18T18:30",
+    "fine": null,
+    "luogo": "Quartiere Fundrisi",
+    "indirizzo": "Quartiere Fundrisi, Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Dimostrazione del maestro Angelo Scalzo della CNA.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Funnurisi APS",
+    "fonti": [
+      {
+        "nome": "La Gazzetta Ennese",
+        "tipo": "stampa",
+        "url": "https://lagazzettaennese.it/natale-fundrisi-2026-programma-eventi-quartiere",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "corsa-dei-babbo-natale-enna-2026-12-20",
+    "titolo": "Corsa dei Babbo Natale a Enna",
+    "categoria": "sport",
+    "inizio": "2026-12-20",
+    "fine": null,
+    "luogo": "Quartiere Fundrisi",
+    "indirizzo": "Quartiere Fundrisi, Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "La mattina corsa dei Babbo Natale e donazione straordinaria di sangue con l'Avis di Enna.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Funnurisi APS",
+    "fonti": [
+      {
+        "nome": "La Gazzetta Ennese",
+        "tipo": "stampa",
+        "url": "https://lagazzettaennese.it/natale-fundrisi-2026-programma-eventi-quartiere",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "i-beddi-di-natali-enna-2026-12-26",
+    "titolo": "«I beddi di Natali» nella chiesa di San Bartolomeo a Enna",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T20:00",
+    "fine": null,
+    "luogo": "Chiesa di San Bartolomeo Apostolo",
+    "indirizzo": "Chiesa parrocchiale di San Bartolomeo Apostolo, Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale del gruppo «I Beddi» («Sicily Unconventional Folk»), a chiusura degli eventi di Fundrisi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Funnurisi APS",
+    "fonti": [
+      {
+        "nome": "La Gazzetta Ennese",
+        "tipo": "stampa",
+        "url": "https://lagazzettaennese.it/natale-fundrisi-2026-programma-eventi-quartiere",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "stidda-di-l-orienti-carlo-muratori-enna-2026-12-28",
+    "titolo": "«Stidda di l'Orienti» con Carlo Muratori a Enna",
+    "categoria": "concerto",
+    "inizio": "2026-12-28",
+    "fine": null,
+    "luogo": "Enna",
+    "indirizzo": "Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Carlo Muratori nel programma «EnNatale 2026».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Enna",
+    "fonti": [
+      {
+        "nome": "SagraMap (da Radio Luce)",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/ennatale-a-enna",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "capodanno-palatenda-scifitello-enna-2026-12-31",
+    "titolo": "Capodanno al palatenda di contrada Scifitello a Enna",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-31T23:00",
+    "fine": null,
+    "luogo": "Palatenda di contrada Scifitello",
+    "indirizzo": "Contrada Scifitello, Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa di Capodanno dalle 23.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Enna",
+    "fonti": [
+      {
+        "nome": "SagraMap (da Radio Luce)",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/ennatale-a-enna",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "giovanni-caccamo-piano-e-voce-enna-2027-01-06",
+    "titolo": "Giovanni Caccamo «Piano e voce» a Enna",
+    "categoria": "concerto",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Enna",
+    "indirizzo": "Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto con incasso destinato all'associazione Bom Bom.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Enna",
+    "fonti": [
+      {
+        "nome": "SagraMap (da Radio Luce)",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/ennatale-a-enna",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "inside-out-pink-floyd-stef-burns-agrigento-2026-12-12",
+    "titolo": "Inside Out Pink Floyd con Stef Burns ad Agrigento",
+    "categoria": "concerto",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Palacongressi",
+    "indirizzo": "Palacongressi, Agrigento",
+    "cap": null,
+    "comune": "084001",
+    "frazione": null,
+    "lat": 37.32237,
+    "lon": 13.56559,
+    "coordinateApprossimate": true,
+    "descrizione": "Omaggio ai Pink Floyd con luci, laser e proiezioni e la partecipazione del chitarrista Stef Burns.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Inside Out Pink Floyd",
+    "fonti": [
+      {
+        "nome": "Il Fatto Nisseno",
+        "tipo": "stampa",
+        "url": "https://ilfattonisseno.it/2026/12/weekend-nellagrigentino-tra-sagre-concerti-e-mercatini",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "escursione-punta-bianca-agrigento-2026-12-12",
+    "titolo": "Escursione a Punta Bianca «Il cammino del tempo» ad Agrigento",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Punta Bianca",
+    "indirizzo": "Punta Bianca, Agrigento",
+    "cap": null,
+    "comune": "084001",
+    "frazione": null,
+    "lat": 37.32237,
+    "lon": 13.56559,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione di Naturalmente Agrigento tra insediamenti preistorici, antica via dello Zolfo, fortificazioni della Seconda guerra mondiale e casa dei Doganieri.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Naturalmente Agrigento",
+    "fonti": [
+      {
+        "nome": "Il Fatto Nisseno",
+        "tipo": "stampa",
+        "url": "https://ilfattonisseno.it/2026/12/weekend-nellagrigentino-tra-sagre-concerti-e-mercatini",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "christmas-tree-patch-bosco-delle-zucche-agrigento-2026-12-13",
+    "titolo": "Christmas Tree Patch al Bosco delle zucche di Agrigento",
+    "categoria": "bambini",
+    "inizio": "2026-12-13",
+    "fine": "2026-12-20",
+    "luogo": "Agriturismo Passo dei briganti",
+    "indirizzo": "Agriturismo Passo dei briganti, Agrigento",
+    "cap": null,
+    "comune": "084001",
+    "frazione": null,
+    "lat": 37.32237,
+    "lon": 13.56559,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso per bambini e famiglie con giochi, laboratori, personaggi delle fiabe e decorazione di alberi di Natale; il 13, 19 e 20 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Agriturismo Passo dei briganti",
+    "fonti": [
+      {
+        "nome": "Il Fatto Nisseno",
+        "tipo": "stampa",
+        "url": "https://ilfattonisseno.it/2026/12/weekend-nellagrigentino-tra-sagre-concerti-e-mercatini",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "sagra-della-cuccia-casteltermini-2026-12-12",
+    "titolo": "Sagra della Cuccìa a Casteltermini",
+    "categoria": "sagra",
+    "inizio": "2026-12-12",
+    "fine": "2026-12-13",
+    "luogo": "Piazza Duomo",
+    "indirizzo": "Piazza Duomo, Casteltermini",
+    "cap": null,
+    "comune": "084012",
+    "frazione": null,
+    "lat": 37.52941,
+    "lon": 13.62739,
+    "coordinateApprossimate": true,
+    "descrizione": "Undicesima edizione per Santa Lucia: mercatini e stand in piazza Duomo, via Roma e corso Umberto; sabato sera percorso enogastronomico e dalle 19 degustazione gratuita di ricotta.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Casteltermini",
+    "fonti": [
+      {
+        "nome": "Il Fatto Nisseno",
+        "tipo": "stampa",
+        "url": "https://ilfattonisseno.it/2026/12/weekend-nellagrigentino-tra-sagre-concerti-e-mercatini",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "festa-dell-olio-joppolo-giancaxio-2026-12-12",
+    "titolo": "Festa dell'olio a Joppolo Giancaxio",
+    "categoria": "sagra",
+    "inizio": "2026-12-12T19:00",
+    "fine": null,
+    "luogo": "Joppolo Giancaxio",
+    "indirizzo": "Joppolo Giancaxio",
+    "cap": null,
+    "comune": "084019",
+    "frazione": null,
+    "lat": 37.3817,
+    "lon": 13.56721,
+    "coordinateApprossimate": true,
+    "descrizione": "Debutto: pane, olio extravergine locale, specialità gastronomiche e prodotti della terra con musica e intrattenimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Joppolo Giancaxio",
+    "fonti": [
+      {
+        "nome": "Il Fatto Nisseno",
+        "tipo": "stampa",
+        "url": "https://ilfattonisseno.it/2026/12/weekend-nellagrigentino-tra-sagre-concerti-e-mercatini",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "casanova-lorenzo-flaherty-cine-teatro-odeon-canicatti-2026-12-12",
+    "titolo": "«Casanova» con Lorenzo Flaherty al Cine Teatro Odeon di Canicattì",
+    "categoria": "teatro",
+    "inizio": "2026-12-12T21:00",
+    "fine": null,
+    "luogo": "Cine Teatro Odeon",
+    "indirizzo": "Cine Teatro Odeon, Canicattì",
+    "cap": null,
+    "comune": "084011",
+    "frazione": null,
+    "lat": 37.37176,
+    "lon": 13.83806,
+    "coordinateApprossimate": true,
+    "descrizione": "Testo di David Norisco, regia di Francesco Branchetti; secondo appuntamento della stagione «Ridi, sogna, vivi».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Stagione teatrale Ridi, sogna, vivi",
+    "fonti": [
+      {
+        "nome": "Il Fatto Nisseno",
+        "tipo": "stampa",
+        "url": "https://ilfattonisseno.it/2026/12/weekend-nellagrigentino-tra-sagre-concerti-e-mercatini",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "zabut-enofood-christmas-village-sambuca-di-sicilia-2026-12-12",
+    "titolo": "Zabut Enofood Christmas Village a Sambuca di Sicilia",
+    "categoria": "mercatino",
+    "inizio": "2026-12-12T18:00",
+    "fine": null,
+    "luogo": "Vicoli saraceni",
+    "indirizzo": "Vicoli saraceni, Sambuca di Sicilia",
+    "cap": null,
+    "comune": "084034",
+    "frazione": null,
+    "lat": 37.6555,
+    "lon": 13.11387,
+    "coordinateApprossimate": true,
+    "descrizione": "Degustazioni, bancarelle, spettacoli teatrali itineranti, musica, raduno di veicoli storici; in serata «Il clown in abito da sera» e un coro polifonico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sambuca di Sicilia",
+    "fonti": [
+      {
+        "nome": "Il Fatto Nisseno",
+        "tipo": "stampa",
+        "url": "https://ilfattonisseno.it/2026/12/weekend-nellagrigentino-tra-sagre-concerti-e-mercatini",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
   }
 ]
