@@ -632222,5 +632222,401 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-12",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "aronatale-arona-2026-12-13",
+    "titolo": "AroNatale ad Arona",
+    "categoria": "mercatino",
+    "inizio": "2026-12-13T10:00",
+    "fine": "2026-12-13T19:00",
+    "luogo": "Centro storico",
+    "indirizzo": "Centro storico, Arona",
+    "cap": null,
+    "comune": "003008",
+    "frazione": null,
+    "lat": 45.75987,
+    "lon": 8.54308,
+    "coordinateApprossimate": true,
+    "descrizione": "Oltre 130 bancarelle nelle vie del centro con idee regalo, dolci e prodotti del territorio, ingresso gratuito; nello stesso giorno presepe vivente al Centro Incontro Valli.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Arona, Pro Loco Arona, CRI Arona-Lesa e Confcommercio Alto Piemonte",
+    "fonti": [
+      {
+        "nome": "Alto Piemonte MAG (dal calendario del Comune)",
+        "tipo": "stampa",
+        "url": "https://www.altopiemontemag.it/natale-ad-arona-2026-aronatale-pista-sul-ghiaccio-e-presepi/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presepi-in-mostra-arona-2026-12-12",
+    "titolo": "Presepi in Mostra ad Arona",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-15",
+    "luogo": "Chiesa dei Santi Martiri",
+    "indirizzo": "Piazza San Graziano, Arona",
+    "cap": null,
+    "comune": "003008",
+    "frazione": null,
+    "lat": 45.75987,
+    "lon": 8.54308,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione di presepi a cura del Gruppo Re Magi, dall'8 dicembre al 15 gennaio. Aperta sabato, domenica e festivi dalle 15 alle 18:30, ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Gruppo Re Magi",
+    "fonti": [
+      {
+        "nome": "Alto Piemonte MAG (dal calendario del Comune)",
+        "tipo": "stampa",
+        "url": "https://www.altopiemontemag.it/natale-ad-arona-2026-aronatale-pista-sul-ghiaccio-e-presepi/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "pista-di-pattinaggio-piazza-del-popolo-arona-2026-12-12",
+    "titolo": "Grande pista di pattinaggio sul ghiaccio ad Arona",
+    "categoria": "sport",
+    "inizio": "2026-12-12",
+    "fine": "2027-02-28",
+    "luogo": "Piazza del Popolo",
+    "indirizzo": "Piazza del Popolo, Arona",
+    "cap": null,
+    "comune": "003008",
+    "frazione": null,
+    "lat": 45.75987,
+    "lon": 8.54308,
+    "coordinateApprossimate": true,
+    "descrizione": "Pista aperta fino al 28 febbraio 2027, con orari diversi tra feriali e festivi (10:30-23:30 nelle vacanze di Natale); gestita da Max Park.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Arona",
+    "fonti": [
+      {
+        "nome": "Alto Piemonte MAG (dal calendario del Comune)",
+        "tipo": "stampa",
+        "url": "https://www.altopiemontemag.it/natale-ad-arona-2026-aronatale-pista-sul-ghiaccio-e-presepi/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatini-di-natale-aprica-2026-12-12",
+    "titolo": "Mercatini di Natale di Aprica",
+    "categoria": "mercatino",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-06",
+    "luogo": "Piazza delle Sei Contrade",
+    "indirizzo": "Piazza delle Sei Contrade, Aprica",
+    "cap": null,
+    "comune": "014004",
+    "frazione": null,
+    "lat": 46.13132,
+    "lon": 10.14656,
+    "coordinateApprossimate": true,
+    "descrizione": "Casette di legno con artigianato e prodotti tipici valtellinesi, dalle 10 alle 19. Aperti il 12-13 e 19-20 dicembre, poi dal 24 dicembre al 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Mercatini di Natale di Aprica",
+    "fonti": [
+      {
+        "nome": "Calendario Valtellinese",
+        "tipo": "aggregatore",
+        "url": "https://www.calendariovaltellinese.com/eventi/mercatini-di-natale-di-aprica-2026",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-saint-vincent-2026-12-19",
+    "titolo": "Concerto di Natale a Saint-Vincent",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T21:00",
+    "fine": null,
+    "luogo": "Chiesa Parrocchiale",
+    "indirizzo": "Chiesa Parrocchiale, Saint-Vincent",
+    "cap": null,
+    "comune": "007065",
+    "frazione": null,
+    "lat": 45.75653,
+    "lon": 7.6727,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Coro Saint-Vincent e del Coro Amici della Montagna di Asti. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Saint-Vincent",
+    "fonti": [
+      {
+        "nome": "Visit Saint-Vincent",
+        "tipo": "ufficiale",
+        "url": "https://insaintvincent.it/it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-vigilia-con-babbo-natale-saint-vincent-2026-12-24",
+    "titolo": "La vigilia con Babbo Natale a Saint-Vincent",
+    "categoria": "bambini",
+    "inizio": "2026-12-24T16:00",
+    "fine": null,
+    "luogo": "Piazza Cavalieri di Vittorio Veneto",
+    "indirizzo": "Piazza Cavalieri di Vittorio Veneto, Saint-Vincent",
+    "cap": null,
+    "comune": "007065",
+    "frazione": null,
+    "lat": 45.75653,
+    "lon": 7.6727,
+    "coordinateApprossimate": true,
+    "descrizione": "Una slitta gigante nel centro del paese. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Saint-Vincent",
+    "fonti": [
+      {
+        "nome": "Visit Saint-Vincent",
+        "tipo": "ufficiale",
+        "url": "https://insaintvincent.it/it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "natale-a-ritmo-di-gospel-saint-vincent-2026-12-27",
+    "titolo": "Natale a ritmo di gospel con il Quincy Blue Choir a Saint-Vincent",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T17:30",
+    "fine": null,
+    "luogo": "Piazza Cavalieri di Vittorio Veneto",
+    "indirizzo": "Piazza Cavalieri di Vittorio Veneto, Saint-Vincent",
+    "cap": null,
+    "comune": "007065",
+    "frazione": null,
+    "lat": 45.75653,
+    "lon": 7.6727,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel del Quincy Blue Choir. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Saint-Vincent",
+    "fonti": [
+      {
+        "nome": "Visit Saint-Vincent",
+        "tipo": "ufficiale",
+        "url": "https://insaintvincent.it/it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "elfoteca-saint-vincent-2026-12-27",
+    "titolo": "Elfoteca – La bottega degli elfi a Saint-Vincent",
+    "categoria": "bambini",
+    "inizio": "2026-12-27T17:30",
+    "fine": null,
+    "luogo": "Galleria Civica",
+    "indirizzo": "Galleria Civica, via Chanoux, Saint-Vincent",
+    "cap": null,
+    "comune": "007065",
+    "frazione": null,
+    "lat": 45.75653,
+    "lon": 7.6727,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per bambini. Ingresso gratuito fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Saint-Vincent",
+    "fonti": [
+      {
+        "nome": "Visit Saint-Vincent",
+        "tipo": "ufficiale",
+        "url": "https://insaintvincent.it/it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "capodanno-in-piazza-saint-vincent-2026-12-31",
+    "titolo": "Capodanno in piazza con la pecora nera a Saint-Vincent",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-31T23:00",
+    "fine": null,
+    "luogo": "Piazza Cavalieri di Vittorio Veneto",
+    "indirizzo": "Piazza Cavalieri di Vittorio Veneto, Saint-Vincent",
+    "cap": null,
+    "comune": "007065",
+    "frazione": null,
+    "lat": 45.75653,
+    "lon": 7.6727,
+    "coordinateApprossimate": true,
+    "descrizione": "Dalle 18 concerto della Ferock's Band; alle 23 DJ set e musica non-stop. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Saint-Vincent",
+    "fonti": [
+      {
+        "nome": "Visit Saint-Vincent",
+        "tipo": "ufficiale",
+        "url": "https://insaintvincent.it/it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "spettacolo-pirotecnico-saint-vincent-2027-01-01",
+    "titolo": "Il cielo di Saint-Vincent si accende di magia: fuochi d'artificio",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Viale Piemonte",
+    "indirizzo": "Viale Piemonte, Saint-Vincent",
+    "cap": null,
+    "comune": "007065",
+    "frazione": null,
+    "lat": 45.75653,
+    "lon": 7.6727,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo pirotecnico del primo gennaio. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Saint-Vincent",
+    "fonti": [
+      {
+        "nome": "Visit Saint-Vincent",
+        "tipo": "ufficiale",
+        "url": "https://insaintvincent.it/it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "capodanno-in-musica-banda-pont-saint-martin-saint-vincent-2027-01-01",
+    "titolo": "Capodanno in musica con la Banda di Pont-Saint-Martin a Saint-Vincent",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:30",
+    "fine": null,
+    "luogo": "Piazza Cavalieri di Vittorio Veneto",
+    "indirizzo": "Piazza Cavalieri di Vittorio Veneto, Saint-Vincent",
+    "cap": null,
+    "comune": "007065",
+    "frazione": null,
+    "lat": 45.75653,
+    "lon": 7.6727,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della Banda Musicale di Pont-Saint-Martin. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Saint-Vincent",
+    "fonti": [
+      {
+        "nome": "Visit Saint-Vincent",
+        "tipo": "ufficiale",
+        "url": "https://insaintvincent.it/it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "festa-della-befana-cvadome-saint-vincent-2027-01-06",
+    "titolo": "Festa della Befana al CVADOME di Saint-Vincent",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T15:30",
+    "fine": null,
+    "luogo": "CVADOME",
+    "indirizzo": "CVADOME, via Martiri della Libertà 4, Saint-Vincent",
+    "cap": null,
+    "comune": "007065",
+    "frazione": null,
+    "lat": 45.75653,
+    "lon": 7.6727,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di giochi per bambini. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Saint-Vincent",
+    "fonti": [
+      {
+        "nome": "Visit Saint-Vincent",
+        "tipo": "ufficiale",
+        "url": "https://insaintvincent.it/it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
   }
 ]
