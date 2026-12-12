@@ -636152,5 +636152,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-12",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "congresso-comunale-anpi-l-aquila",
+    "titolo": "Congresso comunale Anpi",
+    "categoria": "conferenza",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "L'Aquila",
+    "indirizzo": "L'Aquila",
+    "cap": null,
+    "comune": "066049",
+    "frazione": null,
+    "lat": 42.39344,
+    "lon": 13.42474,
+    "coordinateApprossimate": true,
+    "descrizione": "Il congresso comunale dell'Anpi di L'Aquila affronta i temi della memoria, dei giovani e della cultura, con l'intervento dell'ospite Pietro Folena.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Anpi L'Aquila",
+    "fonti": [
+      {
+        "nome": "notizie.it L'Aquila",
+        "tipo": "stampa",
+        "url": "https://laquila.notizie.it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-celano-celano",
+    "titolo": "Natale a Celano",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-10",
+    "luogo": "Celano",
+    "indirizzo": "Celano",
+    "cap": null,
+    "comune": "066032",
+    "frazione": null,
+    "lat": 42.07712,
+    "lon": 13.56639,
+    "coordinateApprossimate": true,
+    "descrizione": "Cartellone natalizio a Celano che include presepi, musica, teatro e animazione per bambini, in programma dal 5 dicembre al 10 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "notizie.it L'Aquila",
+        "tipo": "stampa",
+        "url": "https://laquila.notizie.it/eventi",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "magico-natale-pro-loco-olgiate-olona",
+    "titolo": "Magico Natale Pro Loco",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08T17:30",
+    "fine": "2027-01-06T17:30",
+    "luogo": "Olgiate Olona",
+    "indirizzo": "Olgiate Olona",
+    "cap": null,
+    "comune": "012108",
+    "frazione": null,
+    "lat": 45.62986,
+    "lon": 8.87752,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario di iniziative natalizie per tutta la famiglia: accensione luminarie, presepe vivente, mercatini, concerto e arrivo della Befana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco di Olgiate Olona",
+    "fonti": [
+      {
+        "nome": "Comune di Olgiate Olona",
+        "tipo": "ufficiale",
+        "url": "https://comune.olgiateolona.va.it/eventi/3689518/pro-loco-olgiate-olona-organizza-magico-natale",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "consegna"
   }
 ]
