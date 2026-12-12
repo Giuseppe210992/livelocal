@@ -643748,5 +643748,203 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-12",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fire-show-al-matera-christmas-village-matera-12-12",
+    "titolo": "Fire Show al Matera Christmas Village",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-12",
+    "fine": null,
+    "luogo": "Matera Christmas Village",
+    "indirizzo": "Piazza Vittorio Veneto",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo con il fuoco nel villaggio di Natale, a ingresso libero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Italia Eventi",
+    "fonti": [
+      {
+        "nome": "La Gazzetta del Mezzogiorno",
+        "tipo": "stampa",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/matera/2238019/luci-accese-al-christmas-village-la-magia-del-natale-invade-matera.html",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "show-cooking-dello-chef-enzo-contini-matera-12-15",
+    "titolo": "Show cooking dello chef Enzo Contini",
+    "categoria": "conferenza",
+    "inizio": "2026-12-15",
+    "fine": null,
+    "luogo": "Matera Christmas Village",
+    "indirizzo": "Piazza Vittorio Veneto",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Show cooking dello chef Enzo Contini dell'Associazione Cuochi Materani, a ingresso libero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Italia Eventi",
+    "fonti": [
+      {
+        "nome": "La Gazzetta del Mezzogiorno",
+        "tipo": "stampa",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/matera/2238019/luci-accese-al-christmas-village-la-magia-del-natale-invade-matera.html",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "panettone-artigianale-con-il-maestro-claudio-lopatriello-matera-12-19",
+    "titolo": "Panettone artigianale con il maestro Claudio Lopatriello",
+    "categoria": "conferenza",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Matera Christmas Village",
+    "indirizzo": "Piazza Vittorio Veneto",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento dedicato al panettone artigianale del maestro Claudio Lopatriello, a ingresso libero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Italia Eventi",
+    "fonti": [
+      {
+        "nome": "La Gazzetta del Mezzogiorno",
+        "tipo": "stampa",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/matera/2238019/luci-accese-al-christmas-village-la-magia-del-natale-invade-matera.html",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "calata-di-babbo-natale-ed-elfi-matera-12-22",
+    "titolo": "Calata di Babbo Natale ed Elfi",
+    "categoria": "bambini",
+    "inizio": "2026-12-22",
+    "fine": null,
+    "luogo": "Piazza Vittorio Veneto",
+    "indirizzo": "Piazza Vittorio Veneto",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Calata di Babbo Natale e degli elfi in piazza, a ingresso libero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Italia Eventi",
+    "fonti": [
+      {
+        "nome": "La Gazzetta del Mezzogiorno",
+        "tipo": "stampa",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/matera/2238019/luci-accese-al-christmas-village-la-magia-del-natale-invade-matera.html",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "restituzione-dell-opera-terzo-paradiso-di-michelangelo-pisto-gallipoli-12-21",
+    "titolo": "Restituzione dell'opera «Terzo Paradiso» di Michelangelo Pistoletto",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-21",
+    "fine": null,
+    "luogo": "Parco di via Firenze",
+    "indirizzo": "Via Firenze",
+    "cap": null,
+    "comune": "075031",
+    "frazione": null,
+    "lat": 40.03137,
+    "lon": 18.02596,
+    "coordinateApprossimate": true,
+    "descrizione": "L'opera di Pistoletto torna alla città dopo il restauro, nel calendario di Gallipoli Capitale della Cultura di Puglia 2026.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Gallipoli",
+    "fonti": [
+      {
+        "nome": "Corriere Salentino",
+        "tipo": "stampa",
+        "url": "https://www.corrieresalentino.it/2026/12/gallipoli-incanta-la-magia-del-natale-2026-cultura-spettacolo-tradizioni-e-inclusione-per-il-cartellone-delle-festivita/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "gran-gala-di-capodanno-al-teatro-italia-gallipoli-01-02",
+    "titolo": "Gran Galà di Capodanno al Teatro Italia",
+    "categoria": "teatro",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Teatro Italia",
+    "indirizzo": "Teatro Italia",
+    "cap": null,
+    "comune": "075031",
+    "frazione": null,
+    "lat": 40.03137,
+    "lon": 18.02596,
+    "coordinateApprossimate": true,
+    "descrizione": "Gran Galà di Capodanno a ingresso gratuito, nel cartellone Gallipoli Incanta.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Gallipoli",
+    "fonti": [
+      {
+        "nome": "Corriere Salentino",
+        "tipo": "stampa",
+        "url": "https://www.corrieresalentino.it/2026/12/gallipoli-incanta-la-magia-del-natale-2026-cultura-spettacolo-tradizioni-e-inclusione-per-il-cartellone-delle-festivita/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
   }
 ]
