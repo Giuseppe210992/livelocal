@@ -630110,5 +630110,632 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-12",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "suoni-in-festa-itri-2026-12-18",
+    "titolo": "«Suoni in festa», concerto di Natale a Itri",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T18:00",
+    "fine": null,
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale delle classi a indirizzo musicale dell'Istituto Comprensivo di Itri; alle 11:30 concerto open day delle classi quinte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Istituto Comprensivo di Itri",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "ragazzi-insieme-natale-che-ci-unisce-itri-2026-12-19",
+    "titolo": "Ragazzi insieme – Il Natale che ci unisce a Itri",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-19T16:00",
+    "fine": "2026-12-19T22:30",
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio e serata per ragazzi e famiglie a cura dell'associazione Cose dell'Altro Mondo ETS.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Cose dell'Altro Mondo ETS",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-banda-citta-di-itri-2026-12-20",
+    "titolo": "Concerto di Natale della Banda Musicale Città di Itri",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T20:00",
+    "fine": null,
+    "luogo": "Chiesa di Santa Maria Maggiore",
+    "indirizzo": "Chiesa di Santa Maria Maggiore, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della Banda Musicale Città di Itri diretta dal M° Michela Ciccarelli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Itri",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "uno-spettacolo-di-natale-itri-2026-12-21",
+    "titolo": "«Uno spettacolo di Natale» a Itri",
+    "categoria": "teatro",
+    "inizio": "2026-12-21T17:00",
+    "fine": null,
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Varietà con cabaret, musica, danza e giochi per bambini, a cura della compagnia La Matassa ETS.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "La Matassa ETS",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "magica-fabbrica-delle-meraviglie-itri-2026-12-22",
+    "titolo": "La Magica Fabbrica delle Meraviglie a Itri",
+    "categoria": "bambini",
+    "inizio": "2026-12-22T15:00",
+    "fine": "2026-12-22T20:00",
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratori, giochi e animazione per bambini e famiglie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Itri",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "gran-gala-dei-doni-itri-2026-12-23",
+    "titolo": "Gran galà dei doni a Itri",
+    "categoria": "bambini",
+    "inizio": "2026-12-23T15:00",
+    "fine": "2026-12-23T20:00",
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratori, giochi, arrivo di Babbo Natale alle 16, foto ricordo e baby dance.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Itri",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "aspettando-la-vigilia-itri-c-e-2026-12-24",
+    "titolo": "«Aspettando la vigilia… Itri c'è» a Itri",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-24T17:00",
+    "fine": "2026-12-24T20:00",
+    "luogo": "Corte comunale e piazza Sandro Pertini",
+    "indirizzo": "Piazza Sandro Pertini, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Musica dal vivo, DJ set e stand gastronomici a cura del Consorzio Itri c'è.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Consorzio Itri c'è",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "ballo-di-fine-anno-itri-2026-12-26",
+    "titolo": "Il ballo di fine anno a Itri",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-26T19:00",
+    "fine": "2026-12-26T23:30",
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Musica dal vivo e DJ set a cura di Deep Eventi APS con APS Futura.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Deep Eventi APS e APS Futura",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "natale-incanto-concerto-itri-2026-12-27",
+    "titolo": "Natale InCanto, concerto a Itri",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T18:00",
+    "fine": null,
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del quintetto «Dalla MeMoRia la Voce Ensemble», a cura di AIPU – ODV.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AIPU ODV",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "itri-square-jam-itri-2026-12-28",
+    "titolo": "Itri Square Jam, seconda edizione",
+    "categoria": "sport",
+    "inizio": "2026-12-28",
+    "fine": "2026-12-29",
+    "luogo": "Piazzale Padre Pio",
+    "indirizzo": "Piazzale Padre Pio, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Due giorni di sport in piazzale Padre Pio, dalle 10 alle 13 e dalle 15 alle 18, a cura di ASD Oasi Verde.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "ASD Oasi Verde",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "tombolata-centro-anziani-itri-2026-12-28",
+    "titolo": "Tombolata a Itri",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-28T16:30",
+    "fine": "2026-12-28T20:00",
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Tombolata a cura del Centro Anziani «La Quercia» APS.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Centro Anziani La Quercia APS",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "lo-stato-della-follia-docufilm-itri-2026-12-29",
+    "titolo": "Proiezione del docufilm «Lo Stato della follia» a Itri",
+    "categoria": "conferenza",
+    "inizio": "2026-12-29T18:00",
+    "fine": null,
+    "luogo": "Aula consiliare",
+    "indirizzo": "Aula consiliare, Comune di Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del docufilm di Francesco Cordio con il regista, Vito Fiorino e Roberta Ruggieri, a cura dell'associazione Respiriamo Cultura.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Respiriamo Cultura",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mattinata-da-paniko-itri-2026-12-30",
+    "titolo": "Mattinata da Paniko a Itri",
+    "categoria": "bambini",
+    "inizio": "2026-12-30T10:00",
+    "fine": "2026-12-30T12:30",
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Animazione per bambini, baby trucco, zucchero filato e musica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Itri",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "res-tiamo-a-itri-capodanno-2027-2026-12-31",
+    "titolo": "Res-TIAMO a ITRI – Capodanno 2027",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-31T23:00",
+    "fine": "2027-01-01T03:00",
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa di Capodanno nella tensostruttura dalle 23 alle 3.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Itri",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-capodanno-itri-2027-01-02",
+    "titolo": "Concerto di Capodanno a Itri",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T20:00",
+    "fine": null,
+    "luogo": "Chiesa di Santa Maria Maggiore",
+    "indirizzo": "Chiesa di Santa Maria Maggiore, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Orchestra da Camera «Città di Fondi» diretta dal M° Gabriele Pezone, con la voce di Namite Selvaggi e la Corale Polifonica Discantus Ensemble.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Itri",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "premio-l-oliva-itrana-itri-2027-01-03",
+    "titolo": "Premio l'oliva itrana, terza edizione",
+    "categoria": "sagra",
+    "inizio": "2027-01-03T15:30",
+    "fine": "2027-01-03T23:00",
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Terza edizione del premio dedicato all'oliva itrana, nella tensostruttura comunale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Itri",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-magia-della-befana-itri-2027-01-06",
+    "titolo": "La magia della Befana a Itri",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T10:00",
+    "fine": null,
+    "luogo": "Tensostruttura comunale",
+    "indirizzo": "Tensostruttura comunale, via della Repubblica, Itri",
+    "cap": null,
+    "comune": "059010",
+    "frazione": null,
+    "lat": 41.30489,
+    "lon": 13.52773,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento per bambini dell'Epifania nella tensostruttura comunale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Itri",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "ke-festa-christmas-edition-gaeta-2026-12-26",
+    "titolo": "Ke Festa – Christmas Edition a Gaeta",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T20:30",
+    "fine": null,
+    "luogo": "Molo Santa Maria",
+    "indirizzo": "Molo Santa Maria, Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Party di Radio Kiss Kiss Italia la sera di Santo Stefano, nel programma delle Favole di Luce.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Gaeta",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/feste-molo-santa-maria-gaeta/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "ibiza-live-time-christmas-edition-gaeta-2026-12-28",
+    "titolo": "Ibiza Live Time – Christmas Edition a Gaeta",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-28T20:30",
+    "fine": null,
+    "luogo": "Molo Santa Maria",
+    "indirizzo": "Molo Santa Maria, Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Party di Radio Ibiza al Molo Santa Maria, ingresso libero, nel programma delle Favole di Luce.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Gaeta",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/feste-molo-santa-maria-gaeta/",
+        "consultata": "2026-12-12"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-12",
+    "inseritoDa": "ia"
   }
 ]
