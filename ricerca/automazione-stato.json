@@ -2,21 +2,21 @@
  "_nota": "Generato da scripts/estrai-eventi-ia.mjs: ultimo giro per ogni fonte.",
  "fonti": {
   "https://www.comune.peschieraborromeo.mi.it/it/eventi": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.comune.piacenza.it/it/eventi": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://visitpiacenza.it/events/natale-a-piacenza/": {
-   "ultima": "2026-12-11",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "ultima": "2026-12-13",
+   "eventi": 3,
+   "esito": "ok: 3 proposti, 3 superano il controllo",
    "falliti": 0
   },
   "https://calabriastraordinaria.it/eventi": {
@@ -26,22 +26,22 @@
    "falliti": 5
   },
   "https://www.culturabologna.it/agenda": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 15,
    "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.pianodisorrento.na.it/": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://teatrostabile.umbria.it/calendario": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://cultura.gov.it/evento": {
    "ultima": "2026-12-08",
@@ -50,22 +50,22 @@
    "falliti": 5
   },
   "https://www.teatrotrianon.org/programmazione": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.teatroghione.it/eventi": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.fiesoleforyou.it/eventi": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.comune.napoli.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-08",
@@ -74,10 +74,10 @@
    "falliti": 5
   },
   "https://www.teatrosancarlo.it/spettacoli": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
-   "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0
   },
   "https://www.tcvi.it/it/eventi": {
    "ultima": "2026-12-08",
@@ -86,10 +86,10 @@
    "falliti": 5
   },
   "https://www.comune.monza.it/it/eventi": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.teatrodiroma.net/spettacoli": {
    "ultima": "2026-12-08",
@@ -98,10 +98,10 @@
    "falliti": 5
   },
   "https://teatripiacenza.it/calendario/": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.museodelnovecento.org/it/eventi": {
    "ultima": "2026-12-08",
@@ -110,7 +110,7 @@
    "falliti": 5
   },
   "https://acqualagna.com/programma": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -122,16 +122,16 @@
    "falliti": 5
   },
   "https://teatrogrande.it/it/calendario": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.cuneocultura.it/eventi": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.in-lombardia.it/evento": {
    "ultima": "2026-12-08",
@@ -140,28 +140,28 @@
    "falliti": 5
   },
   "https://www.comune.montecchio-maggiore.vi.it/it/eventi": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.fierasanmartinochieri.it/programma": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://romajazzfestival.it/programma": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.noviligure.al.it/it/eventi": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://eliseoteatro.it/spettacoli": {
    "ultima": "2026-12-08",
@@ -182,10 +182,10 @@
    "falliti": 2
   },
   "https://www.fondazionepetruzzelli.it/category/eventi": {
-   "ultima": "2026-12-11",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.comune.giussano.mb.it/it/eventi": {
    "ultima": "2026-12-11",
@@ -1370,10 +1370,10 @@
    "falliti": 1
   },
   "https://www.ilmessaggero.it/roma/eventi/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.latinatoday.it/eventi/": {
    "ultima": "2026-12-11",
@@ -1382,16 +1382,16 @@
    "falliti": 2
   },
   "https://www.ilsole24ore.com/art/l-agenda-lunedi-16-novembre-AJWUmIGC": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.liberta.it/eventi": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.ilroma.net/sezioni/736/eventi": {
    "ultima": "2026-12-13",
@@ -1400,34 +1400,34 @@
    "falliti": 1
   },
   "https://www.ilgazzettino.it/esteri/francia_scontri_oggi_manifestazioni_cosa_succede-9889732.html": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://qds.it/cultura/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.ilfattoquotidiano.it/partecipa/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.sbircialanotizia.it/articoli/2026/11/14/processo-stasiuk-sjk8e/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://umanitanova.org/events/": {
-   "ultima": "2026-12-10",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-13",
+   "eventi": 0,
+   "esito": "errore: modello: HTTP 413",
+   "falliti": 1
   },
   "https://www.cronachemaceratesi.it/category/archivi/eventi-spettacoli/": {
    "ultima": "2026-11-30",
@@ -1436,43 +1436,43 @@
    "falliti": 4
   },
   "https://www.ilrestodelcarlino.it/cosa-fare": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.legnanonews.com/category/eventi/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.stampaitaliana.online/eventi/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.ilpescara.it/eventi/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.corrieredellascienza.it//category/eventi/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.rinnovabili.it/eventi/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.gazzettadimantova.it/media/eventi-athesis": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1490,67 +1490,67 @@
    "falliti": 2
   },
   "https://www.ilgiorno.it/cosa-fare": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.affaritaliani.it/cronache/scontri-alle-manifestazioni-stretta-della-polizia-perquisizioni-in-tutta-italia-oggi-allerta-cortei.html": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.ilcrotonese.it/eventi-correnti/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.giornaledibrescia.it/italia-e-estero/nuovo-sabato-di-manifestazioni-in-francia-schierati-70000-agenti-ofd3yruv": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "ok: 2 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.lacnews24.it/lacalabriavisione/eventi": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.prealpina.it/sezioni/1150/agenda": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.ecodibergamo.it/eventi/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.osservatoriobilancisostenibilita.it/agenda/": {
-   "ultima": "2026-12-10",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-13",
+   "eventi": 3,
+   "esito": "ok: 3 proposti, 3 superano il controllo",
    "falliti": 0
   },
   "https://www.ildenaro.it/vedi-agenda/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://arabita.news/it/articolo/715/agenda-araba-ibrahim-maalouf-il-medfilm-festival-e-un-film-palestinese-a-roma": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.itiszuccante.edu.it/evento/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1646,81 +1646,81 @@
    "falliti": 0
   },
   "https://ru.spaziocrypto.com/events/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://zh.spaziocrypto.com/events/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.laprovinciadicomo.it/eventi/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://ja.spaziocrypto.com/events/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://ko.spaziocrypto.com/events/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://es.spaziocrypto.com/events/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://fr.spaziocrypto.com/events/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://de.spaziocrypto.com/events/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://en.spaziocrypto.com/events/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.spaziocrypto.com/eventi/": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.ilreggino.it/eventi": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.catanzarochannel.it/eventi": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.citynow.it/eventi/": {
-   "ultima": "2026-12-10",
-   "eventi": 1,
-   "esito": "ok: 6 proposti, 1 superano il controllo",
+   "ultima": "2026-12-13",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.torresette.news/rubriche/eventi": {
@@ -1730,10 +1730,10 @@
    "falliti": 2
   },
   "https://www.ilvibonese.it/eventi": {
-   "ultima": "2026-12-10",
+   "ultima": "2026-12-13",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.restoalsud.it/eventi-e-cultura/": {
    "ultima": "2026-12-10",
