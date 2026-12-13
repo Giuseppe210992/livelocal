@@ -648669,5 +648669,335 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-13",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "scuola-formazione-civica-in-stile-militare-studenti-con-le-stellette-besana-in-brianza",
+    "titolo": "Scuola Formazione Civica in stile Militare Studenti con le Stellette",
+    "categoria": "bambini",
+    "inizio": "2026-12-02",
+    "fine": "2027-06-30",
+    "luogo": "Municipio - Villa Borella",
+    "indirizzo": "Via Roma, 1",
+    "cap": null,
+    "comune": "108008",
+    "frazione": null,
+    "lat": 45.69532,
+    "lon": 9.27371,
+    "coordinateApprossimate": true,
+    "descrizione": "Corso estivo di formazione civica in stile militare rivolto a ragazzi delle scuole superiori e fasce di età affini. Il percorso prevede attività di formazione, divertimento, senso civico e spirito di gruppo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Studenti con le Stellette",
+    "fonti": [
+      {
+        "nome": "Comune di Besana in Brianza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.besanainbrianza.mb.it/it/eventi/scuola-formazione-civica-in-stile-militare-studenti-con-le-stellette-693709-736471",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "letture-kamishibai-in-biblioteca-stra",
+    "titolo": "Letture Kamishibai in biblioteca",
+    "categoria": "bambini",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Biblioteca civica di Stra",
+    "indirizzo": "Stra",
+    "cap": null,
+    "comune": "027039",
+    "frazione": null,
+    "lat": 45.41045,
+    "lon": 12.03082,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento dedicato alle letture Kamishibai presso la Biblioteca civica di Stra. L'iniziativa è pensata per coinvolgere i più giovani attraverso la lettura animata.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Stra",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.stra.ve.it/",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "universita-popolare-del-nordest-eventi-natalizi-2026-stra",
+    "titolo": "Universita' Popolare del Nordest - Eventi Natalizi 2026",
+    "categoria": "mostra",
+    "inizio": "2026-11-07",
+    "fine": "2026-12-22",
+    "luogo": "Stra",
+    "indirizzo": "Stra",
+    "cap": null,
+    "comune": "027039",
+    "frazione": null,
+    "lat": 45.41045,
+    "lon": 12.03082,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario di iniziative culturali organizzate e realizzate a cura di Universita' Popolare del Nordest APS per la stagione natalizia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Universita' Popolare del Nordest APS",
+    "fonti": [
+      {
+        "nome": "Comune di Stra",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.stra.ve.it/",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-grinch-calcio",
+    "titolo": "Il Grinch",
+    "categoria": "mostra",
+    "inizio": "2026-12-19T16:00",
+    "fine": null,
+    "luogo": "Cine Teatro Astra",
+    "indirizzo": "Via San Fermo",
+    "cap": null,
+    "comune": "016044",
+    "frazione": null,
+    "lat": 45.50243,
+    "lon": 9.84347,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione cinematografica del film Il Grinch, parte della rassegna natalizia Vivi il Natale organizzata dall'amministrazione comunale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione comunale di Calcio",
+    "fonti": [
+      {
+        "nome": "Comune di Calcio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calcio.bg.it/it/eventi/vivi-il-natale",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-di-carta-calcio",
+    "titolo": "Natale di carta",
+    "categoria": "bambini",
+    "inizio": "2026-12-14T16:15",
+    "fine": null,
+    "luogo": "Biblioteca comunale",
+    "indirizzo": "Calcio",
+    "cap": null,
+    "comune": "016044",
+    "frazione": null,
+    "lat": 45.50243,
+    "lon": 9.84347,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento di lettura pubblica a tema natalizio a cura della Biblioteca comunale, rivolto a tutta la cittadinanza.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca comunale",
+    "fonti": [
+      {
+        "nome": "Comune di Calcio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calcio.bg.it/it/eventi/vivi-il-natale",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mamma-ho-perso-l-aereo-calcio",
+    "titolo": "Mamma, ho perso l'aereo",
+    "categoria": "mostra",
+    "inizio": "2026-12-23T20:30",
+    "fine": null,
+    "luogo": "Cine Teatro Astra",
+    "indirizzo": "Via San Fermo",
+    "cap": null,
+    "comune": "016044",
+    "frazione": null,
+    "lat": 45.50243,
+    "lon": 9.84347,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film Mamma, ho perso l'aereo, inserita nella programmazione della rassegna cinematografica natalizia.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione comunale di Calcio",
+    "fonti": [
+      {
+        "nome": "Comune di Calcio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calcio.bg.it/it/eventi/vivi-il-natale",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ma-quando-arriva-babbo-natale-calcio",
+    "titolo": "Ma quando arriva Babbo Natale?",
+    "categoria": "bambini",
+    "inizio": "2026-12-21T16:15",
+    "fine": null,
+    "luogo": "Biblioteca comunale",
+    "indirizzo": "Calcio",
+    "cap": null,
+    "comune": "016044",
+    "frazione": null,
+    "lat": 45.50243,
+    "lon": 9.84347,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura pubblica per bambini a cura della Biblioteca comunale, parte del programma di eventi natalizi Vivi il Natale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca comunale",
+    "fonti": [
+      {
+        "nome": "Comune di Calcio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calcio.bg.it/it/eventi/vivi-il-natale",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gioppino-e-la-magia-del-natale-calcio",
+    "titolo": "Gioppino e la magia del Natale",
+    "categoria": "mostra",
+    "inizio": "2026-12-27T16:00",
+    "fine": null,
+    "luogo": "Cine Teatro Astra",
+    "indirizzo": "Via San Fermo",
+    "cap": null,
+    "comune": "016044",
+    "frazione": null,
+    "lat": 45.50243,
+    "lon": 9.84347,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo con i burattini dal titolo Gioppino e la magia del Natale, previsto nella rassegna Vivi il Natale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione comunale di Calcio",
+    "fonti": [
+      {
+        "nome": "Comune di Calcio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calcio.bg.it/it/eventi/vivi-il-natale",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-5-leggende-calcio",
+    "titolo": "Le 5 leggende",
+    "categoria": "mostra",
+    "inizio": "2026-12-29T20:30",
+    "fine": null,
+    "luogo": "Cine Teatro Astra",
+    "indirizzo": "Via San Fermo",
+    "cap": null,
+    "comune": "016044",
+    "frazione": null,
+    "lat": 45.50243,
+    "lon": 9.84347,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione cinematografica del film Le 5 leggende, ultimo appuntamento della prima fase della rassegna natalizia al Cineteatro Astra.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione comunale di Calcio",
+    "fonti": [
+      {
+        "nome": "Comune di Calcio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calcio.bg.it/it/eventi/vivi-il-natale",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "wonka-calcio",
+    "titolo": "Wonka",
+    "categoria": "mostra",
+    "inizio": "2027-01-03T16:00",
+    "fine": null,
+    "luogo": "Cine Teatro Astra",
+    "indirizzo": "Via San Fermo",
+    "cap": null,
+    "comune": "016044",
+    "frazione": null,
+    "lat": 45.50243,
+    "lon": 9.84347,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film Wonka in data 3 gennaio, chiusura della rassegna cinematografica Vivi il Natale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione comunale di Calcio",
+    "fonti": [
+      {
+        "nome": "Comune di Calcio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calcio.bg.it/it/eventi/vivi-il-natale",
+        "consultata": "2026-12-13"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-13",
+    "inseritoDa": "consegna"
   }
 ]
