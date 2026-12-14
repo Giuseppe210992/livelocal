@@ -669007,5 +669007,733 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-14",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "officina-delle-idee-6-edizione-pordenone",
+    "titolo": "Officina delle Idee - 6° edizione",
+    "categoria": "mercatino",
+    "inizio": "2026-12-19T10:00",
+    "fine": "2026-12-20T18:00",
+    "luogo": "Via Pra', 47b",
+    "indirizzo": "Via Pra', 47b - 33170 Pordenone (Pordenone) - Italia",
+    "cap": null,
+    "comune": "093033",
+    "frazione": null,
+    "lat": 45.9539,
+    "lon": 12.65719,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di artigianato creativo con oltre 50 artigiani, workshop, animazione per bambini e degustazioni. Due giornate dedicate alla creazione di regali natalizi e all'intrattenimento culturale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Pordenone",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-officina-delle-idee-sabato-19-e-domenica-20-dicembre-pordenone",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rho-natale-2026-rho-13-12",
+    "titolo": "Rho Natale 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-13T10:00",
+    "fine": "2026-12-24T20:00",
+    "luogo": "Corso Europa",
+    "indirizzo": "Corso Europa, 189",
+    "cap": null,
+    "comune": "015182",
+    "frazione": null,
+    "lat": 45.53106,
+    "lon": 9.04942,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival natalizio con Babbo Natale in Comune, spettacoli itineranti, laboratori per la personalizzazione di biglietti e confezioni, e conclusione con la Befana del Vigile e il Concerto dell'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Rho",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rho",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-rho-natale-mi-2",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nightmare-before-xmas-eisernmann-rammstein-tribute-e-korn-alive-korn-t-rho",
+    "titolo": "Nightmare Before Xmas! Eisernmann (Rammstein Tribute) e Korn Alive (Korn Tribute)",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T21:30",
+    "fine": "2026-12-19T23:30",
+    "luogo": "Rock'n'Roll Club",
+    "indirizzo": "Via Magenta, 77",
+    "cap": null,
+    "comune": "015182",
+    "frazione": null,
+    "lat": 45.53106,
+    "lon": 9.04942,
+    "coordinateApprossimate": true,
+    "descrizione": "Party di Natale con atmosfere rock e metal featuring i tribute band Eisernmann (Rammstein) e Korn Alive. L'evento si conclude con un after-show DJ set.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "Black Dog Booking & Management, Korn Alive - Korn Tribute, Rocknroll Club Rho",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rho",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-nightmare-before-xmas-eisernmann-rammstein-tribute-korn-alive-korn-tribute-rocknroll-rho-mi",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-smiths-tribute-dj-set-anni-80-scandicci",
+    "titolo": "The Smiths Tribute Dj Set Anni 80",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T22:30",
+    "fine": "2026-12-19T00:30",
+    "luogo": "VHS - Retrò Club",
+    "indirizzo": "Via Quattro Novembre, 13",
+    "cap": null,
+    "comune": "048041",
+    "frazione": null,
+    "lat": 43.73239,
+    "lon": 11.15012,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata con live concert della cover band More dedicata ai The Smiths e a Morrissey, seguita da dj set con musica anni 80. Ingresso riservato ai soci ACSI con tessera e documento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "VHS - Retrò Club",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Scandicci",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-the-smiths-tribute-dj-set-anni-80-scandicci-fi",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sabotage-live-scandicci",
+    "titolo": "Sabotage live",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T22:00",
+    "fine": "2027-01-09T24:00",
+    "luogo": "Iron Music Store",
+    "indirizzo": "Via di Porto",
+    "cap": null,
+    "comune": "048041",
+    "frazione": null,
+    "lat": 43.73239,
+    "lon": 11.15012,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della band metal Sabotage in occasione del quarantesimo anniversario dell'album Behind The Lines, con la formazione originale e ospiti. Presenti i dischi ristampati da Metal Warrior Records.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7
+    },
+    "prenotazione": null,
+    "organizzatore": "Sabotage metal band",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Scandicci",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-sabotage-live-scandicci-fi",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cerchi-canti-medicina-giardino-flori-scandicci-27-01",
+    "titolo": "Cerchi Canti Medicina @Giardino Florì",
+    "categoria": "concerto",
+    "inizio": "2027-01-27T20:00",
+    "fine": "2027-01-27T21:30",
+    "luogo": "Giardino Florì",
+    "indirizzo": "Scandicci",
+    "cap": null,
+    "comune": "048041",
+    "frazione": null,
+    "lat": 43.73239,
+    "lon": 11.15012,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento musicale e meditativo intitolato Cerchi Canti Medicina, che unisce canti e pratiche olistiche. Si tiene presso il Giardino Florì a Scandicci.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Scandicci",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/toscana/firenze/scandicci",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "25-12-christmas-lunch-chioggia",
+    "titolo": "25.12 Christmas Lunch",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-25T12:00",
+    "fine": "2026-12-25T14:00",
+    "luogo": "Chioggia",
+    "indirizzo": "Chioggia",
+    "cap": null,
+    "comune": "027008",
+    "frazione": null,
+    "lat": 45.21789,
+    "lon": 12.24645,
+    "coordinateApprossimate": true,
+    "descrizione": "Pranzo celebrativo in occasione del Natale, categoria indicata come Cibo. Appuntamento per condividere un momento conviviale in data festiva.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Chioggia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/venezia/chioggia",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dj-set-90210-christmas-village-sottomarina-chioggia",
+    "titolo": "Dj Set 90210 - Christmas Village Sottomarina",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T18:00",
+    "fine": "2026-12-26T20:00",
+    "luogo": "Sottomarina",
+    "indirizzo": "Chioggia",
+    "cap": null,
+    "comune": "027008",
+    "frazione": null,
+    "lat": 45.21789,
+    "lon": 12.24645,
+    "coordinateApprossimate": true,
+    "descrizione": "Sessione musicale a cura del DJ 90210 nel contesto del Christmas Village di Sottomarina. Evento di intrattenimento musicale serale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Chioggia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/venezia/chioggia",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "31-12-new-year-s-eve-chioggia",
+    "titolo": "31.12 - New Year's Eve",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T21:00",
+    "fine": "2026-12-31T23:00",
+    "luogo": "Chioggia",
+    "indirizzo": "Chioggia",
+    "cap": null,
+    "comune": "027008",
+    "frazione": null,
+    "lat": 45.21789,
+    "lon": 12.24645,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento per la notte di Capodanno. Appuntamento serale per celebrare il cambio d'anno, classificato nella categoria Cibo ma con forte componente di intrattenimento notturno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Chioggia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/venezia/chioggia",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "candlelight-i-classici-del-natale-collegno",
+    "titolo": "Candlelight: i Classici del Natale",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T19:00",
+    "fine": "2026-12-19T22:00",
+    "luogo": "Lavanderia a Vapore",
+    "indirizzo": "Viale Nelson Mandela - 10093 Collegno (TO)",
+    "cap": null,
+    "comune": "001090",
+    "frazione": null,
+    "lat": 45.09137,
+    "lon": 7.59026,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto tributo Candlelight con musiche natalizie famose e colonne sonore, in un'esperienza multisensoriale illuminata da candele. Durata circa 60 minuti, posti assegnati all'arrivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Collegno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-candlelight-i-classici-del-natale-collegno-to",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-dei-maglioni-natalizi-oltrestazione-nichelino",
+    "titolo": "Festa dei maglioni natalizi OLTRESTAZIONE",
+    "categoria": "sport",
+    "inizio": "2026-12-18T21:30",
+    "fine": "2026-12-19T00:00",
+    "luogo": "OLD WILD WEST",
+    "indirizzo": "Nichelino",
+    "cap": null,
+    "comune": "001164",
+    "frazione": null,
+    "lat": 44.98999,
+    "lon": 7.62392,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento sportivo legato alla festa dei maglioni natalizi. L'evento si tiene all'Oltrestazione, con inizio venerdì 18 dicembre 2026 alle ore 21:30 e termine a mezzanotte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "OLD WILD WEST",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Nichelino",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/torino/nichelino",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "venerdi-country-nichelino",
+    "titolo": "Venerdi Country",
+    "categoria": "sport",
+    "inizio": "2027-01-01T21:30",
+    "fine": "2027-01-02T00:00",
+    "luogo": "OLD WILD WEST",
+    "indirizzo": "Nichelino",
+    "cap": null,
+    "comune": "001164",
+    "frazione": null,
+    "lat": 44.98999,
+    "lon": 7.62392,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di country che si svolge ogni venerdì, incluso il 1° gennaio 2027. L'appuntamento inizia alle 21:30 presso l'Old Wild West di Nichelino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "OLD WILD WEST",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Nichelino",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/torino/nichelino",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "panpers-san-benedetto-del-tronto",
+    "titolo": "Panpers",
+    "categoria": "teatro",
+    "inizio": "2027-01-28T21:00",
+    "fine": "2027-01-28T23:00",
+    "luogo": "PalaRiviera",
+    "indirizzo": "San Benedetto del Tronto",
+    "cap": null,
+    "comune": "044066",
+    "frazione": null,
+    "lat": 42.92929,
+    "lon": 13.87764,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Panpers in programma alla Palariviera di San Benedetto del Tronto a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: San Benedetto del Tronto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/san-benedetto-del-tronto",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canto-libero-omaggio-a-battisti-mogol-san-benedetto-del-tronto",
+    "titolo": "Canto Libero - omaggio a Battisti & Mogol",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T21:00",
+    "fine": "2027-01-08T23:00",
+    "luogo": "PalaRiviera",
+    "indirizzo": "San Benedetto del Tronto",
+    "cap": null,
+    "comune": "044066",
+    "frazione": null,
+    "lat": 42.92929,
+    "lon": 13.87764,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in omaggio alle canzoni di Lucio Battisti e Mogol, in programma alla Palariviera di San Benedetto del Tronto a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: San Benedetto del Tronto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/san-benedetto-del-tronto",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "paolo-cevoli-figli-di-troia-san-benedetto-del-tronto",
+    "titolo": "Paolo Cevoli Figli Di Troia",
+    "categoria": "teatro",
+    "inizio": "2027-01-12T21:00",
+    "fine": "2027-01-12T23:00",
+    "luogo": "San Benedetto del Tronto",
+    "indirizzo": "San Benedetto del Tronto",
+    "cap": null,
+    "comune": "044066",
+    "frazione": null,
+    "lat": 42.92929,
+    "lon": 13.87764,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Paolo Cevoli, in programma a San Benedetto del Tronto a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: San Benedetto del Tronto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/san-benedetto-del-tronto",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nuzzo-e-di-biase-san-benedetto-del-tronto",
+    "titolo": "Nuzzo e Di Biase",
+    "categoria": "teatro",
+    "inizio": "2027-01-09T21:00",
+    "fine": "2027-01-09T23:00",
+    "luogo": "PalaRiviera",
+    "indirizzo": "San Benedetto del Tronto",
+    "cap": null,
+    "comune": "044066",
+    "frazione": null,
+    "lat": 42.92929,
+    "lon": 13.87764,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Nuzzo e Di Biase, in programma alla Palariviera di San Benedetto del Tronto a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: San Benedetto del Tronto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/san-benedetto-del-tronto",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lo-schiaccianoci-russian-classical-ballet-san-benedetto-del-tronto",
+    "titolo": "Lo Schiaccianoci Russian Classical Ballet",
+    "categoria": "teatro",
+    "inizio": "2027-01-22T21:00",
+    "fine": "2027-01-22T23:00",
+    "luogo": "San Benedetto del Tronto",
+    "indirizzo": "San Benedetto del Tronto",
+    "cap": null,
+    "comune": "044066",
+    "frazione": null,
+    "lat": 42.92929,
+    "lon": 13.87764,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione del balletto classico Lo Schiaccianoci a cura della Russian Classical Ballet, in programma a San Benedetto del Tronto a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Russian Classical Ballet",
+    "fonti": [
+      {
+        "nome": "cheventi.it: San Benedetto del Tronto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/san-benedetto-del-tronto",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "20-dicembre-fitnesswalkr-lecco-sul-lungolago-lecco",
+    "titolo": "20 Dicembre FitnessWalkr Lecco sul lungolago",
+    "categoria": "sport",
+    "inizio": "2026-12-20T10:00",
+    "fine": "2026-12-20T12:00",
+    "luogo": "Lungolago",
+    "indirizzo": "Lecco",
+    "cap": null,
+    "comune": "097042",
+    "frazione": null,
+    "lat": 45.85777,
+    "lon": 9.42254,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata sportiva sul lungolago di Lecco organizzata in concomitanza con il periodo natalizio. L'iniziativa prevede attività fisica all'aperto per la durata di due ore, con partenza e arrivo in area lacuale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lecco",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pino-e-gli-i-a-nticorpi-lecco",
+    "titolo": "Pino E Gli I.a.nticorpi",
+    "categoria": "concerto",
+    "inizio": "2027-04-16T20:30",
+    "fine": "2027-04-16T22:30",
+    "luogo": "Teatro della Società",
+    "indirizzo": "Piazza Giuseppe Garibaldi, 10 - 23900 Lecco",
+    "cap": null,
+    "comune": "097042",
+    "frazione": null,
+    "lat": 45.85777,
+    "lon": 9.42254,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del gruppo Pino E Gli I.a.nticorpi. L'appuntamento è in programma per il 16 aprile 2027 a Lecco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lecco",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatini-di-natale-a-mantova-2026-mantova-19-12",
+    "titolo": "Mercatini di Natale a Mantova 2026",
+    "categoria": "mercatino",
+    "inizio": "2026-12-19T10:00",
+    "fine": "2026-12-19T19:00",
+    "luogo": "Mantova",
+    "indirizzo": "Mantova",
+    "cap": null,
+    "comune": "020030",
+    "frazione": null,
+    "lat": 45.14921,
+    "lon": 10.80693,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato natalizio tenutosi a Mantova il 19 dicembre 2026, con banche e attività legate alla festa. L'evento è classificato come fiera/mercatino e ha luogo nella città di Mantova.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Mantova",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/mantova/mantova",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "maccio-capatonda-spettacolo-teatrale-mantova-palaunical-14-gennaio-202-mantova",
+    "titolo": "Maccio Capatonda \"Spettacolo Teatrale\" - Mantova, PalaUnical - 14 gennaio 2027",
+    "categoria": "teatro",
+    "inizio": "2027-01-14T21:00",
+    "fine": "2027-01-14T23:00",
+    "luogo": "PalaUnical",
+    "indirizzo": "Mantova",
+    "cap": null,
+    "comune": "020030",
+    "frazione": null,
+    "lat": 45.14921,
+    "lon": 10.80693,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Maccio Capatonda programmato il 14 gennaio 2027 alla PalaUnical di Mantova. L'evento è classificato come teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Mantova",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/mantova/mantova",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "xl-roberto-zambelloni-mantova",
+    "titolo": "XL Roberto Zambelloni",
+    "categoria": "teatro",
+    "inizio": "2026-12-20T16:00",
+    "fine": "2026-12-20T18:00",
+    "luogo": "Mantova",
+    "indirizzo": "Mantova",
+    "cap": null,
+    "comune": "020030",
+    "frazione": null,
+    "lat": 45.14921,
+    "lon": 10.80693,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico di Roberto Zambelloni tenutosi il 20 dicembre 2026 a Mantova con orario pomeridiano. L'evento è classificato come teatro/comicità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Mantova",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/mantova/mantova",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
   }
 ]
