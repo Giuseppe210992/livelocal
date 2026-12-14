@@ -154,7 +154,25 @@ function carica(): Evento[] {
     if (visti.has(chiave)) errore(e, `indirizzo doppio /evento/${chiave}/: cambia lo slug, ad esempio aggiungendo la data`);
     visti.add(chiave);
   }
-  return lista.map(arricchisci).sort((a, b) => a.inizioIstante.getTime() - b.inizioIstante.getTime());
+  return filtroQualita(lista.map(arricchisci).sort((a, b) => a.inizioIstante.getTime() - b.inizioIstante.getTime()));
+}
+
+/** Caratteri minimi della descrizione perché una scheda entri nell'indice dei motori di ricerca. */
+export const DESCRIZIONE_MINIMA_INDICE = 100;
+const normalizza = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+// Filtro di qualità per l'indice (14/12/2026): Google aveva letto 2.300 schede e non le aveva tenute («scansionata, ma non
+// indicizzata»), segno che le considerava troppo povere o ripetute. Nell'indice entrano solo le schede con una descrizione vera
+// e, per lo stesso evento ripetuto nello stesso comune (stesso titolo), solo la prossima data. Le altre restano online con «noindex».
+function filtroQualita(lista: Evento[]): Evento[] {
+  const visti = new Set<string>();
+  for (const e of lista) {
+    if (!e.indicizzabile) continue;
+    if (e.descrizione.trim().length < DESCRIZIONE_MINIMA_INDICE) { e.indicizzabile = false; continue; }
+    const chiave = `${e.comune}|${normalizza(e.titolo)}`;
+    if (visti.has(chiave)) e.indicizzabile = false;
+    else visti.add(chiave);
+  }
+  return lista;
 }
 
 const tuttiGliEventi: Evento[] = carica();

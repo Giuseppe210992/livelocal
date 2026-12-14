@@ -3,7 +3,7 @@
 import { eventi, eventiDelComune, eventiDellaFrazione, eventiDellaProvincia, eventiDellaRegione, comuniConPagina, regioniConEventi } from './eventi';
 import type { Evento } from './eventi';
 import { province, comuni, percorsoRegione, percorsoProvincia, percorsoComune, percorsoFrazione } from './luoghi';
-import { paginaIndicizzabile } from './indicizzazione';
+import { indicizzabile } from './hub';
 import { luoghi, regioniConLuoghi, provinceConLuoghi, percorsoZona } from './luoghiDaVisitare';
 
 export interface VocePagina { percorso: string; lastmod?: string }
@@ -14,7 +14,7 @@ export const NOMI_SITEMAP = ['principali', 'territorio', 'eventi', 'luoghi'] as 
 export type NomeSitemap = (typeof NOMI_SITEMAP)[number];
 
 export function gruppo(nome: NomeSitemap): VocePagina[] {
-  return tutte(nome).filter((v) => v.percorso.startsWith('/evento/') || paginaIndicizzabile(v.percorso));
+  return tutte(nome).filter((v) => v.percorso.startsWith('/evento/') || indicizzabile(v.percorso));
 }
 function tutte(nome: NomeSitemap): VocePagina[] {
   if (nome === 'principali') return [

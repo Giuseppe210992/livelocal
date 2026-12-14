@@ -162,7 +162,7 @@ Regole:
 - Compila "citazione_data" e "citazione_luogo" COPIANDO ESATTAMENTE dal testo della pagina (stessi caratteri) la frase in cui sono scritti. Se non puoi citarli, non scrivere l'evento.
 - "fonte_url" è l'indirizzo della PAGINA da cui hai letto l'evento (uno di quelli indicati).
 - Se la pagina riporta l'ora, scrivila in inizio (e in fine se c'è). Prezzo: «gratuito» se è scritto gratuito o ingresso libero; «12 euro» se c'è l'importo; altrimenti «non indicato». L'organizzatore è chi organizza (ente, associazione, compagnia), non chi ospita né chi patrocina; se non c'è, stringa vuota.
-- "descrizione": 100-300 caratteri, tua, solo fatti letti (tema, ospiti, tipo di evento), senza ipotesi, senza ripetere il titolo.
+- "descrizione": 200-500 caratteri, in 2-4 frasi tue, solo fatti letti nella pagina (di che cosa si tratta, programma, ospiti o artisti, a chi è rivolto, cosa si vede o si fa), senza ipotesi, senza ripetere il titolo e senza copiare frasi intere. Se la pagina dice poco, scrivi solo quello che dice (anche meno di 200 caratteri): mai inventare.
 - "titolo" e "luogo" in maiuscole e minuscole normali (non tutto in maiuscolo), senza virgolette attorno al titolo e senza articoli iniziali nel luogo (scrivi «Auditorium Norma Cossetto», non «ALL'AUDITORIUM NORMA COSSETTO»). Le citazioni invece vanno copiate identiche alla pagina.
 - Mai telefoni, email, nomi di privati o contatti in nessun campo.
 - categoria: una sola tra ${categorie.join(', ')} (danza e balletto = teatro; opera e musica = concerto). Nessun'altra parola.

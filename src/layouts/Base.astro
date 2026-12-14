@@ -2,7 +2,7 @@
 // Struttura comune a tutte le pagine: <head> per Google e social, intestazione, piè di pagina.
 import { SITO, IMPOSTAZIONI, href, urlAssoluto } from '../lib/sito';
 import '../styles/globale.css';
-import { paginaIndicizzabile } from '../lib/indicizzazione';
+import { indicizzabile } from '../lib/hub';
 import SpazioSponsor from '../components/SpazioSponsor.astro';
 
 interface Props {
@@ -21,7 +21,7 @@ const canonico = urlAssoluto(percorso);
 // Le pagine evento decidono da sole (noindex); per le altre conta la fase di indicizzazione (src/lib/indicizzazione.ts).
 const SENZA_BARRA = ['/', '/luoghi/', '/mappa/', '/vicino-a-me/', '/luoghi/mappa/', '/luoghi/europa/', '/sponsor/', '/segnala/', '/segnala/modulo/', '/privacy/'];
 const barraSponsor = !senzaSponsor && !SENZA_BARRA.includes(percorso);
-const nascondi = noindex || (!percorso.startsWith('/evento/') && !paginaIndicizzabile(percorso));
+const nascondi = noindex || (!percorso.startsWith('/evento/') && !indicizzabile(percorso));
 const immagineOg = urlAssoluto(immagine);
 ---
 <!doctype html>
