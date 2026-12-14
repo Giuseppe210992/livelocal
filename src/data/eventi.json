@@ -665406,5 +665406,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-13",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "mercatino-di-natale-in-corso-vittorio-emanuele-l-aquila-12-05",
+    "titolo": "Mercatino di Natale in corso Vittorio Emanuele",
+    "categoria": "mercatino",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-06",
+    "luogo": "Corso Vittorio Emanuele",
+    "indirizzo": "Corso Vittorio Emanuele",
+    "cap": null,
+    "comune": "066049",
+    "frazione": null,
+    "lat": 42.39344,
+    "lon": 13.42474,
+    "coordinateApprossimate": true,
+    "descrizione": "Ventidue casette con prodotti tipici e artigianato, aperte fino al 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune dell'Aquila",
+    "fonti": [
+      {
+        "nome": "Abruzzo24ore – mercatino di Natale all'Aquila",
+        "tipo": "stampa",
+        "url": "https://abruzzo24ore.tv/news/L-Aquila-apre-il-mercatino-di-Natale-con-22-casette-lungo-corso-Vittorio-Emanuele/215611.htm",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presepe-vivente-al-borgo-del-carminello-lanciano-12-27",
+    "titolo": "Presepe vivente al borgo del Carminello",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-27T16:30",
+    "fine": null,
+    "luogo": "Borgo del Carminello",
+    "indirizzo": "Quartiere Santa Rita",
+    "cap": null,
+    "comune": "069046",
+    "frazione": null,
+    "lat": 42.20775,
+    "lon": 14.40039,
+    "coordinateApprossimate": true,
+    "descrizione": "Presepe vivente dalle 16.30 alle 22 nel quartiere Santa Rita, organizzato dalla parrocchia Spirito Santo; lo stesso giorno si esibisce il coro dei bambini Happy Chorus.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Parrocchia Spirito Santo",
+    "fonti": [
+      {
+        "nome": "Abruzzo24ore – Natale nel quartiere Santa Rita a Lanciano",
+        "tipo": "stampa",
+        "url": "https://abruzzo24ore.tv/news/Lanciano-Natale-nel-quartiere-Santa-Rita-tra-mercatini-musica-e-presepe-vivente/215577.htm",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
   }
 ]
