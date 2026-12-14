@@ -669735,5 +669735,896 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-14",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mondo-di-babbo-natale-a-palazzo-caetani-cisterna-di-latina-12-08",
+    "titolo": "Mondo di Babbo Natale a Palazzo Caetani",
+    "categoria": "bambini",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Palazzo Caetani",
+    "indirizzo": "Palazzo Caetani",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratori e attività per bambini a Palazzo Caetani, inaugurazione l'8 dicembre alle 17.30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presepe-a-palazzo-cisterna-di-latina-12-08",
+    "titolo": "Presepe a Palazzo",
+    "categoria": "mostra",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Grotte di Palazzo Caetani",
+    "indirizzo": "Palazzo Caetani",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Presepe allestito nelle grotte di Palazzo Caetani, visitabile fino all'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mostra-di-scultura-di-emma-chiavarone-cisterna-di-latina-12-12",
+    "titolo": "Mostra di scultura di Emma Chiavarone",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-06",
+    "luogo": "Torre Frangipane, Palazzo Caetani",
+    "indirizzo": "Palazzo Caetani",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di scultura visitabile fino all'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-dell-orchestra-allegro-con-brio-cisterna-di-latina-12-15",
+    "titolo": "Concerto dell'orchestra Allegro con Brio",
+    "categoria": "concerto",
+    "inizio": "2026-12-15",
+    "fine": null,
+    "luogo": "Cisterna di Latina",
+    "indirizzo": "Cisterna di Latina",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto natalizio; orario e luogo preciso non indicati nella fonte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presentazione-del-libro-il-famoso-brigante-antonio-gasbarron-cisterna-di-latina-12-16",
+    "titolo": "Presentazione del libro «Il famoso brigante Antonio Gasbarrone»",
+    "categoria": "conferenza",
+    "inizio": "2026-12-16",
+    "fine": null,
+    "luogo": "Sala Zuccari, Palazzo Caetani",
+    "indirizzo": "Palazzo Caetani",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro di Antonio Melis nella rassegna Natale d'Autori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "festa-di-natale-con-il-villaggio-delle-associazioni-cisterna-di-latina-12-19",
+    "titolo": "Festa di Natale con il Villaggio delle Associazioni",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Cisterna di Latina",
+    "indirizzo": "Cisterna di Latina",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa di Natale con il Villaggio delle Associazioni; luogo preciso non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "convegno-tres-tabernae-san-paolo-regina-viarum-cisterna-di-latina-12-19",
+    "titolo": "Convegno «Tres Tabernae, San Paolo, Regina Viarum»",
+    "categoria": "conferenza",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Palazzo Caetani",
+    "indirizzo": "Palazzo Caetani",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Convegno sulla storia del territorio; orario non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "gospel-dei-big-soul-mama-in-piazza-xix-marzo-cisterna-di-latina-12-19",
+    "titolo": "Gospel dei Big Soul Mama in piazza XIX Marzo",
+    "categoria": "concerto",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Giardino di piazza XIX Marzo",
+    "indirizzo": "Piazza XIX Marzo",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel; orario non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "babbo-natale-in-vespa-per-le-vie-del-centro-cisterna-di-latina-12-19",
+    "titolo": "Babbo Natale in Vespa per le vie del centro",
+    "categoria": "bambini",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Centro di Cisterna",
+    "indirizzo": "Centro",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Arrivo di Babbo Natale in Vespa; orario non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "banda-dei-babbi-natale-cisterna-di-latina-12-20",
+    "titolo": "Banda dei Babbi Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-20",
+    "fine": null,
+    "luogo": "Centro di Cisterna",
+    "indirizzo": "Centro",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "La banda musicale di Cisterna sfila in versione Babbi Natale; si tiene anche il concerto «Voci di Natale».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "telethon-a-cisterna-cisterna-di-latina-12-21",
+    "titolo": "Telethon a Cisterna",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-21",
+    "fine": null,
+    "luogo": "Cisterna di Latina",
+    "indirizzo": "Cisterna di Latina",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento solidale con Telethon; orario e luogo non indicati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presentazione-del-libro-il-mio-diario-di-guerra-di-romolo-mu-cisterna-di-latina-12-23",
+    "titolo": "Presentazione del libro «Il mio diario di guerra» di Romolo Murri",
+    "categoria": "conferenza",
+    "inizio": "2026-12-23",
+    "fine": null,
+    "luogo": "Sala Zuccari, Palazzo Caetani",
+    "indirizzo": "Palazzo Caetani",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione nella rassegna Natale d'Autori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "note-in-dono-concerto-di-marco-lo-russo-cisterna-di-latina-12-27",
+    "titolo": "«Note in dono»: concerto di Marco Lo Russo",
+    "categoria": "concerto",
+    "inizio": "2026-12-27",
+    "fine": null,
+    "luogo": "Sala Zuccari, Palazzo Caetani",
+    "indirizzo": "Palazzo Caetani",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto nella sala Zuccari di Palazzo Caetani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-del-pianista-ivan-donchev-cisterna-di-latina-12-30",
+    "titolo": "Concerto del pianista Ivan Donchev",
+    "categoria": "concerto",
+    "inizio": "2026-12-30",
+    "fine": null,
+    "luogo": "Sala Zuccari, Palazzo Caetani",
+    "indirizzo": "Palazzo Caetani",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Musiche di Beethoven nella sala Zuccari.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-della-showers-big-band-cisterna-di-latina-01-02",
+    "titolo": "Concerto della Showers Big Band",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Cisterna di Latina",
+    "indirizzo": "Cisterna di Latina",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della big band; orario e luogo preciso non indicati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-delle-officine-gospel-choir-cisterna-di-latina-01-03",
+    "titolo": "Concerto delle Officine Gospel Choir",
+    "categoria": "concerto",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Chiesa della Madonna dell'Olmo",
+    "indirizzo": "Chiesa della Madonna dell'Olmo",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel di apertura del nuovo anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "canzoni-del-solstizio-d-inverno-e-ballate-natalizie-cisterna-di-latina-01-05",
+    "titolo": "Canzoni del Solstizio d'inverno e ballate natalizie",
+    "categoria": "concerto",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Chiesa di Santa Maria Assunta in Cielo",
+    "indirizzo": "Chiesa di Santa Maria Assunta in Cielo",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Marcello De Dominicis e dell'Ensemble Pio Maria Federici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "discesa-della-befana-da-palazzo-caetani-cisterna-di-latina-01-06",
+    "titolo": "Discesa della Befana da Palazzo Caetani",
+    "categoria": "bambini",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Piazza XIX Marzo",
+    "indirizzo": "Piazza XIX Marzo",
+    "cap": null,
+    "comune": "059005",
+    "frazione": null,
+    "lat": 41.57337,
+    "lon": 12.83755,
+    "coordinateApprossimate": true,
+    "descrizione": "Discesa della Befana a cura di Protezione Civile e Vigili del Fuoco in congedo, seguita da tombolate per bambini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presepe-vivente-degli-aviattori-al-belvedere-sermoneta-12-19",
+    "titolo": "Presepe vivente degli Aviattori al Belvedere",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-19T20:00",
+    "fine": null,
+    "luogo": "Belvedere del centro storico",
+    "indirizzo": "Centro storico",
+    "cap": null,
+    "comune": "059027",
+    "frazione": null,
+    "lat": 41.54157,
+    "lon": 12.96908,
+    "coordinateApprossimate": true,
+    "descrizione": "Presepe vivente a cura dell'associazione Gli Aviattori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sermoneta e Pro Loco – Favole di Natale",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Favole di Natale a Sermoneta",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "presepe-vivente-all-abbazia-di-valvisciolo-sermoneta-12-20",
+    "titolo": "Presepe vivente all'Abbazia di Valvisciolo",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-20T20:00",
+    "fine": null,
+    "luogo": "Abbazia di Valvisciolo",
+    "indirizzo": "Abbazia di Valvisciolo",
+    "cap": null,
+    "comune": "059027",
+    "frazione": null,
+    "lat": 41.54157,
+    "lon": 12.96908,
+    "coordinateApprossimate": true,
+    "descrizione": "Presepe vivente a cura dell'associazione Gli Aviattori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sermoneta e Pro Loco – Favole di Natale",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Favole di Natale a Sermoneta",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "babbo-natale-alla-loggia-dei-mercanti-sermoneta-12-19",
+    "titolo": "Babbo Natale alla Loggia dei Mercanti",
+    "categoria": "bambini",
+    "inizio": "2026-12-19T11:00",
+    "fine": null,
+    "luogo": "Loggia dei Mercanti",
+    "indirizzo": "Loggia dei Mercanti",
+    "cap": null,
+    "comune": "059027",
+    "frazione": null,
+    "lat": 41.54157,
+    "lon": 12.96908,
+    "coordinateApprossimate": true,
+    "descrizione": "Babbo Natale, personaggi in costume, laboratori e consegna delle letterine; si ripete il 20 dicembre dalle 10 alle 17.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sermoneta e Pro Loco – Favole di Natale",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Favole di Natale a Sermoneta",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "caccia-ai-regali-sermoneta-12-20",
+    "titolo": "Caccia ai regali",
+    "categoria": "bambini",
+    "inizio": "2026-12-20T10:30",
+    "fine": null,
+    "luogo": "Borgo medievale",
+    "indirizzo": "Centro storico",
+    "cap": null,
+    "comune": "059027",
+    "frazione": null,
+    "lat": 41.54157,
+    "lon": 12.96908,
+    "coordinateApprossimate": true,
+    "descrizione": "Caccia al tesoro natalizia per bambini e famiglie tra indizi ed enigmi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sermoneta e Pro Loco – Favole di Natale",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Favole di Natale a Sermoneta",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "e-luce-sia-a-doganella-di-ninfa-sermoneta-12-19",
+    "titolo": "«E luce sia» a Doganella di Ninfa",
+    "categoria": "teatro",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Doganella di Ninfa",
+    "indirizzo": "Doganella di Ninfa",
+    "cap": null,
+    "comune": "059027",
+    "frazione": null,
+    "lat": 41.54157,
+    "lon": 12.96908,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale; orario non indicato nella fonte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sermoneta e Pro Loco – Favole di Natale",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Favole di Natale a Sermoneta",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "night-tour-tra-i-rioni-e-palazzo-caetani-sermoneta-12-26",
+    "titolo": "Night Tour tra i rioni e Palazzo Caetani",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-26",
+    "fine": null,
+    "luogo": "Borgo di Sermoneta",
+    "indirizzo": "Centro storico",
+    "cap": null,
+    "comune": "059027",
+    "frazione": null,
+    "lat": 41.54157,
+    "lon": 12.96908,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata notturna nel pomeriggio di Santo Stefano tra i rioni e Palazzo Caetani; prenotazione necessaria.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sermoneta e Pro Loco – Favole di Natale",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Favole di Natale a Sermoneta",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "ti-racconto-di-un-tempo-al-centro-anziani-di-pontenuovo-sermoneta-12-28",
+    "titolo": "«Ti racconto di un tempo» al centro anziani di Pontenuovo",
+    "categoria": "bambini",
+    "inizio": "2026-12-28",
+    "fine": null,
+    "luogo": "Centro anziani di Pontenuovo",
+    "indirizzo": "Pontenuovo",
+    "cap": null,
+    "comune": "059027",
+    "frazione": null,
+    "lat": 41.54157,
+    "lon": 12.96908,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro tra generazioni a cura del centro ludico ricreativo Piccole Orme.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sermoneta e Pro Loco – Favole di Natale",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Favole di Natale a Sermoneta",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "mostra-word-il-logos-frammentato-a-palazzo-caetani-sermoneta-12-19",
+    "titolo": "Mostra «WORD. Il logos frammentato» a Palazzo Caetani",
+    "categoria": "mostra",
+    "inizio": "2026-12-19",
+    "fine": "2027-01-31",
+    "luogo": "Palazzo Caetani",
+    "indirizzo": "Palazzo Caetani",
+    "cap": null,
+    "comune": "059027",
+    "frazione": null,
+    "lat": 41.54157,
+    "lon": 12.96908,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra a cura di Vincenzo Scozzarella.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sermoneta e Pro Loco – Favole di Natale",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Favole di Natale a Sermoneta",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-classico-e-cinema-del-quintetto-romae-sermoneta-01-06",
+    "titolo": "Concerto «Classico e Cinema» del Quintetto ROMAE",
+    "categoria": "concerto",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Sermoneta",
+    "indirizzo": "Sermoneta",
+    "cap": null,
+    "comune": "059027",
+    "frazione": null,
+    "lat": 41.54157,
+    "lon": 12.96908,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Quintetto ROMAE; orario e luogo preciso non indicati nella fonte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sermoneta e Pro Loco – Favole di Natale",
+    "fonti": [
+      {
+        "nome": "LatinaToday – Favole di Natale a Sermoneta",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/favole-di-natale-2026-sermoneta.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
   }
 ]
