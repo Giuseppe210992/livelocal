@@ -672150,5 +672150,896 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-14",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "villaggio-di-babbo-natale-al-pala-dileo-cerignola-12-12",
+    "titolo": "Villaggio di Babbo Natale al Pala Dileo",
+    "categoria": "bambini",
+    "inizio": "2026-12-12",
+    "fine": "2026-12-23",
+    "luogo": "Pala Dileo",
+    "indirizzo": "Via dei Mandorli",
+    "cap": null,
+    "comune": "071020",
+    "frazione": null,
+    "lat": 41.27841,
+    "lon": 15.87712,
+    "coordinateApprossimate": true,
+    "descrizione": "Casa di Babbo Natale, ufficio postale, laboratorio degli Elfi, igloo e Bosco Incantato, ogni sera dalle 19 alle 22; ingresso gratuito.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerignola – Educativa di Strada",
+    "fonti": [
+      {
+        "nome": "Viverecerignola – Villaggio di Babbo Natale e Natale al Borgo",
+        "tipo": "stampa",
+        "url": "https://vivere.me/hn7m-k",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "circo-delle-meraviglie-al-pala-dileo-cerignola-12-16",
+    "titolo": "Circo delle Meraviglie al Pala Dileo",
+    "categoria": "bambini",
+    "inizio": "2026-12-16",
+    "fine": "2026-12-18",
+    "luogo": "Pala Dileo",
+    "indirizzo": "Via dei Mandorli",
+    "cap": null,
+    "comune": "071020",
+    "frazione": null,
+    "lat": 41.27841,
+    "lon": 15.87712,
+    "coordinateApprossimate": true,
+    "descrizione": "Tre spettacoli al giorno (17, 18.30 e 19.30), 80 posti a turno, prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerignola – Educativa di Strada",
+    "fonti": [
+      {
+        "nome": "Viverecerignola – Villaggio di Babbo Natale e Natale al Borgo",
+        "tipo": "stampa",
+        "url": "https://vivere.me/hn7m-k",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "notte-bianca-dei-bambini-cerignola-12-19",
+    "titolo": "Notte Bianca dei Bambini",
+    "categoria": "bambini",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Pala Dileo",
+    "indirizzo": "Via dei Mandorli",
+    "cap": null,
+    "comune": "071020",
+    "frazione": null,
+    "lat": 41.27841,
+    "lon": 15.87712,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata con artisti di strada al Villaggio di Babbo Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerignola – Educativa di Strada",
+    "fonti": [
+      {
+        "nome": "Viverecerignola – Villaggio di Babbo Natale e Natale al Borgo",
+        "tipo": "stampa",
+        "url": "https://vivere.me/hn7m-k",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "sagra-i-fagioli-di-babbo-natale-cerignola-12-20",
+    "titolo": "Sagra «I fagioli di Babbo Natale»",
+    "categoria": "sagra",
+    "inizio": "2026-12-20",
+    "fine": null,
+    "luogo": "Pala Dileo",
+    "indirizzo": "Via dei Mandorli",
+    "cap": null,
+    "comune": "071020",
+    "frazione": null,
+    "lat": 41.27841,
+    "lon": 15.87712,
+    "coordinateApprossimate": true,
+    "descrizione": "Sagra accompagnata dalla band Cipuridd.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerignola – Educativa di Strada",
+    "fonti": [
+      {
+        "nome": "Viverecerignola – Villaggio di Babbo Natale e Natale al Borgo",
+        "tipo": "stampa",
+        "url": "https://vivere.me/hn7m-k",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "i-giochi-nel-bosco-e-concerto-welcome-to-the-north-pole-cerignola-12-21",
+    "titolo": "«I giochi nel bosco» e concerto «Welcome to the North Pole»",
+    "categoria": "bambini",
+    "inizio": "2026-12-21",
+    "fine": null,
+    "luogo": "Pala Dileo",
+    "indirizzo": "Via dei Mandorli",
+    "cap": null,
+    "comune": "071020",
+    "frazione": null,
+    "lat": 41.27841,
+    "lon": 15.87712,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di giochi con il gruppo Scout Cerignola 1 e concerto natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerignola – Educativa di Strada",
+    "fonti": [
+      {
+        "nome": "Viverecerignola – Villaggio di Babbo Natale e Natale al Borgo",
+        "tipo": "stampa",
+        "url": "https://vivere.me/hn7m-k",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "salutiamo-babbo-natale-cerignola-12-23",
+    "titolo": "«Salutiamo Babbo Natale»",
+    "categoria": "bambini",
+    "inizio": "2026-12-23",
+    "fine": null,
+    "luogo": "Pala Dileo",
+    "indirizzo": "Via dei Mandorli",
+    "cap": null,
+    "comune": "071020",
+    "frazione": null,
+    "lat": 41.27841,
+    "lon": 15.87712,
+    "coordinateApprossimate": true,
+    "descrizione": "Gran finale del Villaggio: Babbo Natale saluta i bambini a bordo di un'auto d'epoca.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerignola – Educativa di Strada",
+    "fonti": [
+      {
+        "nome": "Viverecerignola – Villaggio di Babbo Natale e Natale al Borgo",
+        "tipo": "stampa",
+        "url": "https://vivere.me/hn7m-k",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "natale-al-borgo-e-presepe-vivente-cerignola-12-14",
+    "titolo": "Natale al Borgo e Presepe vivente",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-14T18:00",
+    "fine": null,
+    "luogo": "Borgo Antico, via Chiesa Madre",
+    "indirizzo": "Via Chiesa Madre",
+    "cap": null,
+    "comune": "071020",
+    "frazione": null,
+    "lat": 41.27841,
+    "lon": 15.87712,
+    "coordinateApprossimate": true,
+    "descrizione": "Presepe vivente animato ogni sera da scuole e associazioni (dal 14 al 21 dicembre, 18-20); trenino gratuito con il Villaggio dal 13 al 17 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerignola – Educativa di Strada",
+    "fonti": [
+      {
+        "nome": "Viverecerignola – Villaggio di Babbo Natale e Natale al Borgo",
+        "tipo": "stampa",
+        "url": "https://vivere.me/hn7m-k",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "con-francesco-dinanzi-al-bambino-della-gioventu-francescana-cerignola-12-19",
+    "titolo": "«Con Francesco dinanzi al Bambino» della Gioventu Francescana",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-19T18:00",
+    "fine": null,
+    "luogo": "Borgo Antico",
+    "indirizzo": "Borgo Antico",
+    "cap": null,
+    "comune": "071020",
+    "frazione": null,
+    "lat": 41.27841,
+    "lon": 15.87712,
+    "coordinateApprossimate": true,
+    "descrizione": "Presepe vivente a cura della Gioventu Francescana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerignola – Educativa di Strada",
+    "fonti": [
+      {
+        "nome": "Viverecerignola – Villaggio di Babbo Natale e Natale al Borgo",
+        "tipo": "stampa",
+        "url": "https://vivere.me/hn7m-k",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "la-via-dell-incenso-corteo-dei-re-magi-cerignola-01-06",
+    "titolo": "«La via dell'incenso»: corteo dei Re Magi",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T11:00",
+    "fine": null,
+    "luogo": "Chiesa Madre, Borgo Antico",
+    "indirizzo": "Chiesa Madre",
+    "cap": null,
+    "comune": "071020",
+    "frazione": null,
+    "lat": 41.27841,
+    "lon": 15.87712,
+    "coordinateApprossimate": true,
+    "descrizione": "Corteo dei Re Magi con dromedari dalla Chiesa Madre alla Chiesa del SS. Crocifisso, arrivo previsto alle 12.30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cerignola – Educativa di Strada",
+    "fonti": [
+      {
+        "nome": "Viverecerignola – Villaggio di Babbo Natale e Natale al Borgo",
+        "tipo": "stampa",
+        "url": "https://vivere.me/hn7m-k",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-canta-amore-e-natale-con-la-band-ignazio-deg-mesagne-12-23",
+    "titolo": "Concerto «Canta Amore... è Natale» con la band Ignazio Deg",
+    "categoria": "concerto",
+    "inizio": "2026-12-23T22:30",
+    "fine": null,
+    "luogo": "Piazzetta Ubaldo Lay",
+    "indirizzo": "Piazzetta Ubaldo Lay",
+    "cap": null,
+    "comune": "074010",
+    "frazione": null,
+    "lat": 40.53821,
+    "lon": 17.80597,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mesagne – Natale nel Cuore",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "christmas-song-dell-aps-turbogabri-mesagne-12-25",
+    "titolo": "Christmas Song dell'APS Turbogabri",
+    "categoria": "concerto",
+    "inizio": "2026-12-25",
+    "fine": null,
+    "luogo": "Castello Normanno-Svevo",
+    "indirizzo": "Castello Normanno-Svevo",
+    "cap": null,
+    "comune": "074010",
+    "frazione": null,
+    "lat": 40.53821,
+    "lon": 17.80597,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale; orario non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mesagne – Natale nel Cuore",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-di-natale-del-coro-sincopatici-mesagne-12-25",
+    "titolo": "Concerto di Natale del Coro Sincopatici",
+    "categoria": "concerto",
+    "inizio": "2026-12-25T20:00",
+    "fine": null,
+    "luogo": "Chiesa di Santa Maria in Betlem",
+    "indirizzo": "Chiesa di Santa Maria in Betlem",
+    "cap": null,
+    "comune": "074010",
+    "frazione": null,
+    "lat": 40.53821,
+    "lon": 17.80597,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Coro Sincopatici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mesagne – Natale nel Cuore",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "gran-concerto-di-natale-della-controrchestra-big-band-mesagne-12-26",
+    "titolo": "Gran Concerto di Natale della Controrchestra Big Band",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T20:00",
+    "fine": null,
+    "luogo": "Piazza Orsini",
+    "indirizzo": "Piazza Orsini",
+    "cap": null,
+    "comune": "074010",
+    "frazione": null,
+    "lat": 40.53821,
+    "lon": 17.80597,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale in piazza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mesagne – Natale nel Cuore",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "waiting-for-2027-concerto-pop-e-jazz-mesagne-12-28",
+    "titolo": "Waiting for 2027: concerto pop e jazz",
+    "categoria": "concerto",
+    "inizio": "2026-12-28T18:30",
+    "fine": null,
+    "luogo": "Auditorium del Castello",
+    "indirizzo": "Castello",
+    "cap": null,
+    "comune": "074010",
+    "frazione": null,
+    "lat": 40.53821,
+    "lon": 17.80597,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell'Associazione Maragua.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mesagne – Natale nel Cuore",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-evento-di-capodanno-con-spaccanapoli-mesagne-01-01",
+    "titolo": "Concerto-evento di Capodanno con SpaccaNapoli",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T21:00",
+    "fine": null,
+    "luogo": "Piazza Orsini",
+    "indirizzo": "Piazza Orsini",
+    "cap": null,
+    "comune": "074010",
+    "frazione": null,
+    "lat": 40.53821,
+    "lon": 17.80597,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa napoletana itinerante con musica dal vivo, balli e DJ set; musica dalle 18.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mesagne – Natale nel Cuore",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "petite-messe-solennelle-di-rossini-mesagne-01-02",
+    "titolo": "Petite Messe Solennelle di Rossini",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T20:00",
+    "fine": null,
+    "luogo": "Chiesa Madre",
+    "indirizzo": "Chiesa Madre",
+    "cap": null,
+    "comune": "074010",
+    "frazione": null,
+    "lat": 40.53821,
+    "lon": 17.80597,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Capodanno per il trentennale del Coro Polifonico Parsifal.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mesagne – Natale nel Cuore",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-dell-orchestra-mancina-mesagne-01-03",
+    "titolo": "Concerto dell'Orchestra Mancina",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T20:30",
+    "fine": null,
+    "luogo": "Piazza Orsini",
+    "indirizzo": "Piazza Orsini",
+    "cap": null,
+    "comune": "074010",
+    "frazione": null,
+    "lat": 40.53821,
+    "lon": 17.80597,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in piazza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mesagne – Natale nel Cuore",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "freedom-festival-jazz-winter-edition-mesagne-01-04",
+    "titolo": "Freedom Festival Jazz – Winter edition",
+    "categoria": "concerto",
+    "inizio": "2027-01-04T21:00",
+    "fine": null,
+    "luogo": "Teatro Comunale",
+    "indirizzo": "Teatro Comunale",
+    "cap": null,
+    "comune": "074010",
+    "frazione": null,
+    "lat": 40.53821,
+    "lon": 17.80597,
+    "coordinateApprossimate": true,
+    "descrizione": "XI edizione del festival jazz invernale, anche il 5 gennaio alle 21.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mesagne – Natale nel Cuore",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "messa-di-natale-nella-cripta-di-san-biagio-san-vito-dei-normanni-12-24",
+    "titolo": "Messa di Natale nella Cripta di San Biagio",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-24T17:00",
+    "fine": null,
+    "luogo": "Cripta di San Biagio",
+    "indirizzo": "Cripta di San Biagio",
+    "cap": null,
+    "comune": "074017",
+    "frazione": null,
+    "lat": 40.64085,
+    "lon": 17.70399,
+    "coordinateApprossimate": true,
+    "descrizione": "Messa di Natale in grotta.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Vito dei Normanni – Natale mai visto",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "su-su-pastori-canti-e-tarantelle-del-natale-al-sud-san-vito-dei-normanni-12-26",
+    "titolo": "«Su Su pastori»: canti e tarantelle del Natale al Sud",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T11:00",
+    "fine": null,
+    "luogo": "Cripta di San Biagio",
+    "indirizzo": "Cripta di San Biagio",
+    "cap": null,
+    "comune": "074017",
+    "frazione": null,
+    "lat": 40.64085,
+    "lon": 17.70399,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa del Barocco Festival con il Trio Lucabas.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Vito dei Normanni – Natale mai visto",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "musica-per-gli-auguri-del-barocco-festival-leonardo-leo-san-vito-dei-normanni-01-03",
+    "titolo": "«Musica per gli auguri» del Barocco Festival Leonardo Leo",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T11:00",
+    "fine": null,
+    "luogo": "Teatro Tex (ex Fadda)",
+    "indirizzo": "Teatro Tex",
+    "cap": null,
+    "comune": "074017",
+    "frazione": null,
+    "lat": 40.64085,
+    "lon": 17.70399,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto con 72019.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Vito dei Normanni – Natale mai visto",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "cavalcata-dei-re-magi-san-vito-dei-normanni-01-05",
+    "titolo": "Cavalcata dei Re Magi",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-05T15:00",
+    "fine": null,
+    "luogo": "Dal Castello d'Alceste a piazza Leonardo Leo",
+    "indirizzo": "Castello d'Alceste",
+    "cap": null,
+    "comune": "074017",
+    "frazione": null,
+    "lat": 40.64085,
+    "lon": 17.70399,
+    "coordinateApprossimate": true,
+    "descrizione": "Corteo dei Re Magi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Vito dei Normanni – Natale mai visto",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "note-di-luce-per-il-nuovo-anno-concerto-del-m-vincenzo-sbano-carovigno-01-03",
+    "titolo": "«Note di Luce per il Nuovo Anno»: concerto del M. Vincenzo Sbano",
+    "categoria": "concerto",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Carovigno",
+    "indirizzo": "Carovigno",
+    "cap": null,
+    "comune": "074002",
+    "frazione": null,
+    "lat": 40.70748,
+    "lon": 17.7017,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di inizio anno; orario e luogo preciso non indicati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Carovigno",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "a-celestial-christmas-arturo-stalteri-in-concerto-brindisi-12-18",
+    "titolo": "«A Celestial Christmas»: Arturo Stalteri in concerto",
+    "categoria": "concerto",
+    "inizio": "2026-12-18",
+    "fine": null,
+    "luogo": "Chiesa di Santa Maria degli Angeli",
+    "indirizzo": "Chiesa di Santa Maria degli Angeli",
+    "cap": null,
+    "comune": "074001",
+    "frazione": null,
+    "lat": 40.60623,
+    "lon": 17.89876,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto per pianoforte nella rassegna Suoni della devozione; orario non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Brindisi",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "canto-d-anima-e-di-popolo-brindisi-12-19",
+    "titolo": "«Canto d'anima e di popolo»",
+    "categoria": "concerto",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Chiesa di San Vito",
+    "indirizzo": "Chiesa di San Vito",
+    "cap": null,
+    "comune": "074001",
+    "frazione": null,
+    "lat": 40.60623,
+    "lon": 17.89876,
+    "coordinateApprossimate": true,
+    "descrizione": "Il tenore Alessandro Fortunato interpreta le canzoni spirituali di sant'Alfonso Maria de Liguori; orario non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Brindisi",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "christmas-in-piano-e-gran-concerto-di-natale-con-la-fm-band-brindisi-12-21",
+    "titolo": "Christmas in Piano e Gran Concerto di Natale con la FM Band",
+    "categoria": "concerto",
+    "inizio": "2026-12-21",
+    "fine": null,
+    "luogo": "Piazza Vittoria e piazza Cairoli",
+    "indirizzo": "Piazza Vittoria",
+    "cap": null,
+    "comune": "074001",
+    "frazione": null,
+    "lat": 40.60623,
+    "lon": 17.89876,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerti gratuiti per pianoforte e serata finale in piazza Vittoria con la FM Band.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Brindisi",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
+  },
+  {
+    "slug": "parata-natalizia-con-babbo-natale-francavilla-fontana-12-21",
+    "titolo": "Parata natalizia con Babbo Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-21",
+    "fine": null,
+    "luogo": "Francavilla Fontana",
+    "indirizzo": "Francavilla Fontana",
+    "cap": null,
+    "comune": "074008",
+    "frazione": null,
+    "lat": 40.52981,
+    "lon": 17.56353,
+    "coordinateApprossimate": true,
+    "descrizione": "Parata natalizia; orario e percorso non indicati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Francavilla Fontana",
+    "fonti": [
+      {
+        "nome": "Quotidiano di Puglia – Natale 2026 a Brindisi e provincia",
+        "tipo": "stampa",
+        "url": "https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "ia"
   }
 ]
