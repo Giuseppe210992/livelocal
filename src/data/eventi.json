@@ -668214,5 +668214,632 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-14",
     "inseritoDa": "ia"
+  },
+  {
+    "slug": "concerto-gospel-natalizio-itinerante-pagani",
+    "titolo": "Concerto Gospel natalizio itinerante",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T19:00",
+    "fine": "2026-12-19T22:00",
+    "luogo": "Basilica Pontificia di Sant'Alfonso",
+    "indirizzo": "Pagani",
+    "cap": null,
+    "comune": "065088",
+    "frazione": null,
+    "lat": 40.75258,
+    "lon": 14.60818,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto itinerante di musica gospel con percorso per Corso E. Padovano, Piazza Corpo di Cristo, Via G. Marconi e Piazza Sant'Alfonso. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pagani",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pagani.sa.it/it/eventi/concerto-gospel-natalizio-itinerante",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festival-degli-artisti-di-strada-pagani",
+    "titolo": "Festival degli artisti di strada",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T19:00",
+    "fine": "2026-12-20T22:00",
+    "luogo": "Teatro Auditorium S. Alfonso Maria de' Liguori",
+    "indirizzo": "Piazza Sant' Alfonso, 84016 Pagani SA, Italia",
+    "cap": null,
+    "comune": "065088",
+    "frazione": null,
+    "lat": 40.75258,
+    "lon": 14.60818,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival di artisti di strada con spettacoli in piazza e al Teatro Auditorium. Evento gratuito dedicato al pubblico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pagani",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pagani.sa.it/it/eventi/festival-degli-artisti-di-strada",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-musica-sinfonica-pagani",
+    "titolo": "Concerto di musica sinfonica*",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T22:00",
+    "fine": "2026-12-20T23:59",
+    "luogo": "Teatro Auditorium S. Alfonso Maria de' Liguori",
+    "indirizzo": "Piazza Sant' Alfonso, 84016 Pagani SA, Italia",
+    "cap": null,
+    "comune": "065088",
+    "frazione": null,
+    "lat": 40.75258,
+    "lon": 14.60818,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica sinfonica con repertorio classico, organizzato per il pubblico locale. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pagani",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pagani.sa.it/it/eventi/concerto-di-musica-sinfonica",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "children-s-christmas-pagani",
+    "titolo": "Children's Christmas",
+    "categoria": "bambini",
+    "inizio": "2026-12-23T10:00",
+    "fine": "2026-12-23T13:00",
+    "luogo": "Villa Comunale",
+    "indirizzo": "Corso Padovano Ettore, 116, 84016 Pagani SA, Italia",
+    "cap": null,
+    "comune": "065088",
+    "frazione": null,
+    "lat": 40.75258,
+    "lon": 14.60818,
+    "coordinateApprossimate": true,
+    "descrizione": "Animazione natalizia a tema per bambini con canti della festività, organizzata nella Villa Comunale. Partecipazione gratuita.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pagani",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pagani.sa.it/it/eventi/children-s-christmas",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serata-musicale-di-inizio-anno-pagani",
+    "titolo": "Serata musicale di inizio anno*",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T19:00",
+    "fine": "2027-01-03T23:00",
+    "luogo": "Teatro Auditorium S. Alfonso Maria de' Liguori",
+    "indirizzo": "Piazza Sant' Alfonso, 84016 Pagani SA, Italia",
+    "cap": null,
+    "comune": "065088",
+    "frazione": null,
+    "lat": 40.75258,
+    "lon": 14.60818,
+    "coordinateApprossimate": true,
+    "descrizione": "Musica e animazione per le vie del centro con artisti locali, culminante in piazza Sant'Alfonso. Evento gratuito di capodanno.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pagani",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pagani.sa.it/it/eventi/serata-musicale-di-inizio-anno",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-animazione-natalizia-a-tema-pagani",
+    "titolo": "La Befana - animazione natalizia a tema",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-05T18:00",
+    "fine": "2027-01-05T22:00",
+    "luogo": "Villa Comunale",
+    "indirizzo": "Corso Padovano Ettore, 116, 84016 Pagani SA, Italia",
+    "cap": null,
+    "comune": "065088",
+    "frazione": null,
+    "lat": 40.75258,
+    "lon": 14.60818,
+    "coordinateApprossimate": true,
+    "descrizione": "Animazione natalizia a tema con spettacoli e attività per famiglie, svolta nella Villa Comunale. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pagani",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pagani.sa.it/it/eventi/la-befana-animazione-natalizia-a-tema",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "letture-d-argento-2026-sedriano-16-09",
+    "titolo": "Letture d'Argento 2026",
+    "categoria": "mostra",
+    "inizio": "2026-09-16",
+    "fine": "2026-12-16",
+    "luogo": "Biblioteca",
+    "indirizzo": "Sedriano",
+    "cap": null,
+    "comune": "015204",
+    "frazione": null,
+    "lat": 45.48745,
+    "lon": 8.97487,
+    "coordinateApprossimate": true,
+    "descrizione": "Le Letture d'Argento 2026, organizzate dalla Biblioteca Comunale di Sedriano, riprendono gli appuntamenti di lettura con autori e racconti per tutti i pubblici, dal 16 settembre al 16 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sedriano",
+        "tipo": "ufficiale",
+        "url": "https://comune.sedriano.mi.it/vivere-il-comune/evento/tipologia/evento-culturale",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "note-in-comune-giovani-musica-natale-capannori",
+    "titolo": "Note in Comune-Giovani, Musica, Natale",
+    "categoria": "concerto",
+    "inizio": "2026-12-17T21:00",
+    "fine": "2026-12-17T23:00",
+    "luogo": "Arté - cinema e teatro",
+    "indirizzo": "Via Carlo Piaggia, 74A, 55012 Capannori",
+    "cap": null,
+    "comune": "046007",
+    "frazione": null,
+    "lat": 43.83525,
+    "lon": 10.5773,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale con la partecipazione degli allievi della Civica Scuola di Musica MusicZone di Capannori, della Scuola Secondaria di Lammari, della Filarmonica di San Gennaro e del Complesso giovanile di Segromigno in Monte.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Capannori",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.capannori.lu.it/vivere-il-comune/eventi/note-in-comune-giovani-musica-natale",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "iniziativa-in-occasione-dei-20-anni-della-raccolta-porta-a-porta-dei-r-capannori",
+    "titolo": "Iniziativa in occasione dei 20 anni della raccolta ‘porta a porta’ dei rifiuti a Capannori",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-15T21:00",
+    "fine": "2026-12-15T23:00",
+    "luogo": "Arté - cinema e teatro",
+    "indirizzo": "Via Carlo Piaggia, 74A, 55012 Capannori",
+    "cap": null,
+    "comune": "046007",
+    "frazione": null,
+    "lat": 43.83525,
+    "lon": 10.5773,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione dei venti anni del servizio di raccolta porta a porta con interventi del sindaco Giordano Del Chiaro e del presidente di Ascit, e consegna di riconoscimenti agli operatori del servizio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione Del Chiaro e Ascit",
+    "fonti": [
+      {
+        "nome": "Comune di Capannori",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.capannori.lu.it/vivere-il-comune/eventi/iniziativa-in-occasione-del-20-anni-della-raccolta-porta-a-porta-dei-rifiuti",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-antologica-l-eterno-istante-di-tino-aime-rivoli",
+    "titolo": "Mostra antologica «L’eterno istante» di Tino Aime",
+    "categoria": "mostra",
+    "inizio": "2026-12-11",
+    "fine": "2027-01-10",
+    "luogo": "Casa del Conte Verde",
+    "indirizzo": "Via Fratelli Piol 8",
+    "cap": null,
+    "comune": "001219",
+    "frazione": null,
+    "lat": 45.06705,
+    "lon": 7.52328,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione antologica dedicata al pittore, scultore e incisore Tino Aime, con opere che ritraggono la montagna invernale, il mondo contadino e la ricerca poetica tra realismo e astrazione. Curata da Giorgio Cattaneo, Paola Aime e Andrea Schmiz.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Rivoli",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rivoli.to.it/Vivere-il-Comune/Eventi/Mostra-antologica-L-eterno-istante-di-Tino-Aime",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-coro-sarzanae-concentus-sarzana",
+    "titolo": "Concerto di Natale Coro Sarzanae Concentus",
+    "categoria": "concerto",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Pieve di Sant' Andrea",
+    "indirizzo": "Sarzana",
+    "cap": null,
+    "comune": "011027",
+    "frazione": null,
+    "lat": 44.1109,
+    "lon": 9.97129,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 19 dicembre 2026 il Coro Sarzanae Concentus si esibirà con un concerto natalizio nella Pieve di Sant' Andrea, proponendo brani sacri e tradizionali per celebrare le festività.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sarzana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sarzana.sp.it/vivere-il-comune/eventi/eventi-culturali.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giornata-del-romanico-sarzana",
+    "titolo": "Giornata del Romanico",
+    "categoria": "mostra",
+    "inizio": "2026-12-23",
+    "fine": null,
+    "luogo": "Pieve di Sant'Andrea",
+    "indirizzo": "Sarzana",
+    "cap": null,
+    "comune": "011027",
+    "frazione": null,
+    "lat": 44.1109,
+    "lon": 9.97129,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 23 dicembre 2026 si celebra la Giornata del Romanico presso la Pieve di Sant'Andrea, con attività e percorsi dedicati alla scoperta dell'architettura romanica locale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Sarzana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sarzana.sp.it/vivere-il-comune/eventi/eventi-culturali.html",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nati-per-leggere-letture-per-bambini-in-biblioteca-cardano-al-campo-19-12",
+    "titolo": "Nati per Leggere - Letture per bambini in Biblioteca",
+    "categoria": "bambini",
+    "inizio": "2026-12-19T10:00",
+    "fine": "2026-12-19T11:00",
+    "luogo": "Biblioteca Civica G.Rodari",
+    "indirizzo": "Cardano al Campo",
+    "cap": null,
+    "comune": "012032",
+    "frazione": null,
+    "lat": 45.64474,
+    "lon": 8.75661,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura ad alta voce per bambini da 0 a 3 anni, parte del programma nazionale Nati per Leggere, organizzata da volontari della biblioteca.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cardano al Campo",
+        "tipo": "ufficiale",
+        "url": "https://comune.cardanoalcampo.va.it/vivere-il-comune/evento/dicembre-2026-in-biblioteca/nati-per-leggere-letture-per-bambini-in-biblioteca-dicembre-2026",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-teatrale-2026-2027-fiorenzuola-d-arda",
+    "titolo": "Stagione teatrale 2026/2027",
+    "categoria": "teatro",
+    "inizio": "2026-09-14T11:39",
+    "fine": "2027-05-08T23:30",
+    "luogo": "Teatro Comunale Giuseppe Verdi",
+    "indirizzo": "Via della Liberazione, 29017 Fiorenzuola d'Arda PC",
+    "cap": null,
+    "comune": "033021",
+    "frazione": null,
+    "lat": 44.93424,
+    "lon": 9.91022,
+    "coordinateApprossimate": true,
+    "descrizione": "La stagione teatrale 2026/2027 si svolge al Teatro Comunale Giuseppe Verdi di Fiorenzuola d'Arda, dal 14 settembre 2026 al 8 maggio 2027. Comprende una serie di spettacoli di prosa e opera, con biglietti in vendita dal 22 settembre. L'evento è aperto al pubblico per tutta la durata del periodo indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Fiorenzuola d'Arda",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.fiorenzuola.pc.it/it/eventi/stagione-teatrale-2026-2027",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-sogno-di-chiara-fiorenzuola-d-arda",
+    "titolo": "Il sogno di Chiara",
+    "categoria": "teatro",
+    "inizio": "2026-12-17T17:00",
+    "fine": "2026-12-17T19:30",
+    "luogo": "Teatro Comunale Giuseppe Verdi",
+    "indirizzo": "Via della Liberazione, 29017 Fiorenzuola d'Arda PC",
+    "cap": null,
+    "comune": "033021",
+    "frazione": null,
+    "lat": 44.93424,
+    "lon": 9.91022,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale \"Il sogno di Chiara\" sulla vita di Santa Chiara, con Chiara Tambani. Si svolge il 17 dicembre 2026 al Teatro Comunale Giuseppe Verdi di Fiorenzuola d'Arda. L'ingresso è libero e l'evento è rivolto a tutti gli appassionati di teatro.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Fiorenzuola d'Arda",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.fiorenzuola.pc.it/it/eventi/il-sogno-di-chiara",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-presepe-vivente-a-rosate-la-magia-del-natale-prende-vita-rosate",
+    "titolo": "Il Presepe Vivente a Rosate: la magia del Natale prende vita!",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-20T15:30",
+    "fine": "2026-12-20T17:30",
+    "luogo": "Parco AVIS di Rosate",
+    "indirizzo": "Via Circonvallazione",
+    "cap": null,
+    "comune": "015188",
+    "frazione": null,
+    "lat": 45.35097,
+    "lon": 9.0188,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione della Natività con scene e personaggi itineranti per le strade del paese. Un pomeriggio di tradizione e condivisione natalizia aperto a tutta la famiglia.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comitato Presepe Vivente",
+    "fonti": [
+      {
+        "nome": "Comune di Rosate",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rosate.mi.it/it/eventi/il-presepe-vivente-a-rosate-la-magia-del-natale-prende-vita",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-insieme-pino-torinese",
+    "titolo": "Natale Insieme",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Piazza Municipio",
+    "indirizzo": "Piazza Municipio, 8",
+    "cap": null,
+    "comune": "001192",
+    "frazione": null,
+    "lat": 45.04432,
+    "lon": 7.77754,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa di comunità per le feste natalizie con attività aperte a tutti nella piazza centrale e nel giardino di Villa Grazia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pino Torinese",
+    "fonti": [
+      {
+        "nome": "Comune di Pino Torinese",
+        "tipo": "ufficiale",
+        "url": "https://comune.pinotorinese.to.it/vivere-il-comune",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "consiglio-comunale-del-15-dicembre-2026-lazzate",
+    "titolo": "Consiglio Comunale del 15 dicembre 2026",
+    "categoria": "conferenza",
+    "inizio": "2026-12-15T21:00",
+    "fine": "2026-12-15T23:45",
+    "luogo": "Arengario Carlo Cattaneo",
+    "indirizzo": "Piazza Giovanni Paolo II",
+    "cap": null,
+    "comune": "108025",
+    "frazione": null,
+    "lat": 45.67443,
+    "lon": 9.08114,
+    "coordinateApprossimate": true,
+    "descrizione": "Seduta straordinaria del Consiglio Comunale aperta al pubblico. La riunione si svolge in seduta pubblica con ordine del giorno dedicato alla comunicazione istituzionale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Lazzate",
+    "fonti": [
+      {
+        "nome": "Comune di Lazzate",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.lazzate.mb.it/it/eventi/consiglio-comunale-del-15-dicembre-2026",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-gospel-new-sunrise-gospel-choir-zibido-san-giacomo",
+    "titolo": "Concerto Gospel - New Sunrise Gospel Choir",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T17:00",
+    "fine": "2026-12-20T18:30",
+    "luogo": "Chiesa di San Giacomo",
+    "indirizzo": "Piazza Roma, 22, 20058 Zibido San Giacomo MI",
+    "cap": null,
+    "comune": "015247",
+    "frazione": null,
+    "lat": 45.36824,
+    "lon": 9.10651,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel natalizio a cura del New Sunrise Gospel Choir, ensemble di oltre trenta coristi provenienti da Milano e provincia, che celebra la gioia del Natale con un repertorio di musica gospel.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "New Sunrise Gospel Choir",
+    "fonti": [
+      {
+        "nome": "Comune di Zibido San Giacomo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.zibidosangiacomo.mi.it/it/eventi/concerto-gospel-new-sunrise-gospel-choir",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
   }
 ]
