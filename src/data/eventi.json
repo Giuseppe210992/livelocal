@@ -668841,5 +668841,171 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-14",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "recital-di-natale-pizzoli",
+    "titolo": "Recital di Natale",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T18:00",
+    "fine": null,
+    "luogo": "Auditorio V. Del Tosto",
+    "indirizzo": "Pizzoli",
+    "cap": null,
+    "comune": "066072",
+    "frazione": null,
+    "lat": 42.4503,
+    "lon": 13.33233,
+    "coordinateApprossimate": true,
+    "descrizione": "Recital natalizio curato dai bambini e dai ragazzi dei Gruppi di Catechismo. Durante l'evento sarà presente un rappresentante del Banco Alimentare Abruzzo ODV e il Sindaco consegnerà un contributo economico per il contrasto alla povertà alimentare.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pizzoli e Parrocchia di Santo Stefano Protomartire",
+    "fonti": [
+      {
+        "nome": "AbruzzoWeb",
+        "tipo": "stampa",
+        "url": "https://www.abruzzoweb.it/natale-a-pizzoli-eventi-allinsegna-della-solidarieta-con-musica-e-teatro",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-gospel-christmas-starry-night-pizzoli",
+    "titolo": "Concerto Gospel Christmas Starry Night",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T18:00",
+    "fine": null,
+    "luogo": "Auditorio V. Del Tosto",
+    "indirizzo": "Pizzoli",
+    "cap": null,
+    "comune": "066072",
+    "frazione": null,
+    "lat": 42.4503,
+    "lon": 13.33233,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel \"Christmas Starry Night\" a cura del coro Voice of Joy e dell'Associazione Musicale Lorenzo Perosi. L'appuntamento chiude il calendario natalizio di Pizzoli con un momento di musica e solidarietà.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Musicale Lorenzo Perosi",
+    "fonti": [
+      {
+        "nome": "AbruzzoWeb",
+        "tipo": "stampa",
+        "url": "https://www.abruzzoweb.it/natale-a-pizzoli-eventi-allinsegna-della-solidarieta-con-musica-e-teatro",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-libro-stomp-novara",
+    "titolo": "Presentazione del libro Stomp!",
+    "categoria": "conferenza",
+    "inizio": "2026-12-15T18:00",
+    "fine": null,
+    "luogo": "Archivio Storico delle Acque e delle Terre Irrigue",
+    "indirizzo": "via degli Avogadro 7, Novara",
+    "cap": null,
+    "comune": "003106",
+    "frazione": null,
+    "lat": 45.4393,
+    "lon": 8.61537,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro di presentazione del volume 'Stomp!', edito da Notte Temp. Con la partecipazione di Fabio De Luca.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo dei lettori Novara",
+    "fonti": [
+      {
+        "nome": "Circolo dei lettori di Novara",
+        "tipo": "organizzatore",
+        "url": "https://novara.circololettori.it/eventi",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "abba-holidays-busto-arsizio",
+    "titolo": "Abba Holidays",
+    "categoria": "concerto",
+    "inizio": "2027-01-16T21:00",
+    "fine": null,
+    "luogo": "Teatro Sociale",
+    "indirizzo": "Via Dante Alighieri, 20",
+    "cap": null,
+    "comune": "012026",
+    "frazione": null,
+    "lat": 45.6062,
+    "lon": 8.84181,
+    "coordinateApprossimate": true,
+    "descrizione": "Tributo alle canzoni degli ABBA con una band dal vivo. Lo spettacolo permette agli spettatori di cantare i ritornelli dei grandi successi del quartetto svedese insieme all'ensemble.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Sociale",
+    "fonti": [
+      {
+        "nome": "Teatro Sociale di Busto Arsizio, Accabadora",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrosociale.it/spettacoli/abba-holidays",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-natura-si-veste-a-festa-gorizia",
+    "titolo": "La natura si veste a festa",
+    "categoria": "bambini",
+    "inizio": "2026-12-19T15:00",
+    "fine": null,
+    "luogo": "Museo della Moda e delle Arti applicate",
+    "indirizzo": "Borgo Castello 13",
+    "cap": null,
+    "comune": "031007",
+    "frazione": null,
+    "lat": 45.94416,
+    "lon": 13.59889,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per bambini dai 8 anni che trasforma pigne, rametti e tesori naturali in originali palline per l'albero di Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Musei Provinciali di Gorizia",
+    "fonti": [
+      {
+        "nome": "Let's Go Gorizia (Comune di Gorizia)",
+        "tipo": "ufficiale",
+        "url": "https://letsgo.gorizia.it/events/laboratori-creativi-tra-moda-arte-e-riciclo",
+        "consultata": "2026-12-14"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-14",
+    "inseritoDa": "consegna"
   }
 ]
