@@ -511773,13 +511773,19 @@
       "tipo": "gratuito"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
     "fonti": [
       {
         "nome": "Comune di Cisterna di Latina",
         "tipo": "ufficiale",
         "url": "https://www.comune.cisterna.latina.it/it/eventi/inaugurazione-presepe-a-palazzo",
         "consultata": "2026-12-05"
+      },
+      {
+        "nome": "LatinaToday – Natale Cisternese 2026",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
+        "consultata": "2026-12-14"
       }
     ],
     "stato": "pubblicato",
@@ -669751,39 +669757,6 @@
     "lon": 12.83755,
     "coordinateApprossimate": true,
     "descrizione": "Laboratori e attività per bambini a Palazzo Caetani, inaugurazione l'8 dicembre alle 17.30.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Cisterna di Latina – Natale Cisternese",
-    "fonti": [
-      {
-        "nome": "LatinaToday – Natale Cisternese 2026",
-        "tipo": "stampa",
-        "url": "https://www.latinatoday.it/eventi/natale-2026-cisterna.html",
-        "consultata": "2026-12-14"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-14",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "presepe-a-palazzo-cisterna-di-latina-12-08",
-    "titolo": "Presepe a Palazzo",
-    "categoria": "mostra",
-    "inizio": "2026-12-08",
-    "fine": "2027-01-06",
-    "luogo": "Grotte di Palazzo Caetani",
-    "indirizzo": "Palazzo Caetani",
-    "cap": null,
-    "comune": "059005",
-    "frazione": null,
-    "lat": 41.57337,
-    "lon": 12.83755,
-    "coordinateApprossimate": true,
-    "descrizione": "Presepe allestito nelle grotte di Palazzo Caetani, visitabile fino all'Epifania.",
     "prezzo": {
       "tipo": "non-indicato"
     },
