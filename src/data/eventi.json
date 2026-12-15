@@ -679851,5 +679851,38 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-15",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "messa-di-natale-2026-grugliasco",
+    "titolo": "Messa di Natale 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-25T00:00",
+    "fine": null,
+    "luogo": "Grugliasco Oratorio",
+    "indirizzo": "Viale Giustetti 12",
+    "cap": null,
+    "comune": "001120",
+    "frazione": null,
+    "lat": 45.05533,
+    "lon": 7.59322,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione eucaristica per la notte di Natale presso l'oratorio di Grugliasco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "GO Grugliasco Oratorio",
+    "fonti": [
+      {
+        "nome": "Go Grugliasco Oratorio",
+        "tipo": "organizzatore",
+        "url": "https://www.grugliascooratorio.it/events",
+        "consultata": "2026-12-15"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-15",
+    "inseritoDa": "consegna"
   }
 ]
