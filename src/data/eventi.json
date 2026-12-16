@@ -682732,5 +682732,170 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-16",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "conferenza-la-luce-del-natale-oleggio",
+    "titolo": "Conferenza “La luce del Natale”",
+    "categoria": "conferenza",
+    "inizio": "2026-12-17T21:00",
+    "fine": null,
+    "luogo": "Museo Civico",
+    "indirizzo": "Oleggio",
+    "cap": null,
+    "comune": "003108",
+    "frazione": null,
+    "lat": 45.59683,
+    "lon": 8.64626,
+    "coordinateApprossimate": true,
+    "descrizione": "Conferenza dal titolo “La luce del Natale” in programma giovedì 17 dicembre alle ore 21:00. L'evento si terrà presso il Museo Civico di Oleggio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Oleggio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.oleggio.no.it/",
+        "consultata": "2026-12-16"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-16",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "christmas-in-blues-concerto-natalizio-di-beneficenza-oleggio",
+    "titolo": "Christmas in Blues - Concerto Natalizio di Beneficenza",
+    "categoria": "concerto",
+    "inizio": "2026-12-19T21:00",
+    "fine": null,
+    "luogo": "Teatro Civico",
+    "indirizzo": "Oleggio",
+    "cap": null,
+    "comune": "003108",
+    "frazione": null,
+    "lat": 45.59683,
+    "lon": 8.64626,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto natalizio di beneficenza in stile blues previsto per sabato 19 dicembre alle ore 21:00. L'appuntamento si svolgerà al Teatro Civico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Oleggio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.oleggio.no.it/",
+        "consultata": "2026-12-16"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-16",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mani-in-pasta-quarto",
+    "titolo": "Mani in pasta",
+    "categoria": "bambini",
+    "inizio": "2026-12-16T09:30",
+    "fine": null,
+    "luogo": "Casa Mehari",
+    "indirizzo": "Via G. Nicotera, 8",
+    "cap": null,
+    "comune": "063063",
+    "frazione": null,
+    "lat": 40.88388,
+    "lon": 14.12897,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio di manipolazione che promuove la creatività e la partecipazione attraverso il lavoro manuale e la condivisione. L'attività è rivolta a scuole, bambini e ragazzi e si svolge nell'ambito della Casa Mehari, in collaborazione con La Bottega dei Semplici Pensieri ODV ONLUS.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "La Bottega dei Semplici Pensieri ODV ONLUS",
+    "fonti": [
+      {
+        "nome": "Comune di Quarto",
+        "tipo": "ufficiale",
+        "url": "https://comune.quarto.na.it/vivere-il-comune/evento/mani-in-pasta",
+        "consultata": "2026-12-16"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-16",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tamburi-ed-energia-quarto",
+    "titolo": "Tamburi ed energia",
+    "categoria": "bambini",
+    "inizio": "2026-12-18T09:30",
+    "fine": null,
+    "luogo": "Casa Mehari",
+    "indirizzo": "Via G. Nicotera, 8",
+    "cap": null,
+    "comune": "063063",
+    "frazione": null,
+    "lat": 40.88388,
+    "lon": 14.12897,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio musicale dedicato all'espressione e all'ascolto attraverso il ritmo e la percussione. Rivolto a scuole e ragazzi, l'iniziativa include successivamente la Città del Natale con l'Associazione Brickanti e l'evento Diversamente Differenziati.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "La Bottega dei Semplici Pensieri ODV ONLUS",
+    "fonti": [
+      {
+        "nome": "Comune di Quarto",
+        "tipo": "ufficiale",
+        "url": "https://comune.quarto.na.it/vivere-il-comune/evento/tamburi-ed-energia",
+        "consultata": "2026-12-16"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-16",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-tradizione-del-presepe-2026-ed-il-calendario-degli-eventi-pagnacco",
+    "titolo": "La tradizione del presepe 2026 ed il calendario degli eventi",
+    "categoria": "mostra",
+    "inizio": "2026-12-15",
+    "fine": "2027-01-09",
+    "luogo": "Municipio",
+    "indirizzo": "Via Castellerio, 38, 33010 Pagnacco UD",
+    "cap": null,
+    "comune": "030068",
+    "frazione": null,
+    "lat": 46.1253,
+    "lon": 13.18185,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione culturale dedicata alla tradizione del presepe a Pagnacco per le festività natalizie 2026-27. L'iniziativa include una mappa dei presepi e un calendario degli eventi organizzati. L'evento è aperto a tutti e si svolge gratuitamente.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pagnacco",
+    "fonti": [
+      {
+        "nome": "Comune di Pagnacco",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pagnacco.ud.it/it/eventi/la-tradizione-del-presepe-2026-ed-il-calendario-degli-eventi",
+        "consultata": "2026-12-16"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-16",
+    "inseritoDa": "consegna"
   }
 ]
