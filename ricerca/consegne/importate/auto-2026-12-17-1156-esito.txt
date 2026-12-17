@@ -1,0 +1,9 @@
+Consegna auto-2026-12-17-1156.txt: 8 eventi letti, 2 validi, 6 scartati.
+  ok   2026-12-22 uffic Mercato settimanale di Largo Paone
+  ok   2026-12-20 uffic Presentazione libro Quasi un chilometro
+  KO   La Torre Incantata → inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Il Grinch arriva a Telese Terme → doppione di un evento già presente (stesso titolo e data); doppione di «Il Grinch arriva a Telese Terme» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Spettacolo Hula Hoop → doppione di un evento già presente (stesso titolo e data); doppione di «Spettacolo Hula Hoop» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Babbo Natale in moto → doppione di un evento già presente (stesso titolo e data); doppione di «Babbo Natale in Moto» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Laboratorio di teatro → doppione di «Laboratorio di Teatro per Adulti e Bambini» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   La colazione di Babbo Natale → doppione di un evento già presente (stesso titolo e data); doppione di «La Colazione di Babbo Natale» (stesso comune, giorno e luogo, titolo molto simile)
