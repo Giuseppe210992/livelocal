@@ -1,32 +1,32 @@
-# Copertura degli eventi (generato il 2026-12-16)
+# Copertura degli eventi (generato il 2026-12-17)
 
 File generato da `scripts/copertura.mjs`: non modificarlo a mano.
 
-**20570 eventi pubblicati, 6381 in programma.** Province con almeno un evento in programma: **110 su 110**.
+**20662 eventi pubblicati, 6289 in programma.** Province con almeno un evento in programma: **110 su 110**.
 
 ## Per regione
 
 | Regione | Pubblicati | In programma | Province con eventi |
 |---|---:|---:|---:|
-| Lombardia | 4856 | 1055 | 12 / 12 |
-| Lazio | 1953 | 659 | 5 / 5 |
-| Emilia-Romagna | 2153 | 627 | 9 / 9 |
-| Veneto | 1795 | 516 | 7 / 7 |
-| Campania | 1075 | 454 | 5 / 5 |
-| Piemonte | 1611 | 452 | 8 / 8 |
-| Toscana | 1592 | 432 | 10 / 10 |
-| Puglia | 782 | 354 | 6 / 6 |
-| Sicilia | 700 | 311 | 9 / 9 |
-| Marche | 823 | 251 | 5 / 5 |
-| Liguria | 575 | 210 | 4 / 4 |
-| Abruzzo | 374 | 206 | 4 / 4 |
-| Umbria | 449 | 169 | 2 / 2 |
-| Friuli-Venezia Giulia | 415 | 150 | 4 / 4 |
-| Calabria | 384 | 149 | 5 / 5 |
-| Trentino-Alto Adige | 374 | 119 | 2 / 2 |
-| Sardegna | 320 | 117 | 8 / 8 |
-| Basilicata | 113 | 58 | 2 / 2 |
-| Molise | 91 | 49 | 2 / 2 |
+| Lombardia | 4865 | 1025 | 12 / 12 |
+| Lazio | 1967 | 653 | 5 / 5 |
+| Emilia-Romagna | 2169 | 631 | 9 / 9 |
+| Veneto | 1799 | 500 | 7 / 7 |
+| Campania | 1080 | 442 | 5 / 5 |
+| Piemonte | 1619 | 441 | 8 / 8 |
+| Toscana | 1600 | 436 | 10 / 10 |
+| Puglia | 785 | 353 | 6 / 6 |
+| Sicilia | 708 | 310 | 9 / 9 |
+| Marche | 824 | 249 | 5 / 5 |
+| Liguria | 582 | 211 | 4 / 4 |
+| Abruzzo | 374 | 200 | 4 / 4 |
+| Umbria | 453 | 170 | 2 / 2 |
+| Friuli-Venezia Giulia | 419 | 149 | 4 / 4 |
+| Calabria | 384 | 143 | 5 / 5 |
+| Trentino-Alto Adige | 375 | 115 | 2 / 2 |
+| Sardegna | 320 | 115 | 8 / 8 |
+| Basilicata | 113 | 55 | 2 / 2 |
+| Molise | 91 | 48 | 2 / 2 |
 | Valle d'Aosta | 135 | 43 | 1 / 1 |
 
 ## Province senza eventi in programma (da cercare per prime)
@@ -37,5 +37,5 @@ Nessuna: tutte le province hanno almeno un evento.
 
 - Account leggibili ogni giorno: **1398**
 - Candidati in attesa di essere valutati: 0
-- Account provati e non adatti o non leggibili: 1401
-- Link a post in attesa di controllo: 7217
+- Account provati e non adatti o non leggibili: 1406
+- Link a post in attesa di controllo: 7632
