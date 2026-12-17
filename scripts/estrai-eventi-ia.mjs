@@ -442,14 +442,21 @@ async function preparaLocali(quanti) {
   // ora passano dallo stesso giro dei locali, ma senza un luogo fisso: il luogo e il comune devono essere scritti nel post (controllo severo).
   if (existsSync('ricerca/instagram-account.json')) {
     const visti = new Set(locali.map((l) => l.instagram).filter(Boolean));
-    for (const h of JSON.parse(readFileSync('ricerca/instagram-account.json', 'utf8')).account ?? []) if (h && !visti.has(h)) locali.push({ id: `ig:${h}`, nome: `@${h}`, instagram: h, ente: true });
+    for (const h of JSON.parse(readFileSync('ricerca/instagram-account.json', 'utf8')).account ?? []) if (h && !visti.has(h)) { visti.add(h); locali.push({ id: `ig:${h}`, nome: `@${h}`, instagram: h, ente: true }); }
+    // Account di enti SCOPERTI da soli da controlla-instagram (Wikidata, siti dei Comuni, citazioni nei post): sono già stati controllati come leggibili e
+    // con un nome o una biografia da ente. Si leggono solo quelli con un post negli ultimi 45 giorni (gli altri non hanno eventi da dire).
+    if (existsSync('ricerca/instagram-nuovi.json')) {
+      const limitePost = new Date(Date.now() - 45 * 86400000).toISOString();
+      const scoperti = JSON.parse(readFileSync('ricerca/instagram-nuovi.json', 'utf8')).account ?? {};
+      for (const [h, v] of Object.entries(scoperti)) if (h && !visti.has(h) && v.stato === 'ok' && String(v.ultimoPost ?? '') >= limitePost) { visti.add(h); locali.push({ id: `ig:${h}`, nome: `@${h}`, instagram: h, ente: true }); }
+    }
   }
   const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
   const comuneDi = new Map(territorio.comuni.map((c) => [c.codiceIstat, c]));
   const siglaDi = new Map(territorio.province.map((p) => [p.codiceIstat, p.sigla]));
   const giorniDa = (d) => (Date.now() - new Date(d || '2000-01-01').getTime()) / 86400000;
   // Si ricontrolla ogni 2 giorni (i locali illeggibili ogni 7); prima i mai controllati, poi quelli con musica dal vivo, poi i più vecchi.
-  const dovuto = (l) => { const s = statoLocali[l.id]; return !s || giorniDa(s.ultima) >= (s.esito === 'senza-fonti' || s.esito === 'illeggibile' ? 7 : 2); };
+  const dovuto = (l) => { const s = statoLocali[l.id]; return !s || giorniDa(s.ultima) >= (s.esito === 'senza-fonti' || s.esito === 'illeggibile' ? 7 : l.ente ? 3 : 2); };
   const ordine = (a, b) => Number(!!statoLocali[a.id]) - Number(!!statoLocali[b.id]) || Number(!!b.live) - Number(!!a.live)
     || String(statoLocali[a.id]?.ultima ?? '').localeCompare(String(statoLocali[b.id]?.ultima ?? '')) || a.id.localeCompare(b.id);
   const coda = locali.filter(dovuto).sort(ordine).slice(0, quanti);
@@ -505,6 +512,9 @@ async function preparaLocali(quanti) {
           if (pagina) { out.push({ ...base, url: pagina }); fatto = true; }
         }
       }
+      // Se Instagram è l'unica fonte e per questo giro non si è potuto chiamare (limite di Meta o budget finito), NON si segna «senza-fonti»:
+      // altrimenti l'account resterebbe fermo 7 giorni per un limite che non dipende da lui. Si riprova al giro dopo.
+      if (!fatto && l.instagram && !l.sito && (igFermo || igChiamate >= MAX_IG)) continue;
       if (!fatto) statoLocali[l.id] = { ultima: OGGI, esito: 'senza-fonti', eventi: 0 };
     }
   }

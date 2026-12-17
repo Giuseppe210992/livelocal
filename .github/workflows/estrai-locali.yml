@@ -76,8 +76,8 @@ jobs:
           FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
           FREELLMAPI_MODEL: ${{ vars.FREELLMAPI_MODEL }}
           META_TOKEN: ${{ secrets.META_TOKEN }}
-          LOCALI_PER_GIRO: ${{ inputs.quanti || vars.LOCALI_PER_GIRO || '80' }}
-          MAX_IG_LOCALI: '60'
+          LOCALI_PER_GIRO: ${{ inputs.quanti || vars.LOCALI_PER_GIRO || '100' }}
+          MAX_IG_LOCALI: '80'
           BUDGET_MINUTI: ${{ vars.BUDGET_MINUTI || '100' }}
           CONCORRENZA: '3'
           TZ: Europe/Rome
