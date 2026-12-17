@@ -1,0 +1,23 @@
+Consegna auto-2026-12-17-0832.txt: 22 eventi letti, 14 validi, 8 scartati.
+  ok   2027-01-05 uffic Grande Concerto di inizio anno
+  ok   2026-12-22 uffic Consiglio Comunale
+  ok   2027-01-16 uffic Lo Schiaccianoci
+  ok   2027-02-07 uffic Gara di carnevale al Watles
+  ok   2027-03-20 uffic Gara della nostalgia
+  ok   2026-12-23 uffic Laboratorio Teatrale
+  ok   2026-12-10 uffic Mostra Cartoline Natalizie
+  ok   2026-12-24 uffic Messa e ritrovo
+  ok   2026-11-22 uffic Natale insieme Caluso 2026
+  ok   2026-12-19 uffic 'Natale insieme' Vivi la magia del Natale a Caluso
+  ok   2026-12-19 uffic Concerto di Natale 2026
+  ok   2026-12-20 uffic La Camminata dei Babbo Natale a Zogno 2026
+  ok   2026-12-21 uffic Serata dello Sport 2026
+  ok   2026-12-05 uffic Programma degli eventi Natalizi - Natale a Fiuggi 2026
+  KO   Concerto Gospel - New Sunrise Gospel Choir → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto Gospel - New Sunrise Gospel Choir» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Natale Insieme → doppione di un evento già presente (stesso titolo e data); doppione di «Natale Insieme» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Caluso on ice → doppione di un evento già presente (stesso titolo e data); doppione di «Caluso on ice» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Leggere il mondo → doppione di un evento già presente (stesso titolo e data); doppione di «Leggere il mondo» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Pista di pattinaggio ecologico in piazzetta dei Caravana 202 → doppione di «Pista di pattinaggio ecologico» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   IN...CANTI DI NATALE - Concerto di cori a Zogno → già finito; doppione di «In...canti di Natale - Concerto di cori» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Mille Miglia 2026 → già finito
+  KO   Fiuggi Christmas Village → inizio e fine: o tutti e due con l'ora o tutti e due senza; doppione di un evento già presente (stesso titolo e data); doppione di «Fiuggi Christmas Village» (stesso comune, giorno e luogo, titolo molto simile)
