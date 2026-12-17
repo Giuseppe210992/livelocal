@@ -687659,5 +687659,105 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-17",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-piano-odissey-busto-arsizio",
+    "titolo": "The Piano Odissey",
+    "categoria": "concerto",
+    "inizio": "2027-01-22T21:00",
+    "fine": "2027-01-22T22:40",
+    "luogo": "Teatro Sociale",
+    "indirizzo": "Via Dante Alighieri, 20",
+    "cap": null,
+    "comune": "012026",
+    "frazione": null,
+    "lat": 45.6062,
+    "lon": 8.84181,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Matthew Lee che unisce classici del passato e successi contemporanei in un viaggio di cent'anni di musica. Il pianista, noto per il suo stile eclettico che spazia dal Rock'n'Roll al Country, presenta un concept show con i suoi musicisti. L'evento dura 100 minuti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 28
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Teatro Sociale S.r.l.",
+    "fonti": [
+      {
+        "nome": "Teatro Sociale di Busto Arsizio, Accabadora",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrosociale.it/spettacoli/the-piano-odissey",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "isis-d-annunzio-la-scuola-incontra-il-territorio-gorizia",
+    "titolo": "Isis D’Annunzio: La scuola incontra il territorio",
+    "categoria": "conferenza",
+    "inizio": "2026-11-26",
+    "fine": "2027-01-14",
+    "luogo": "ISIS D'Annunzio",
+    "indirizzo": "Via Brass 22",
+    "cap": null,
+    "comune": "031007",
+    "frazione": null,
+    "lat": 45.94416,
+    "lon": 13.59889,
+    "coordinateApprossimate": true,
+    "descrizione": "Ciclo di quattro appuntamenti aperti alla cittadinanza tra letteratura, scienza e storia promossi dall'ISIS D'Annunzio per favorire il dialogo tra scuola e territorio. Il percorso inizia con la presentazione del libro 'A chi verrà dopo di noi' di Cristina Cristofoli. L'ingresso è libero fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Liceo Artistico “Max Fabiani” Gorizia – ISIS D’Annunzio Fabiani",
+    "fonti": [
+      {
+        "nome": "Let's Go Gorizia (Comune di Gorizia)",
+        "tipo": "ufficiale",
+        "url": "https://letsgo.gorizia.it/events/isis-dannunzio-la-scuola-incontra-il-territorio",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "favole-di-luce-2026-2027-gaeta",
+    "titolo": "Favole di Luce 2026-2027",
+    "categoria": "mostra",
+    "inizio": "2026-11-07",
+    "fine": "2027-01-10",
+    "luogo": "Piazza della Libertà",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna delle luminarie di Gaeta che si svolge nel centro storico, a Corso Cavour e sul lungomare Cabuto. L'inaugurazione ufficiale è prevista il 7 novembre alle 16:00 con lo spettacolo di Armonie in movimento a cura del coreografo Mwula Sungani. Il percorso prevede oltre 26 installazioni luminose distribuite in vari siti cittadini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Gaeta.it",
+        "tipo": "stampa",
+        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
   }
 ]
