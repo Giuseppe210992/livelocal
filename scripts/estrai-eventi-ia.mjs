@@ -225,6 +225,13 @@ function controlla(e, mappaTesti, locale = false) {
   const cit = norm(e.citazione_data);
   const g = GIORNI.findIndex((x) => new RegExp(`\\b${x}\\b`).test(cit));
   if (g >= 0 && /^\d{4}-\d{2}-\d{2}/.test(String(e.inizio)) && new Date(String(e.inizio).slice(0, 10) + 'T12:00:00Z').getUTCDay() !== g) motivi.push('il giorno della settimana non coincide con la data');
+  // Post Instagram con la data senza l'anno («26 ottobre - 1 novembre»): l'evento deve cadere vicino alla data del post. Se il modello ha scelto l'anno
+  // «più vicino nel futuro» per un evento già passato, la data finirebbe a un anno di distanza dal post: si scarta (17/12/2026).
+  const dataPost = testo.match(/\(post del (\d{4}-\d{2}-\d{2})\)/)?.[1];
+  if (dataPost && !/\b20\d{2}\b/.test(e.citazione_data) && /^\d{4}-\d{2}-\d{2}/.test(String(e.inizio))) {
+    const giorni = (new Date(String(e.inizio).slice(0, 10) + 'T12:00:00Z') - new Date(dataPost + 'T12:00:00Z')) / 86400000;
+    if (giorni < -3 || giorni > 150) motivi.push('la data (senza anno nel post) è troppo lontana dalla data del post: probabile anno sbagliato');
+  }
   const paroleLuogo = locale ? [] : norm(e.luogo).split(/[^a-z0-9]+/).filter((p) => p.length >= 5);
   if (paroleLuogo.length && !paroleLuogo.some((p) => t.includes(p))) motivi.push('il luogo non compare nella pagina');
   const paroleTitolo = norm(e.titolo).split(/[^a-z0-9]+/).filter((p) => p.length >= 4);
