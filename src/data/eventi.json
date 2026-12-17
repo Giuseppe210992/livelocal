@@ -688754,5 +688754,138 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-17",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "museo-anatomico-paolo-gorini-viaggio-tra-corpi-pietrificati-e-antichi-lodi-20-12",
+    "titolo": "Museo Anatomico Paolo Gorini viaggio tra corpi pietrificati e antichi misteri a Lodi",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-20T15:00",
+    "fine": "2026-12-20T17:00",
+    "luogo": "Piazza Ospitale",
+    "indirizzo": "davanti alla statua di Paolo Gorini accanto alla Chiesa di San Francesco",
+    "cap": null,
+    "comune": "098031",
+    "frazione": null,
+    "lat": 45.31469,
+    "lon": 9.5037,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata itinerante che parte da Piazza Ospitale per esplorare la storia locale e la figura dello scienziato Paolo Gorini. Il percorso include la loggia quattrocentesca e la storia dell'Ospedale Nuovo per culminare con l'ingresso al Museo Anatomico nell'antica Sala Capitolare. L'evento è rivolto a chi desidera scoprire un lato insolito di Lodi.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "Lombardia Segreta",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lodi",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-museo-anatomico-paolo-gorini-viaggio-tra-corpi-pietrificati-e-antichi-misteri-a-lodi-lo-2",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "liveplay-coldplay-experience-live-in-theater-teatro-carani-sassuolo-sassuolo",
+    "titolo": "Liveplay - Coldplay Experience Live In Theater @Teatro Carani - Sassuolo",
+    "categoria": "concerto",
+    "inizio": "2027-03-20T21:00",
+    "fine": "2027-03-20T23:00",
+    "luogo": "Teatro Carani",
+    "indirizzo": "Via Giuseppe Mazzini, 26",
+    "cap": null,
+    "comune": "036040",
+    "frazione": null,
+    "lat": 44.53313,
+    "lon": 10.77828,
+    "coordinateApprossimate": true,
+    "descrizione": "Esibizione della tribute band Liveplay dedicata ai Coldplay. Lo show include laser, video proiezioni e costumi per ricreare l'atmosfera del tour 'Music of the Spheres'. I biglietti sono disponibili tramite Vivaticket.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Liveplay - Coldplay Tribute Band",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Sassuolo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-liveplay-coldplay-experience-live-in-theater-teatro-carani-sassuolo-mo",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-villa-widmann-mira-01-01",
+    "titolo": "Natale a Villa Widmann",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-01T10:00",
+    "fine": "2027-01-01T16:30",
+    "luogo": "Villa Widmann",
+    "indirizzo": "Mira",
+    "cap": null,
+    "comune": "027023",
+    "frazione": null,
+    "lat": 45.41284,
+    "lon": 12.18556,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione natalizia che si terrà il 1 gennaio 2027 nella sede di Villa Widmann a Mira. La pagina indica l'orario di svolgimento ma non specifica il programma dettagliato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Mira",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/venezia/mira",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "percorso-tantra-a-mira-ve-tantra-la-via-dell-essere-mira-20-01",
+    "titolo": "Percorso Tantra a Mira (VE) Tantra - La Via dell'Essere",
+    "categoria": "conferenza",
+    "inizio": "2027-01-20T20:00",
+    "fine": "2027-01-20T22:30",
+    "luogo": "Mira",
+    "indirizzo": "Mira",
+    "cap": null,
+    "comune": "027023",
+    "frazione": null,
+    "lat": 45.41284,
+    "lon": 12.18556,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro di carattere culturale e spirituale dedicato al percorso del Tantra, definito come la Via dell'Essere. L'evento è programmato per il 20 gennaio 2027 in orario serale a Mira.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Mira",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/venezia/mira",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
   }
 ]
