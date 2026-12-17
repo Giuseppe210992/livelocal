@@ -688887,5 +688887,336 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-17",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luino-luoghi-di-luce-luino",
+    "titolo": "Luino, luoghi di luce",
+    "categoria": "mostra",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-06",
+    "luogo": "Palazzo Verbania",
+    "indirizzo": "Luino",
+    "cap": null,
+    "comune": "012092",
+    "frazione": null,
+    "lat": 46.00361,
+    "lon": 8.75237,
+    "coordinateApprossimate": true,
+    "descrizione": "Progetto integrato dedicato ad arte, cultura e comunità che si sviluppa a partire da Palazzo Verbania. Il programma include una mostra d'arte, appuntamenti musicali e culturali, laboratori per bambini e famiglie. L'evento si pone l'obiettivo di valorizzare gli spazi culturali e mantenere viva la città durante il periodo invernale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Luino",
+    "fonti": [
+      {
+        "nome": "Comune di Luino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.luino.va.it/eventi/3685760/4-7-giugno-2026-vari-luoghi-citta-festival-teatro",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "programmazione-dicembre-al-cinema-luino",
+    "titolo": "Programmazione dicembre al cinema",
+    "categoria": "concerto",
+    "inizio": "2026-12-04",
+    "fine": "2026-12-27",
+    "luogo": "Cinema Teatro Sociale",
+    "indirizzo": "Luino",
+    "cap": null,
+    "comune": "012092",
+    "frazione": null,
+    "lat": 46.00361,
+    "lon": 8.75237,
+    "coordinateApprossimate": true,
+    "descrizione": "Ciclo di proiezioni cinematografiche per il mese di dicembre presso il Teatro Sociale. Il biglietto singolo è a pagamento e acquistabile alla cassa mezz'ora prima del film. Le locandine dei film con orari e giorni di proiezione sono consultabili nella galleria immagini.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Luino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.luino.va.it/eventi/3685966/sabato-22-novembre-ore-17-00-biblioteca-civica",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lettura-per-piccoli-nati-per-leggere-luino",
+    "titolo": "Lettura per piccoli / Nati per Leggere",
+    "categoria": "bambini",
+    "inizio": "2026-12-19T10:30",
+    "fine": null,
+    "luogo": "Biblioteca Civica",
+    "indirizzo": "Piazza Risorgimento, 2, 21016 Luino VA, Italia",
+    "cap": null,
+    "comune": "012092",
+    "frazione": null,
+    "lat": 46.00361,
+    "lon": 8.75237,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro di lettura ad alta voce destinato ai bambini di età compresa tra 0 e 6 anni. L'evento fa parte del progetto nazionale \"Nati per Leggere\", nato per promuovere la lettura e favorire lo sviluppo cognitivo ed emotivo dei bambini. La partecipazione è gratuita previa prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Civica",
+    "fonti": [
+      {
+        "nome": "Comune di Luino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.luino.va.it/eventi/3695907/sabato-24-gennaio-2026-biblioteca-civica-letture",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepi-a-busca-busca",
+    "titolo": "Presepi a Busca",
+    "categoria": "mostra",
+    "inizio": "2026-12-20T14:00",
+    "fine": "2026-12-20T17:30",
+    "luogo": "Busca",
+    "indirizzo": "Busca",
+    "cap": null,
+    "comune": "004034",
+    "frazione": null,
+    "lat": 44.50924,
+    "lon": 7.44984,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione dedicata alla Natività arrivata alla quarta edizione. L'iniziativa si svolge con una formula diffusa nel territorio comunale, consentendo ai visitatori di esplorare le opere esposte in diverse location durante il weekend.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Busca",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.busca.cn.it/vivere-il-comune/eventi",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-al-teatro-arena-la-river-swing-orchestra-per-l-onco-codigoro",
+    "titolo": "Concerto di Natale al Teatro Arena: la River Swing Orchestra per l’Oncologia dell'Ospedale del Delta",
+    "categoria": "concerto",
+    "inizio": "2026-12-22T20:30",
+    "fine": null,
+    "luogo": "Teatro comunale Arena",
+    "indirizzo": "Codigoro",
+    "cap": null,
+    "comune": "038005",
+    "frazione": null,
+    "lat": 44.85818,
+    "lon": 12.12771,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 22 dicembre si terrà un concerto natalizio presso il Teatro comunale Arena. Sul palco si esibirà la River Swing Orchestra. L'incasso della serata sarà devoluto all'Oncologia dell'Ospedale del Delta.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Codigoro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.codigoro.fe.it/portal/eventi",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dicembre-arte-a-palazzo-spada-la-mostra-collettiva-degli-artisti-local-codigoro",
+    "titolo": "Dicembre Arte: a Palazzo Spada la mostra collettiva degli artisti locali",
+    "categoria": "mostra",
+    "inizio": "2026-12-11T17:00",
+    "fine": "2026-12-27T20:00",
+    "luogo": "Palazzo Spada",
+    "indirizzo": "via IV Novembre 16",
+    "cap": null,
+    "comune": "038005",
+    "frazione": null,
+    "lat": 44.85818,
+    "lon": 12.12771,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra collettiva che riunisce opere pittoriche, sculture e lavori di arte contemporanea di artisti locali. L'inaugurazione è prevista l'11 dicembre alle 17. L'evento fa parte della rassegna 'Magie di Natale' promossa dal Comune di Codigoro con il supporto della Pro Loco. L'esposizione sarà aperta fino al 27 dicembre nei orari indicati.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Codigoro",
+    "fonti": [
+      {
+        "nome": "Comune di Codigoro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.codigoro.fe.it/portal/-/dicembre-arte-a-palazzo-spada-la-mostra-collettiva-degli-artisti-locali",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "magie-di-natale-2026-2027-codigoro",
+    "titolo": "Magie di Natale 2026/2027",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-10",
+    "luogo": "Codigoro e le sue frazioni",
+    "indirizzo": "Codigoro",
+    "cap": null,
+    "comune": "038005",
+    "frazione": null,
+    "lat": 44.85818,
+    "lon": 12.12771,
+    "coordinateApprossimate": true,
+    "descrizione": "Programma di iniziative dedicate al Natale che coinvolgerà Codigoro e le sue frazioni. Le attività sono pensate per grandi e piccini con l'obiettivo di vivere insieme l'atmosfera delle festività. La rassegna è promossa e organizzata dal Comune di Codigoro con il supporto della Pro Loco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Codigoro",
+    "fonti": [
+      {
+        "nome": "Comune di Codigoro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.codigoro.fe.it/portal/eventi",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-teatro-dell-officina-piombino",
+    "titolo": "Il Teatro dell’Officina",
+    "categoria": "teatro",
+    "inizio": "2026-12-18",
+    "fine": "2027-03-13",
+    "luogo": "Officina Culturale Falesiana",
+    "indirizzo": "Piombino",
+    "cap": null,
+    "comune": "049012",
+    "frazione": null,
+    "lat": 42.97527,
+    "lon": 10.60394,
+    "coordinateApprossimate": true,
+    "descrizione": "Programmazione teatrale di grande spessore artistico ospitata nell'Officina Culturale Falesiana. L'iniziativa è realizzata in collaborazione con la Fondazione Toscana Spettacolo e sfrutta gli spazi del nuovo luogo culturale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Officina Culturale Falesiana",
+    "fonti": [
+      {
+        "nome": "Comune di Piombino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.piombino.li.it/pagina133703_eventi.html",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-del-gruppo-jovia-a-villa-verucchio-verucchio-27-12",
+    "titolo": "Concerto del gruppo Jovia a Villa Verucchio",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T15:00",
+    "fine": null,
+    "luogo": "Piazza Europa",
+    "indirizzo": "Verucchio",
+    "cap": null,
+    "comune": "099020",
+    "frazione": null,
+    "lat": 43.98331,
+    "lon": 12.42831,
+    "coordinateApprossimate": true,
+    "descrizione": "Il gruppo Jovia, composto da ragazzi dell'Associazione di promozione sociale con riferimento al Centro Giovani Stazione Rosa, terrà un concerto a Villa Verucchio. L'evento è aperto a tutti i pubblici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Jovia APS",
+    "fonti": [
+      {
+        "nome": "Comune di Verucchio",
+        "tipo": "ufficiale",
+        "url": "https://comune.verucchio.rn.it/vivere-il-comune/eventi/concerto-del-gruppo-jovia-a-villa-verucchio",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "vivi-il-natale-calcio",
+    "titolo": "Vivi il Natale",
+    "categoria": "mostra",
+    "inizio": "2026-12-19",
+    "fine": "2027-01-03",
+    "luogo": "Cineteatro Astra e Biblioteca comunale",
+    "indirizzo": "Calcio",
+    "cap": null,
+    "comune": "016044",
+    "frazione": null,
+    "lat": 45.50243,
+    "lon": 9.84347,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna cinematografica e letture pubbliche dedicate al periodo natalizio. L'evento si svolge presso il Cineteatro Astra e la Biblioteca comunale di Calcio, offrendo un programma di intrattenimento culturale per il tempo libero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Calcio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calcio.bg.it/it/eventi",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
   }
 ]
