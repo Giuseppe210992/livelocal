@@ -774,6 +774,14 @@ async function lavora(fonte) {
         if (piuUno(String(e.inizio)).slice(0, 10) >= OGGI) { e.inizio = piuUno(e.inizio); if (e.fine) e.fine = piuUno(e.fine); }
       }
       const motivi = controlla(e, mappa, !!fonte.locale);
+      // Audit del 17/12/2026: un account Instagram abbinato per nome al locale sbagliato (La Birreria di Faenza finita a Forlì). Se il post scrive una sigla di provincia diversa da quella del locale, si scarta.
+      if (fonte.locale) {
+        const tp = String(mappa.get(normUrl(e.fonte_url)) ?? '');
+        const sigle = [...tp.matchAll(/\(([A-Z]{2})\)/g)].map((m) => m[1]);
+        if (sigle.length && !sigle.includes(fonte.locale.sigla)) motivi.push(`il post indica la provincia ${sigle[0]}, il locale è in ${fonte.locale.sigla}`);
+      }
+      // «Gratuito» nella descrizione solo se il post lo scrive (audit del 17/12/2026: «Evento gratuito» inventato).
+      if (/gratuit|gratis/i.test(String(e.descrizione ?? '')) && !/gratuit|gratis|ingresso libero|entrata libera|free entry/i.test(String(mappa.get(normUrl(e.fonte_url)) ?? ''))) e.descrizione = String(e.descrizione).replace(/[^.!?]*\b(gratuit\w*|gratis)\b[^.!?]*[.!?]?\s*/gi, '').trim();
       // Il comune è quello in cui l'evento SI SVOLGE (lo scrive il modello dalla scheda): gite e partenze da questo comune verso altre città non valgono.
       if ((fonte.codiceRicerca || fonte.codicePortale) && norm(String(e.comune ?? '')) !== norm(fonte.comuneNome)) motivi.push(`il comune non è ${fonte.comuneNome}`);
       if ((fonte.codiceRicerca || fonte.codicePortale) && String(e.fine || e.inizio).slice(0, 10) < OGGI) motivi.push('evento già concluso'); // le pagine della ricerca possono essere vecchie: si tengono solo eventi da oggi in poi
