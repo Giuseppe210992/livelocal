@@ -690478,5 +690478,137 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-17",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-centro-di-note-alcamo",
+    "titolo": "Un Centro di Note",
+    "categoria": "concerto",
+    "inizio": "2026-12-18T17:30",
+    "fine": "2026-12-18T20:00",
+    "luogo": "Castello dei Conti di Modica",
+    "indirizzo": "Piazza Della Repubblica, 91011 Alcamo TP, Italia",
+    "cap": null,
+    "comune": "081001",
+    "frazione": null,
+    "lat": 37.96372,
+    "lon": 12.97412,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento musicale natalizio che vede protagonisti i 28 giovani musicisti dell'orchestra F.M. Mirabella dell'Istituto Comprensivo Maria Montessori di Alcamo. L'esibizione si svolge in forma acustica, senza amplificazione, con strumenti come arpa, oboe, percussioni e fisarmonica. Il programma include melodie natalizie e brani celebri come Jingle Bells e Carmina Burana.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Istituto Comprensivo Maria Montessori di Alcamo",
+    "fonti": [
+      {
+        "nome": "Comune di Alcamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.alcamo.tp.it/it/eventi/un-centro-di-note",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "biblioteca-comunale-a-tersenghi-aspettando-il-natale-letture-natalizie-velletri",
+    "titolo": "Biblioteca comunale \"A. Tersenghi\" - \"Aspettando il Natale\" letture natalizie ad alta voce per bambine e bambini dai 5 ai 10 anni",
+    "categoria": "bambini",
+    "inizio": "2026-12-17",
+    "fine": null,
+    "luogo": "Biblioteca di pubblica lettura \"Augusto Tersenghi\"",
+    "indirizzo": "Velletri",
+    "cap": null,
+    "comune": "058111",
+    "frazione": null,
+    "lat": 41.66267,
+    "lon": 12.76815,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di letture natalizie ad alta voce dedicato a bambine e bambini dai 5 ai 10 anni, organizzato dalla Biblioteca Comunale in collaborazione con Biblionova. I piccoli saranno accompagnati nella magia del Natale attraverso albi illustrati e storie su Babbo Natale e la Befana. È richiesta la presenza di un adulto accompagnatore e la prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Comunale \"Augusto Tersenghi\", Biblionova Società Cooperativa",
+    "fonti": [
+      {
+        "nome": "Comune di Velletri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.velletri.rm.it/area_letturaEvento/181703/pagsistema.html",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "essenza-del-natale-2026-carmagnola",
+    "titolo": "Essenza del Natale 2026",
+    "categoria": "teatro",
+    "inizio": "2026-12-18T21:00",
+    "fine": null,
+    "luogo": "Salone Antichi Bastioni",
+    "indirizzo": "Carmagnola",
+    "cap": null,
+    "comune": "001059",
+    "frazione": null,
+    "lat": 44.85837,
+    "lon": 7.73533,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo natalizio curato dal Gruppo di Lettura Carmagnola ed Essenza Danza. L'evento è parte della rassegna di commedie e si svolge presso il Salone Antichi Bastioni. La pagina indica che si tratta della quarta edizione di una proposta teatrale dedicata alle feste.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gruppo di Lettura Carmagnola ed Essenza Danza",
+    "fonti": [
+      {
+        "nome": "Comune di Carmagnola",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.carmagnola.to.it/pagina133703_eventi.html",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "incontri-al-quadrato-carmagnola",
+    "titolo": "Incontri al quadrato",
+    "categoria": "mostra",
+    "inizio": "2026-12-18T17:00",
+    "fine": null,
+    "luogo": "Quadrato dei Marinai di Carmagnola",
+    "indirizzo": "Piazza Mazzini 1",
+    "cap": null,
+    "comune": "001059",
+    "frazione": null,
+    "lat": 44.85837,
+    "lon": 7.73533,
+    "coordinateApprossimate": true,
+    "descrizione": "Nuovo appuntamento del ciclo della Rassegna Commessioni. L'evento si svolge all'interno del Museo Civico Navale. La pagina non specifica il contenuto espositivo ma indica l'appuntamento come parte di una rassegna dedicata all'essenza del Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Carmagnola",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.carmagnola.to.it/pagina133703_eventi.html",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
   }
 ]
