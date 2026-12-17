@@ -27,8 +27,8 @@
   },
   "https://www.culturabologna.it/agenda": {
    "ultima": "2026-12-17",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "eventi": 15,
+   "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.pianodisorrento.na.it/": {
@@ -237,8 +237,8 @@
   },
   "https://novara.circololettori.it/eventi": {
    "ultima": "2026-12-17",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
    "falliti": 0
   },
   "https://www.turismo.comunecervia.it/it/eventi": {
@@ -279,8 +279,8 @@
   },
   "https://www.teatroguglielmi.it/spettacoli": {
    "ultima": "2026-12-17",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.reggioemiliawelcome.it/it/eventi": {
@@ -339,21 +339,21 @@
   },
   "https://www.prolococolleferro.it/eventi": {
    "ultima": "2026-12-17",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
    "falliti": 0
   },
   "https://www.teatrosociale.it/spettacoli": {
    "ultima": "2026-12-17",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
    "falliti": 0
   },
   "https://turismo.comune.terni.it/eventi": {
    "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.comune.melzo.mi.it/it/eventi": {
    "ultima": "2026-12-14",
@@ -449,7 +449,7 @@
    "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.comune.pesaro.pu.it/novita-in-comune/eventi": {
    "ultima": "2026-12-15",
@@ -525,8 +525,8 @@
   },
   "https://www.comune.macerata.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-17",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.matelica.mc.it/vivere_il_comune/eventi": {
@@ -683,7 +683,7 @@
    "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.comune.aldeno.tn.it/Vivere-il-comune/Eventi": {
    "ultima": "2026-12-17",
@@ -718,8 +718,8 @@
   "https://comune.canegrate.mi.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-17",
    "eventi": 0,
-   "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0
   },
   "https://www.comune.brescia.it/it/eventi": {
    "ultima": "2026-12-15",
@@ -809,7 +809,7 @@
    "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.madrenapoli.it/mostre": {
    "ultima": "2026-12-15",
@@ -839,18 +839,18 @@
    "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.nuovaorchestrascarlatti.it/eventi": {
    "ultima": "2026-12-17",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://www.teatrocasalmaggiore.it/it/calendario": {
    "ultima": "2026-12-17",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://www.teatrodinapoli.it/stagione": {
@@ -921,8 +921,8 @@
   },
   "https://www.comune.altavaltidone.pc.it/it/eventi": {
    "ultima": "2026-12-17",
-   "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://colosseo.it/evento": {
@@ -945,8 +945,8 @@
   },
   "https://www.comune.alzano.bg.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-17",
-   "eventi": 10,
-   "esito": "ok: 12 proposti, 10 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.bresso.mi.it/it/eventi": {
@@ -1019,7 +1019,7 @@
    "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 2
+   "falliti": 3
   },
   "https://www.comune.monteargentario.gr.it/it-it/vivere-il-comune/eventi": {
    "ultima": "2026-12-16",
@@ -1071,8 +1071,8 @@
   },
   "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi": {
    "ultima": "2026-12-17",
-   "eventi": 1,
-   "esito": "ok: 3 proposti, 1 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.pavullo-nel-frignano.mo.it/evento": {
@@ -1161,15 +1161,15 @@
   },
   "https://letsgo.gorizia.it/eventi": {
    "ultima": "2026-12-17",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "eventi": 3,
+   "esito": "ok: 4 proposti, 3 superano il controllo",
    "falliti": 0
   },
   "https://www.museodellacittalivorno.it/eventi": {
    "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "errore: modello: HTTP 413",
-   "falliti": 1
+   "falliti": 2
   },
   "https://www.ordinemauriziano.it/palazzina-stupinigi/eventi": {
    "ultima": "2026-12-11",
@@ -1185,8 +1185,8 @@
   },
   "https://www.museibassano.it/it/eventi": {
    "ultima": "2026-12-17",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 1 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://palazzorealedinapoli.org/evento": {
@@ -1502,13 +1502,13 @@
    "falliti": 0
   },
   "https://www.ilcrotonese.it/eventi-correnti/": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.giornaledibrescia.it/italia-e-estero/nuovo-sabato-di-manifestazioni-in-francia-schierati-70000-agenti-ofd3yruv": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1520,7 +1520,7 @@
    "falliti": 3
   },
   "https://www.prealpina.it/sezioni/1150/agenda": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1532,25 +1532,25 @@
    "falliti": 3
   },
   "https://www.osservatoriobilancisostenibilita.it/agenda/": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
+   "eventi": 0,
+   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "falliti": 0
+  },
+  "https://www.ildenaro.it/vedi-agenda/": {
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
-  "https://www.ildenaro.it/vedi-agenda/": {
-   "ultima": "2026-12-16",
-   "eventi": 0,
-   "esito": "errore: modello: HTTP 413",
-   "falliti": 1
-  },
   "https://arabita.news/it/articolo/715/agenda-araba-ibrahim-maalouf-il-medfilm-festival-e-un-film-palestinese-a-roma": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.itiszuccante.edu.it/evento/": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1646,13 +1646,13 @@
    "falliti": 0
   },
   "https://ru.spaziocrypto.com/events/": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://zh.spaziocrypto.com/events/": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1664,13 +1664,13 @@
    "falliti": 3
   },
   "https://ja.spaziocrypto.com/events/": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://ko.spaziocrypto.com/events/": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1682,13 +1682,13 @@
    "falliti": 3
   },
   "https://fr.spaziocrypto.com/events/": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://de.spaziocrypto.com/events/": {
-   "ultima": "2026-12-16",
+   "ultima": "2026-12-17",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1718,9 +1718,9 @@
    "falliti": 3
   },
   "https://www.citynow.it/eventi/": {
-   "ultima": "2026-12-16",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-17",
+   "eventi": 10,
+   "esito": "ok: 12 proposti, 10 superano il controllo",
    "falliti": 0
   },
   "https://www.torresette.news/rubriche/eventi": {
