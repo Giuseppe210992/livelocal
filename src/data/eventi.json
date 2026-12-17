@@ -690344,5 +690344,139 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-17",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "one-piece-tcg-store-tournament-bollate",
+    "titolo": "One Piece TCG Store Tournament",
+    "categoria": "sport",
+    "inizio": "2026-04-07T21:15",
+    "fine": "2026-12-22T23:30",
+    "luogo": "Il Labirinto - Comics, Cards and Games",
+    "indirizzo": "Via Don Vincenzo Donadeo, 7 - 20021 Bollate (MI)",
+    "cap": null,
+    "comune": "015027",
+    "frazione": null,
+    "lat": 45.5503,
+    "lon": 9.11464,
+    "coordinateApprossimate": true,
+    "descrizione": "Torneo di gioco di carte collezionabili basato su One Piece. Il formato è Best of 1 con tempo standard. I risultati valgono per la Pirates League, una lega stagionale che assegna premi in base alla classifica finale.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Labirinto - Comics, Cards & Games",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bollate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-one-piece-tcg-store-tournament-il-labirinto-bollate-mi",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "modern-2015-lega-bollate",
+    "titolo": "MODERN 2015º LEGA!",
+    "categoria": "sport",
+    "inizio": "2026-10-14T21:15",
+    "fine": "2026-12-23T23:00",
+    "luogo": "Il Labirinto - Comics, Cards and Games",
+    "indirizzo": "Via Don Vincenzo Donadeo, 7 - 20021 Bollate (MI)",
+    "cap": null,
+    "comune": "015027",
+    "frazione": null,
+    "lat": 45.5503,
+    "lon": 9.11464,
+    "coordinateApprossimate": true,
+    "descrizione": "Lega di Magic: The Gathering dedicata al formato Modern 2015. Gli incontri avvengono ogni mercoledì sera con formato Best of 3. La partecipazione è valida per la classifica della 2015 League.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Labirinto - Comics, Cards & Games",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Bollate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-modern-2015o-lega-ogni-mercoledi-sera-bollate-mi",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serata-dei-single-a-riccione-riccione",
+    "titolo": "Serata dei single a Riccione",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-19T20:15",
+    "fine": "2026-12-19T23:59",
+    "luogo": "Riccione",
+    "indirizzo": "Riccione",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento aperto al pubblico a Riccione. La pagina elenca l'evento nella categoria 'Cibo' ma non fornisce dettagli sul programma o sul luogo specifico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Celestino",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Riccione",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/emilia-romagna/rimini/riccione",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-gatto-con-gli-stivali-riccione",
+    "titolo": "Il Gatto con gli Stivali",
+    "categoria": "teatro",
+    "inizio": "2027-02-21T17:00",
+    "fine": "2027-02-21T19:00",
+    "luogo": "Teatro Michelangelo",
+    "indirizzo": "Riccione",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per bambini con biglietto disponibile. La scheda elenca l'evento senza ulteriori dettagli sul programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Riccione",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/emilia-romagna/rimini/riccione",
+        "consultata": "2026-12-17"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-17",
+    "inseritoDa": "consegna"
   }
 ]
