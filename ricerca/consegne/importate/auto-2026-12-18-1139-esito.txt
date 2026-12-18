@@ -1,0 +1,10 @@
+Consegna auto-2026-12-18-1139.txt: 9 eventi letti, 4 validi, 5 scartati.
+  ok   2026-12-19 uffic Formia Miniera Urbana
+  ok   2026-12-20 uffic Natale Condiviso 2026
+  ok   2026-12-20 uffic L'incanto del Natale
+  ok   2026-12-27 uffic Christmas Stories: Jey Lillo
+  KO   Mercato settimanale di Largo Paone → doppione di un evento già presente (stesso titolo e data); doppione di «Mercato settimanale di Largo Paone» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Babbo Natale in moto → doppione di un evento già presente (stesso titolo e data); doppione di «Babbo Natale in Moto» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Laboratorio Alla scoperta del meraviglioso mondo delle api → già finito; doppione di «Alla scoperta del meraviglioso mondo delle api» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Workshop di Natale con Angelina De Nigris → già finito; doppione di un evento già presente (stesso titolo e data); doppione di «Workshop di Natale con Angelina De Nigris» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto di Natale → comune non trovato: Piana di Monte Verna (SA); doppione di un evento già presente (stesso titolo e data)
