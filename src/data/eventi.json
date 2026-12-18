@@ -695247,5 +695247,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-18",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "eventi-di-natale-2026-lavena-ponte-tresa",
+    "titolo": "Eventi di Natale 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-01",
+    "fine": "2026-12-31",
+    "luogo": "Lavena Ponte Tresa",
+    "indirizzo": "Lavena Ponte Tresa",
+    "cap": null,
+    "comune": "012086",
+    "frazione": null,
+    "lat": 45.95694,
+    "lon": 8.86219,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di eventi natalizi organizzata dal Comune di Lavena Ponte Tresa. La manifestazione si svolge lungo tutto il mese di dicembre 2026, dal 1 al 31, proponendo diverse attività festive per la comunità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Lavena Ponte Tresa",
+    "fonti": [
+      {
+        "nome": "Comune di Lavena Ponte Tresa",
+        "tipo": "ufficiale",
+        "url": "https://comune.lavenapontetresa.va.it/eventi/3692442/eventi-natale-2026",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-disfida-di-natale-rassegna-teatrale-lavena-ponte-tresa",
+    "titolo": "La disfida di Natale - rassegna teatrale",
+    "categoria": "teatro",
+    "inizio": "2026-12-20T15:30",
+    "fine": null,
+    "luogo": "Sala Polivalente Spazio Trexia",
+    "indirizzo": "via Colombo n. 42/D",
+    "cap": null,
+    "comune": "012086",
+    "frazione": null,
+    "lat": 45.95694,
+    "lon": 8.86219,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale della rassegna natalizia, specificamente rivolto a un pubblico di bambini. L'appuntamento è fissato per la domenica 20 dicembre alle ore 15:30 presso la sala polivalente comunale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Lavena Ponte Tresa",
+    "fonti": [
+      {
+        "nome": "Comune di Lavena Ponte Tresa",
+        "tipo": "ufficiale",
+        "url": "https://comune.lavenapontetresa.va.it/eventi/3700160/disfida-natale-rassegna-teatrale",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
   }
 ]
