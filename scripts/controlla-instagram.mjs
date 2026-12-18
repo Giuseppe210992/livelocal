@@ -24,7 +24,7 @@ const TOKEN = process.env.META_TOKEN;
 const FILE_ACCOUNT = 'ricerca/instagram-account.json';
 const FILE_USCITA = 'ricerca/instagram-nuovi.json';
 // Data di scadenza del token lungo (da aggiornare quando si rinnova, vedi docs/collegamento-facebook-instagram.md)
-const TOKEN_SCADE = process.env.META_TOKEN_SCADE || '2027-01-02';
+const TOKEN_SCADE = process.env.META_TOKEN_SCADE || (() => { try { return JSON.parse(readFileSync('ricerca/scadenze.json', 'utf8')).scadenze.find((x) => /META_TOKEN/.test(x.nome)).data; } catch { return '2027-01-02'; } })(); // si aggiorna da solo col rinnovo automatico
 
 const MAX_CHIAMATE = Number(process.env.MAX_CHIAMATE || 150); // in totale per lancio: Meta ne tollera circa 200 all'ora
 const MAX_CANDIDATI = Number(process.env.MAX_CANDIDATI || 70); // di cui, al massimo, per i candidati
