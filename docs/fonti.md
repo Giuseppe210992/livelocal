@@ -2,7 +2,7 @@
 
 File generato da `scripts/fonti.mjs`: non modificarlo a mano. I dati grezzi sono in `ricerca/fonti.json` (una riga per pagina) e `ricerca/fonti-consultate.json` (pagine aperte e ricerche fatte).
 
-Aggiornato il 2026-12-17. **10480 pagine di 1731 siti** hanno dato eventi; 1931 fonti sono post di Instagram o Facebook; 35 pagine non si sono lette (bloccate, vuote o errore); 366 ricerche già fatte.
+Aggiornato il 2026-12-18. **10550 pagine di 1733 siti** hanno dato eventi; 2022 fonti sono post di Instagram o Facebook; 35 pagine non si sono lette (bloccate, vuote o errore); 366 ricerche già fatte.
 
 ## Come usarlo per aggiornare senza ricominciare
 
@@ -22,7 +22,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Torino | aggregatore | 119 | https://www.cheventi.it/regioni/piemonte/torino/torino (+92 altre pagine) | 2026-12-17 |
+| cheventi.it: Torino | aggregatore | 121 | https://www.cheventi.it/regioni/piemonte/torino/torino (+94 altre pagine) | 2026-12-18 |
 | ZAC! | organizzatore | 50 | https://www.lozac.it/programmazione (+44 altre pagine) | 2026-12-01 |
 | Teatro Magnetto | organizzatore | 38 | https://www.teatromagnetto.it/event (+26 altre pagine) | 2026-12-06 |
 | Comune di Chivasso | ufficiale | 37 | https://www.comune.chivasso.to.it/it/eventi (+33 altre pagine) | 2026-12-05 |
@@ -32,13 +32,13 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | La Divina Commedia | organizzatore | 23 | https://ladivinacommedia.eu/eventi | 2026-12-07 |
 | sPAZIO211 | organizzatore | 21 | https://www.spazio211.com/eventi | 2026-12-06 |
 | Comune di Settimo Torinese | ufficiale | 20 | https://www.comune.settimo-torinese.to.it/it/eventi/lungs (+19 altre pagine) | 2026-12-02 |
+| Go Grugliasco Oratorio | organizzatore | 18 | https://www.grugliascooratorio.it/events | 2026-12-18 |
 | Umanità Nova | stampa | 18 | https://umanitanova.org/events | 2026-12-10 |
-| Go Grugliasco Oratorio | organizzatore | 17 | https://www.grugliascooratorio.it/events | 2026-12-15 |
+| Comune di Nichelino | ufficiale | 15 | https://comune.nichelino.to.it/vivere-il-comune/eventi (+12 altre pagine) | 2026-12-18 |
 | Comune di Cuorgnè | ufficiale | 13 | https://www.comune.cuorgne.to.it/it-it/vivere-il-comune/eventi (+4 altre pagine) | 2026-12-05 |
 | Comune di Carmagnola | ufficiale | 12 | https://www.comune.carmagnola.to.it/pagina133703_eventi.html (+10 altre pagine) | 2026-12-17 |
 | Comune di Susa | ufficiale | 12 | https://www.comune.susa.to.it/it-it/vivere-il-comune/eventi | 2026-12-05 |
 | TorinoToday – Eventi | stampa | 12 | https://www.torinotoday.it/eventi | 2026-11-29 |
-| Comune di Nichelino | ufficiale | 11 | https://comune.nichelino.to.it/eventi/scrooge-teatro-superga (+10 altre pagine) | 2026-11-25 |
 | Comune di Pinerolo | ufficiale | 11 | https://www.comune.pinerolo.to.it/novita/comunicati/natale-2026-tutti-eventi-pinerolo | 2026-12-09 |
 | Fiera Nazionale di San Martino Chieri - Programma | organizzatore | 11 | https://www.fierasanmartinochieri.it/programma | 2026-11-04 |
 | Comune di La Loggia | ufficiale | 7 | https://www.comune.laloggia.to.it/novita/eventi (+5 altre pagine) | 2026-11-20 |
@@ -142,7 +142,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Comune di Fossano | ufficiale | 13 | https://comune.fossano.cn.it/eventi/film (+12 altre pagine) | 2026-12-04 |
 | Agenda Sabauda | stampa | 7 | https://agendasabauda.eu/it/natale/piemonte | 2026-12-01 |
 | Comune di Borgo San Dalmazzo | ufficiale | 7 | https://www.comune.borgosandalmazzo.cn.it/novita/eventi (+6 altre pagine) | 2026-11-19 |
-| Visit Langhe Monferrato Roero | ufficiale | 6 | https://www.visitlmr.it/it/eventi/eventi-top/langhe/dicembre/le-notti-della-nativita-alba (+3 altre pagine) | 2026-12-11 |
+| Visit Langhe Monferrato Roero | ufficiale | 7 | https://www.visitlmr.it/it/eventi/eventi-top/langhe/dicembre/le-notti-della-nativita-alba (+3 altre pagine) | 2026-12-18 |
 | Comune di Cherasco | ufficiale | 5 | https://www.comune.cherasco.cn.it/novita/evento/1525/Pinocchio-e2-80-a6Pinocchio-Spettacolo-teatrale-Marted-c3-ac-24-novembre-2026-2c-ore-17-30--e2-80-93-Teatro-Salomone (+4 altre pagine) | 2026-11-20 |
 | Comune di Alba (via CentoTorri) | stampa | 4 | https://www.100torri.it/2026/11/24/alba-le-notti-della-nativita-gli-eventi-di-natale | 2026-12-13 |
 | Comune di Mondovì | ufficiale | 4 | https://comune.mondovi.cn.it/eventi (+3 altre pagine) | 2026-11-19 |
@@ -163,10 +163,10 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | Teatro Alfieri Asti | ufficiale | 17 | https://www.teatroalfieriasti.it/events (+2 altre pagine) | 2026-11-14 |
+| cheventi.it: Asti | aggregatore | 8 | https://www.cheventi.it/regioni/piemonte/asti/asti (+4 altre pagine) | 2026-12-18 |
+| Visit Langhe Monferrato Roero | ufficiale | 8 | https://www.visitlmr.it/it/eventi (+6 altre pagine) | 2026-12-18 |
 | Agenda Sabauda | stampa | 7 | https://agendasabauda.eu/it/natale/piemonte | 2026-12-01 |
-| Visit Langhe Monferrato Roero | ufficiale | 6 | https://www.visitlmr.it/it/eventi/eventi-top/sua-maesta-il-bue-grasso-moncalvo (+5 altre pagine) | 2026-12-05 |
 | Canelli Eventi | organizzatore | 5 | https://www.canellieventi.it/eventi (+2 altre pagine) | 2026-11-21 |
-| cheventi.it: Asti | aggregatore | 3 | https://www.cheventi.it/eventi/2026-davide-van-de-sfroos-folkestra-asti-13022027-at (+2 altre pagine) | 2026-12-07 |
 | Comune di Costigliole d'Asti | ufficiale | 3 | https://www.comune.costigliole.at.it/Eventi | 2026-12-04 |
 | Comune di San Damiano d'Asti | ufficiale | 3 | https://www.comune.sandamiano.at.it/it/eventi/concerto-gospel (+2 altre pagine) | 2026-11-28 |
 | Comune di Canelli | ufficiale | 2 | https://www.comune.canelli.at.it/it/eventi/canelli-in-teatro-stella (+1 altre pagine) | 2026-11-26 |
@@ -239,8 +239,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Visit Saint-Vincent | ufficiale | 8 | https://insaintvincent.it/it/eventi | 2026-12-12 |
 | Gazzetta Matin | stampa | 6 | https://www.gazzettamatin.com/2026/11/03/saison-culturelle-dal-4-novembre-biglietti-per-gli-spettacoli-di-dicembre | 2026-11-04 |
 | Regione Autonoma Valle d'Aosta - Mostre in evidenza | ufficiale | 3 | https://www.regione.vda.it/cultura/mostre_musei/mostre_in_evidenza_i.aspx | 2026-11-03 |
+| notizie.it Aosta | stampa | 2 | https://aosta.notizie.it/eventi (+1 altre pagine) | 2026-12-18 |
 | Agenda Sabauda – Rhémy de Noël a Courmayeur | aggregatore | 1 | https://agendasabauda.eu/it/valle-d-aosta/incontro-con-rhemy-de-noel-di-courmayeur | 2026-12-14 |
-| notizie.it Aosta | stampa | 1 | https://aosta.notizie.it/natale-ad-aosta-2026-marche-vert-noel-e-appuntamenti-fino-allepifania | 2026-12-07 |
 | Marché Vert Noël Aosta | organizzatore | 1 | https://www.mercatinodinataleaosta.it/ | 2026-11-04 |
 
 ## Lombardia
@@ -250,19 +250,19 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | Comune di Busto Arsizio, eventi | ufficiale | 65 | https://www.comune.bustoarsizio.va.it/it/eventi (+61 altre pagine) | 2026-12-06 |
-| cheventi.it: Busto Arsizio | aggregatore | 53 | https://www.cheventi.it/regioni/lombardia/varese/busto-arsizio (+37 altre pagine) | 2026-12-17 |
+| cheventi.it: Busto Arsizio | aggregatore | 58 | https://www.cheventi.it/regioni/lombardia/varese/busto-arsizio (+38 altre pagine) | 2026-12-18 |
 | Comune di Gallarate | ufficiale | 31 | https://www.comune.gallarate.va.it/vivere-il-comune/eventi/prodigi (+30 altre pagine) | 2026-12-05 |
 | Comune di Castellanza | ufficiale | 30 | https://www.comune.castellanza.va.it/vivere-il-comune/eventi (+25 altre pagine) | 2026-12-05 |
 | Comune di Vergiate | ufficiale | 27 | https://www.comune.vergiate.va.it/it/eventi/sull-amore (+26 altre pagine) | 2026-12-06 |
 | LegnanoNews | stampa | 25 | https://www.legnanonews.com/category/eventi | 2026-11-30 |
+| la Prealpina | stampa | 22 | https://www.prealpina.it/sezioni/1150/agenda (+4 altre pagine) | 2026-12-18 |
 | VareseNews | stampa | 20 | https://www.varesenews.it/2026/11/novembre-ricco-di-appuntamenti-a-olgiate-olona-cultura-teatro-solidarieta-e-iniziative-per-tutte-le-eta/2727616 (+6 altre pagine) | 2026-12-12 |
 | Comune di Olgiate Olona | ufficiale | 19 | https://comune.olgiateolona.va.it/eventi (+13 altre pagine) | 2026-12-12 |
-| la Prealpina | stampa | 19 | https://www.prealpina.it/sezioni/1150/agenda (+4 altre pagine) | 2026-12-06 |
 | Teatro Sociale di Busto Arsizio, Accabadora | ufficiale | 17 | https://www.teatrosociale.it/categoria-spettacoli/fuori-stagione (+15 altre pagine) | 2026-12-17 |
 | Comune di Lonate Pozzolo | ufficiale | 16 | https://www.comune.lonatepozzolo.va.it/it/eventi/workshop-di-fotografia (+15 altre pagine) | 2026-11-27 |
 | Comune di Tradate | ufficiale | 15 | https://comune.tradate.va.it/vivere-il-comune/evento/digger (+13 altre pagine) | 2026-11-28 |
 | Comune di Casorate Sempione | ufficiale | 13 | http://www.comune.casoratesempione.va.it/eventi/MLOL.html (+12 altre pagine) | 2026-11-29 |
-| Comune di Luino | ufficiale | 12 | https://www.comune.luino.va.it/eventi/3674876/sabato-22-novembre-ore-17-00-biblioteca-civica (+11 altre pagine) | 2026-12-17 |
+| Comune di Luino | ufficiale | 13 | https://www.comune.luino.va.it/eventi (+12 altre pagine) | 2026-12-18 |
 | Comune di Caronno Pertusella | ufficiale | 11 | https://www.comune.caronnopertusella.va.it/it/eventi/cerimonia-18enni (+10 altre pagine) | 2026-12-03 |
 | Comune di Sesto Calende | ufficiale | 11 | https://www.comune.sesto-calende.va.it/vivere-il-comune/eventi/Piero-Manciocchi-Cori (+10 altre pagine) | 2026-12-02 |
 | Comune di Venegono Inferiore | ufficiale | 10 | https://www.comune.venegonoinferiore.va.it/it/eventi/il-vino-mon-amour (+9 altre pagine) | 2026-11-30 |
@@ -276,7 +276,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Comune di Carnago | ufficiale | 4 | https://www.comune.carnago.va.it/ | 2026-12-11 |
 | Comune di Saronno | ufficiale | 4 | https://www.comune.saronno.va.it/ | 2026-11-21 |
 | Comune di Somma Lombardo | ufficiale | 4 | https://comune.sommalombardo.va.it/vivere-il-comune/evento/libere-di-vivere (+3 altre pagine) | 2026-11-21 |
-| Comune di Vedano Olona | ufficiale | 3 | https://comune.vedano-olona.va.it/eventi/3681511/world-book-club (+2 altre pagine) | 2026-11-26 |
+| Comune di Vedano Olona | ufficiale | 4 | https://comune.vedano-olona.va.it/eventi/3681511/world-book-club (+3 altre pagine) | 2026-12-18 |
+| Comune di Lavena Ponte Tresa | ufficiale | 2 | https://comune.lavenapontetresa.va.it/eventi/3692442/eventi-natale-2026 (+1 altre pagine) | 2026-12-18 |
 | in-Lombardia (Regione Lombardia) | ufficiale | 2 | https://www.in-lombardia.it/evento/novembre-2026-i-principali-eventi-provincia-di-varese | 2026-11-04 |
 | Museo MA*GA | ufficiale | 2 | https://www.museomaga.it/ | 2026-11-03 |
 | Cinema Teatro Auditorio - Cassano Magnago | organizzatore | 1 | https://www.auditoriocassano.it/ | 2026-11-04 |
@@ -302,8 +303,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | ComoCity | stampa | 6 | https://comocity.it/natale-como-2026-programma-eventi-mercatini-capodanno | 2026-12-06 |
 | Comune di Como | ufficiale | 5 | https://www.comune.como.it/vivere-il-comune/eventi (+4 altre pagine) | 2026-12-04 |
 | Comune di Lurago d'Erba | ufficiale | 4 | https://comune.luragoderba.co.it/it/eventi/filosofia-in-azione-la-regola-del-gioco-734013 (+3 altre pagine) | 2026-11-20 |
+| Comune di Turate | ufficiale | 4 | https://www.comune.turate.co.it/it/events (+3 altre pagine) | 2026-12-18 |
 | Teatro comunale San Teodoro - Stagione 2026/27 | ufficiale | 4 | https://www.teatrosanteodoro.it/ | 2026-11-04 |
-| Comune di Turate | ufficiale | 3 | https://www.comune.turate.co.it/it/eventi/la-pro-loco-di-turate-aps-si-presenta-ai-cittadini (+2 altre pagine) | 2026-12-15 |
 | Feltrinelli Editore | organizzatore | 3 | https://www.feltrinellieditore.it/appuntamenti/2026/10/21/federico-petroni-presenta-fiamme-americane-a-como (+2 altre pagine) | 2026-11-27 |
 | Città dei Balocchi Lake Como | organizzatore | 2 | https://www.cittadeibalocchi.it/ | 2026-11-04 |
 | Comune di Villa Guardia | ufficiale | 1 | https://www.comune.villaguardia.co.it/it/eventi/pranzo-comunitario | 2026-11-30 |
@@ -330,7 +331,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Legnano | aggregatore | 118 | https://www.cheventi.it/regioni/lombardia/milano/legnano (+85 altre pagine) | 2026-12-17 |
+| cheventi.it: Legnano | aggregatore | 122 | https://www.cheventi.it/regioni/lombardia/milano/legnano (+87 altre pagine) | 2026-12-18 |
 | Comune di Paderno Dugnano | ufficiale | 88 | https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi (+79 altre pagine) | 2026-12-06 |
 | Comune di Buccinasco | ufficiale | 50 | https://www.comune.buccinasco.mi.it/it/eventi/amicobosco (+49 altre pagine) | 2026-12-04 |
 | Comune di Cologno Monzese | ufficiale | 50 | https://www.comune.colognomonzese.mi.it/it/eventi (+23 altre pagine) | 2026-12-05 |
@@ -409,6 +410,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Comune di Zibido San Giacomo | ufficiale | 3 | https://www.comune.zibidosangiacomo.mi.it/it/eventi/spettacolo-teatro-bambini (+2 altre pagine) | 2026-12-14 |
 | Headbangers | organizzatore | 3 | https://headbangerspub.com/eventi | 2026-11-26 |
 | MUDEC - Mostre in corso | ufficiale | 3 | https://www.mudec.it/mostre-in-corso-2 (+1 altre pagine) | 2026-11-04 |
+| Banglita News | stampa | 2 | https://banglita.news/it/articolo/876/agenda-araba-di-dicembre-marcel-khalife-a-milano-nidhal-chamekh-al-mudec-e-la-festa-della-lingua-araba | 2026-12-18 |
 | Comune di Cambiago | ufficiale | 2 | https://www.comune.cambiago.mi.it/it/eventi/il-confine-innaturale-people-edizioni (+1 altre pagine) | 2026-11-13 |
 | Comune di Paullo | ufficiale | 2 | https://www.comune.paullo.mi.it/it/eventi/dire-fare-cantare-piccole-voci (+1 altre pagine) | 2026-11-19 |
 | Comune di Pozzo d'Adda | ufficiale | 2 | https://www.comune.pozzodadda.mi.it/schedaEventoDetail/presentazione-del-libro-la-mente-radiosa (+1 altre pagine) | 2026-11-14 |
@@ -417,7 +419,6 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Beer Banti | organizzatore | 2 | https://www.mulinobeerbanti.it/eventi | 2026-11-21 |
 | Stampa Italiana | stampa | 2 | https://www.stampaitaliana.online/eventi (+1 altre pagine) | 2026-11-24 |
 | The Mode Open Air | organizzatore | 2 | https://www.themode.it/eventi | 2026-11-24 |
-| Banglita News | stampa | 1 | https://banglita.news/it/articolo/876/agenda-araba-di-dicembre-marcel-khalife-a-milano-nidhal-chamekh-al-mudec-e-la-festa-della-lingua-araba | 2026-12-17 |
 | Comune di Bussero | ufficiale | 1 | https://comune.bussero.mi.it/vivere-il-comune/evento/cammina-foreste | 2026-11-13 |
 | Comune di Cuggiono | ufficiale | 1 | https://comune.cuggiono.mi.it/eventi/3696798/corsa-babbi-natale-13-dicembre-castelletto | 2026-12-11 |
 | CronacaMilano | stampa | 1 | https://cronacamilano.it/cultura-societa/112166-chiesa-di-santa-maria-nascente-al-qt8.html | 2026-12-02 |
@@ -557,7 +558,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Pavia | aggregatore | 39 | https://www.cheventi.it/regioni/lombardia/pavia/pavia (+22 altre pagine) | 2026-12-17 |
+| cheventi.it: Pavia | aggregatore | 40 | https://www.cheventi.it/regioni/lombardia/pavia/pavia (+23 altre pagine) | 2026-12-18 |
 | Comune di Voghera | ufficiale | 36 | https://www.comune.voghera.pv.it/it/eventi/gioco-mortale (+35 altre pagine) | 2026-12-05 |
 | Comune di Pavia | ufficiale | 31 | https://www.comune.pavia.it/vivere-comune/eventi/natale-pavia (+6 altre pagine) | 2026-12-04 |
 | Comune di Vigevano | ufficiale | 15 | https://comune.vigevano.pv.it/vivere-il-comune/eventi (+13 altre pagine) | 2026-11-30 |
@@ -578,7 +579,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Cremona | aggregatore | 29 | https://www.cheventi.it/regioni/lombardia/cremona/cremona (+15 altre pagine) | 2026-12-16 |
+| cheventi.it: Cremona | aggregatore | 30 | https://www.cheventi.it/regioni/lombardia/cremona/cremona (+16 altre pagine) | 2026-12-18 |
 | Comune di Cremona | ufficiale | 20 | https://www.comune.cremona.it/vivere-comune/eventi/cremona-che-incanta-un-natale-tutto-vivere (+1 altre pagine) | 2026-12-06 |
 | Comune di Soncino | ufficiale | 17 | https://www.comune.soncino.cr.it/it/events (+16 altre pagine) | 2026-12-05 |
 | Comune di Crema | ufficiale | 13 | https://www.comune.crema.cr.it/it/eventi/mostra-xilografe (+12 altre pagine) | 2026-11-20 |
@@ -670,8 +671,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Comune di Desio | ufficiale | 43 | https://www.comune.desio.mb.it/it/eventi/scomparse (+42 altre pagine) | 2026-12-06 |
 | Comune di Meda | ufficiale | 40 | https://www.comune.meda.mb.it/vivere-il-comune/eventi/dettaglio-evento/Otello (+39 altre pagine) | 2026-12-06 |
 | Comune di Giussano | ufficiale | 31 | https://www.comune.giussano.mb.it/it/eventi (+20 altre pagine) | 2026-12-06 |
+| Comune di Villasanta | ufficiale | 30 | https://www.comune.villasanta.mb.it/it/eventi/acciaio (+29 altre pagine) | 2026-12-18 |
 | Comune di Brugherio | ufficiale | 27 | https://www.comune.brugherio.mb.it/it/categorie-eventi/85684 (+19 altre pagine) | 2026-12-02 |
-| Comune di Villasanta | ufficiale | 27 | https://www.comune.villasanta.mb.it/it/eventi/acciaio (+26 altre pagine) | 2026-12-05 |
 | Comune di Bernareggio | ufficiale | 25 | https://www.comune.bernareggio.mb.it/it/events/alpini-15-anniversario-gruppo-alpini-bernareggio (+22 altre pagine) | 2026-12-06 |
 | Comune di Limbiate | ufficiale | 23 | https://comune.limbiate.mb.it/vivere-il-comune/eventi/?pagina=2 (+15 altre pagine) | 2026-12-06 |
 | Comune di Vimercate | ufficiale | 23 | https://www.comune.vimercate.mb.it/it/eventi (+20 altre pagine) | 2026-12-05 |
@@ -771,7 +772,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Verona | aggregatore | 56 | https://www.cheventi.it/regioni/veneto/verona/verona (+47 altre pagine) | 2026-12-15 |
+| cheventi.it: Verona | aggregatore | 57 | https://www.cheventi.it/regioni/veneto/verona/verona (+48 altre pagine) | 2026-12-18 |
 | Comune di Grezzana | ufficiale | 25 | https://www.comune.grezzana.vr.it/it/eventi/caos-calmo (+24 altre pagine) | 2026-11-27 |
 | Comune di Bussolengo | ufficiale | 21 | https://www.comune.bussolengo.vr.it/it/eventi/baby-pit-stop-735990 (+20 altre pagine) | 2026-12-02 |
 | Comune di Negrar di Valpolicella | ufficiale | 20 | https://www.comune.negrardivalpolicella.vr.it/eventi (+8 altre pagine) | 2026-11-25 |
@@ -867,7 +868,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Treviso | aggregatore | 102 | https://www.cheventi.it/regioni/veneto/treviso/treviso (+77 altre pagine) | 2026-12-17 |
+| cheventi.it: Treviso | aggregatore | 105 | https://www.cheventi.it/regioni/veneto/treviso/treviso (+80 altre pagine) | 2026-12-18 |
 | Comune di Roncade | ufficiale | 37 | https://www.comune.roncade.tv.it/it/eventi/natale-735179 (+36 altre pagine) | 2026-12-04 |
 | New Age Club | organizzatore | 26 | https://www.newageclub.it/events | 2026-12-13 |
 | Nativitas FVG 2026 (FENIARCO / USCI FVG) | organizzatore | 24 | https://uscifvg.it/it/cosa-facciamo/nativitas-fvg-2026/eventi-dal-28-11-al-13-12 | 2026-12-12 |
@@ -1016,7 +1017,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | Nativitas FVG 2026 (FENIARCO / USCI FVG) | organizzatore | 24 | https://uscifvg.it/it/cosa-facciamo/nativitas-fvg-2026/eventi-dal-28-11-al-13-12 | 2026-12-12 |
-| cheventi.it: Udine | aggregatore | 18 | https://www.cheventi.it/regioni/friuli-venezia-giulia/udine/udine (+6 altre pagine) | 2026-12-16 |
+| cheventi.it: Udine | aggregatore | 20 | https://www.cheventi.it/regioni/friuli-venezia-giulia/udine/udine (+6 altre pagine) | 2026-12-18 |
 | Comune di Tolmezzo | ufficiale | 16 | https://www.comune.tolmezzo.ud.it/eventi (+5 altre pagine) | 2026-11-29 |
 | Comune di Udine - Natale a Udine, oltre 230 appuntamenti | ufficiale | 15 | https://comune.udine.it/Novita/Comunicati/NATALE-A-UDINE-OLTRE-230-APPUNTAMENTI-TRA-CULTURA-SPETTACOLI-LUCI-E-TRADIZIONI | 2026-12-07 |
 | Nordest24 | stampa | 14 | https://nordest24.it/natale-cividale-2026-pista-ghiaccio-mercatini-babbo (+1 altre pagine) | 2026-12-12 |
@@ -1046,7 +1047,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| Let's Go Gorizia (Comune di Gorizia) | ufficiale | 31 | https://letsgo.gorizia.it/events/alienazioni-9-festival-2026 (+22 altre pagine) | 2026-12-17 |
+| Let's Go Gorizia (Comune di Gorizia) | ufficiale | 32 | https://letsgo.gorizia.it/events/alienazioni-9-festival-2026 (+23 altre pagine) | 2026-12-18 |
 | Scopri Gorizia | ufficiale | 30 | https://www.scopri.gorizia.it/eventi (+21 altre pagine) | 2026-11-27 |
 | Friuli Oggi | stampa | 25 | https://friulioggi.it/eventi/natale-2026-monfalcone-eventi (+1 altre pagine) | 2026-12-08 |
 | Nativitas FVG 2026 (FENIARCO / USCI FVG) | organizzatore | 24 | https://uscifvg.it/it/cosa-facciamo/nativitas-fvg-2026/eventi-dal-28-11-al-13-12 | 2026-12-12 |
@@ -1092,8 +1093,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
+| cheventi.it: Sanremo | aggregatore | 28 | https://www.cheventi.it/regioni/liguria/imperia/sanremo (+19 altre pagine) | 2026-12-18 |
 | Comune di Sanremo | ufficiale | 27 | https://www.comune.sanremo.im.it/it/eventi (+22 altre pagine) | 2026-12-04 |
-| cheventi.it: Sanremo | aggregatore | 24 | https://www.cheventi.it/regioni/liguria/imperia/sanremo (+17 altre pagine) | 2026-12-16 |
 | Sanremo Daily – Natale 2026 (Sanremo Christmas Vibes) | stampa | 21 | https://www.sanremodaily.it/utilita/manifestazioni-feste-di-natale-2026 | 2026-12-04 |
 | Sanremonews | stampa | 18 | https://www.sanremonews.it/2026/11/02/leggi-notizia/argomenti/agenda-manifestazioni/articolo/tutti-gli-appuntamenti-e-manifestazioni-da-lunedi-2-a-domenica-8-novembre-2026-in-riviera-e-cote.html (+1 altre pagine) | 2026-12-14 |
 | La Mia Liguria (agenzia regionale «in Liguria») | ufficiale | 17 | https://lamialiguria.it/eventi/agenda-teatri-della-settimana (+5 altre pagine) | 2026-12-06 |
@@ -1102,15 +1103,16 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Targatocn.it | stampa | 4 | https://targatocn.it/2026/12/07/leggi-notizia/argomenti/eventi/articolo/comune-di-taggia-entrano-nel-vivo-le-festivita-natalizie-sale-lattesa-per-il-ritorno-di-natale-a.html | 2026-12-12 |
 | Comune di Imperia | ufficiale | 2 | https://www.comune.imperia.it/it/eventi (+1 altre pagine) | 2026-11-18 |
 | Imperia Musei - Planetario di Imperia | ufficiale | 2 | https://planetario.imperiamusei.it/programmazione-degli-spettacoli-al-planetario | 2026-11-05 |
+| Comune di Ventimiglia | ufficiale | 1 | https://www.comune.ventimiglia.im.it/it-it/vivere-il-comune/eventi/lungs-di-duncan-macmillan-133256-1-b06dbfb94bc0acdef75d026dbba3d94c | 2026-12-18 |
 | Riviera24 – Capodanno a Ventimiglia in via Aprosio | stampa | 1 | https://riviera24.it/2026/12/ventimiglia-si-prepara-al-capodanno-in-via-aprosio-svelato-il-programma-986386 | 2026-12-14 |
 
 ### Savona (SV)
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
+| cheventi.it: Savona | aggregatore | 30 | https://www.cheventi.it/regioni/liguria/savona/savona (+19 altre pagine) | 2026-12-18 |
 | Comune di Borghetto Santo Spirito | ufficiale | 27 | https://comune.borghettosantospirito.sv.it/eventi/?pagina=3 (+19 altre pagine) | 2026-12-06 |
 | Scopri Albenga - calendario eventi | aggregatore | 26 | https://www.scoprialbenga.it/eventi.htm | 2026-11-04 |
-| cheventi.it: Savona | aggregatore | 24 | https://www.cheventi.it/regioni/liguria/savona/savona (+17 altre pagine) | 2026-12-16 |
 | La Mia Liguria (agenzia regionale «in Liguria») | ufficiale | 17 | https://lamialiguria.it/eventi/loano-christmas-moments (+9 altre pagine) | 2026-12-12 |
 | Alassio News (comunicato del Comune) | stampa | 16 | https://alassionews.it/2026/11/alassio-christmas-town-2026-e-online-e-in-distribuzione-il-calendario-degli-eventi-di-natale | 2026-12-12 |
 | Visit Finale Ligure - calendario eventi | aggregatore | 14 | https://visitfinaleligure.it/eventi | 2026-11-05 |
@@ -1229,7 +1231,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Modena | aggregatore | 68 | https://www.cheventi.it/regioni/emilia-romagna/modena/modena (+45 altre pagine) | 2026-12-17 |
+| cheventi.it: Modena | aggregatore | 72 | https://www.cheventi.it/regioni/emilia-romagna/modena/modena (+45 altre pagine) | 2026-12-18 |
 | Vivere Sassuolo (programma del Comune di Sassuolo) | stampa | 13 | https://vivere.me/hntl-k (+1 altre pagine) | 2026-12-10 |
 | ModenaToday - Tutti gli eventi a Modena | stampa | 11 | https://www.modenatoday.it/eventi | 2026-11-05 |
 | Radio Pico | stampa | 11 | https://www.radiopico.it/torna-il-festival-del-noir-di-finale-emilia-mo-tra-novita-e-grandi-ospiti | 2026-11-05 |
@@ -1261,11 +1263,11 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| Calendario del Comune di Bologna (culturabologna.it) | ufficiale | 93 | https://www.culturabologna.it/agenda (+3 altre pagine) | 2026-12-17 |
-| cheventi.it: Bologna | aggregatore | 81 | https://www.cheventi.it/regioni/emilia-romagna/bologna/bologna (+60 altre pagine) | 2026-12-17 |
+| Calendario del Comune di Bologna (culturabologna.it) | ufficiale | 96 | https://www.culturabologna.it/agenda (+3 altre pagine) | 2026-12-18 |
+| cheventi.it: Bologna | aggregatore | 82 | https://www.cheventi.it/regioni/emilia-romagna/bologna/bologna (+61 altre pagine) | 2026-12-18 |
 | BolognaToday – Eventi | stampa | 54 | https://www.bolognatoday.it/eventi (+1 altre pagine) | 2026-12-05 |
 | Comune di Molinella | ufficiale | 43 | https://www.comune.molinella.bo.it/it/eventi/stagione-cinematografica-2026-2027-2519376-2519377-2519626-2519886-2520039-2520068-2520455-2520662-2520663 (+41 altre pagine) | 2026-12-06 |
-| Comune di Imola – Imola a Natale | ufficiale | 22 | https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale | 2026-12-11 |
+| Comune di Imola – Imola a Natale | ufficiale | 23 | https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale (+1 altre pagine) | 2026-12-18 |
 | Comune di Medicina | ufficiale | 22 | https://www.comune.medicina.bo.it/evento/2026-11-15-spina-di-rosa (+21 altre pagine) | 2026-12-01 |
 | Comune di Castenaso | ufficiale | 20 | https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi (+2 altre pagine) | 2026-12-05 |
 | Umanità Nova | stampa | 19 | https://umanitanova.org/events (+1 altre pagine) | 2026-12-10 |
@@ -1323,7 +1325,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Cervia | aggregatore | 51 | https://www.cheventi.it/regioni/emilia-romagna/ravenna/faenza (+40 altre pagine) | 2026-12-16 |
+| cheventi.it: Cervia | aggregatore | 52 | https://www.cheventi.it/regioni/emilia-romagna/ravenna/faenza (+41 altre pagine) | 2026-12-18 |
 | Comune di Ravenna | ufficiale | 27 | https://comune.ravenna.it/vivere-il-comune/eventi/raduno-di-comunita (+22 altre pagine) | 2026-12-01 |
 | Bassa Romagna Mia | ufficiale | 23 | https://www.bassaromagnamia.it/events/mercatini-spettacoli-e-animazioni-di-natale | 2026-12-12 |
 | Turismo Cervia | ufficiale | 18 | https://www.turismo.comunecervia.it/it/eventi/manifestazioni-e-iniziative/gli-eventi-di-dicembre (+10 altre pagine) | 2026-11-30 |
@@ -1343,7 +1345,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Cesena | aggregatore | 52 | https://www.cheventi.it/regioni/emilia-romagna/forli-cesena/cesenatico (+35 altre pagine) | 2026-12-13 |
+| cheventi.it: Cesena | aggregatore | 53 | https://www.cheventi.it/regioni/emilia-romagna/forli-cesena/cesenatico (+35 altre pagine) | 2026-12-18 |
 | Visit Cesenatico | ufficiale | 38 | https://visitcesenatico.it/vivi-cesenatico/eventi (+32 altre pagine) | 2026-12-05 |
 | Comune di San Mauro Pascoli | ufficiale | 23 | https://www.comune.sanmauropascoli.fc.it/it/eventi (+22 altre pagine) | 2026-12-01 |
 | Comune di Forlì | ufficiale | 18 | https://www.comune.forli.fc.it/it/eventi/fiera-di-santa-lucia-734522 (+17 altre pagine) | 2026-12-05 |
@@ -1413,7 +1415,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | Comune di Capannori | ufficiale | 54 | https://www.comune.capannori.lu.it/vivere-il-comune/eventi (+38 altre pagine) | 2026-12-14 |
-| cheventi.it: Viareggio | aggregatore | 31 | https://www.cheventi.it/eventi/2026-ogni-sabato-al-baddy-viareggio-lu (+25 altre pagine) | 2026-12-17 |
+| cheventi.it: Viareggio | aggregatore | 33 | https://www.cheventi.it/eventi/2026-ogni-sabato-al-baddy-viareggio-lu (+27 altre pagine) | 2026-12-18 |
 | Turismo Lucca – Comune di Lucca | ufficiale | 14 | https://turismo.lucca.it/eventi-lucca | 2026-11-03 |
 | Il Sagrista (programma del Comune di Pietrasanta) | aggregatore | 9 | https://www.ilsagrista.it/sagra/l-incanto-del-natale-0989b6f0-18f9-40b1-995d-292a33468a7f | 2026-12-10 |
 | Versilia Bimbi | aggregatore | 7 | https://www.versiliabimbi.it/eventi-bambini/dicembre/2026 | 2026-12-12 |
@@ -1504,7 +1506,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | Fondazione Teatro Goldoni | organizzatore | 35 | https://www.goldoniteatro.it/spettacoli (+2 altre pagine) | 2026-11-27 |
-| cheventi.it: Livorno | aggregatore | 22 | https://www.cheventi.it/regioni/toscana/livorno/livorno (+11 altre pagine) | 2026-12-17 |
+| cheventi.it: Livorno | aggregatore | 25 | https://www.cheventi.it/regioni/toscana/livorno/livorno (+14 altre pagine) | 2026-12-18 |
 | Comune di Castagneto Carducci | ufficiale | 10 | https://www.comune.castagneto-carducci.li.it/vivere-il-comune/eventi/evento/libano-la-sfida-della-convivenza (+9 altre pagine) | 2026-11-29 |
 | Corriere Livornese | stampa | 9 | https://corrierelivornese.it/livorno/cultura-ed-eventi/livorno-natale-in-piazza-xx-entra-nel-vivo-tutti-gli-appuntamenti-fino-alla-vigilia (+7 altre pagine) | 2026-12-10 |
 | Comune di Cecina | ufficiale | 8 | https://www.comune.cecina.livorno.it/area_letturaEvento/181450/pagsistema.html (+7 altre pagine) | 2026-12-04 |
@@ -1521,7 +1523,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Cascina | aggregatore | 41 | https://www.cheventi.it/regioni/toscana/pisa/cascina (+28 altre pagine) | 2026-12-17 |
+| cheventi.it: Cascina | aggregatore | 45 | https://www.cheventi.it/regioni/toscana/pisa/cascina (+32 altre pagine) | 2026-12-18 |
 | Boccaccio | organizzatore | 34 | https://www.boccaccio.it/website/eventi.php | 2026-12-13 |
 | Comune di Pontedera | ufficiale | 24 | https://www.comune.pontedera.pi.it/vivere-il-comune/eventi (+15 altre pagine) | 2026-12-04 |
 | Borderline Club | organizzatore | 20 | https://www.borderlineclubpisa.it/programma_del_mese.php | 2026-12-08 |
@@ -1577,8 +1579,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Comune di Monteriggioni | ufficiale | 5 | https://www.comune.monteriggioni.si.it/it-it/vivere-il-comune/eventi (+2 altre pagine) | 2026-11-27 |
 | Il Cittadino Online | stampa | 5 | https://ilcittadinoonline.it/cronaca/provincia/bolle-musica-babbo-natale-e-laboratori-il-natale-di-colle-di-val-delsa-entra-nel-vivo | 2026-12-11 |
 | Tempo Libero Toscana | aggregatore | 4 | https://www.tempoliberotoscana.it/eventcategory/siena-arezzo | 2026-11-03 |
+| Comune di San Gimignano | ufficiale | 3 | https://www.comune.sangimignano.si.it/it/eventi/scambio-degli-auguri-al-centro-civico-le-granaglie (+2 altre pagine) | 2026-12-18 |
 | Comune di Asciano | ufficiale | 2 | https://www.comune.asciano.siena.it/eventi/Concegno28novembre2026.html (+1 altre pagine) | 2026-11-13 |
-| Comune di San Gimignano | ufficiale | 2 | https://www.comune.sangimignano.si.it/it/eventi/scambio-degli-auguri-al-centro-civico-le-granaglie (+1 altre pagine) | 2026-12-15 |
 | Siena News | stampa | 2 | https://sienanews.it/toscana/siena/natale-siena-2026-eventi-9-13-dicembre | 2026-12-13 |
 | Feltrinelli Editore | organizzatore | 1 | https://www.feltrinellieditore.it/appuntamenti/2026/10/21/eraldo-affinati-presenta-nella-paludeldel-padre-a-poggibonsi | 2026-11-11 |
 | Mercatini di Natale e Castello di Babbo Natale (mercatini-natale.com) | aggregatore | 1 | https://mercatini-natale.com/montepulciano-mercatini-natale | 2026-11-05 |
@@ -1622,12 +1624,13 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | Teatro Stabile dell'Umbria | organizzatore | 63 | https://teatrostabile.umbria.it/calendario (+5 altre pagine) | 2026-12-05 |
-| cheventi.it: Perugia | aggregatore | 57 | https://www.cheventi.it/regioni/umbria/perugia/perugia (+39 altre pagine) | 2026-12-17 |
+| cheventi.it: Perugia | aggregatore | 58 | https://www.cheventi.it/regioni/umbria/perugia/perugia (+40 altre pagine) | 2026-12-18 |
 | Comune di Foligno – Natale a Foligno 2026 | ufficiale | 47 | https://comune.foligno.pg.it/natale2026/concerti-e-spettacoli (+3 altre pagine) | 2026-12-07 |
 | Comune di Castiglione del Lago | ufficiale | 26 | https://www.comune.castiglione-del-lago.pg.it/it/categorie-eventi/81827 (+25 altre pagine) | 2026-11-29 |
 | Tuttoggi Umbria | stampa | 16 | https://news-umbria.tuttoggi.info/articolo/1477/gubbio-gia-si-accende-per-natale-tutti-gli-eventi-delle-festivita (+1 altre pagine) | 2026-12-08 |
 | Primo Piano Notizie – Natale in città a Città di Castello | stampa | 15 | https://primopianonotizie.it/2026/11/24/citta-di-castello-si-accende-per-natale-luminarie-videomapping-pista-di-ghiaccio-e-oltre-un-mese-di-eventi | 2026-12-14 |
 | Umbria Domani | stampa | 15 | https://www.umbriadomani.it/cultura/accade-a-natale-a-spoleto-2026-2027-351708 (+1 altre pagine) | 2026-12-05 |
+| Comune di Corciano | ufficiale | 12 | https://www.comune.corciano.pg.it/area_letturaEvento/181510/pagsistema.html (+11 altre pagine) | 2026-12-18 |
 | Comune di Spoleto | ufficiale | 11 | https://www.comune.spoleto.pg.it/it/news/accade-a-natale-a-spoleto-2026-27-al-via-la-magia-delle-feste (+7 altre pagine) | 2026-12-06 |
 | Perugia24 | stampa | 11 | https://perugia24.net/news/eventi-programma-natale-corciano-2026-inizia-sabato-12-79553 | 2026-12-12 |
 | Comune di Marsciano - Arte e cultura a novembre | ufficiale | 10 | https://www.comune.marsciano.pg.it/it/news/arte-e-cultura-a-novembre (+1 altre pagine) | 2026-11-14 |
@@ -1638,7 +1641,6 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Umbria24 | stampa | 6 | https://www.umbria24.it/senza-categoria/perugia-si-accende-il-natale-nei-borghi-in-corso-cavour-le-luci-dartista-di-mimmo-paladino (+2 altre pagine) | 2026-12-05 |
 | Assisi Eventi | aggregatore | 4 | https://www.assisieventi.it/ | 2026-11-04 |
 | bastia.it (Novembre: un mese di cultura e non solo per Bastia) | stampa | 4 | https://www.bastia.it/novembre-un-mese-di-cultura-e-non-solo-per-bastia | 2026-11-04 |
-| Comune di Corciano | ufficiale | 4 | https://www.comune.corciano.pg.it/area_letturaEvento/181510/pagsistema.html (+3 altre pagine) | 2026-12-04 |
 | La Nazione | stampa | 2 | https://lanazione.it/umbria/cronaca/uto-ughi-in-concerto-al-8ddedaed (+1 altre pagine) | 2026-12-01 |
 | Terrenostre (comunicato del Comune di Bastia Umbra) | stampa | 2 | https://terrenostre.info/2026/11/natale-2026-bastia-umbra-presentato-villaggio-delle-storie | 2026-12-12 |
 | Eventi Assisi | ufficiale | 2 | https://visit-assisi.it/eventi/evento/natale-ad-assisi-2026-presepe-vivente-a-tordandrea (+1 altre pagine) | 2026-12-02 |
@@ -1671,7 +1673,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | Comune di Pesaro | ufficiale | 68 | https://www.comune.pesaro.pu.it/novita-in-comune/eventi (+9 altre pagine) | 2026-12-04 |
-| cheventi.it: Pesaro | aggregatore | 16 | https://www.cheventi.it/regioni/marche/pesaro-e-urbino/pesaro (+13 altre pagine) | 2026-12-13 |
+| cheventi.it: Pesaro | aggregatore | 17 | https://www.cheventi.it/regioni/marche/pesaro-e-urbino/pesaro (+14 altre pagine) | 2026-12-18 |
 | Programma 61a Fiera del Tartufo Bianco di Acqualagna | organizzatore | 15 | https://acqualagna.com/programma | 2026-11-15 |
 | Amarche | aggregatore | 11 | https://amarche.it/eventi-marche | 2026-11-22 |
 | ANSA | stampa | 9 | https://www.ansa.it/marche/notizie/2026/12/02/eventi-e-attrazioni-a-pesaro-per-natale-sabato-laccensione-dellalbero_db2133e1-82f5-422d-a86c-bfd705a6fd0f.html | 2026-12-06 |
@@ -1811,7 +1813,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Fiumicino | aggregatore | 71 | https://www.cheventi.it/regioni/lazio/roma/roma (+56 altre pagine) | 2026-12-17 |
+| cheventi.it: Fiumicino | aggregatore | 72 | https://www.cheventi.it/regioni/lazio/roma/roma (+57 altre pagine) | 2026-12-18 |
 | RomaToday – Eventi | stampa | 59 | https://www.romatoday.it/eventi (+5 altre pagine) | 2026-12-11 |
 | Culture Roma - Casa del Cinema 2025-2026 | ufficiale | 56 | https://culture.roma.it/manifestazione/casa-del-cinema-2025-2026 (+4 altre pagine) | 2026-11-06 |
 | Auditorium Parco della Musica | ufficiale | 50 | https://www.auditorium.com/it/eventi (+31 altre pagine) | 2026-12-06 |
@@ -1933,8 +1935,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 |---|---|---:|---|---|
 | LatinaToday – Eventi | stampa | 60 | https://www.latinatoday.it/eventi (+4 altre pagine) | 2026-12-14 |
 | La Rotta di Ulisse (dalle locandine del Comune di Itri) | stampa | 32 | https://rottadiulisse.it/itri-d-inverno (+6 altre pagine) | 2026-12-13 |
+| Teatro Gabriele D'Annunzio | ufficiale | 28 | https://www.teatrodannunziolatina.it/programmazione (+3 altre pagine) | 2026-12-18 |
 | cheventi.it: Latina | aggregatore | 26 | https://www.cheventi.it/regioni/lazio/latina/latina (+23 altre pagine) | 2026-12-17 |
-| Teatro Gabriele D'Annunzio | ufficiale | 26 | https://www.teatrodannunziolatina.it/programmazione (+3 altre pagine) | 2026-12-17 |
 | Comune di Latina – Latina s'illumina 2026 | ufficiale | 24 | https://www.comune.latina.it/home/vivere/Natale-2026.html (+11 altre pagine) | 2026-12-13 |
 | Roma Jazz Festival (programma) | organizzatore | 16 | https://romajazzfestival.it/programma | 2026-11-19 |
 | El Paso | organizzatore | 11 | https://www.elpasopub.com/eventi | 2026-12-04 |
@@ -1951,15 +1953,15 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Comune di Cisterna di Latina | ufficiale | 3 | https://www.comune.cisterna.latina.it/it/eventi/natale-d-autori (+2 altre pagine) | 2026-12-05 |
 | Ministero della Cultura | ufficiale | 3 | https://cultura.gov.it/evento/4-novembre-2026-giorno-dellunita-nazionale-e-giornata-delle-forze-armate-museo-archeologico-nazionale-di-formia (+2 altre pagine) | 2026-11-03 |
 | VisitLazio – Regione Lazio | ufficiale | 3 | https://www.visitlazio.com/eventi-lazio/armonie-in-movimento-a-gaeta (+1 altre pagine) | 2026-11-13 |
+| Comune di Formia | ufficiale | 2 | https://www.comune.formia.lt.it/eventi/Mostra--La-Meraviglia-prende-forma-.html (+1 altre pagine) | 2026-12-18 |
 | Comune di Priverno | ufficiale | 2 | https://comune.priverno.latina.it/eventi/natale-2026.html (+1 altre pagine) | 2026-12-14 |
 | Lazio Eventi | aggregatore | 2 | https://lazioeventi.com/eventi/calici-a-corte (+1 altre pagine) | 2026-11-03 |
 | Radio Luna | stampa | 2 | https://radioluna.it/news/2026/11/il-cuore-in-cammino-il-22-novembre-latina-in-marcia-contro-la-violenza-sulle-donne | 2026-11-20 |
 | Scopri Formia | aggregatore | 2 | https://scopriformia.it/en/guide/eventi-formia-2026-11 | 2026-11-03 |
-| Comune di Formia | ufficiale | 1 | https://www.comune.formia.lt.it/eventi/Mostra--La-Meraviglia-prende-forma-.html | 2026-11-30 |
+| Comune di Minturno (canale Telegram) | ufficiale | 2 | https://t.me/comunediminturnocomunicazioni/1847 (+1 altre pagine) | 2026-12-18 |
 | Comune di Minturno | ufficiale | 1 | https://comune.minturno.lt.it/ | 2026-12-05 |
 | Piazza in Festa | stampa | 1 | https://lazio.piazzainfesta.it/en/minturno/giubileo-albiniano-151577 | 2026-12-01 |
 | Portale Eventi – Mercatini di Natale a Terracina | aggregatore | 1 | https://portaleventi.it/evento/mercatini-di-natale-a-terracina | 2026-12-14 |
-| Comune di Minturno (canale Telegram) | ufficiale | 1 | https://t.me/comunediminturnocomunicazioni/1847 | 2026-11-20 |
 | Teatro Città di Fondi «Nino Canale» | organizzatore | 1 | https://teatrocittadifondininocanale.it/cera-una-volta-scugnizzi-il-grande-ritorno-2026 | 2026-11-03 |
 
 ### Frosinone (FR)
@@ -1973,10 +1975,10 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Visit Anagni | ufficiale | 14 | https://visitanagni.com/eventi-item.php?id=1523 (+1 altre pagine) | 2026-12-12 |
 | CiociariaNews | stampa | 12 | https://www.ciociarianews.it/2026/12/08/eventi-natale-ad-arce-2026-27-dal-6-dicembre-allepifania-un-mese-di-appuntamenti | 2026-12-12 |
 | cheventi.it: Cassino | aggregatore | 11 | https://www.cheventi.it/eventi/2026-pizza-no-limit-cassino-fr-3 (+10 altre pagine) | 2026-12-17 |
+| Comune di Cassino | ufficiale | 11 | https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/il-natale-a-cassino-e-magia-il-29-novembre-l-accensione-delle-luminarie-e-dell-albero-133792-1-711d3d837bed39ce8f01fdedb09c3230 (+6 altre pagine) | 2026-12-18 |
 | Comune di Fiuggi – Fiuggi Turismo | ufficiale | 11 | https://fiuggiturismo.com/eventi | 2026-12-11 |
 | Il Quotidiano del Lazio | stampa | 10 | https://www.ilquotidianodellazio.it/weekend-lazio-21-22-novembre-2026-sagre-mercatini-eventi.html | 2026-11-20 |
 | Ciociaria Oggi | stampa | 9 | https://www.ciociariaoggi.it/news/frosinone/320370/il-natale-del-capoluogo-si-accende-sara-magico.html | 2026-12-05 |
-| Comune di Cassino | ufficiale | 9 | https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/il-natale-a-cassino-e-magia-il-29-novembre-l-accensione-delle-luminarie-e-dell-albero-133792-1-711d3d837bed39ce8f01fdedb09c3230 (+5 altre pagine) | 2026-12-16 |
 | Sora24 | stampa | 7 | https://www.sora24.it/sora-natale-2026-cinque-appuntamenti-con-listituto-comprensivo-3-dal-15-al-22-dicembre-174285.html (+2 altre pagine) | 2026-12-13 |
 | Comune di Veroli | ufficiale | 5 | https://www.comune.veroli.fr.it/eventi/Domeniche-al-cinema.html (+4 altre pagine) | 2026-11-26 |
 | Comune di Fiuggi | ufficiale | 4 | https://comune.fiuggi.fr.it/eventi/3693491/fiuggi-christmas-village (+3 altre pagine) | 2026-12-17 |
@@ -2105,7 +2107,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | CasertaNews – Eventi | stampa | 47 | https://www.casertanews.it/eventi (+2 altre pagine) | 2026-12-03 |
 | Comune di Aversa – calendario «Natale ad Aversa 2026» | ufficiale | 36 | https://media.larampa.news/2026/12/Natale_ad_Aversa_2026_revisionato-1.docx.pdf | 2026-12-08 |
 | Pro Loco Aversa Normanna | organizzatore | 30 | https://prolocoaversa.it/evento (+27 altre pagine) | 2026-12-05 |
-| cheventi.it: Caserta | aggregatore | 19 | https://www.cheventi.it/regioni/campania/caserta/caserta (+18 altre pagine) | 2026-12-16 |
+| cheventi.it: Caserta | aggregatore | 20 | https://www.cheventi.it/regioni/campania/caserta/caserta (+19 altre pagine) | 2026-12-18 |
 | Comune di Carinaro | ufficiale | 13 | https://www.comune.carinaro.ce.it/it-it/vivere-il-comune/eventi (+5 altre pagine) | 2026-12-05 |
 | Natale a Caserta 2026 (La Mia Campania) | stampa | 12 | https://news.lamiacampania.it/it/eventi/natale-a-caserta-2026-borbonatale-tra-mercatini-luminarie-concerti-ed-eventi-nei-borghi | 2026-12-13 |
 | BelvedereNews | stampa | 7 | https://belvederenews.net/xxi-mostra-darte-presepiale-si-rinnova-la-tradizione-del-presepe-con-un-ricco-programma-di-eventi-inserito-nel-programma-del-natale-a-maddaloni | 2026-12-08 |
@@ -2175,11 +2177,11 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Teatro Elicantropo | ufficiale | 6 | https://www.teatroelicantropo.com/ | 2026-11-06 |
 | Vesuvio Live (programma Comune di Napoli) | stampa | 6 | https://vesuviolive.it/eventi/548203-natale-napoli-2026-eventi-gratis-sacro-sud-altri-natali-programma | 2026-11-30 |
 | Museo e Real Bosco di Capodimonte | ufficiale | 5 | https://capodimonte.cultura.gov.it/dal-30-giugno-al-13-dicembre-2026-il-festival-movimentale-al-museo-e-real-bosco-di-capodimonte (+1 altre pagine) | 2026-11-06 |
+| Comune di Quarto | ufficiale | 5 | https://comune.quarto.na.it/vivere-il-comune/eventi/?scaduti=true (+4 altre pagine) | 2026-12-18 |
 | Il Roma | stampa | 5 | https://www.ilroma.net/sezioni/736/eventi (+1 altre pagine) | 2026-12-04 |
 | Nuova Orchestra Scarlatti | organizzatore | 5 | https://www.nuovaorchestrascarlatti.it/eventi | 2026-11-23 |
 | Teatro di Napoli | ufficiale | 5 | https://www.teatrodinapoli.it/stagione (+2 altre pagine) | 2026-11-30 |
 | Comune di Casoria – Natale, eventi a Casoria e Arpino | ufficiale | 4 | https://comune.casoria.na.it/novita/natale-eventi-a-casoria-e-arpino | 2026-12-14 |
-| Comune di Quarto | ufficiale | 4 | https://comune.quarto.na.it/vivere-il-comune/eventi/?scaduti=true (+3 altre pagine) | 2026-12-16 |
 | Teatro Diana Napoli | ufficiale | 4 | https://teatrodiana.it/ | 2026-11-06 |
 | Teatro Politeama - Napoli | ufficiale | 4 | https://www.teatropoliteama.it/ | 2026-11-06 |
 | Pomigliano Teatro Festival – Racconti d'Inverno Atto II | organizzatore | 3 | https://pomiglianoteatrofestival.it/pomigliano-teatro-festival-2026-racconti-dinverno-atto-secondo | 2026-12-14 |
@@ -2327,8 +2329,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 |---|---|---:|---|---|
 | Comune di Francavilla Fontana | ufficiale | 39 | https://francavillafontana.comune.digital/eventi (+34 altre pagine) | 2026-12-09 |
 | Regione Puglia – «Segui le stelle. Festeggia in Puglia» | ufficiale | 22 | https://enimed.regione.puglia.it/web/press-regione/-/-segui-le-stelle.-festeggia-in-puglia-presentata-la-campagna-regionale-e-il-programma-delle-feste-negli-otto-capoluoghi-della-regione | 2026-12-04 |
+| cheventi.it: Brindisi | aggregatore | 19 | https://www.cheventi.it/regioni/puglia/brindisi/fasano (+13 altre pagine) | 2026-12-18 |
 | Quotidiano di Puglia – Natale 2026 a Brindisi e provincia | stampa | 18 | https://www.quotidianodipuglia.it/speciali/natale_in_puglia/brindisi_natale_feste_tradizione_cosa_fare-9946690.html | 2026-12-14 |
-| cheventi.it: Brindisi | aggregatore | 17 | https://www.cheventi.it/regioni/puglia/brindisi/fasano (+11 altre pagine) | 2026-12-13 |
 | La Gazzetta del Mezzogiorno | stampa | 14 | https://lagazzettadelmezzogiorno.it/news/gazzetta-weekend/2242115/ecco-cosa-fare-in-puglia-e-basilicata-nel-weekend-dall-11-al-13-dicembre-2026.html | 2026-12-11 |
 | Comune di Fasano | ufficiale | 10 | https://www.comune.fasano.br.it/pagina133703_eventi.html | 2026-12-05 |
 | Antenna Sud | stampa | 6 | https://antennasud.com/puglia-culture-una-settimana-di-teatro-tra-grandi-nomi-e-prime-nazionali | 2026-11-21 |
@@ -2349,8 +2351,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
+| cheventi.it: Lecce | aggregatore | 24 | https://www.cheventi.it/regioni/puglia/lecce/lecce (+13 altre pagine) | 2026-12-18 |
 | Regione Puglia – «Segui le stelle. Festeggia in Puglia» | ufficiale | 22 | https://enimed.regione.puglia.it/web/press-regione/-/-segui-le-stelle.-festeggia-in-puglia-presentata-la-campagna-regionale-e-il-programma-delle-feste-negli-otto-capoluoghi-della-regione | 2026-12-04 |
-| cheventi.it: Lecce | aggregatore | 18 | https://www.cheventi.it/regioni/puglia/lecce/lecce (+12 altre pagine) | 2026-12-16 |
 | Corriere Salentino | stampa | 18 | https://corrieresalentino.it/2026/11/teatri-locomotive-la-rassegna-dalle-mille-anime (+3 altre pagine) | 2026-12-12 |
 | Quotidiano di Puglia – Eventi di Natale 2026 nel Salento | stampa | 16 | https://quotidianodipuglia.it/speciali/natale_in_puglia/natale_puglia_decorazioni_alberi_natale_borghi-9946680.html | 2026-12-14 |
 | La Gazzetta del Mezzogiorno | stampa | 14 | https://lagazzettadelmezzogiorno.it/news/gazzetta-weekend/2242115/ecco-cosa-fare-in-puglia-e-basilicata-nel-weekend-dall-11-al-13-dicembre-2026.html | 2026-12-11 |
@@ -2379,7 +2381,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 |---|---|---:|---|---|
 | Regione Puglia – «Segui le stelle. Festeggia in Puglia» | ufficiale | 22 | https://enimed.regione.puglia.it/web/press-regione/-/-segui-le-stelle.-festeggia-in-puglia-presentata-la-campagna-regionale-e-il-programma-delle-feste-negli-otto-capoluoghi-della-regione | 2026-12-04 |
 | La Gazzetta del Mezzogiorno | stampa | 14 | https://lagazzettadelmezzogiorno.it/news/gazzetta-weekend/2242115/ecco-cosa-fare-in-puglia-e-basilicata-nel-weekend-dall-11-al-13-dicembre-2026.html | 2026-12-11 |
-| cheventi.it: Trani | aggregatore | 12 | https://www.cheventi.it/eventi/2026-the-bumps-trani-bt (+11 altre pagine) | 2026-12-16 |
+| cheventi.it: Trani | aggregatore | 13 | https://www.cheventi.it/eventi/2026-the-bumps-trani-bt (+12 altre pagine) | 2026-12-18 |
 | Spazio Duende | organizzatore | 8 | https://spazioduende.it/eventi/elenco (+5 altre pagine) | 2026-11-18 |
 | Antenna Sud | stampa | 6 | https://antennasud.com/puglia-culture-una-settimana-di-teatro-tra-grandi-nomi-e-prime-nazionali | 2026-11-21 |
 | il Tacco di Bacco | aggregatore | 5 | https://iltaccodibacco.it/barletta | 2026-11-04 |
@@ -2413,7 +2415,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | La Gazzetta del Mezzogiorno | stampa | 21 | https://lagazzettadelmezzogiorno.it/news/gazzetta-weekend/2242115/ecco-cosa-fare-in-puglia-e-basilicata-nel-weekend-dall-11-al-13-dicembre-2026.html (+2 altre pagine) | 2026-12-12 |
-| cheventi.it: Matera | aggregatore | 10 | https://www.cheventi.it/eventi/2026-e-tu-luna-matera-mt (+9 altre pagine) | 2026-12-14 |
+| cheventi.it: Matera | aggregatore | 12 | https://www.cheventi.it/eventi/2026-e-tu-luna-matera-mt (+11 altre pagine) | 2026-12-18 |
 | Basilicata Media | stampa | 5 | https://basilicatamedia.it/natale-matera-2026-born-for-christmas-eventi | 2026-12-06 |
 | Comune di Ferrandina | ufficiale | 4 | https://comune.ferrandina.mt.it/tipi_evento/evento-culturale (+2 altre pagine) | 2026-11-26 |
 | Arte Basilicata – Eventi in Basilicata (calendario) | aggregatore | 3 | https://artebasilicata.it/eventi | 2026-11-03 |
@@ -2431,7 +2433,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
-| cheventi.it: Cosenza | aggregatore | 23 | https://www.cheventi.it/eventi/2026-natale-al-museo-cosenza-cs (+11 altre pagine) | 2026-12-16 |
+| cheventi.it: Cosenza | aggregatore | 24 | https://www.cheventi.it/eventi/2026-natale-al-museo-cosenza-cs (+12 altre pagine) | 2026-12-18 |
 | Comune di Cosenza | ufficiale | 13 | https://www.comune.cosenza.it/it/vivere/eventi/presentazione-libro (+11 altre pagine) | 2026-12-07 |
 | CSV Cosenza | organizzatore | 7 | https://csvcosenza.it/tutto-un-altro-natale-8-spettacoli-di-solidarieta-a-cosenza-e-provincia | 2026-12-12 |
 | Calabria Straordinaria - Rassegna L'Altro Teatro | ufficiale | 5 | https://calabriastraordinaria.it/eventi/rassegna-laltro-teatro-teatro-rendano (+2 altre pagine) | 2026-11-04 |
@@ -2451,8 +2453,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 |---|---|---:|---|---|
 | Comune di Lamezia Terme | ufficiale | 44 | https://www.comune.lamezia-terme.cz.it/it/eventi/la-giara (+43 altre pagine) | 2026-12-05 |
 | Comune di Catanzaro - Natale a Catanzaro 2026-27, calendario | ufficiale | 29 | https://www.comune.catanzaro.it/novita/natale-a-catanzaro-2026-27-dal-5-dicembre-al-6-gennaio-oltre-quaranta-appuntamenti-in-tutta-la-citta | 2026-12-07 |
+| cheventi.it: Catanzaro | aggregatore | 10 | https://www.cheventi.it/eventi/2026-duo-zhu-rugani-catanzaro-cz (+9 altre pagine) | 2026-12-18 |
 | Catanzaro Channel | stampa | 9 | https://www.catanzarochannel.it/eventi/amaroni-un-natale-diverso-luci-sorrisi-tradizioni-e-solidarieta-yns3lflc (+8 altre pagine) | 2026-12-06 |
-| cheventi.it: Catanzaro | aggregatore | 9 | https://www.cheventi.it/eventi/2026-duo-zhu-rugani-catanzaro-cz (+8 altre pagine) | 2026-12-16 |
 | Il Dispaccio | stampa | 7 | https://ildispaccio.it/calabria/catanzaro/2026/12/04/natale-a-catanzaro-2026-27-dal-5-dicembre-al-6-gennaio-oltre-quaranta-appuntamenti-in-tutta-la-citta | 2026-12-05 |
 | Fondazione Politeama Catanzaro | organizzatore | 6 | https://www.politeamacatanzaro.net/ | 2026-11-04 |
 | Calabria Straordinaria (Regione Calabria) | ufficiale | 4 | https://calabriastraordinaria.it/eventi/lardito-rosso (+3 altre pagine) | 2026-11-03 |
@@ -2513,8 +2515,8 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Comune di Marsala | ufficiale | 12 | https://www.comune.marsala.tp.it/it/eventi/fratelli-mancuso (+11 altre pagine) | 2026-11-10 |
 | Tp24 | stampa | 11 | https://tp24.it/2026/12/05/cultura/mercatini-natalizi-cassatelle-musica-e-archeologia-il-weekend-in-provincia-di-trapani/243133 (+2 altre pagine) | 2026-12-12 |
 | West of Sicily | aggregatore | 7 | https://www.westofsicily.com/it/eventi/mazara-del-vallo/accendiamo-il-natale-2026-2027-a-mazara-del-vallo-il-programma-degli-eventi | 2026-12-09 |
+| cheventi.it: Marsala | aggregatore | 6 | https://www.cheventi.it/regioni/sicilia/trapani/marsala (+5 altre pagine) | 2026-12-18 |
 | CastelvetranoSelinunte.it | stampa | 5 | https://castelvetranoselinunte.it/castelvetrano-un-natale-tra-pinocchio-e-selinunte-il-programma | 2026-12-12 |
-| cheventi.it: Marsala | aggregatore | 5 | https://www.cheventi.it/eventi/2026-popit-play-comics-26-mazara-del-vallo-tp (+4 altre pagine) | 2026-12-13 |
 | Comune di Valderice | ufficiale | 5 | https://www.comune.valderice.tp.it/it/eventi/divino-al-molino (+4 altre pagine) | 2026-11-15 |
 | Comune di Trapani | ufficiale | 4 | https://comune.trapani.it/evento/oro-rosso-lab-trapani (+1 altre pagine) | 2026-12-04 |
 | Comune di Alcamo | ufficiale | 2 | https://www.comune.alcamo.tp.it/it/eventi/un-centro-di-note (+1 altre pagine) | 2026-12-17 |
@@ -2528,7 +2530,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | Balarm.it | aggregatore | 55 | http://www.balarm.it/tutti-gli-eventi-in-sicilia-di-novembre-2026 | 2026-11-04 |
-| cheventi.it: Palermo | aggregatore | 29 | https://www.cheventi.it/regioni/sicilia/palermo/palermo (+9 altre pagine) | 2026-12-17 |
+| cheventi.it: Palermo | aggregatore | 30 | https://www.cheventi.it/regioni/sicilia/palermo/palermo (+10 altre pagine) | 2026-12-18 |
 | Comune di Bagheria | ufficiale | 29 | https://www.comune.bagheria.pa.it/it/eventi (+16 altre pagine) | 2026-12-04 |
 | Visit Cefalù (programma del Comune) | ufficiale | 18 | https://www.visitcefalu.com/blog/magico-natale-a-cefalu-2026 | 2026-12-09 |
 | Comune di Cefalù | ufficiale | 17 | https://comune.cefalu.pa.it/novita/magico-natale-a-cefalu-il-programma-delle-iniziative (+1 altre pagine) | 2026-12-13 |
@@ -2569,7 +2571,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 | Fonte | Tipo | Eventi | Pagina da riaprire | Ultima lettura |
 |---|---|---:|---|---|
 | Il Fatto Nisseno | stampa | 8 | https://ilfattonisseno.it/2026/12/weekend-nellagrigentino-tra-sagre-concerti-e-mercatini (+1 altre pagine) | 2026-12-13 |
-| Comune di Canicattì | ufficiale | 6 | https://www.comune.canicatti.ag.it/it/eventi/le-serve-di-jean-genet (+5 altre pagine) | 2026-12-03 |
+| Comune di Canicattì | ufficiale | 7 | https://www.comune.canicatti.ag.it/it/eventi/capodante-2027 (+6 altre pagine) | 2026-12-18 |
 | Comune di Grotte | ufficiale | 5 | https://www.comune.grotte.ag.it/it/eventi/incontro-con-l-autrice-valentina-mastroianni (+4 altre pagine) | 2026-12-04 |
 | Il Mediterraneo 24 | stampa | 4 | https://www.ilmediterraneo24.it/cultura/sambuca-al-teatro-lidea-la-nuova-stagione-da-fo-e-pirandello-allinclusione-di-educolab | 2026-11-04 |
 | cheventi.it: Sciacca | aggregatore | 3 | https://www.cheventi.it/eventi/2026-roy-paladini-mj-show-cine-teatro-odeon-canicatti-ag (+2 altre pagine) | 2026-12-13 |
@@ -2775,7 +2777,7 @@ Regole che valgono sempre: mai copiare il testo delle pagine, mai contatti priva
 
 ## Instagram e Facebook
 
-1931 fonti sono post di Instagram o Facebook, letti dal controllo automatico (`ricerca/instagram-account.json`, `scripts/controlla-instagram.mjs`). Si trovano in `ricerca/fonti.json`. Non si riaprono a mano: non accedere mai con l'account personale.
+2022 fonti sono post di Instagram o Facebook, letti dal controllo automatico (`ricerca/instagram-account.json`, `scripts/controlla-instagram.mjs`). Si trovano in `ricerca/fonti.json`. Non si riaprono a mano: non accedere mai con l'account personale.
 
 ## Pagine che non si sono lette
 
