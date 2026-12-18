@@ -694517,5 +694517,239 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-18",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-archivio-dei-i-libri-della-nostra-vita-vigevano-01-09",
+    "titolo": "L'Archivio dei \"I Libri della nostra Vita\"",
+    "categoria": "mostra",
+    "inizio": "2026-09-01T09:00",
+    "fine": "2027-03-30T19:00",
+    "luogo": "Via Agnese Riberia",
+    "indirizzo": "27029 Vigevano (PV)",
+    "cap": null,
+    "comune": "018177",
+    "frazione": null,
+    "lat": 45.30777,
+    "lon": 8.86816,
+    "coordinateApprossimate": true,
+    "descrizione": "Progetto di Astrolabio che raccoglie un archivio video di interviste in cui le persone raccontano il libro che ha cambiato la loro vita. L'iniziativa è aperta a tutti e si svolge presso la sede in Via Agnese Riberia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Astrolabio",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Vigevano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-larchivio-dei-i-libri-della-nostra-vita-vigevano-pv",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sagra-della-cotoletta-legnano-legnano",
+    "titolo": "Sagra della Cotoletta Legnano",
+    "categoria": "sagra",
+    "inizio": "2027-01-15T19:00",
+    "fine": "2027-01-17T23:59",
+    "luogo": "Legnano",
+    "indirizzo": "Legnano",
+    "cap": null,
+    "comune": "015118",
+    "frazione": null,
+    "lat": 45.59371,
+    "lon": 8.90777,
+    "coordinateApprossimate": true,
+    "descrizione": "Sagra dedicata alla cotoletta che si terrà a Legnano dal 15 al 17 gennaio 2027. L'evento è categorizzato come festival e cibo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Legnano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/legnano",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "animals-50-pink-floyd-legendary-years-1973-1979-foligno",
+    "titolo": "Animals 50 - Pink Floyd Legendary Years 1973 - 1979",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T21:15",
+    "fine": "2027-01-09T23:15",
+    "luogo": "Teatro San Carlo",
+    "indirizzo": "Via Aurelio Saffi, 18",
+    "cap": null,
+    "comune": "054018",
+    "frazione": null,
+    "lat": 42.97673,
+    "lon": 12.79097,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale a cura del Collettivo Musicateatro 1971 che ripercorre i brani dei Pink Floyd dal 1973 al 1979, celebrando il cinquantenario dell'album Animals. Il concerto unisce musica dal vivo, immagini e suggestioni per rivivere l'atmosfera di quegli anni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Collettivo Musicateatro 1971",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Foligno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-animals-50-pink-floyd-legendary-years-1973-1979-foligno-pg",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "citta-condivise-sanremo",
+    "titolo": "Città Condivise",
+    "categoria": "mostra",
+    "inizio": "2026-12-18T17:00",
+    "fine": "2026-12-30T20:00",
+    "luogo": "Forte Santa Tecla",
+    "indirizzo": "Via Giardini di Vittorio Veneto, snc",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra/evento promosso dalla Direzione regionale Musei nazionali Liguria nel contesto di valorizzazione di Forte Santa Tecla. È a cura di B14 Lab di Federica Rindone e Giuse Maggi. L'ingresso è tariffato: 5 euro intero, 2 euro ridotto, gratuito per minori di 18 anni.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Forte Santa Tecla",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Sanremo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-citta-condivise-sanremo-im-3",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bagno-di-gong-al-forte-santa-tecla-sanremo-15-11",
+    "titolo": "Bagno di Gong al Forte Santa Tecla",
+    "categoria": "concerto",
+    "inizio": "2026-11-15T10:30",
+    "fine": "2027-01-24T11:30",
+    "luogo": "Forte Santa Tecla",
+    "indirizzo": "Via Giardini di Vittorio Veneto, snc",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Pratica olistica di rilassamento con suoni di Gong, guidata dalla dott.ssa Anna Salmaso e dal Centro MenteCorpo. Si tengono in diverse date: 15 e 29 novembre, 6 e 27 dicembre 2026, e 10 e 24 gennaio 2027. Il costo è di 25 euro a persona, o 20 euro a testa per due o più.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": "Centro MenteCorpo",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Sanremo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-bagno-di-gong-al-forte-santa-tecla-sanremo-im-3",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "citta-condivise-sanremo-31-12",
+    "titolo": "Città Condivise",
+    "categoria": "mostra",
+    "inizio": "2026-12-31T17:00",
+    "fine": "2027-01-13T20:00",
+    "luogo": "Forte Santa Tecla",
+    "indirizzo": "Via Giardini di Vittorio Veneto, snc",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Prolungamento della mostra Città Condivise a cura di B14 Lab. Il secondo periodo espositivo va da giovedì 31 dicembre 2026 a mercoledì 13 gennaio 2027, con gli stessi orari e tariffe del periodo precedente.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Forte Santa Tecla",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Sanremo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/liguria/imperia/sanremo",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "awed-dadda-e-dose-a-teatro-4-giugno-2027-sanremo-teatro-ariston-sanremo",
+    "titolo": "Awed, Dadda e Dose a Teatro - 4 Giugno 2027 - Sanremo (Teatro Ariston)",
+    "categoria": "teatro",
+    "inizio": "2027-06-04T21:00",
+    "fine": "2027-06-04T23:00",
+    "luogo": "Teatro Ariston",
+    "indirizzo": "Sanremo",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale con Awed, Dadda e Dose in programma al Teatro Ariston di Sanremo. L'evento si svolge venerdì 4 giugno 2027, dalle ore 21:00 alle ore 23:00. La scheda indica la disponibilità di biglietti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Sanremo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/liguria/imperia/sanremo",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
   }
 ]
