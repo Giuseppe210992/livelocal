@@ -697366,5 +697366,139 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-18",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gorizia-most-gorizia",
+    "titolo": "Gorizia Most",
+    "categoria": "conferenza",
+    "inizio": "2026-12-17T20:30",
+    "fine": "2026-12-18T17:30",
+    "luogo": "Prologo, via Ascoli 8/1",
+    "indirizzo": "via Ascoli 8/1",
+    "cap": null,
+    "comune": "031007",
+    "frazione": null,
+    "lat": 45.94416,
+    "lon": 13.59889,
+    "coordinateApprossimate": true,
+    "descrizione": "Edizione invernale del festival della letteratura. Il programma include presentazioni di libri, focus con editori e interventi su generi letterari. Sono previsti due incontri di poesia: il primo giovedì 17 dicembre alle 20:30 presso Prologo e il secondo venerdì 18 dicembre alle 17:30 nella stanzaqudu in piazza Vittoria 17.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "qudulibri, Giovanni Fierro",
+    "fonti": [
+      {
+        "nome": "Let's Go Gorizia (Comune di Gorizia)",
+        "tipo": "ufficiale",
+        "url": "https://letsgo.gorizia.it/events/gorizia-most",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "otello-latina",
+    "titolo": "Otello",
+    "categoria": "teatro",
+    "inizio": "2027-02-04T21:00",
+    "fine": "2027-02-04T22:40",
+    "luogo": "Teatro comunale",
+    "indirizzo": "Viale Umberto I, 41/43, 04100 Latina",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "La tragedia di William Shakespeare messa in scena nella sezione prosa della stagione. Lo spettacolo tratta il tema della gelosia e del destino del generale otello, offrendo una lettura contemporanea della storia dell'adulterio e della morte.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro comunale di Latina",
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "barocco-metropolitano-latina",
+    "titolo": "Barocco metropolitano",
+    "categoria": "concerto",
+    "inizio": "2027-02-05T21:00",
+    "fine": null,
+    "luogo": "Teatro comunale",
+    "indirizzo": "Viale Umberto I, 41/43, 04100 Latina",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento della stagione concertistica che esplora la musica di corte e le melodie popolari attraverso il tema 'Anime di strada'. Il programma offre un percorso attraverso le influenze del Barocco, unendo elementi storici a sensibilità metropolitane.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro comunale di Latina",
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-musica-abita-qui-nuis-acusticpoptrio-cassino",
+    "titolo": "La musica abita qui: NUIS AcusticPopTrio",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T20:00",
+    "fine": null,
+    "luogo": "Caffè Letterario Apeiron",
+    "indirizzo": "Corso della Repubblica 271",
+    "cap": null,
+    "comune": "060019",
+    "frazione": null,
+    "lat": 41.47893,
+    "lon": 13.83544,
+    "coordinateApprossimate": true,
+    "descrizione": "Il NUIS AcusticPopTrio si esibirà in un concerto dedicato ai grandi successi del pop internazionale, con voce femminile, chitarra acustica solista e chitarra classica. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "NUIS AcusticPopTrio",
+    "fonti": [
+      {
+        "nome": "Comune di Cassino - La musica abita qui",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/la-musica-abita-qui-a-cassino-tre-appuntamenti-imperdibili-tra-concerti-magia-del-natale-e-133718-1-946e76864e1dcc6368fd2d3f1bb7f181",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
   }
 ]
