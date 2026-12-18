@@ -698762,5 +698762,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-18",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-reginetta-di-leenane-massa-22-01",
+    "titolo": "La reginetta di Leenane",
+    "categoria": "teatro",
+    "inizio": "2027-01-22T21:00",
+    "fine": "2027-01-25T21:00",
+    "luogo": "Teatro Guglielmi",
+    "indirizzo": "Piazza del Teatro 1, 54100 Massa",
+    "cap": null,
+    "comune": "045010",
+    "frazione": null,
+    "lat": 44.05499,
+    "lon": 10.16134,
+    "coordinateApprossimate": true,
+    "descrizione": "Adattamento del testo di Martin McDonagh con Ambra Angiolini e Ivana Monti. La regia è di Raphael Tobia Vogel e la produzione è del Teatro Franco Parenti. Include un incontro con il pubblico il 23 gennaio alle 18.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Franco Parenti",
+    "fonti": [
+      {
+        "nome": "Teatro Guglielmi (Comune di Massa)",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroguglielmi.it/spettacoli",
+        "consultata": "2026-12-19"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-19",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-cantata-dei-pastori-2026-catania",
+    "titolo": "La cantata dei pastori 2026",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T20:30",
+    "fine": null,
+    "luogo": "Teatro Metropolitan",
+    "indirizzo": "Via Sant'Euplio, 21",
+    "cap": null,
+    "comune": "087015",
+    "frazione": null,
+    "lat": 37.44224,
+    "lon": 15.03593,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione della tradizionale cantata dei pastori. Lo spettacolo si terrà a dicembre nel teatro Metropolitan di Catania. La pagina indica l'orario di inizio ma non fornisce dettagli sul programma interno o sugli artisti coinvolti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Massimo Bellini",
+    "fonti": [
+      {
+        "nome": "Teatro Massimo Bellini di Catania",
+        "tipo": "ufficiale",
+        "url": "https://www.teatromassimobellini.it/eventi/la-cantata-dei-pastori-2026",
+        "consultata": "2026-12-19"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-19",
+    "inseritoDa": "consegna"
   }
 ]
