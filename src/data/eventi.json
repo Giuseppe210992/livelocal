@@ -693459,5 +693459,39 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-18",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodante-2027-canicatti",
+    "titolo": "Capodante 2027",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:59",
+    "fine": "2027-01-01T04:00",
+    "luogo": "Piazza Dante",
+    "indirizzo": "Piazza Dante, Canicattì, AG, Italia",
+    "cap": null,
+    "comune": "084011",
+    "frazione": null,
+    "lat": 37.37176,
+    "lon": 13.83806,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione musicale per il Capodanno organizzata da Radio Sirio con il patrocinio del Comune di Canicattì. L'evento include animazione, effetti speciali e una selezione di musica degli anni '80 e '90 seguita da un DJ set. Rivolto a tutti i cittadini.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Radio Sirio",
+    "fonti": [
+      {
+        "nome": "Comune di Canicattì",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.canicatti.ag.it/it/eventi/capodante-2027",
+        "consultata": "2026-12-18"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-18",
+    "inseritoDa": "consegna"
   }
 ]
