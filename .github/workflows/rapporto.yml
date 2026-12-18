@@ -62,7 +62,10 @@ jobs:
       - name: Scrivi il rapporto
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/rapporto.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+          GSC_CHIAVE: ${{ secrets.GSC_CHIAVE }}
+        run: |
+          node scripts/search-console.mjs || true
+          node scripts/rapporto.mjs | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Pubblica il rapporto e gli avvisi di scadenza
         env:
           GH_TOKEN: ${{ github.token }}

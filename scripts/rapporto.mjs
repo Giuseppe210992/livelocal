@@ -61,6 +61,7 @@ const righe = [
   '**Scadenze**',
   ...conGiorni.map((s) => `- ${s.giorni <= 14 ? '⚠️ ' : ''}${s.nome}: ${s.data} (${s.giorni >= 0 ? `tra ${s.giorni} giorni` : 'SCADUTA'})`),
   '',
+  ...(existsSync('ricerca/search-console.md') ? readFileSync('ricerca/search-console.md','utf8').split('\n') : []),
   '_Generato automaticamente da scripts/rapporto.mjs. Se un numero ti sembra strano, apri Actions su GitHub._',
 ];
 writeFileSync('rapporto.md', righe.join('\n') + '\n');
