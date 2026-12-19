@@ -704944,5 +704944,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-19",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "manzoni-da-favola-roma",
+    "titolo": "Manzoni da favola",
+    "categoria": "bambini",
+    "inizio": "2026-12-19",
+    "fine": null,
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento della rassegna 'Manzoni da favola' programmato per il 19 dicembre 2026. Si tratta di un appuntamento teatrale destinato a un pubblico giovane e familiare, come suggerisce la linea 'da favola' del teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-19"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-19",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "empoli-citta-del-natale-empoli",
+    "titolo": "Empoli, città del Natale",
+    "categoria": "mercatino",
+    "inizio": "2026-11-14",
+    "fine": "2027-01-10",
+    "luogo": "Piazza della Vittoria",
+    "indirizzo": "Empoli",
+    "cap": null,
+    "comune": "048014",
+    "frazione": null,
+    "lat": 43.69853,
+    "lon": 10.94477,
+    "coordinateApprossimate": true,
+    "descrizione": "Kermesse natalizia nel centro storico di Empoli, organizzata dall'Associazione Centro Storico in collaborazione con l'amministrazione comunale. Comprende l'accensione dell'Albero di Natale più grande d'Italia in piazza della Vittoria, proiezioni nella Fabbrica di Natale in piazza Farinata degli Uberti, attrazioni per bambini e nuove location come l'ex Cinema La Perla e l'Antico Ospedale San Giuseppe. Rivolta a famiglie e visitatori di ogni età.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Centro Storico",
+    "fonti": [
+      {
+        "nome": "Corriere Empolese",
+        "tipo": "stampa",
+        "url": "https://corriereempolese.it/inaugurati-gli-eventi-di-empoli-citta-del-natale",
+        "consultata": "2026-12-19"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-19",
+    "inseritoDa": "consegna"
   }
 ]
