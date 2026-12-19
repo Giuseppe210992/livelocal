@@ -703755,5 +703755,72 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-19",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "faust-bologna",
+    "titolo": "Faust",
+    "categoria": "teatro",
+    "inizio": "2026-12-18",
+    "fine": "2026-12-19",
+    "luogo": "Teatro Arena del Sole",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale in scena nel contesto della stagione 2026/2027 di Opera Aperta. La produzione è curata da Teatro Arena del Sole e Teatro delle Moline, proponendo una lettura contemporanea dell'opera classica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Opera Aperta",
+    "fonti": [
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-19"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-19",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "kaos-busto-arsizio",
+    "titolo": "Kaos",
+    "categoria": "teatro",
+    "inizio": "2027-01-23T21:00",
+    "fine": null,
+    "luogo": "Teatro Sociale",
+    "indirizzo": "Via Dante Alighieri, 20",
+    "cap": null,
+    "comune": "012026",
+    "frazione": null,
+    "lat": 45.6062,
+    "lon": 8.84181,
+    "coordinateApprossimate": true,
+    "descrizione": "Uno spettacolo che esamina la fisica quantistica e la sua interazione con la biologia, una disciplina chiamata biologia quantistica. Luca Perri guida il pubblico attraverso i misteri della natura e le certenze sulla realtà. La durata dell'evento è di 100 minuti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 22
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Sociale di Busto Arsizio, Accabadora",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrosociale.it/spettacoli/kaos",
+        "consultata": "2026-12-19"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-19",
+    "inseritoDa": "consegna"
   }
 ]
