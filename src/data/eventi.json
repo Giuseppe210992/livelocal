@@ -700349,5 +700349,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-19",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dopo-la-prova-massa-10-01",
+    "titolo": "Dopo la prova",
+    "categoria": "teatro",
+    "inizio": "2027-01-10T21:00",
+    "fine": null,
+    "luogo": "Teatro Guglielmi",
+    "indirizzo": "Piazza del Teatro 1",
+    "cap": null,
+    "comune": "045010",
+    "frazione": null,
+    "lat": 44.05499,
+    "lon": 10.16134,
+    "coordinateApprossimate": true,
+    "descrizione": "Prima nazionale del teatro di Ingmar Bergman con Gabriele Lavia e Federica Di Martino. Regia di Gabriele Lavia, scene di Carmelo Giammello. Seconda replica dell'evento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Guglielmi (Comune di Massa)",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroguglielmi.it/spettacoli",
+        "consultata": "2026-12-19"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-19",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ruoli-secondari-massa-16-01",
+    "titolo": "Ruoli secondari",
+    "categoria": "teatro",
+    "inizio": "2027-01-16T21:00",
+    "fine": null,
+    "luogo": "Teatro Guglielmi",
+    "indirizzo": "Piazza del Teatro 1",
+    "cap": null,
+    "comune": "045010",
+    "frazione": null,
+    "lat": 44.05499,
+    "lon": 10.16134,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo diretto da Ferzan Ozpetek con Tosca D'Aquino, Luciano Scarpa e Erik Tonelli. Si svolgerà per tre sere consecutive a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Guglielmi (Comune di Massa)",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroguglielmi.it/spettacoli",
+        "consultata": "2026-12-19"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-19",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ruoli-secondari-massa-17-01",
+    "titolo": "Ruoli secondari",
+    "categoria": "teatro",
+    "inizio": "2027-01-17T21:00",
+    "fine": null,
+    "luogo": "Teatro Guglielmi",
+    "indirizzo": "Piazza del Teatro 1",
+    "cap": null,
+    "comune": "045010",
+    "frazione": null,
+    "lat": 44.05499,
+    "lon": 10.16134,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Guglielmi, Massa, 17/01. Spettacolo diretto da Ferzan Ozpetek con Tosca D'Aquino, Luciano Scarpa e Erik Tonelli. Si svolgerà per tre sere consecutive a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Guglielmi (Comune di Massa)",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroguglielmi.it/spettacoli",
+        "consultata": "2026-12-19"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-19",
+    "inseritoDa": "consegna"
   }
 ]
