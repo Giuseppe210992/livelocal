@@ -1,0 +1,81 @@
+Consegna auto-2026-12-19-2257.txt: 80 eventi letti, 26 validi, 54 scartati.
+  ok   2026-12-25 organ Presepe Vivente di Panettieri
+  ok   2027-01-01 organ Presepe Vivente di Panettieri
+  ok   2026-12-20 organ Cosplay & Comics Day – Christmas Edition
+  ok   2026-12-20 organ Il Barattolino di Natale
+  ok   2026-12-20 organ Alla scoperta del nuovo Villaggio Scolastico
+  ok   2026-12-28 organ Serata delle assegnazioni delle borse di studio
+  ok   2026-12-18 organ Mostra '1336. Dalla selva alla luce. Dante, la Commedia e il
+  ok   2026-12-20 organ Il Natale dei Mercanti di Qualità
+  ok   2026-12-19 organ Apertura Sala dei Teatini
+  ok   2026-12-19 organ Presentazione della prima monografia 'La casa e la chiesa de
+  ok   2026-12-18 organ Inaugurazione della Stagione del Teatro Municipale con l'ope
+  ok   2026-12-20 organ A teatro con mamma e papà con lo spettacolo 'Scrooge e il Na
+  ok   2026-12-20 organ Rido sogno e volo con lo spettacolo 'Che fine ha fatto Babbo
+  ok   2026-12-19 organ Consegna chiavi alloggi ristrutturati e scambio auguri di Na
+  ok   2026-12-17 organ La magia del Natale illumina Villa delle Tortore
+  ok   2026-12-23 organ Sfilata de La Banda Musicale Isola di Ponza
+  ok   2026-12-19 organ Siamo Piccolo Principe
+  ok   2026-12-20 organ Christmas Party
+  ok   2026-12-19 organ Il Signor Rock Teller – Note a piè di pagina
+  ok   2026-12-20 organ Inaugurazione Presepe Vivente
+  ok   2026-12-19 organ Scintille di Note
+  ok   2026-12-20 organ Pranzo dell’anziano
+  ok   2026-12-20 organ Momento conviviale a Eue della Pro Loco
+  ok   2026-12-20 organ Presentazione del libro “LA DONNA BIONDA NELLA PORTA DI LUCE
+  ok   2026-12-20 organ Spettacolo di cabaret magico
+  ok   2026-12-20 organ Avventura con i dinosauri
+  KO   Natale in Villa Corvini → già finito
+  KO   Accensione dell'Albero di Natale e delle Luminarie → già finito
+  KO   Concerto di Natale → doppione di un evento già presente (stesso titolo e data)
+  KO   Cosplay & Comics Day – Christmas Edition → doppione di «Cosplay & Comics Day – Christmas Edition» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Evento cosplay → descrizione troppo corta (minimo 60 caratteri)
+  KO   Villaggio di Babbo Natale → la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Latin Dance in Christmas! → la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Grande Tombolata del Natale Solidale → la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Villaggio di Babbo Natale → la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Degustazione di maccheroni al sugo → la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza; descrizione troppo corta (minimo 60 caratteri)
+  KO   Bezz Bizz live music → descrizione troppo corta (minimo 60 caratteri)
+  KO   Il Gusto del Vivere → già finito
+  KO   Concerto dell’Immacolata → già finito
+  KO   Se la generazione Z interpreta la storia con 'Beppe Severgni → già finito
+  KO   Mostra '1336. Dalla selva alla luce. Dante, la Commedia e il → doppione di «Mostra '1336. Dalla selva alla luce. Dante, la Commedia e il Codice Landiano'» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Stagione Opera del Teatro Municipale con 'Siberia' → doppione di «Inaugurazione della Stagione del Teatro Municipale con l'opera 'Siberia'» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   A teatro con mamma e papà con 'Scrooge e il Natale' → doppione di «A teatro con mamma e papà con lo spettacolo 'Scrooge e il Natale'» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Rido sogno e volo con 'Che fine ha fatto Babbo Natale?' → doppione di «Rido sogno e volo con lo spettacolo 'Che fine ha fatto Babbo Natale?'» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto di Santa Lucia 'Il pranzo è servito' → già finito
+  KO   Mostra 'Le carte piacentine. Simboli e Storia' → già finito
+  KO   Creare → già finito; doppione di un evento già presente (stesso titolo e data); doppione di «Creare» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Mosso Festival → già finito
+  KO   A/mano Market Xmas Edition → già finito; doppione di «A/Mano market» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Manufatto → già finito
+  KO   City tour e Speciale Santa Lucia → già finito
+  KO   Concerto natalizio → già finito
+  KO   Inaugurazione Spazio gi.Ga → già finito
+  KO   Rassegna teatrale ISOLA NATALE → doppione di «Rassegna teatrale "Isola Natale" - Cuore di Ponza» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Rassegna teatrale ISOLA NATALE → doppione di «Rassegna teatrale "Isola Natale" - Concepito a Ponza» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   XXXV Saggio musicale di Natale della scuola di pianoforte → doppione di un evento già presente (stesso titolo e data); doppione di «XXXV Saggio Musicale di Natale della Scuola di Pianoforte» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Nati per Leggere → già finito
+  KO   Memoria, pace e futuro → già finito
+  KO   Superga e Torino nella magia del Natale → già finito; doppione di un evento già presente (stesso titolo e data)
+  KO   Cerimonia di Commemorazione dei Caduti → già finito
+  KO   Cerimonia di Commemorazione dei Caduti → già finito
+  KO   Cerimonia di Commemorazione dei Caduti → già finito
+  KO   Cerimonia di Commemorazione dei Caduti → già finito
+  KO   Cerimonia di Commemorazione dei Caduti → già finito
+  KO   La magica e avvincente storia dello Zero in Matematica → già finito
+  KO   Convegno per docenti, educatori e operatori scolastici → già finito
+  KO   Controvento. In cammino verso casa → già finito
+  KO   Laboratorio di Natale in Biblioteca! → già finito
+  KO   Concerto di Natale a Rolo → già finito
+  KO   Filofilò – Laboratorio di cucito creativo → già finito
+  KO   Cena solidale di comunità → la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Luce Carnale → inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Il gusto del Natale → la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Da una bomba e dall’amore → già finito; la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   La sarta della mina → già finito; la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Giornata della Prevenzione del Tumore al Seno → già finito
+  KO   Giornata della Prevenzione del Tumore al Seno → comune non trovato: Cerasa (PU); già finito
+  KO   Cena Solidale → già finito
+  KO   Capodanno in Piazza → doppione di un evento già presente (stesso titolo e data)
+  KO   David Gulley & The Cleveland Chorale → già finito; descrizione troppo corta (minimo 60 caratteri)
