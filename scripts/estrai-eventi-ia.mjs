@@ -262,9 +262,10 @@ const PER_GIRO_COMUNI = Number(opz('--comuni') && /^\d+$/.test(opz('--comuni')) 
 const modalitaPortali = args.includes('--portali');
 const fileStatoPortali = 'ricerca/portali-stato.json'; // per ogni comune: ultimo controllo della pagina del portale e impronta del contenuto
 const statoPortali = existsSync(fileStatoPortali) ? JSON.parse(readFileSync(fileStatoPortali, 'utf8')) : {};
-const modalitaRicerca = args.includes('--ricerca');
+const modalitaBiglietti = args.includes('--biglietti'); // come --ricerca, ma le domande puntano ai siti di biglietti e ai teatri/locali; la ricerca la fa FreeLLMAPI, non noi (nessuna lettura diretta dei siti)
+const modalitaRicerca = args.includes('--ricerca') || modalitaBiglietti;
 const modalitaFacebook = args.includes('--facebook'); // post pubblici di pagine Facebook letti da scripts/leggi-facebook-apify.mjs (file temporaneo)
-const fileStatoRicerca = 'ricerca/ricerca-stato.json'; // per ogni comune: ultima ricerca web e quanti eventi ha dato
+const fileStatoRicerca = modalitaBiglietti ? 'ricerca/biglietti-stato.json' : 'ricerca/ricerca-stato.json'; // per ogni comune: ultima ricerca web e quanti eventi ha dato
 const statoRicerca = existsSync(fileStatoRicerca) ? JSON.parse(readFileSync(fileStatoRicerca, 'utf8')) : {};
 
 const slugComune = (c) => c.slug;
@@ -578,7 +579,10 @@ async function preparaRicerca(quanti) {
     const sigla = siglaDi.get(c.provincia) ?? '';
     const pagine = new Map();
     const nomeNorm = norm(c.nome);
-    for (const q of [`eventi serate musica dal vivo ${c.nome} ${sigla} ${dataTesto}`, `${c.nome} evento serata locale pub ${mese} ${OGGI.slice(0, 4)} facebook instagram`]) {
+    const domande = modalitaBiglietti
+      ? [`eventi biglietti ${c.nome} ${sigla} ${dataTesto} eventbrite ticketone vivaticket`, `${c.nome} concerto spettacolo teatro biglietti ${mese} ${OGGI.slice(0, 4)} acquista`]
+      : [`eventi serate musica dal vivo ${c.nome} ${sigla} ${dataTesto}`, `${c.nome} evento serata locale pub ${mese} ${OGGI.slice(0, 4)} facebook instagram`];
+    for (const q of domande) {
       nQuery++;
       const r = await cercaWeb(q);
       if (r.errore) { console.log(`  ricerca «${q.slice(0, 50)}…»: ${r.errore}`); if (/401|403|raggiungibile/.test(r.errore)) return out; continue; }
@@ -648,7 +652,7 @@ function preparaFacebook() {
 let elenco;
 if (modalitaFacebook) elenco = preparaFacebook();
 else if (modalitaPortali) elenco = await preparaPortali(/^\d+$/.test(opz('--portali') ?? '') ? Number(opz('--portali')) : Number(process.env.COMUNI_PORTALI_PER_GIRO || 60));
-else if (modalitaRicerca) elenco = await preparaRicerca(/^\d+$/.test(opz('--ricerca') ?? '') ? Number(opz('--ricerca')) : Number(process.env.COMUNI_RICERCA_PER_GIRO || 25));
+else if (modalitaRicerca) elenco = await preparaRicerca(/^\d+$/.test(opz(modalitaBiglietti ? '--biglietti' : '--ricerca') ?? '') ? Number(opz(modalitaBiglietti ? '--biglietti' : '--ricerca')) : Number(process.env.COMUNI_RICERCA_PER_GIRO || 25));
 else if (modalitaLocali) elenco = await preparaLocali(Number(process.env.LOCALI_PER_GIRO || 80));
 else if (modalitaComuni) elenco = await preparaComuni(PER_GIRO_COMUNI);
 else if (htmlLocale) elenco = [{ url: urlLocale, nome: 'Pagina di prova', tipo: 'ufficiale', dettagli: false, codiceComune: process.env.TEST_CODICE, hash: process.env.TEST_HASH }];

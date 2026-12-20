@@ -15,3 +15,6 @@
 **Prima prova**: Actions → «Estrai eventi dalle biglietterie» → Run workflow (prova attiva, 10 comuni): mostra cosa troverebbe senza salvare.
 
 **Prova del 20/12/2026 su GitHub:** Eventbrite ha risposto **HTTP 405** a tutte le richieste dai server di GitHub (blocco anti-bot: da un normale browser la pagina si apre). Non si aggira (niente proxy «stealth» né finti browser): lo script ora si ferma al primo 405. Quindi il giro per Eventbrite per ora non produce eventi. Strade ufficiali: l'API Discovery di Ticketmaster (chiave gratuita su developer.ticketmaster.com, Italia inclusa) o accordi diretti con i siti. TicketOne non ha un'API pubblica.
+
+## Via FreeLLMAPI (21/12/2026)
+Eventbrite risponde 405 ai server di GitHub, quindi la lettura diretta non funziona e **non si aggira**. Alternativa: `node scripts/estrai-eventi-ia.mjs --biglietti N` (flusso «Estrai eventi con la ricerca web», modo `biglietti`). Le domande per comune puntano a Eventbrite, TicketOne, Vivaticket, teatri e locali; la ricerca la fa FreeLLMAPI (Exa, Firecrawl, Linkup), noi non apriamo quei siti. Valgono gli stessi controlli anti-invenzione della ricerca web (frase citata nella pagina, comune nominato, eventi passati scartati). Limite: arrivano solo estratti delle pagine, quindi la resa è più bassa. Stato in `ricerca/biglietti-stato.json`.

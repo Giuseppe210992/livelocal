@@ -21,7 +21,7 @@ on:
       modo:
         description: 'Cosa leggere: ricerca (ricerca web) oppure portali (pagine dei portali di eventi per comune)'
         type: choice
-        options: [portali, ricerca]
+        options: [portali, ricerca, biglietti]
         default: portali
       comuni:
         description: 'Quanti comuni in questo giro'
