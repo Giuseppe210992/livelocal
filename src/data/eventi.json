@@ -712059,5 +712059,72 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-20",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tra-corde-e-anima-trani",
+    "titolo": "Tra Corde E Anima",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T21:00",
+    "fine": "2026-12-27T23:00",
+    "luogo": "Palazzo delle Arti Beltrani",
+    "indirizzo": "Via Giovanni Beltrani, 51",
+    "cap": null,
+    "comune": "110009",
+    "frazione": null,
+    "lat": 41.2393,
+    "lon": 16.38961,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del ciclo Natale ad Arte 2026 che unisce la voce di Roberta Gentile alla chitarra di Michele Liso. Il repertorio spazia dal soul e jazz al flamenco e alla canzone d'autore italiana. L'artista propone riletture di Ornella Vanoni, Pino Daniele, Lucio Dalla e brani tratti dal suo album Chimera.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Trani",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-tra-corde-e-anima-trani-bt",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-libro-il-giorno-della-capra-trani",
+    "titolo": "Presentazione del libro Il giorno della capra",
+    "categoria": "conferenza",
+    "inizio": "2026-12-29T18:00",
+    "fine": "2026-12-29T20:00",
+    "luogo": "Palazzo delle Arti Beltrani",
+    "indirizzo": "Via Giovanni Beltrani, 51",
+    "cap": null,
+    "comune": "110009",
+    "frazione": null,
+    "lat": 41.2393,
+    "lon": 16.38961,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro della rassegna Salotti Letterari dedicato al romanzo di Pier Fabrizio Buompastore. Il romanzo affronta temi come l'invisibilità sociale e l'amicizia attraverso una storia ambientata tra Roma e la Puglia. Dialogano con l'autore la giornalista Mariangela Pollonio, l'attore Raffaele Braia e l'editore Andrea Ponticelli.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Palazzo delle Arti Beltrani",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Trani",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-presentazione-del-libro-il-giorno-della-capra-trani-bt",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
   }
 ]
