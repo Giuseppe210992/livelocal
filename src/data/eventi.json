@@ -713352,5 +713352,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-20",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gran-gala-di-capodanno-venaria-reale",
+    "titolo": "Gran Galà Di Capodanno",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:00",
+    "fine": "2027-01-01T00:00",
+    "luogo": "Teatro Concordia",
+    "indirizzo": "Corso Puccini, 10078 Venaria Reale (TO)",
+    "cap": null,
+    "comune": "001292",
+    "frazione": null,
+    "lat": 45.14091,
+    "lon": 7.61898,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento di Capodanno con inizio dell'accoglienza alle 21:00 e spettacolo di Gennaro Calabrese previsto per le 22:00. Il programma include un one man show con imitazioni, musica e monologhi, seguito da un brindisi con l'artista e buffet. La serata si conclude con la festa di benvenuto al nuovo anno accompagnata dalla musica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Concordia Venaria Reale",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Venaria Reale",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-gran-gala-di-capodanno-venaria-reale-to",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "in-un-canto-la-lunga-storia-d-una-fugace-favilla-partinico",
+    "titolo": "In un canto. La lunga storia d'una fugace favilla",
+    "categoria": "teatro",
+    "inizio": "2026-12-20T18:00",
+    "fine": "2026-12-20T20:00",
+    "luogo": "Partinico",
+    "indirizzo": "Partinico (PA)",
+    "cap": null,
+    "comune": "082054",
+    "frazione": null,
+    "lat": 38.02495,
+    "lon": 13.06494,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Filo Sottile in programma domenica 20 dicembre 2026. La pagina indica l'evento come in calendario ma non riporta dettagli sul luogo specifico oltre al riferimento al comune di Partinico, né sul contenuto programmatico oltre al titolo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Filo Sottile",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Partinico",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/sicilia/palermo/partinico",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "reggio-emilia-banff-mountain-film-festival-2027-abbiategrasso",
+    "titolo": "Reggio Emilia - Banff Mountain Film Festival 2027",
+    "categoria": "mostra",
+    "inizio": "2027-02-16T20:00",
+    "fine": "2027-02-16T22:00",
+    "luogo": "Cinema Alcorso",
+    "indirizzo": "Corso San Pietro - 20081 Abbiategrasso (MI) - Italia",
+    "cap": null,
+    "comune": "015002",
+    "frazione": null,
+    "lat": 45.3819,
+    "lon": 8.89543,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione della 15ª edizione del Banff Centre Mountain Film Festival, che include un programma di film selezionati per il grande schermo. La tappa di Abbiategrasso è parte del tour italiano che si snoda dal 15 febbraio al 17 marzo. I biglietti sono acquistabili esclusivamente online o presso i punti vendita autorizzati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "BANFF Mountain Film Festival World Tour ITALY",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Abbiategrasso",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-reggio-emilia-banff-mountain-film-festival-abbiategrasso-mi",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
   }
 ]
