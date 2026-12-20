@@ -711993,5 +711993,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-20",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-vivente-di-villa-ficana-macerata",
+    "titolo": "Presepe Vivente di Villa Ficana",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-26",
+    "fine": "2026-12-26",
+    "luogo": "Villa Ficana",
+    "indirizzo": "Macerata",
+    "cap": null,
+    "comune": "043023",
+    "frazione": null,
+    "lat": 43.30328,
+    "lon": 13.45191,
+    "coordinateApprossimate": true,
+    "descrizione": "XIX edizione della manifestazione del Presepe Vivente promossa dall'Associazione Culturale Santa Croce. L'appuntamento è previsto per le ore 15:30 con ingresso libero per tutti i visitatori.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Santa Croce",
+    "fonti": [
+      {
+        "nome": "Comune di Macerata",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.macerata.it/tipi_evento/evento-sociale",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-gaeta-concerti-e-festa-di-san-silvestro-gaeta",
+    "titolo": "Capodanno a Gaeta: concerti e festa di San Silvestro",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:30",
+    "fine": null,
+    "luogo": "Piazza della Libertà e Molo Sanità",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione della notte di San Silvestro divisa tra due location: in Piazza della Libertà si apre con dj set e Black Ball Boogie, seguiti dal brindisi di mezzanotte e dal concerto della Paolo Belli Big Band. Al Molo Sanità, parallelamente, si svolge un palco elettronico con le selezioni di Mauro Marino e dj locali. L'evento è gratuito e aperto al pubblico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Gaeta",
+    "fonti": [
+      {
+        "nome": "Gaeta.it",
+        "tipo": "stampa",
+        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
   }
 ]
