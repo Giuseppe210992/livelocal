@@ -13,3 +13,5 @@
 **Altri siti (da fare)**: TicketOne e Vivaticket hanno pagine evento con dati strutturati, ma l'elenco per città non è stabile (ho provato `ticketone.it/city/bologna-1/` e la ricerca di Vivaticket: 404). Serve partire dalle loro sitemap (TicketOne: `/staticsite/sitemap/ITT/sitemapindex_it.xml`), che sono enormi: da fare in un secondo passo, a piccoli lotti.
 
 **Prima prova**: Actions → «Estrai eventi dalle biglietterie» → Run workflow (prova attiva, 10 comuni): mostra cosa troverebbe senza salvare.
+
+**Prova del 20/12/2026 su GitHub:** Eventbrite ha risposto **HTTP 405** a tutte le richieste dai server di GitHub (blocco anti-bot: da un normale browser la pagina si apre). Non si aggira (niente proxy «stealth» né finti browser): lo script ora si ferma al primo 405. Quindi il giro per Eventbrite per ora non produce eventi. Strade ufficiali: l'API Discovery di Ticketmaster (chiave gratuita su developer.ticketmaster.com, Italia inclusa) o accordi diretti con i siti. TicketOne non ha un'API pubblica.

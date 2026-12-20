@@ -113,7 +113,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       try {
         const r = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Language': 'it' }, signal: AbortSignal.timeout(25000) });
         if (r.status === 404) { stato[k] = { ultima: OGGI, esito: 'assente' }; continue; }
-        if (!r.ok) { righe.push(`${c.nome}: HTTP ${r.status}`); if (r.status === 429 || r.status === 403) { righe.push('Il sito chiede di rallentare: mi fermo.'); break; } continue; }
+        if (!r.ok) { righe.push(`${c.nome}: HTTP ${r.status}`); if ([429, 403, 405].includes(r.status)) { righe.push('Il sito chiede di rallentare: mi fermo.'); break; } continue; }
         const tutti = eventiDaHtml(await r.text()), buoni = [];
         for (const e of tutti) { const b = aBlocco(e, c, p, sito); if (b) buoni.push(b); }
         blocchi.push(...buoni); fatti++;
