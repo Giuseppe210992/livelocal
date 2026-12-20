@@ -712126,5 +712126,39 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-20",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mgz-live-bigliettini-2027-raindogs-house-savona",
+    "titolo": "MGZ live Bigliettini 2027 - Raindogs House",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T22:00",
+    "fine": "2027-01-01T00:00",
+    "luogo": "Raindogs House",
+    "indirizzo": "Piazza Pippo Rebagliati, 9r",
+    "cap": null,
+    "comune": "009056",
+    "frazione": null,
+    "lat": 44.33596,
+    "lon": 8.42357,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo live di Mauro Guazzotti, in arte MGZ, con la sua Buru-Crew. L'artista, figura di culto dell'underground italiano, propone una performance che fonde musica elettronica, teatro d'avanguardia e ironia surreale. Il concerto include le previsioni dell'anno nuovo per gli spettatori.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Raindogs House",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Savona",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-mgz-live-bigliettini-2027-raindogs-house-savona-sv",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
   }
 ]
