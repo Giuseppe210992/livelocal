@@ -713086,5 +713086,138 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-20",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natalent-2026-pescina",
+    "titolo": "Natalent 2026",
+    "categoria": "teatro",
+    "inizio": "2026-12-21T18:00",
+    "fine": null,
+    "luogo": "Teatro San Francesco",
+    "indirizzo": "Pescina",
+    "cap": null,
+    "comune": "066069",
+    "frazione": null,
+    "lat": 42.01043,
+    "lon": 13.64592,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata teatrale ospitata dal Teatro San Francesco di Pescina. L'evento, intitolato Natalent 2026, coinvolge gli studenti in una performance prevista per il 21 dicembre alle ore 18.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "notizie.it L'Aquila",
+        "tipo": "stampa",
+        "url": "https://laquila.notizie.it/eventi",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "madame-bologna",
+    "titolo": "Madame",
+    "categoria": "teatro",
+    "inizio": "2026-12-19",
+    "fine": "2026-12-20",
+    "luogo": "Estragon Club",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo del Disincanto Tour. Si svolge dal 19 al 20 dicembre 2026 all'Estragon Club.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Estragon Club",
+    "fonti": [
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-teatro-da-favola-roma",
+    "titolo": "Un teatro da favola",
+    "categoria": "teatro",
+    "inizio": "2026-12-20",
+    "fine": "2026-12-20",
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento teatrale programmato per il 20 dicembre 2026. La pagina elenca l'appuntamento senza ulteriori dettagli sul programma o sugli artisti. Si tratta di una performance o rappresentazione legata alla sezione Manzoni eventi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Manzoni Roma",
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sei-re-rivoli",
+    "titolo": "Sei Re",
+    "categoria": "teatro",
+    "inizio": "2027-02-07T16:30",
+    "fine": null,
+    "luogo": "Teatro Don Bosco",
+    "indirizzo": "Via Stupinigi 1",
+    "cap": null,
+    "comune": "001219",
+    "frazione": null,
+    "lat": 45.06705,
+    "lon": 7.52328,
+    "coordinateApprossimate": true,
+    "descrizione": "Replica pomeridiana del musical allestito dalla compagnia dell'oratorio. L'ingresso è accessibile con biglietto intero oppure a tariffa ridotta per i più piccoli.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "GO Musical",
+    "fonti": [
+      {
+        "nome": "Go Grugliasco Oratorio",
+        "tipo": "organizzatore",
+        "url": "https://www.grugliascooratorio.it/spettacolo-2025-2026",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
   }
 ]
