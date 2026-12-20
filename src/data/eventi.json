@@ -712160,5 +712160,931 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-20",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-natale-e-pista-di-pattinaggio-santena",
+    "titolo": "Villaggio di Natale e pista di pattinaggio",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-10",
+    "luogo": "Piazza Aimerito",
+    "indirizzo": "Santena",
+    "cap": null,
+    "comune": "001257",
+    "frazione": null,
+    "lat": 44.94422,
+    "lon": 7.78273,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Villaggio di Natale a Santena offre una pista di pattinaggio sul ghiaccio, giostre e attrazioni per grandi e piccoli. L'inaugurazione è avvenuta con un'esibizione dell'Ice Club Torino. L'iniziativa è aperta al pubblico per l'intera durata del periodo natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Santena",
+    "fonti": [
+      {
+        "nome": "@comunesantena",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgrkOStjTxC",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sorrento-soul-a-night-with-mario-biondi-sorrento",
+    "titolo": "Sorrento Soul: A Night with Mario Biondi",
+    "categoria": "concerto",
+    "inizio": "2026-12-22T21:30",
+    "fine": null,
+    "luogo": "Piazza Torquato Tasso",
+    "indirizzo": "Sorrento",
+    "cap": null,
+    "comune": "063080",
+    "frazione": null,
+    "lat": 40.61726,
+    "lon": 14.38104,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Mario Biondi in piazza Torquato Tasso. L'evento è parte del cartellone natalizio promosso dal Comune di Sorrento e si svolgerà con ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sorrento",
+    "fonti": [
+      {
+        "nome": "@comunesorrento",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhIUBvhsnav",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-natale-sorrento",
+    "titolo": "Villaggio di Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-23",
+    "fine": null,
+    "luogo": "Agumeto di Villa Fiorentino",
+    "indirizzo": "Sorrento",
+    "cap": null,
+    "comune": "063080",
+    "frazione": null,
+    "lat": 40.61726,
+    "lon": 14.38104,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa natalizia aperta ai bambini che si terrà nell'agrumeto che circonda Villa Fiorentino. L'evento è organizzato da Fondazione Sorrento, Comune di Sorrento e altre associazioni locali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Sorrento, Comune di Sorrento, Federalberghi Penisola Sorrentina, Associazione Ristoratori Penisola Sorrentina",
+    "fonti": [
+      {
+        "nome": "@comunesorrento",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDbQIHMKRx",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rassegna-soave-sia-il-vento-cosi-se-fan-tutti-sorrento",
+    "titolo": "Rassegna \"Soave sia il Vento – Così… se fan tutti!\"",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T18:30",
+    "fine": null,
+    "luogo": "Chiesa dei Servi di Maria",
+    "indirizzo": "Sorrento",
+    "cap": null,
+    "comune": "063080",
+    "frazione": null,
+    "lat": 40.61726,
+    "lon": 14.38104,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento musicale con brani di Gaetano Panariello eseguiti dal Coro di voci bianche del Conservatorio San Pietro a Majella, dal Coro Exultate e dall'Ensemble San Pietro a Majella. Ingresso libero fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Pietà de' Turchini, Venerabile Congregazione dei Servi di Maria",
+    "fonti": [
+      {
+        "nome": "@comunesorrento",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dg9yUmYMT4D",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "epifania-in-compagnia-a-stra-stra",
+    "titolo": "Epifania in compagnia a Stra",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T15:30",
+    "fine": null,
+    "luogo": "Spazio Extra – Piazza Marconi",
+    "indirizzo": "Piazza Marconi",
+    "cap": null,
+    "comune": "027039",
+    "frazione": null,
+    "lat": 45.41045,
+    "lon": 12.03082,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di festa per concludere le festività natalizie con la tradizionale tombolata dell'Epifania. L'evento è accompagnato da bagigi e cioccolata calda. Alle 18:00 si terrà la premiazione del concorso «Stra si fa bella». L'iniziativa è gratuita e aperta a tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Stra, Commercianti di Stra",
+    "fonti": [
+      {
+        "nome": "@comunestra",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhFQl-Mhipq",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-nella-chiesa-parrocchiale-di-paluello-stra",
+    "titolo": "Concerto nella chiesa parrocchiale di Paluello",
+    "categoria": "concerto",
+    "inizio": "2027-01-16",
+    "fine": null,
+    "luogo": "Chiesa parrocchiale di Paluello",
+    "indirizzo": "Paluello",
+    "cap": null,
+    "comune": "027039",
+    "frazione": null,
+    "lat": 45.41045,
+    "lon": 12.03082,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in programma alla vigilia della ricorrenza di Sant’Antonio Abate, patrono della frazione di Paluello. Chiude il calendario delle iniziative natalizie del Comune di Stra.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Stra",
+    "fonti": [
+      {
+        "nome": "@comunestra",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dg7hxvtFvOW",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-a-limiti-la-musica-incontra-la-tradizione-spello",
+    "titolo": "Concerto di Natale: a Limiti la musica incontra la tradizione",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T18:30",
+    "fine": null,
+    "luogo": "Chiesa di Santa Croce – Limiti di Spello",
+    "indirizzo": "Spello",
+    "cap": null,
+    "comune": "054050",
+    "frazione": null,
+    "lat": 43.00472,
+    "lon": 12.66562,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Coro dell'Associazione Musicale Properzio, diretto dal maestro Mauro Presazzi, esegue un concerto corale natalizio. L'appuntamento fa parte del calendario degli eventi di Natale a Spello.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Musicale Properzio",
+    "fonti": [
+      {
+        "nome": "@comunespello",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhGSw0wKjjs",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "vestigia-francisci-presentazione-del-volume-sul-fondo-antico-della-bib-spello",
+    "titolo": "Vestigia Francisci: presentazione del volume sul fondo antico della Biblioteca",
+    "categoria": "conferenza",
+    "inizio": "2026-12-20T16:30",
+    "fine": null,
+    "luogo": "Sala dell'Editto – Palazzo Comunale",
+    "indirizzo": "Spello",
+    "cap": null,
+    "comune": "054050",
+    "frazione": null,
+    "lat": 43.00472,
+    "lon": 12.66562,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del volume \"Vestigia Francisci\" dedicato al patrimonio librario antico della Biblioteca comunale di Spello. Interverranno la curatrice Monica Miceli e la storica Sabina Guiducci, con la modera di Giovanna Santini. A seguire è prevista una visita guidata al fondo antico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Spello",
+    "fonti": [
+      {
+        "nome": "@comunespello",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhGId_0qfX_",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "kids-work-2026-il-viaggio-del-seme-spello",
+    "titolo": "Kids@Work 2026: Il viaggio del seme",
+    "categoria": "bambini",
+    "inizio": "2026-12-30T10:00",
+    "fine": "2026-12-30T17:00",
+    "luogo": "Sala Polivalente – Piazza della Repubblica",
+    "indirizzo": "Spello",
+    "cap": null,
+    "comune": "054050",
+    "frazione": null,
+    "lat": 43.00472,
+    "lon": 12.66562,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio sulla biodiversità agricola per bambini dai 6 ai 10 anni a cura di Valentina Dugo. Attraverso giochi e la scrittura di un diario, i partecipanti scopriranno le trasformazioni delle piante. L'evento include una visita guidata alla Villa dei Mosaici di Spello. L'ingresso è gratuito con prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunespello",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhGBms-iM-z",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pomeriggio-di-magia-natalizia-taranto",
+    "titolo": "Pomeriggio di magia natalizia",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-20T16:00",
+    "fine": "2026-12-20T23:00",
+    "luogo": "Via Liguria",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di intrattenimento natalizio a Taranto. Il programma include fontane danzanti, arte, musica e colori. È un evento pensato per il divertimento di adulti e bambini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Taranto",
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhItVRWvw03",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "inaugurazione-albero-di-natale-a-lama-taranto",
+    "titolo": "Inaugurazione albero di Natale a Lama",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-20T10:00",
+    "fine": "2026-12-20T13:00",
+    "luogo": "Piazzetta Regina Pacis",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione dell'albero di Natale e shooting fotografico a Lama. La mattinata è dedicata alla condivisione e all'atmosfera natalizia per grandi e piccini. L'evento permette di immortalare la magia delle feste.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Taranto",
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhIcuVAEmrP",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giardino-musicale-in-movimento-taranto",
+    "titolo": "Giardino musicale in movimento",
+    "categoria": "concerto",
+    "inizio": "2026-12-22T17:00",
+    "fine": "2026-12-22T20:00",
+    "luogo": "Borgo",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo itinerante della Takabum Street Band nel Borgo di Taranto. Il gruppo presenta fiati, percussioni, funk, swing e ska. Lo show include improvvisazioni comico-musicali ed è parte del programma natalizio del Comune.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Taranto",
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhIAoWOCBVb",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-pianoforte-per-taranto-taranto",
+    "titolo": "Un pianoforte per Taranto",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T10:00",
+    "fine": null,
+    "luogo": "Piazza Maria Immacolata",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa musicale con pianoforte in Piazza Maria Immacolata. È organizzata dall'Accademia Pianistica Chrysalis per accompagnare i passanti con la musica durante le festività. L'appuntamento offre un momento di bellezza e musica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Accademia Pianistica Chrysalis",
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhGPWHMiTFI",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "happy-days-christmas-camp-taranto",
+    "titolo": "Happy Days Christmas Camp",
+    "categoria": "bambini",
+    "inizio": "2026-12-28T09:30",
+    "fine": "2027-01-05T12:30",
+    "luogo": "Centro della Cultura per l’Infanzia Acclavio Kids",
+    "indirizzo": "Via Pisa 14",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Camp estivo per bambini dai 6 ai 10 anni durante le vacanze natalizie. Il programma include letture, giochi e laboratori creativi. L'obiettivo è favorire la socializzazione e aiutare i genitori a conciliare lavoro e figli. I moduli vanno compilati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Taranto",
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhFkn6BBxm8",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "supercoppa-women-roma-juventus-taranto",
+    "titolo": "Supercoppa Women Roma Juventus",
+    "categoria": "sport",
+    "inizio": "2027-01-10T15:00",
+    "fine": null,
+    "luogo": "Stadio Erasmo Iacovone",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro di calcio tra Roma e Juventus valido per la Supercoppa Women. È il primo trofeo dell'anno a Taranto, che sarà Capitale Mediterranea dello Sport nel 2027. I biglietti sono in vendita a partire da 1 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 1
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDpWdfCCxB",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-al-parco-della-gioia-taranto",
+    "titolo": "Natale al Parco della Gioia",
+    "categoria": "bambini",
+    "inizio": "2026-12-20T10:30",
+    "fine": "2026-12-20T13:00",
+    "luogo": "Parco della Gioia",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento natalizio a Talsano dedicato alle famiglie. La mattinata è caratterizzata da allegria, condivisione e atmosfera festosa. È un momento per la comunità per rendere speciale il Natale nella città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Taranto",
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDcCDkCOQ-",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ciclo-di-tombolate-paolo-vi-taranto",
+    "titolo": "Ciclo di tombolate - Paolo VI",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-20T11:00",
+    "fine": null,
+    "luogo": "Parrocchia S. Maria del Galeso",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Tombolata natalizia tradizionale nel quartiere Paolo VI. L'evento promuove divertimento e socialità tra generazioni. È un momento di festa in clima gioioso durante le festività.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Taranto",
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDb4OviFk8",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-all-oratorio-tamburi-taranto",
+    "titolo": "Natale all'Oratorio - Tamburi",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-20T16:00",
+    "fine": "2026-12-20T19:00",
+    "luogo": "Chiesa S.S. Angeli Custodi",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento natalizio nel quartiere Tamburi dedicato a bambini e adulti. L'evento promuove gioia, condivisione e spirito di comunità. È un pomeriggio di convivialità in atmosfera festosa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Taranto",
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDbweDCJf3",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "grande-orchestra-di-fiati-santa-cecilia-taranto",
+    "titolo": "Grande Orchestra di Fiati Santa Cecilia",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T19:30",
+    "fine": null,
+    "luogo": "Piazza Carmine",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della Grande Orchestra di Fiati Santa Cecilia Città di Taranto. L'evento include anche un giro itinerante nel Borgo dalle 17:00. Il repertorio si concentra sulla tradizione natalizia tarantina.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Grande Orchestra di Fiati “Santa Cecilia” Città di Taranto",
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDV8d1jPOh",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "angels-by-summertime-concerto-di-natale-a-villa-di-teolo-teolo",
+    "titolo": "Angels by Summertime – Concerto di Natale a Villa di Teolo",
+    "categoria": "concerto",
+    "inizio": "2026-12-20T17:45",
+    "fine": null,
+    "luogo": "Chiesa Santa Maria Annunziata",
+    "indirizzo": "Via Centro Villa, 26, Villa di Teolo",
+    "cap": null,
+    "comune": "028089",
+    "frazione": null,
+    "lat": 45.3564,
+    "lon": 11.70798,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto benefico a favore dell'associazione Gioco e benessere in Pediatria ODV. Il programma include anche mercatini natalizi nel giardino parrocchiale alle 16:00, con vin brulé e cioccolata calda, se il meteo lo consente. L'evento si tiene a Villa di Teolo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Teolo",
+    "fonti": [
+      {
+        "nome": "@comuneteolo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDQDegoT72",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nader-khaleghpour-carte-d-oriente-carte-d-occidente-teolo",
+    "titolo": "Nader Khaleghpour – Carte d'Oriente Carte d'Occidente",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-02-28",
+    "luogo": "MAC Dino Formaggio",
+    "indirizzo": "Via Molare 1",
+    "cap": null,
+    "comune": "028089",
+    "frazione": null,
+    "lat": 45.3564,
+    "lon": 11.70798,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra personale di Nader Khaleghpour a cura di Stefano Annibaletto. Un viaggio artistico tra Oriente e Occidente con opere in china, inchiostri, acquerelli e pastelli a olio. L'inaugurazione include la proiezione in prima assoluta di un cortometraggio dell'artista.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo di Arte Contemporanea Dino Formaggio",
+    "fonti": [
+      {
+        "nome": "@comuneteolo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgx3UeuiFA1",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sequendo-la-cometa-tra-musica-danza-e-presepi-tregnago",
+    "titolo": "Sequendo la Cometa - tra Musica, Danza e Presepi",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T17:30",
+    "fine": null,
+    "luogo": "Auditorium di Tregnago",
+    "indirizzo": "Tregnago",
+    "cap": null,
+    "comune": "023087",
+    "frazione": null,
+    "lat": 45.52848,
+    "lon": 11.16673,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo pubblico con musica, danza, letture animate e premiazione dei vincitori del progetto Le Vie dei Presepi. L'iniziativa è organizzata da associazioni locali con il patrocinio del Comune. Al termine del show è previsto un rinfresco con brindisi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Tregnago, El carneval de tregnago, Fa Filò - La Casetta di Marcemigo, Corpo Bandistico La Primula di Cogollo",
+    "fonti": [
+      {
+        "nome": "@comunetregnago",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgcnm4ftOd0",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "intitolazione-del-centro-polivalente-a-massimo-troisi-trepuzzi",
+    "titolo": "Intitolazione del Centro Polivalente a Massimo Troisi",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-21T18:30",
+    "fine": null,
+    "luogo": "Via Surbo, Quartiere Votano Specchia",
+    "indirizzo": "Via Surbo",
+    "cap": null,
+    "comune": "075087",
+    "frazione": null,
+    "lat": 40.42397,
+    "lon": 18.07453,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia pubblica per l'intitolazione del Centro Polivalente di via Surbo a Massimo Troisi. La serata prevede interventi istituzionali e la svelatura della targa commemorativa, seguita dalla performance artistica 'Danza sotto l'albero' a cura della scuola di danza Balletto del Salento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Trepuzzi",
+    "fonti": [
+      {
+        "nome": "@comunetrepuzzi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDLX3aIj3O",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pranzo-sociale-el-mercatone-trepuzzi",
+    "titolo": "Pranzo Sociale El Mercatone",
+    "categoria": "sagra",
+    "inizio": "2026-12-20T13:00",
+    "fine": null,
+    "luogo": "GAL Valle della Cupa",
+    "indirizzo": "Via Surbo 34",
+    "cap": null,
+    "comune": "075087",
+    "frazione": null,
+    "lat": 40.42397,
+    "lon": 18.07453,
+    "coordinateApprossimate": true,
+    "descrizione": "Pranzo sociale a cura della Pro Loco in collaborazione con l'organizzazione de El Mercatone. Il menù prevede orecchiette al ragù, arrosto e dolci natalizi. L'evento è accompagnato dalla musica live dei The Street Sonic in un contesto di mercatini e artigianato.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco",
+    "fonti": [
+      {
+        "nome": "@comunetrepuzzi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhA9y3HoCD4",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "karatatu-karaoke-in-piazza-trepuzzi",
+    "titolo": "Karatatu: Karaoke in Piazza",
+    "categoria": "concerto",
+    "inizio": "2026-12-23T21:30",
+    "fine": null,
+    "luogo": "Largo Municipio",
+    "indirizzo": "Corso Umberto I",
+    "cap": null,
+    "comune": "075087",
+    "frazione": null,
+    "lat": 40.42397,
+    "lon": 18.07453,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa karaoke aperta al pubblico in occasione dei natali. L'evento si svolgerà in piazza con un'atmosfera festosa, invitando i cittadini a partecipare alla performance musicale itinerante.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Trepuzzi",
+    "fonti": [
+      {
+        "nome": "@comunetrepuzzi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhA8X3lo5Ec",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "el-mercatone-christmas-edition-trepuzzi",
+    "titolo": "El Mercatone Christmas Edition",
+    "categoria": "mercatino",
+    "inizio": "2026-12-20T12:00",
+    "fine": "2026-12-20T22:00",
+    "luogo": "GAL Valle della Cupa",
+    "indirizzo": "Via Surbo 34",
+    "cap": null,
+    "comune": "075087",
+    "frazione": null,
+    "lat": 40.42397,
+    "lon": 18.07453,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata di mercatino natalizio che riunisce artigiani, venditori di vintage, vinili e prodotti a km zero. Il programma include spettacoli, giochi da tavolo, un raduno cosplay e musica dal vivo con la marching band The Street Sonic e DJ set.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Lobello Records",
+    "fonti": [
+      {
+        "nome": "@comunetrepuzzi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dg2OdMNiCpj",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-tombola-della-comunita-vallebona",
+    "titolo": "La Tombola della Comunità",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-20T15:00",
+    "fine": null,
+    "luogo": "Sala Bande",
+    "indirizzo": "Vallebona",
+    "cap": null,
+    "comune": "008062",
+    "frazione": null,
+    "lat": 43.81911,
+    "lon": 7.67499,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di festa con la tombola tra i saggi del paese e i nuovi nati, per ritrovarsi con numeri, sorrisi e auguri di Natale. L'iniziativa fa parte del progetto \"U fögu du bambin\".",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Vallebona",
+    "fonti": [
+      {
+        "nome": "@comunevallebona",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhBCMjsI5ru",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "racconti-dal-presepe-vigonza",
+    "titolo": "Racconti dal presepe",
+    "categoria": "teatro",
+    "inizio": "2026-12-20T16:30",
+    "fine": null,
+    "luogo": "Teatro Quirino De Giorgio",
+    "indirizzo": "Vigonza",
+    "cap": null,
+    "comune": "028100",
+    "frazione": null,
+    "lat": 45.449,
+    "lon": 11.97109,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo natalizio per famiglie che racconta la notte di Natale attraverso gli occhi di vari personaggi, come un locandiere, un pastore e un topo. La storia è poetica e coinvolgente, accompagnata dalla musica del violoncello di Andrea Marcolini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Theama Teatro",
+    "fonti": [
+      {
+        "nome": "@comunevigonza",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dg-e30yD5te",
+        "consultata": "2026-12-20"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-20",
+    "inseritoDa": "consegna"
   }
 ]
