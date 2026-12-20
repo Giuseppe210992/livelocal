@@ -1,0 +1,96 @@
+# Giro delle biglietterie e dei siti di eventi (per ora Eventbrite): legge le pagine pubbliche «eventi a <città>» dei comuni da 10.000 abitanti
+# (una volta ogni 2 giorni), ricava gli eventi dai dati strutturati della pagina (senza IA) e li importa con i soliti controlli.
+# Rispetta robots.txt; se il sito chiede di rallentare si ferma. Impostazioni: ATTIVO=false ferma tutto; ORE_BIGLIETTERIE (predefinito 6); COMUNI_BIGLIETTERIE (predefinito 40).
+# Altri siti (TicketOne, Vivaticket…): docs/biglietterie.md.
+name: Estrai eventi dalle biglietterie
+
+on:
+  schedule:
+    - cron: '41 */2 * * *'
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: 'Solo prova: mostra cosa troverebbe, senza salvare'
+        type: boolean
+        default: true
+      comuni:
+        description: 'Quanti comuni in questo giro'
+        default: '10'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estrai-eventi
+  cancel-in-progress: false
+
+jobs:
+  biglietterie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 300
+      - name: Decide se partire
+        id: decide
+        env:
+          EVENTO: ${{ github.event_name }}
+          ATTIVO: ${{ vars.ATTIVO }}
+          ORE: ${{ vars.ORE_BIGLIETTERIE }}
+        run: |
+          ORE="${ORE:-6}"
+          if [ "$EVENTO" = "schedule" ]; then
+            if [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+            ULTIMO=$(git log -1 --format=%ct -- ricerca/biglietterie-stato.json 2>/dev/null || true)
+            ULTIMO="${ULTIMO:-0}"
+            if [ $(( $(date +%s) - ULTIMO )) -lt $(( (ORE - 1) * 3600 )) ]; then echo "Già eseguito da meno di $((ORE - 1)) ore."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.decide.outputs.run == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+        if: steps.decide.outputs.run == 'true'
+      - name: Leggi le biglietterie
+        if: steps.decide.outputs.run == 'true'
+        env:
+          COMUNI: ${{ inputs.comuni || vars.COMUNI_BIGLIETTERIE || '40' }}
+          PROVA: ${{ inputs.prova && '1' || '' }}
+          TZ: Europe/Rome
+        run: |
+          if [ -n "$PROVA" ]; then node scripts/estrai-biglietterie.mjs $COMUNI --prova | tee giro.txt; else node scripts/estrai-biglietterie.mjs $COMUNI | tee giro.txt; fi
+      - name: Controlla che il sito si costruisca
+        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        run: npm run build
+        env:
+          TZ: Europe/Rome
+      - name: Salva
+        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        run: |
+          git config user.name "livelocal-bot"
+          git config user.email "livelocal-bot@users.noreply.github.com"
+          git add src/data/eventi.json ricerca
+          if git diff --cached --quiet; then echo "Niente da salvare."; exit 0; fi
+          git commit -m "Eventi dalle biglietterie: $(date +%F-%H%M)"
+          for i in 1 2 3 4; do
+            if ! git pull --rebase origin main; then
+              if node scripts/risolvi-conflitto-eventi.mjs; then
+                git add src/data/eventi.json ricerca
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort; sleep $((i * 5)); continue; }
+              else
+                git rebase --abort; sleep $((i * 5)); continue
+              fi
+            fi
+            git push origin HEAD:main && break
+            sleep $((i * 5))
+          done
+      - name: Riepilogo
+        if: ${{ always() && steps.decide.outputs.run == 'true' }}
+        run: |
+          echo '### Giro delle biglietterie' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          tail -60 giro.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
