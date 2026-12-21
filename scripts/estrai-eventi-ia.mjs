@@ -565,7 +565,7 @@ async function preparaRicerca(quanti) {
   const abitanti = existsSync(fileAbitanti) ? JSON.parse(readFileSync(fileAbitanti, 'utf8')) : {};
   const solo = opz('--solo') ? new Set(opz('--solo').split(',')) : null; // per le prove: codici ISTAT separati da virgola
   const giorniDa = (d) => (Date.now() - new Date(d || '2000-01-01').getTime()) / 86400000;
-  const dovuto = (c) => solo ? solo.has(c.codiceIstat) : !statoRicerca[c.codiceIstat] || giorniDa(statoRicerca[c.codiceIstat].ultima) >= 3;
+  const dovuto = (c) => solo ? solo.has(c.codiceIstat) : (modalitaBiglietti && (abitanti[c.codiceIstat] ?? 0) < 10000) ? false : !statoRicerca[c.codiceIstat] || giorniDa(statoRicerca[c.codiceIstat].ultima) >= 3;
   const coda = territorio.comuni.filter(dovuto)
     .sort((a, b) => Number(!!statoRicerca[a.codiceIstat]) - Number(!!statoRicerca[b.codiceIstat]) || (abitanti[b.codiceIstat] ?? 0) - (abitanti[a.codiceIstat] ?? 0)).slice(0, quanti);
   const gg = giorniProssimi();

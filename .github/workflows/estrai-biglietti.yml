@@ -1,0 +1,120 @@
+# Eventi dai portali di eventi per comune (cheventi.it) e dalla ricerca web gratuita di FreeLLMAPI (Facebook, Instagram, siti dei locali, giornali).
+# Costo: zero (quota gratuita di FreeLLMAPI). Ogni ~6 ore (impostazione ORE_BIGLIETTI: parte se l'ultimo salvataggio ha più di ORE-1 ore) legge le pagine «Eventi» dei comuni da 8.000 abitanti,
+# a rotazione, e salva solo gli eventi che superano i controlli anti-invenzione. A mano: Actions → questo flusso → Run workflow, con scelta «ricerca» o «portali».
+# Per fermarlo: variabile del repository ATTIVO = false (ferma tutte le ricerche programmate) oppure ORE_BIGLIETTI molto alto.
+name: Estrai eventi dai siti di biglietti (FreeLLMAPI)
+
+on:
+  schedule:
+    - cron: '53 * * * *'
+  # GitHub salta spesso i flussi programmati: come secondo «tic» si usa la fine della pubblicazione del sito, che avviene almeno ogni ora.
+  # Il controllo del tempo trascorso (sotto) evita partenze doppie.
+  workflow_run:
+    workflows: ["Pubblica il sito"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: 'Solo prova: mostra cosa troverebbe, senza salvare'
+        type: boolean
+        default: true
+      comuni:
+        description: 'Quanti comuni in questo giro'
+        default: '10'
+      solo:
+        description: 'Solo questi comuni (codici ISTAT separati da virgola); vuoto = i più grandi mai letti'
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: estrai-eventi
+  cancel-in-progress: false
+
+jobs:
+  ricerca:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 300
+      - name: Decide se partire (impostazioni di ricerca)
+        id: decide
+        env:
+          EVENTO: ${{ github.event_name }}
+          ATTIVO: ${{ vars.ATTIVO }}
+          ORE: ${{ vars.ORE_BIGLIETTI }}
+        run: |
+          ORE="${ORE:-4}"
+          if [ "$EVENTO" = "schedule" ] || [ "$EVENTO" = "workflow_run" ]; then
+            if [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+            # Si parte se l'ultimo salvataggio dei portali ha più di (ORE-1) ore: così un'esecuzione saltata da GitHub non fa perdere il giro.
+            ULTIMO=$(git log -1 --format=%ct -- ricerca/biglietti-stato.json 2>/dev/null || true)
+            ULTIMO="${ULTIMO:-0}"
+            ADESSO=$(date +%s)
+            if [ $((ADESSO - ULTIMO)) -lt $(( (ORE - 1) * 3600 )) ]; then echo "Già eseguito da meno di $((ORE - 1)) ore."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
+          fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-node@v4
+        if: steps.decide.outputs.run == 'true'
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+        if: steps.decide.outputs.run == 'true'
+      - name: Cerca ed estrai
+        if: steps.decide.outputs.run == 'true'
+        env:
+          FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
+          FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
+          FREELLMAPI_MODEL: ${{ vars.FREELLMAPI_MODEL }}
+          RICERCA_MAX_QUERY: '80'
+          BUDGET_MINUTI: '90'
+          CONCORRENZA: '3'
+          MODO: biglietti
+          COMUNI: ${{ inputs.comuni || vars.COMUNI_BIGLIETTI_PER_GIRO || '40' }}
+          SOLO_COMUNI: ${{ inputs.solo }}
+          PROVA: ${{ inputs.prova && '1' || '' }}
+          TZ: Europe/Rome
+        run: |
+          SOLO=""
+          if [ -n "$SOLO_COMUNI" ]; then SOLO="--solo $SOLO_COMUNI"; fi
+          if [ -n "$PROVA" ]; then
+            node scripts/estrai-eventi-ia.mjs --$MODO $COMUNI $SOLO --prova | tee giro.txt
+          else
+            node scripts/estrai-eventi-ia.mjs --$MODO $COMUNI $SOLO | tee giro.txt
+          fi
+      - name: Controlla che il sito si costruisca
+        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        run: npm run build
+        env:
+          TZ: Europe/Rome
+      - name: Salva
+        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        run: |
+          git config user.name "livelocal-bot"
+          git config user.email "livelocal-bot@users.noreply.github.com"
+          git add src/data/eventi.json ricerca
+          if git diff --cached --quiet; then echo "Niente da salvare."; exit 0; fi
+          git commit -m "Estrazione automatica dai siti di biglietti (FreeLLMAPI): $(date +%F-%H%M)"
+          for i in 1 2 3 4; do
+            if ! git pull --rebase origin main; then
+              if node scripts/risolvi-conflitto-eventi.mjs; then
+                git add src/data/eventi.json ricerca
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort; sleep $((i * 5)); continue; }
+              else
+                git rebase --abort; sleep $((i * 5)); continue
+              fi
+            fi
+            git push origin HEAD:main && break
+            sleep $((i * 5))
+          done
+      - name: Riepilogo
+        if: ${{ always() && steps.decide.outputs.run == 'true' }}
+        run: |
+          echo '### Giro con i portali e la ricerca web' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          tail -80 giro.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
