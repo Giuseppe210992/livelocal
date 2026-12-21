@@ -1,5 +1,5 @@
 ---
-// Archivio degli eventi finiti da più di 30 giorni: la pagina del singolo evento non esiste più, resta l'elenco per mese e regione.
+// Archivio degli eventi finiti da più di 7 giorni: la pagina del singolo evento non esiste più, resta l'elenco per mese e regione.
 // Le pagine dell'archivio hanno noindex e non sono in sitemap: servono a chi vuole ritrovare un evento, non ai motori di ricerca.
 import Base from '../../layouts/Base.astro';
 import Briciole from '../../components/Briciole.astro';
@@ -17,7 +17,7 @@ for (const e of archivio) {
 const elenco = [...mesi.entries()].sort(([a], [b]) => b.localeCompare(a));
 const voci = [{ nome: 'Archivio', percorso: '/archivio/' }];
 ---
-<Base titolo={`Archivio degli eventi passati | ${SITO.nome}`} descrizione="Elenco degli eventi finiti da più di 30 giorni, per mese e regione." percorso="/archivio/" noindex={true}>
+<Base titolo={`Archivio degli eventi passati | ${SITO.nome}`} descrizione="Elenco degli eventi finiti da più di 7 giorni, per mese e regione." percorso="/archivio/" noindex={true}>
   <Briciole voci={voci} />
   <section class="apertura">
     <h1>Archivio degli eventi</h1>

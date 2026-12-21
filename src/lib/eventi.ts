@@ -65,7 +65,7 @@ export interface Evento extends EventoGrezzo {
 export const categorie: Categoria[] = categorieDati;
 
 /** Dopo questi giorni dalla fine, la pagina di un evento non si costruisce più (alleggerisce il sito: restano l'elenco dell'archivio e i dati grezzi). */
-export const GIORNI_ARCHIVIO = 30;
+export const GIORNI_ARCHIVIO = 7;
 const ORA = new Date(); // momento della costruzione del sito (si rigenera ogni ora)
 
 function errore(e: Partial<EventoGrezzo>, messaggio: string): never {
