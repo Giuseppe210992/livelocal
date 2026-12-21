@@ -719115,5 +719115,373 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-21",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-del-municipio-1-milano",
+    "titolo": "Concerto di Natale del Municipio 1",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T16:00",
+    "fine": "2026-12-27T17:00",
+    "luogo": "Chiesa di Sant'Alessandro in Zebedia",
+    "indirizzo": "Piazza Sant'Alessandro, 20123 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel organizzato dal Municipio 1 in collaborazione con l'Opera Symphony Orchestra. Il cast internazionale sarà diretto dal Maestro Gianfranco Messina all'interno della suggestiva cornice della chiesa storica.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Municipio 1 / Opera Symphony Orchestra",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Milano",
+        "tipo": "aggregatore",
+        "url": "https://www.eventbrite.it/e/la-magia-delle-feste-continua-in-musica-a-milano-tickets-2007024149258",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gospel-palermo",
+    "titolo": "Gospel",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T18:30",
+    "fine": null,
+    "luogo": "Politeama Garibaldi",
+    "indirizzo": "Palermo (PA)",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gospel che si tiene nell'ambito della rassegna corale Cori di Luce - InChorus, in collaborazione con la Federazione Internazionale InChorus. L'appuntamento è fissato per la sera del 27 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cori di Luce - InChorus",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Palermo",
+        "tipo": "aggregatore",
+        "url": "https://www.vivaticket.com/it/ticket/gospel/315597",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "freddie-the-show-must-go-on-palermo",
+    "titolo": "Freddie – The Show Must Go On",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T20:00",
+    "fine": null,
+    "luogo": "Teatro Al Massimo",
+    "indirizzo": "Piazza Verdi 9, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto-film dedicato alla band dei Queen, con la partecipazione di Luca Villaggio. L'appuntamento musicale si tiene presso il Teatro Al Massimo di Palermo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 19
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Palermo",
+        "tipo": "aggregatore",
+        "url": "https://www.younipa.it/event/freddie-the-show-must-go-on-concerto-film-sui-queen",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "jam-at-spasimo-palermo",
+    "titolo": "Jam at Spasimo",
+    "categoria": "concerto",
+    "inizio": "2026-12-25T20:30",
+    "fine": "2026-12-27T20:30",
+    "luogo": "Complesso Monumentale di Santa Maria dello Spasimo",
+    "indirizzo": "Kalsa, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Due serate di jazz dedicate alla pratica della jam session, con improvvisazione e dialogo tra musicisti. L'evento si tiene al Complesso Monumentale di Santa Maria dello Spasimo, spazio storico legato alla presenza del jazz nella Kalsa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Palermo",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/jam-at-spasimo-due-sere-di-jazz-allo-spasimo-di-palermo",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "raffaella-sognando-la-carra-bologna",
+    "titolo": "Raffaella! Sognando la Carrà",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T21:00",
+    "fine": null,
+    "luogo": "Teatro Duse",
+    "indirizzo": "Via Cartoleria 42",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo omaggiante dedicato a Raffaella Carrà, parte di una serata di intrattenimento al Teatro Duse. Il prezzo del biglietto parte da 28,75 euro, più commissioni. L'evento è descritto come molto richiesto.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 28.75
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Bologna",
+        "tipo": "aggregatore",
+        "url": "https://www.ticketone.it/city/bologna-218/venue/teatro-duse-16236",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "from-20-s-to-20-s-the-piano-odyssey-bologna",
+    "titolo": "From 20's to 20's The Piano Odyssey",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T18:00",
+    "fine": null,
+    "luogo": "Teatro Duse",
+    "indirizzo": "Via Cartoleria 42",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Recital di pianoforte per Capodanno, parte della serie The Piano Odyssey. Il prezzo del biglietto parte da 35,00 euro, più commissioni.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 35
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Bologna",
+        "tipo": "aggregatore",
+        "url": "https://www.ticketone.it/city/bologna-218/venue/teatro-duse-16236",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "flow-de-antes-reggaeton-old-school-bologna",
+    "titolo": "FLOW DE ANTES: Reggaeton Old School",
+    "categoria": "concerto",
+    "inizio": "2026-12-26",
+    "fine": null,
+    "luogo": "BoMa Club",
+    "indirizzo": "Via Enrico Mattei 46L",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento discoteca con musica reggaeton e latin vibes degli anni 2000, con DJ Tracy Pam.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Boma Club",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Bologna",
+        "tipo": "aggregatore",
+        "url": "https://www.eventbrite.it/e/biglietti-flow-de-antes-reggaeton-old-school-2007242482298",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mystery-in-the-city-firenze-con-delitto-firenze",
+    "titolo": "Mystery in the City - Firenze con Delitto",
+    "categoria": "conferenza",
+    "inizio": "2026-12-26T17:00",
+    "fine": "2026-12-26T20:00",
+    "luogo": "Piazza di Santa Maria Novella",
+    "indirizzo": "Piazza di Santa Maria Novella, Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di teatro a Piazza di Santa Maria Novella. Si tratta di un evento gratuito con biglietti su Eventbrite. L'evento si svolge sabato 26 dicembre 2026 dalle 17:00 alle 20:00. Non sono indicati ulteriori dettagli sul contenuto specifico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Firenze",
+        "tipo": "aggregatore",
+        "url": "https://anyplans.in/firenze/mystery-in-the-city-firenze-con-delitto",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pimpa-il-musical-a-pois-firenze",
+    "titolo": "Pimpa, il musical a pois",
+    "categoria": "teatro",
+    "inizio": "2026-12-26T16:45",
+    "fine": "2026-12-26T17:45",
+    "luogo": "Teatro Puccini",
+    "indirizzo": "Via Delle Cascine, 41, Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per famiglie dai 3 anni. Celebra i 50 anni della cagnolina Pimpa creata da Francesco Tullio Altan. Incontra il mondo di William Shakespeare. Durata 60 minuti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Firenze",
+        "tipo": "aggregatore",
+        "url": "https://www.destinationflorence.com/it/eventi/pimpa-il-musical-pois",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pimpa-il-musical-a-pois-firenze-27-12",
+    "titolo": "Pimpa, il musical a pois",
+    "categoria": "teatro",
+    "inizio": "2026-12-27T16:45",
+    "fine": "2026-12-27T17:45",
+    "luogo": "Teatro Puccini",
+    "indirizzo": "Via Delle Cascine, 41, Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Puccini, Firenze, 27/12. Spettacolo teatrale per famiglie dai 3 anni. Celebra i 50 anni della cagnolina Pimpa creata da Francesco Tullio Altan. Incontra il mondo di William Shakespeare. Durata 60 minuti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Firenze",
+        "tipo": "aggregatore",
+        "url": "https://www.destinationflorence.com/it/eventi/pimpa-il-musical-pois",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "medrano-il-giro-del-mondo-in-120-minuti-firenze",
+    "titolo": "Medrano - Il Giro del Mondo in 120 Minuti",
+    "categoria": "teatro",
+    "inizio": "2026-12-26T18:00",
+    "fine": "2026-12-26T20:00",
+    "luogo": "Nelson Mandela Forum",
+    "indirizzo": "Piazza Enrico Berlinguer, 50137 Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di circo moderno con acrobazie, comicità e magia. Interpretato da artisti internazionali vincitori di festival. La produzione dura 120 minuti ed è pensata per tutta la famiglia. L'evento si svolge dal 25 dicembre 2026 al 10 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Firenze",
+        "tipo": "aggregatore",
+        "url": "https://ticket.medrano.it/evento/61721_medrano",
+        "consultata": "2026-12-21"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-21",
+    "inseritoDa": "consegna"
   }
 ]
