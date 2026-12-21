@@ -185,7 +185,7 @@ async function chiediAlModello(prompt) {
     try { r = await fetch(`${BASE}/chat/completions`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${CHIAVE}` }, body: JSON.stringify(corpo), signal: AbortSignal.timeout(90000) }); }
     catch { await pausa(5000); continue; }
     if (r.status === 429 || r.status >= 500 || r.status === 403) { await pausa(r.status === 429 ? 15000 : 3000); continue; }
-    if (!r.ok) { if (r.status === 400 && tentativo <= MODELLI.length) continue; throw new Error(`modello: HTTP ${r.status}`); }
+    if (!r.ok) { if ((r.status === 400 || r.status === 413) && tentativo <= MODELLI.length) continue; throw new Error(`modello: HTTP ${r.status}`); }
     const j = await r.json();
     let t = (j.choices?.[0]?.message?.content ?? '').trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
     const a = t.indexOf('{'), b = t.lastIndexOf('}');
@@ -591,14 +591,14 @@ async function preparaRicerca(quanti) {
         if (pagine.has(url) || urlNote.has(url)) continue;
         const testo = `${x.titolo}\n${x.testo}`.trim();
         if (testo.length < 60 || !` ${norm(testo)} `.includes(nomeNorm)) continue; // deve nominare il comune: la ricerca da sola pesca anche città lontane
-        pagine.set(url, { url, testo: testo.slice(0, 1800) });
+        pagine.set(url, { url, testo: testo.slice(0, modalitaBiglietti ? 1100 : 1800) });
       }
       await pausa(1200);
     }
     statoRicerca[c.codiceIstat] = { ultima: OGGI, pagine: pagine.size, eventi: 0 };
     if (!pagine.size) continue;
     const hint = `Le pagine qui sotto sono risultati di una ricerca web (post e eventi pubblici di Facebook e Instagram, anche di persone private che annunciano un evento aperto a tutti, siti di locali, giornali) sul comune di ${c.nome} (${sigla}). Scrivi SOLO gli eventi che si svolgono a ${c.nome} (o in una sua frazione): comune: ${c.nome}, provincia: ${sigla}; se il luogo è in un altro comune, salta l'evento. La data può essere scritta senza anno («sabato 21 novembre»): l'anno è quello più vicino a oggi nel futuro. Scrivi un evento per ogni serata o appuntamento distinto; ignora menù, offerte, promozioni senza una data, feste private, eventi su invito, eventi passati e pagine che sono solo la presentazione di un locale. fonte_url è l'indirizzo della pagina da cui hai letto la data. Se il post è di una persona privata: scrivi solo i dati dell'evento, lascia "organizzatore" vuoto (a meno che sia il nome di un locale, associazione o ente) e non copiare nomi di persone, telefoni, email né commenti.`;
-    out.push({ nome: `Ricerca web: ${c.nome}`, url: `ricerca:${c.codiceIstat}`, tipo: 'aggregatore', dettagli: false, codiceRicerca: c.codiceIstat, comuneNome: c.nome, hint, pagineDirette: [...pagine.values()].slice(0, 14) });
+    out.push({ nome: `Ricerca web: ${c.nome}`, url: `ricerca:${c.codiceIstat}`, tipo: 'aggregatore', dettagli: false, codiceRicerca: c.codiceIstat, comuneNome: c.nome, hint, pagineDirette: [...pagine.values()].slice(0, modalitaBiglietti ? 7 : 14) });
   }
   console.log(`Ricerca web: ${coda.length} comuni, ${nQuery} ricerche, ${out.length} comuni con pagine utili.`);
   return out;
