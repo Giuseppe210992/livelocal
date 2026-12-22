@@ -7,8 +7,12 @@ import { comuni, province, regioni, percorsoRegione, percorsoProvincia, percorso
 import { eventi } from './eventi';
 
 const GIORNI_HUB = 30;
-export const MINIMO_COMUNE = 5;
-export const MINIMO_PROVINCIA = 3;
+// Soglie alzate il 22/12/2026 (erano 5 e 3): meno pagine, ma con abbastanza eventi da essere utili a chi le apre.
+export const MINIMO_COMUNE = 15;
+export const MINIMO_PROVINCIA = 10;
+// Zona pilota (provincia di Latina): qui bastano meno eventi, perché è la zona seguita da vicino.
+const PROVINCIA_PILOTA = '059';
+const MINIMO_COMUNE_PILOTA = 5;
 
 const limite = Date.now() + GIORNI_HUB * 86400000;
 const vicini = eventi.filter((e) => !e.concluso && e.inizioIstante.getTime() <= limite);
@@ -25,7 +29,7 @@ const perRegione = conta((e) => e.regioneDati.codiceIstat);
 export const HUB: Set<string> = new Set(FASE < 2 ? [] : [
   ...regioni.filter((r) => (perRegione.get(r.codiceIstat) ?? 0) > 0).map(percorsoRegione),
   ...province.filter((p) => (perProvincia.get(p.codiceIstat) ?? 0) >= MINIMO_PROVINCIA).map(percorsoProvincia),
-  ...comuni.filter((c) => (perComune.get(c.codiceIstat) ?? 0) >= MINIMO_COMUNE).map(percorsoComune),
+  ...comuni.filter((c) => (perComune.get(c.codiceIstat) ?? 0) >= (c.provincia === PROVINCIA_PILOTA ? MINIMO_COMUNE_PILOTA : MINIMO_COMUNE)).map(percorsoComune),
 ]);
 
 /** Pagina non-evento da far indicizzare: principali della fase, oppure pagina stabile con abbastanza eventi. */

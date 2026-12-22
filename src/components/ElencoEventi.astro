@@ -1,28 +1,68 @@
 ---
-// Due blocchi: "In programma" e "Eventi passati" (archivio). Usato da comune, frazione, provincia, regione.
+// Elenco delle pagine di zona (regione, provincia, comune, frazione). Sono le pagine «sempre valide»: l'indirizzo non cambia e gli eventi si
+// aggiornano a ogni costruzione, quindi l'ordine conta: questo weekend, prossimi, già in corso. Gli eventi passati sono solo un accenno.
 import SchedaEvento from './SchedaEvento.astro';
 import InvitoSegnala from './InvitoSegnala.astro';
 import { prossimi, passati } from '../lib/eventi';
 import type { Evento } from '../lib/eventi';
+import { giorniWeekend, oggiData } from '../lib/giorni';
+import { quandoBreve } from '../lib/date';
+import { href } from '../lib/sito';
 
-interface Props { lista: Evento[]; nomeLuogo: string; mostraLocalita?: boolean }
-const { lista, nomeLuogo, mostraLocalita = true } = Astro.props;
+interface Props {
+  lista: Evento[];
+  nomeLuogo: string;         // «a Minturno», «in provincia di Latina»
+  mostraLocalita?: boolean;
+  massimo?: number;          // schede al massimo per blocco (regioni e province: l'elenco completo sta nelle pagine dei comuni)
+}
+const { lista, nomeLuogo, mostraLocalita = true, massimo = Infinity } = Astro.props;
+const PASSATI = 5;
+const GRATUITI = 12;
 const futuri = prossimi(lista);
-const archivio = passati(lista);
+const giorno = (e: Evento) => e.inizio.slice(0, 10);
+const oggi = oggiData();
+const weekend = giorniWeekend();
+const inCorso = futuri.filter((e) => giorno(e) < oggi).sort((a, b) => a.fineIstante.getTime() - b.fineIstante.getTime());
+const nelWeekend = futuri.filter((e) => giorno(e) >= oggi && weekend.includes(giorno(e)));
+const altri = futuri.filter((e) => giorno(e) >= oggi && !weekend.includes(giorno(e)));
+const blocchi = [
+  { id: 'weekend', titolo: `Questo weekend ${nomeLuogo}`, eventi: nelWeekend },
+  { id: 'prossimi', titolo: `Prossimi eventi ${nomeLuogo}`, eventi: altri },
+  { id: 'in-corso', titolo: 'Già in corso', eventi: inCorso },
+].filter((b) => b.eventi.length > 0);
+// Solo gli eventi che la fonte indica come gratuiti: gli altri possono esserlo, ma non lo sappiamo.
+const gratuiti = [...nelWeekend, ...altri, ...inCorso].filter((e) => e.prezzo.tipo === 'gratuito');
+const archivio = passati(lista).slice(0, PASSATI);
 ---
-<section aria-labelledby="titolo-prossimi">
-  <h2 id="titolo-prossimi">In programma {futuri.length > 0 && <small>({futuri.length})</small>}</h2>
-  {futuri.length > 0 ? (
-    <ul class="elenco">{futuri.map((e) => <SchedaEvento evento={e} mostraLocalita={mostraLocalita} />)}</ul>
-  ) : (
+{futuri.length === 0 && (
+  <section aria-labelledby="titolo-prossimi">
+    <h2 id="titolo-prossimi">In programma</h2>
     <p class="vuoto">Per ora non ci sono eventi in programma {nomeLuogo}. Il calendario si aggiorna ogni ora: torna a trovarci.</p>
-  )}
-</section>
+  </section>
+)}
+
+{blocchi.map((b) => (
+  <section aria-labelledby={`titolo-${b.id}`}>
+    <h2 id={`titolo-${b.id}`}>{b.titolo} <small>({b.eventi.length})</small></h2>
+    <ul class="elenco">{b.eventi.slice(0, massimo).map((e) => <SchedaEvento evento={e} mostraLocalita={mostraLocalita} />)}</ul>
+    {b.eventi.length > massimo && <p><small>E altri {b.eventi.length - massimo}: li trovi nelle pagine dei singoli comuni o sulla <a href={href('/mappa/')}>mappa</a>.</small></p>}
+  </section>
+))}
+
+{gratuiti.length > 0 && (
+  <section aria-labelledby="titolo-gratuiti">
+    <h2 id="titolo-gratuiti">Eventi gratuiti {nomeLuogo} <small>({gratuiti.length})</small></h2>
+    <ul class="nota" style="padding-left: 32px">
+      {gratuiti.slice(0, GRATUITI).map((e) => <li><a href={href(e.percorso)}>{e.titolo}</a> · {quandoBreve(e.inizio, e.fine)}{mostraLocalita && `, ${e.comuneDati.nome}`}</li>)}
+    </ul>
+  </section>
+)}
 
 {archivio.length > 0 && (
   <section aria-labelledby="titolo-passati">
-    <h2 id="titolo-passati">Eventi passati</h2>
+    <h2 id="titolo-passati">Appena passati</h2>
     <ul class="elenco">{archivio.map((e) => <SchedaEvento evento={e} mostraLocalita={mostraLocalita} />)}</ul>
+    <p><a href={href('/archivio/')}>Archivio degli eventi passati</a></p>
   </section>
 )}
 

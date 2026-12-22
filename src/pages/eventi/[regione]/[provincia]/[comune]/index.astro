@@ -12,6 +12,7 @@ import { eventiDelComune, eventiDellaFrazione, prossimi, comuniConPagina, riassu
 import { jsonLdBriciole } from '../../../../../lib/jsonld';
 import { SITO, urlAssoluto } from '../../../../../lib/sito';
 import { dataSemplice } from '../../../../../lib/date';
+import { oggiData } from '../../../../../lib/giorni';
 
 export function getStaticPaths() {
   return comuniConPagina(comuni).map((c) => {
@@ -27,10 +28,12 @@ const voci = briciole(c);
 const schedeLuoghi = luoghiDelComune(c).slice(0, 6);
 const altriLuoghi = luoghiBase.filter((l) => l.comuneDati.codiceIstat === c.codiceIstat).slice(0, 10);
 // Introduzione costruita dai dati veri del comune: quanti eventi, il prossimo e dove si svolgono. Niente testi generici.
-const futuri = prossimi(eventiDelComune(c));
+// Prima gli eventi che devono ancora iniziare, poi quelli già in corso: «il prossimo» deve essere davvero il prossimo.
+const tuttiFuturi = prossimi(eventiDelComune(c));
+const futuri = [...tuttiFuturi.filter((e) => e.inizio.slice(0, 10) >= oggiData()), ...tuttiFuturi.filter((e) => e.inizio.slice(0, 10) < oggiData())];
 const luoghiEventi = [...new Set(futuri.map((e) => e.luogo).filter((l) => l && !/^centro storico$/i.test(l)))].slice(0, 3);
 const introDati = futuri.length > 0
-  ? `${futuri.length === 1 ? 'È in programma 1 evento' : `Sono in programma ${futuri.length} eventi`} a ${c.nome}. Il prossimo è «${futuri[0].titolo}» (${dataSemplice(futuri[0].inizio)}).${luoghiEventi.length > 0 ? ` Si svolgono, tra l'altro, in questi luoghi: ${luoghiEventi.join(', ')}.` : ''}`
+  ? `${futuri.length === 1 ? 'È in programma 1 evento' : `Sono in programma ${futuri.length} eventi`} a ${c.nome}. ${futuri[0].inizio.slice(0, 10) >= oggiData() ? `Il prossimo è «${futuri[0].titolo}» (${dataSemplice(futuri[0].inizio)}).` : `È già in corso «${futuri[0].titolo}».`}${luoghiEventi.length > 0 ? ` Si svolgono, tra l'altro, in questi luoghi: ${luoghiEventi.join(', ')}.` : ''}`
   : `Per ora non ci sono eventi in programma a ${c.nome}: sotto trovi quelli già passati, che restano come archivio.`;
 const elencoLd = futuri.length > 0 ? {
   '@context': 'https://schema.org', '@type': 'ItemList', name: `Prossimi eventi a ${c.nome}`,
@@ -43,7 +46,7 @@ const conFrazioni = nomiFrazioni.length > 1
   : nomiFrazioni.length === 1 ? ` e a ${nomiFrazioni[0]}` : '';
 ---
 <Base
-  titolo={`Eventi a ${c.nome} (${p.sigla}): cosa fare | ${SITO.nome}`}
+  titolo={`Eventi a ${c.nome} (${p.sigla}): cosa fare oggi e nel weekend | ${SITO.nome}`}
   descrizione={riassunto(`Calendario degli eventi a ${c.nome}${conFrazioni}: mostre, visite, concerti, sagre e feste. Gratuito, aggiornato ogni ora.`, 158)}
   percorso={percorsoComune(c)}
   jsonLd={[jsonLdBriciole(voci), ...(elencoLd ? [elencoLd] : [])]}

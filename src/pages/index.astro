@@ -4,14 +4,19 @@ import CercaEventi from '../components/CercaEventi.astro';
 import Esplora from '../components/Esplora.astro';
 import SpazioSponsor from '../components/SpazioSponsor.astro';
 import Pastiglia from '../components/Pastiglia.astro';
-import { prossimi, eventiDellaRegione, eventiDellaProvincia, regioniConEventi, provinceConEventi } from '../lib/eventi';
+import { eventi, prossimi, eventiDellaRegione, eventiDellaProvincia, regioniConEventi, provinceConEventi } from '../lib/eventi';
 import { totaleLuoghi } from '../lib/luoghiDaVisitare';
 import { percorsoRegione, percorsoProvincia } from '../lib/luoghi';
 import { jsonLdSito, jsonLdOrganizzazione } from '../lib/jsonld';
 import { SITO, href } from '../lib/sito';
+import SchedaEvento from '../components/SchedaEvento.astro';
 
 // Solo le regioni con eventi, dalla più ricca.
 const regioniOrdinate = regioniConEventi().sort((a, b) => prossimi(eventiDellaRegione(b)).length - prossimi(eventiDellaRegione(a)).length);
+// Ultime schede complete inserite: dalla home Google e chi visita arrivano subito alle novità migliori (una sola per comune).
+const comuniVisti = new Set<string>();
+const novita = eventi.filter((e) => e.indicizzabile).sort((a, b) => b.inserito.localeCompare(a.inserito) || a.inizioIstante.getTime() - b.inizioIstante.getTime())
+  .filter((e) => !comuniVisti.has(e.comune) && comuniVisti.add(e.comune)).slice(0, 12);
 ---
 <Base
   titolo={`${SITO.nome} · Eventi e luoghi da visitare in tutta Italia`}
@@ -48,6 +53,13 @@ const regioniOrdinate = regioniConEventi().sort((a, b) => prossimi(eventiDellaRe
     </a>
   </section>
 
+
+  {novita.length > 0 && (
+    <section aria-labelledby="titolo-novita">
+      <h2 id="titolo-novita">Ultimi eventi aggiunti</h2>
+      <ul class="elenco">{novita.map((e) => <SchedaEvento evento={e} />)}</ul>
+    </section>
+  )}
 
   <details class="sfoglia">
     <summary>Sfoglia per regione e provincia</summary>

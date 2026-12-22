@@ -56,7 +56,7 @@ export interface Evento extends EventoGrezzo {
   concluso: boolean;
   /** Concluso da più di GIORNI_ARCHIVIO giorni: la sua pagina non si costruisce più, resta solo nell'archivio per mese (/archivio/). */
   archiviato: boolean;
-  /** Pagina da far indicizzare ai motori di ricerca: evento in corso o che inizia entro GIORNI_INDICE giorni. */
+  /** Pagina da far indicizzare ai motori di ricerca: in corso o che inizia entro GIORNI_INDICE giorni, e scheda di qualità (filtroQualita). */
   indicizzabile: boolean;
   conImmagine: boolean; // ha un'immagine PNG propria (solo eventi non conclusi che iniziano entro 30 giorni): le altre usano l'immagine comune
   etichettaStato: string | null; // "Concluso", "Nuove date", "Annullato", "Rinviato"
@@ -158,16 +158,31 @@ function carica(): Evento[] {
 }
 
 /** Caratteri minimi della descrizione perché una scheda entri nell'indice dei motori di ricerca. */
-export const DESCRIZIONE_MINIMA_INDICE = 100;
+export const DESCRIZIONE_MINIMA_INDICE = 200;
+/** Giorni minimi tra l'inserimento della scheda e la fine dell'evento: con meno, Google arriva quando è già finito. */
+export const ANTICIPO_MINIMO_INDICE = 21;
 const normalizza = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-// Filtro di qualità per l'indice (14/12/2026): Google aveva letto 2.300 schede e non le aveva tenute («scansionata, ma non
-// indicizzata»), segno che le considerava troppo povere o ripetute. Nell'indice entrano solo le schede con una descrizione vera
-// e, per lo stesso evento ripetuto nello stesso comune (stesso titolo), solo la prossima data. Le altre restano online con «noindex».
+// Titoli di programmi, stagioni e articoli-elenco: non sono un singolo evento con una data e un luogo.
+const ELENCO = /guida completa|\b(calendario|programma|programmazione|cartellone|agenda|rassegna|stagion[ei]|cors[oi])\b/;
+
+/** Scheda abbastanza completa e affidabile da proporre a Google. Non dipende dal giorno: una scheda non entra ed esce di continuo. */
+function schedaDiQualita(e: Evento): boolean {
+  if (e.descrizione.trim().length < DESCRIZIONE_MINIMA_INDICE) return false;
+  if (!e.organizzatore) return false;
+  if (!e.fonti.some((f) => f.tipo === 'ufficiale' || f.tipo === 'organizzatore')) return false;
+  if (ELENCO.test(normalizza(e.titolo))) return false;
+  return e.fineIstante.getTime() - Date.parse(e.inserito) >= ANTICIPO_MINIMO_INDICE * 86400000;
+}
+
+// Filtro di qualità per l'indice (14/12/2026, reso più severo il 22/12/2026). Il 12/11/2026 Google ha tolto quasi tutto il sito dai
+// risultati, home compresa, e da allora legge poche pagine al giorno: proporne 2.000 al giorno che cambiano di continuo non serve.
+// Nell'indice entrano solo le schede complete, con fonte ufficiale o di chi organizza, inserite con anticipo; per lo stesso evento
+// ripetuto nello stesso comune (stesso titolo) solo la prossima data. Le altre restano online con «noindex».
 function filtroQualita(lista: Evento[]): Evento[] {
   const visti = new Set<string>();
   for (const e of lista) {
     if (!e.indicizzabile) continue;
-    if (e.descrizione.trim().length < DESCRIZIONE_MINIMA_INDICE) { e.indicizzabile = false; continue; }
+    if (!schedaDiQualita(e)) { e.indicizzabile = false; continue; }
     const chiave = `${e.comune}|${normalizza(e.titolo)}`;
     if (visti.has(chiave)) e.indicizzabile = false;
     else visti.add(chiave);

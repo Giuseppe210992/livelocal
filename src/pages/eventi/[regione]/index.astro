@@ -17,7 +17,7 @@ const { r } = Astro.props as { r: Regione };
 const voci = [{ nome: r.nome, percorso: percorsoRegione(r) }];
 ---
 <Base
-  titolo={`Eventi ${inRegione(r)}: calendario per provincia | ${SITO.nome}`}
+  titolo={`Eventi ${inRegione(r)}: weekend, gratis e calendario | ${SITO.nome}`}
   descrizione={`Mostre, visite guidate, concerti, sagre e feste ${inRegione(r)}, divisi per provincia e comune. Calendario gratuito aggiornato ogni ora.`}
   percorso={percorsoRegione(r)}
   jsonLd={[jsonLdBriciole(voci)]}
@@ -32,5 +32,5 @@ const voci = [{ nome: r.nome, percorso: percorsoRegione(r) }];
       ))}
     </ul>
   </section>
-  <ElencoEventi lista={eventiDellaRegione(r)} nomeLuogo={inRegione(r)} />
+  <ElencoEventi lista={eventiDellaRegione(r)} nomeLuogo={inRegione(r)} massimo={60} />
 </Base>
