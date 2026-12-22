@@ -738628,5 +738628,138 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-22",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nde-obr-spoleto",
+    "titolo": "Nde Obr",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-09T14:00",
+    "fine": "2027-01-10T18:00",
+    "luogo": "Spoleto (PG)",
+    "indirizzo": "Spoleto",
+    "cap": null,
+    "comune": "054051",
+    "frazione": null,
+    "lat": 42.73743,
+    "lon": 12.70796,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento culturale in programma a Spoleto nel gennaio 2027. La pagina elenca l'evento senza fornire ulteriori dettagli sul programma specifico o sugli artisti coinvolti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Spoleto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/umbria/perugia/spoleto",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "minerali-in-fiera-minerali-cristalli-e-fossili-codevilla-voghera",
+    "titolo": "Minerali in Fiera - Minerali, cristalli e fossili Codevilla",
+    "categoria": "mostra",
+    "inizio": "2027-02-28T09:00",
+    "fine": "2027-02-28T18:30",
+    "luogo": "Tucano Fiere",
+    "indirizzo": "Strada Provinciale Bressana - Salice Terme, 38",
+    "cap": null,
+    "comune": "018182",
+    "frazione": null,
+    "lat": 45.00827,
+    "lon": 9.01347,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra mercato di minerali, cristalli e fossili dedicata a collezionisti e appassionati. L'evento si svolge al coperto in un ambiente riscaldato, con bar e ristoro disponibili. L'ingresso e il parcheggio sono gratuiti. Prevede spazi espositivi di diverse dimensioni per gli espositori.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Eventi e fiere",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Voghera",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-minerali-in-fiera-minerali-cristalli-e-fossili-codevilla-voghera-pv",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quei-ragazzi-del-centro-lanciano",
+    "titolo": "Quei ragazzi del Centro",
+    "categoria": "teatro",
+    "inizio": "2026-12-28T17:30",
+    "fine": "2026-12-28T19:30",
+    "luogo": "Foyer A. Cohen del Teatro Comunale Fedele Fenaroli",
+    "indirizzo": "Piazza del Plebiscito, 66",
+    "cap": null,
+    "comune": "069046",
+    "frazione": null,
+    "lat": 42.20775,
+    "lon": 14.40039,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro \"Quei ragazzi del Centro\", a cura di Giuliano Di Tanna e Andrea Mori, che racconta i primi anni del Quotidiano d'Abruzzo con focus sulla redazione di Lanciano. L'evento, edito da Solfanelli, è moderato da Raffaele Cavallo e si terrà presso il foyer del Teatro Comunale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Edizioni Solfanelli",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lanciano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-presentazione-a-lanciano-ch-quei-ragazzi-del-centro-a-cura-di-giuliano-di-tanna-e-andrea-mori",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "archeotrekking-nel-bosco-di-santa-venera-necropoli-grotte-e-antiche-ch-carini",
+    "titolo": "Archeotrekking nel Bosco di Santa Venera Necropoli, grotte e antiche chiesette",
+    "categoria": "visita-guidata",
+    "inizio": "2027-03-14T10:00",
+    "fine": "2027-03-14T13:00",
+    "luogo": "Bosco Santa Venera",
+    "indirizzo": "Via Amerigo Vespucci, 420, 90044 Carini",
+    "cap": null,
+    "comune": "082021",
+    "frazione": null,
+    "lat": 38.12976,
+    "lon": 13.16368,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata archeologico-naturalistica di 3,5 km guidata da esperti AIGAE e ArcheOfficina. Il percorso attraversa la necropoli indigena, la Grotta Bianca e la casa vecchia di Santa Venera, offrendo vista sulla Piana di Partinico. L'escursione è di bassa difficoltà, adatta a famiglie, con possibilità di osservare funghi autunnali.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 14
+    },
+    "prenotazione": null,
+    "organizzatore": "ArcheOfficina Soc. Coop. e AIGAE",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Carini",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-archeotrekking-nel-bosco-di-santa-venera-necropoli-grotte-e-antiche-chiesette-carini-pa",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
   }
 ]
