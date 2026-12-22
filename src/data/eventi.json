@@ -735647,5 +735647,302 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-22",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-christmas-carol-2009-bologna",
+    "titolo": "A Christmas Carol (2009)",
+    "categoria": "mostra",
+    "inizio": "2026-12-23",
+    "fine": null,
+    "luogo": "Palazzo San Lorenzo",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film A Christmas Carol del 2009 con Jim Carrey. Fa parte del doppio appuntamento natalizio 'Christmas Carrey' dedicato ai classici del genere.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Arte Settima",
+    "fonti": [
+      {
+        "nome": "@artesettima",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhIqqvmjWkV",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-grinch-2000-bologna",
+    "titolo": "Il Grinch (2000)",
+    "categoria": "mostra",
+    "inizio": "2026-12-27",
+    "fine": null,
+    "luogo": "Palazzo San Lorenzo",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film Il Grinch del 2000 con Jim Carrey. È il secondo appuntamento del ciclo 'Christmas Carrey' che proietta due classici natalizi con l'attore.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Arte Settima",
+    "fonti": [
+      {
+        "nome": "@artesettima",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhIqqvmjWkV",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-per-il-nuovo-anno-casatenovo",
+    "titolo": "Concerto per il nuovo anno",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T21:00",
+    "fine": null,
+    "luogo": "Auditorium di Casatenovo",
+    "indirizzo": "Casatenovo",
+    "cap": null,
+    "comune": "097016",
+    "frazione": null,
+    "lat": 45.6822,
+    "lon": 9.32319,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di inaugurazione del nuovo anno dedicata alla grande musica. La protagonista è l'Orchestra dei Colli Morenici, diretta dal maestro Massimo Mazza. Il programma prevede l'esecuzione di valzer e sinfonie d'opera.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@auditoriumcasatenovo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDaZl0o4J_",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sentiero-delle-luci-baveno",
+    "titolo": "Sentiero delle Luci",
+    "categoria": "bambini",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Piazza IV Novembre, Complesso Monumentale dei SS. Gervaso e Protaso, Romanico, Parco di Villa Fedora",
+    "indirizzo": "Baveno",
+    "cap": null,
+    "comune": "103008",
+    "frazione": null,
+    "lat": 45.91572,
+    "lon": 8.49352,
+    "coordinateApprossimate": true,
+    "descrizione": "Caccia al tesoro natalizia aperta a famiglie e gruppi. I partecipanti visitano quattro tappe specifiche nel centro di Baveno, inquadrano i codici QR per rispondere a domande e ottengono un diploma finale. L'iniziativa include l'installazione artistica 'Isole di Luce' che si accende ogni sera.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Baveno Turismo",
+    "fonti": [
+      {
+        "nome": "@baveno_lagomaggiore",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgpl_grD_gN",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-gratuita-genova",
+    "titolo": "Visita guidata gratuita",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-11T17:00",
+    "fine": "2027-01-11T18:00",
+    "luogo": "Punto d’incontro al piano terra",
+    "indirizzo": "Biblioteca Berio",
+    "cap": null,
+    "comune": "010025",
+    "frazione": null,
+    "lat": 44.44135,
+    "lon": 8.89304,
+    "coordinateApprossimate": true,
+    "descrizione": "Tour gratuito all'interno della Biblioteca Berio per scoprire le sue collezioni storiche e i luoghi principali. L'accesso è libero senza necessità di prenotazione, pensato per un pubblico di appassionati e curiosi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Berio",
+    "fonti": [
+      {
+        "nome": "@biblioteca_berio",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgwyCXtCG8X",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-amore-non-si-butta-percorso-di-lettura-robbiate",
+    "titolo": "L'amore non si butta: percorso di lettura",
+    "categoria": "conferenza",
+    "inizio": "2027-01-23T17:00",
+    "fine": null,
+    "luogo": "Biblioteca Comunale Ilaria Alpi",
+    "indirizzo": "Robbiate",
+    "cap": null,
+    "comune": "097071",
+    "frazione": null,
+    "lat": 45.68642,
+    "lon": 9.43668,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso dedicato al tema del lutto, ispirato al libro di Giovanna Fumagalli Biollo. L'attività prevede tre incontri per fermarsi, riflettere e condividere pensieri ed emozioni. Per partecipare è necessario avere una copia del libro e l'iscrizione è obbligatoria.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Comunale Ilaria Alpi",
+    "fonti": [
+      {
+        "nome": "@bibliotecarobbiate",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhM5RvbirNs",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-amore-non-si-butta-percorso-di-lettura-robbiate-06-02",
+    "titolo": "L'amore non si butta: percorso di lettura",
+    "categoria": "conferenza",
+    "inizio": "2027-02-06T17:00",
+    "fine": null,
+    "luogo": "Biblioteca Comunale Ilaria Alpi",
+    "indirizzo": "Robbiate",
+    "cap": null,
+    "comune": "097071",
+    "frazione": null,
+    "lat": 45.68642,
+    "lon": 9.43668,
+    "coordinateApprossimate": true,
+    "descrizione": "Secondo appuntamento del percorso dedicato al tema del lutto, basato sul libro di Giovanna Fumagalli Biollo. L'evento offre lo spazio per riflettere e condividere le proprie emozioni. I partecipanti devono aver prenotato il libro in biblioteca e devono iscriversi all'incontro.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Comunale Ilaria Alpi",
+    "fonti": [
+      {
+        "nome": "@bibliotecarobbiate",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhM5RvbirNs",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-amore-non-si-butta-percorso-di-lettura-robbiate-20-02",
+    "titolo": "L'amore non si butta: percorso di lettura",
+    "categoria": "conferenza",
+    "inizio": "2027-02-20T17:00",
+    "fine": null,
+    "luogo": "Biblioteca Comunale Ilaria Alpi",
+    "indirizzo": "Robbiate",
+    "cap": null,
+    "comune": "097071",
+    "frazione": null,
+    "lat": 45.68642,
+    "lon": 9.43668,
+    "coordinateApprossimate": true,
+    "descrizione": "Terzo e ultimo incontro del percorso sul lutto. L'attività mira a riscoprire come l'amore possa continuare a circolare anche dopo una perdita. È richiesta l'iscrizione obbligatoria e la presenza della copia del libro, prenotabile presso la biblioteca.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Comunale Ilaria Alpi",
+    "fonti": [
+      {
+        "nome": "@bibliotecarobbiate",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhM5RvbirNs",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-ora-del-racconto-rho",
+    "titolo": "L'ora del racconto",
+    "categoria": "bambini",
+    "inizio": "2026-12-23T17:00",
+    "fine": null,
+    "luogo": "Biblioteca Ragazzi Villa Burba",
+    "indirizzo": "Rho",
+    "cap": null,
+    "comune": "015182",
+    "frazione": null,
+    "lat": 45.53106,
+    "lon": 9.04942,
+    "coordinateApprossimate": true,
+    "descrizione": "Ultimo appuntamento dell'anno 2026 con l'ora del racconto in biblioteca per i più piccoli. Un pomeriggio di storie e magia dedicato alle famiglie in attesa delle festività natalizie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@bibliotecavillaburba",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhBvqkFini7",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
   }
 ]
