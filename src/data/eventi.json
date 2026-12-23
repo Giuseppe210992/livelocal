@@ -754151,5 +754151,171 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-23",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "palazzo-pepoli-campogrande-un-museo-rinnovato-bologna",
+    "titolo": "Palazzo Pepoli Campogrande. Un museo rinnovato",
+    "categoria": "mostra",
+    "inizio": "2026-12-22",
+    "fine": "2026-12-23",
+    "luogo": "Palazzo Pepoli Campogrande",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento per la riapertura al pubblico del museo con un concerto e visite guidate condotte dal Direttore Luigi Gallo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "scrittori-in-scena-roma",
+    "titolo": "Scrittori in scena",
+    "categoria": "teatro",
+    "inizio": "2026-07-01",
+    "fine": "2027-06-30",
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna teatrale dedicata agli autori. Il programma comprende uno o più spettacoli basati su opere letterarie, presentati nel corso della stagione teatrale del Teatro Manzoni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Manzoni",
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-piano-odyssey-busto-arsizio",
+    "titolo": "The Piano Odyssey",
+    "categoria": "concerto",
+    "inizio": "2027-01-22T21:00",
+    "fine": null,
+    "luogo": "Teatro Sociale",
+    "indirizzo": "Via Dante Alighieri, 20",
+    "cap": null,
+    "comune": "012026",
+    "frazione": null,
+    "lat": 45.6062,
+    "lon": 8.84181,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del pianista Matthew Lee che unisce classici intramontabili e successi contemporanei. Lo spettacolo dura 100 minuti e trasforma il recital in un viaggio attraverso un secolo di musica.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 28
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Sociale di Busto Arsizio, Accabadora",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrosociale.it/spettacoli/the-piano-odyssey",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "calendario-eventi-natalizi-cassino-cassino",
+    "titolo": "Calendario eventi natalizi Cassino",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-29",
+    "fine": "2027-01-06",
+    "luogo": "Cassino",
+    "indirizzo": "Cassino",
+    "cap": null,
+    "comune": "060019",
+    "frazione": null,
+    "lat": 41.47893,
+    "lon": 13.83544,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario di appuntamenti, iniziative, spettacoli e tradizioni per grandi e piccini dal 29 novembre al 6 gennaio. Include l'attivazione delle decorazioni luminose e l'albero di Natale. L'evento si svolge sul territorio comunale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cassino",
+    "fonti": [
+      {
+        "nome": "Comune di Cassino - Il Natale a Cassino è magia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/il-natale-a-cassino-e-magia-il-29-novembre-l-accensione-delle-luminarie-e-dell-albero-133792-1-711d3d837bed39ce8f01fdedb09c3230",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luminarie-favole-di-luce-2026-2027-gaeta",
+    "titolo": "Luminarie Favole di Luce 2026-2027",
+    "categoria": "mostra",
+    "inizio": "2026-11-07",
+    "fine": "2027-01-10",
+    "luogo": "Centro storico, Corso Cavour, Lungomare Caboto",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "La rassegna delle luminarie Favole di Luce propone oltre 26 installazioni luminose distribuite tra il centro storico, il lungomare e piazze principali. Il percorso include Villa delle Sirene, Piazza XIX Maggio e Piazza della Libertà. L'inaugurazione si terrà il 7 novembre con lo spettacolo Armonie in movimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Gaeta",
+    "fonti": [
+      {
+        "nome": "Gaeta.it",
+        "tipo": "stampa",
+        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
   }
 ]
