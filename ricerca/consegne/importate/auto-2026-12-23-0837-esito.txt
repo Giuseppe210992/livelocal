@@ -1,0 +1,14 @@
+Consegna auto-2026-12-23-0837.txt: 13 eventi letti, 7 validi, 6 scartati.
+  ok   2026-12-08 aggre Mercatino di Natale a Fonte Nuova
+  ok   2026-12-31 aggre Festa di Capodanno in Corso Mazzini
+  ok   2026-11-28 aggre Villaggio di Natale a Montebelluna
+  ok   2026-12-26 aggre Francesco Procopio, Simone Schettino e Mago Elite – Spettaco
+  ok   2026-12-27 aggre Francesco Procopio, Simone Schettino e Mago Elite – Spettaco
+  ok   2026-12-27 aggre S O N I K presenta L I V E I N ENNA
+  ok   2026-12-27 aggre IV^ Trofeo Atletica Misilmeri - Bocchiaro Ricambi/2° Memoria
+  KO   The Illusionist → troppo lontano
+  KO   Concerto di Capodanno → doppione di un evento già presente (stesso titolo e data)
+  KO   Spettacolo con animazione di Loris Gallo → troppo lontano
+  KO   Concerto di Natale Music For Food → troppo lontano
+  KO   Non sono bello... Piaccio! → descrizione troppo lunga (massimo 700 caratteri)
+  KO   I Beddi in I Beddi di natali → doppione di ««I beddi di Natali» nella chiesa di San Bartolomeo a Enna» (stesso comune, giorno e luogo, titolo molto simile)
