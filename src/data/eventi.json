@@ -756104,5 +756104,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-23",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "macerata-banff-mountain-film-festival-2027-macerata",
+    "titolo": "MACERATA - BANFF Mountain Film Festival 2027",
+    "categoria": "mostra",
+    "inizio": "2027-03-03T20:00",
+    "fine": "2027-03-03T22:00",
+    "luogo": "Macerata",
+    "indirizzo": "Macerata",
+    "cap": null,
+    "comune": "043023",
+    "frazione": null,
+    "lat": 43.30328,
+    "lon": 13.45191,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento della rassegna cinematografica dedicata al mondo delle montagne, il Banff Mountain Film Festival. L'evento si terrà a Macerata. La categoria 'mostra' viene utilizzata per eventi espositivi o di proiezione collettiva se non classificabili altrove, ma qui è un festival. La pagina non indica il luogo specifico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Macerata",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/macerata/macerata",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "26-12-halo-san-dona-di-piave",
+    "titolo": "26.12 - Halo",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T18:00",
+    "fine": "2026-12-26T20:00",
+    "luogo": "San Donà di Piave",
+    "indirizzo": "San Donà di Piave",
+    "cap": null,
+    "comune": "027033",
+    "frazione": null,
+    "lat": 45.6274,
+    "lon": 12.59704,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento musicale di genere 'Altro' denominato Halo, in programma a San Donà di Piave. Si tratta di un appuntamento in luogo fisico aperto al pubblico con inizio alle 18:00 e termine alle 20:00. Non sono disponibili ulteriori dettagli sulla programmazione o sugli artisti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: San Donà di Piave",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/venezia/san-dona-di-piave",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "comodi-col-botto-san-dona-di-piave",
+    "titolo": "Comodi Col Botto",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T17:00",
+    "fine": "2026-12-31T19:00",
+    "luogo": "San Donà di Piave",
+    "indirizzo": "San Donà di Piave",
+    "cap": null,
+    "comune": "027033",
+    "frazione": null,
+    "lat": 45.6274,
+    "lon": 12.59704,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento dal titolo Comodi Col Botto in programma per la categoria 'Cibo' (probabilmente un concerto o evento serale legato al capodanno). Si terrà a San Donà di Piave, con inizio alle 17:00 e termine alle 19:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: San Donà di Piave",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/venezia/san-dona-di-piave",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
   }
 ]
