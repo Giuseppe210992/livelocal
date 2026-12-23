@@ -755211,5 +755211,139 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-23",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-on-ice-muggio",
+    "titolo": "Capodanno on ice",
+    "categoria": "sport",
+    "inizio": "2026-12-31T21:00",
+    "fine": "2027-01-01T00:00",
+    "luogo": "Pista di pattinaggio",
+    "indirizzo": "Via Padre Agostino Gemelli",
+    "cap": null,
+    "comune": "108034",
+    "frazione": null,
+    "lat": 45.58853,
+    "lon": 9.22576,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento di animazione in pista dedicato al Capodanno. È aperto a tutti e si svolge sul ghiaccio per festiere l'arrivo dell'anno nuovo. L'ingresso è soggetto al pagamento secondo tariffario.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Muggiò",
+    "fonti": [
+      {
+        "nome": "Comune di Muggiò",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.muggio.mb.it/it/eventi/capodanno-on-ice",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-museo-coi-fiocchi-l-officina-di-leonardo-vinci-02-01",
+    "titolo": "Un museo coi fiocchi. L'officina di Leonardo",
+    "categoria": "bambini",
+    "inizio": "2027-01-02T11:00",
+    "fine": "2027-01-05T17:00",
+    "luogo": "Museo Leonardiano",
+    "indirizzo": "Piazza della Libertà, 25",
+    "cap": null,
+    "comune": "048050",
+    "frazione": null,
+    "lat": 43.7734,
+    "lon": 10.93143,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività di laboratorio su ingegneria e meccanica leonardesca aperta a tutto il pubblico. L'evento si svolge in più sessioni nelle prime giornate del nuovo anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Leonardiano",
+    "fonti": [
+      {
+        "nome": "Comune di Vinci",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.vinci.fi.it/vivere-il-comune/eventi/museo-fiocchi-2-5gen-27",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-museo-coi-fiocchi-lo-sguardo-di-leonardo-vinci",
+    "titolo": "Un museo coi fiocchi. Lo sguardo di Leonardo",
+    "categoria": "bambini",
+    "inizio": "2027-01-02T15:30",
+    "fine": null,
+    "luogo": "Museo Leonardiano",
+    "indirizzo": "Piazza della Libertà, 25",
+    "cap": null,
+    "comune": "048050",
+    "frazione": null,
+    "lat": 43.7734,
+    "lon": 10.93143,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio pensato per le famiglie con bambini dai 5 ai 14 anni. L'attività invita a osservare e sperimentare con lo stesso spirito curioso di Leonardo da Vinci.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 3
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Leonardiano",
+    "fonti": [
+      {
+        "nome": "Comune di Vinci",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.vinci.fi.it/vivere-il-comune/eventi/museo-fiocchi-2gen27",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-museo-coi-fiocchi-come-l-acqua-cosi-l-aria-vinci",
+    "titolo": "Un museo coi fiocchi. Come l'acqua, così l'aria",
+    "categoria": "bambini",
+    "inizio": "2027-01-03T15:30",
+    "fine": null,
+    "luogo": "Museo Leonardiano",
+    "indirizzo": "Piazza della Libertà, 25",
+    "cap": null,
+    "comune": "048050",
+    "frazione": null,
+    "lat": 43.7734,
+    "lon": 10.93143,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa per famiglie con bambini dai 6 ai 14 anni dedicata ai movimenti vorticosi degli elementi naturali. Si esploreranno i principi fisici dell'aria e dell'acqua.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Leonardiano",
+    "fonti": [
+      {
+        "nome": "Comune di Vinci",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.vinci.fi.it/vivere-il-comune/eventi/museo-fiocchi-3gen27",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
   }
 ]

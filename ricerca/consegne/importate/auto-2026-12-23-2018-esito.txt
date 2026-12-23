@@ -1,0 +1,11 @@
+Consegna auto-2026-12-23-2018.txt: 10 eventi letti, 4 validi, 6 scartati.
+  ok   2026-12-31 uffic Capodanno on ice
+  ok   2027-01-02 uffic Un museo coi fiocchi. L'officina di Leonardo
+  ok   2027-01-02 uffic Un museo coi fiocchi. Lo sguardo di Leonardo
+  ok   2027-01-03 uffic Un museo coi fiocchi. Come l'acqua, così l'aria
+  KO   Mercatino di Natale Polvere di Stelle → doppione di un evento già presente (stesso titolo e data); doppione di «Mercatino di Natale Polvere di Stelle» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Mercatino Polvere di Stelle - Upcycling alberi di Natale → doppione di un evento già presente (stesso titolo e data); doppione di «Mercatino Polvere di Stelle - Upcycling alberi di Natale» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Presepi geniali → doppione di «Antico corteo storico di S. Andrea e accensione delle luminarie. Inaugurazione dei Presepi geniali» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Pinocchio a Vinci → doppione di un evento già presente (stesso titolo e data)
+  KO   Concerto degli allievi della Filarmonica di Vinci → doppione di un evento già presente (stesso titolo e data)
+  KO   Un museo coi fiocchi. L'officina di Leonardo → doppione di un evento già presente (stesso titolo e data); doppione di «Un museo coi fiocchi. L’officina di Leonardo» (stesso comune, giorno e luogo, titolo molto simile)
