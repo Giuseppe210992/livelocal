@@ -15,8 +15,8 @@
   },
   "https://visitpiacenza.it/events/natale-a-piacenza/": {
    "ultima": "2026-12-23",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
    "falliti": 0
   },
   "https://calabriastraordinaria.it/eventi": {
@@ -27,8 +27,8 @@
   },
   "https://www.culturabologna.it/agenda": {
    "ultima": "2026-12-23",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "eventi": 15,
+   "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.pianodisorrento.na.it/": {
@@ -171,8 +171,8 @@
   },
   "https://teatromanzoniroma.it/programma": {
    "ultima": "2026-12-23",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.teatropetrolini.it/spettacoli": {
@@ -237,8 +237,8 @@
   },
   "https://novara.circololettori.it/eventi": {
    "ultima": "2026-12-23",
-   "eventi": 10,
-   "esito": "ok: 10 proposti, 10 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.turismo.comunecervia.it/it/eventi": {
@@ -279,8 +279,8 @@
   },
   "https://www.teatroguglielmi.it/spettacoli": {
    "ultima": "2026-12-23",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "eventi": 15,
+   "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0
   },
   "https://www.reggioemiliawelcome.it/it/eventi": {
@@ -339,8 +339,8 @@
   },
   "https://www.prolococolleferro.it/eventi": {
    "ultima": "2026-12-23",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.teatrosociale.it/spettacoli": {
@@ -442,7 +442,7 @@
   "https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-23",
    "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "esito": "ok: 2 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.marsala.tp.it/it/events": {
@@ -526,7 +526,7 @@
   "https://www.comune.macerata.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-23",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "ok: 6 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.matelica.mc.it/vivere_il_comune/eventi": {
@@ -555,8 +555,8 @@
   },
   "https://comune.olgiateolona.va.it/eventi": {
    "ultima": "2026-12-23",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://museonazionaleromano.it/evento": {
@@ -604,8 +604,8 @@
   "https://www.comune.maranello.mo.it/vivere-maranello/eventi": {
    "ultima": "2026-12-23",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "non letta: fetch failed",
+   "falliti": 1
   },
   "https://www.comune.martinafranca.ta.it/Vivere-il-comune/Eventi": {
    "ultima": "2026-12-23",
@@ -795,9 +795,9 @@
   },
   "https://www.grugliascooratorio.it/events": {
    "ultima": "2026-12-23",
-   "eventi": 0,
-   "esito": "non letta: fetch failed",
-   "falliti": 2
+   "eventi": 12,
+   "esito": "ok: 12 proposti, 12 superano il controllo",
+   "falliti": 0
   },
   "https://comune.ravenna.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-17",
@@ -1036,7 +1036,7 @@
   "https://comune.mondovi.cn.it/eventi": {
    "ultima": "2026-12-23",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "ok: 1 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.montopoli.pi.it/eventi": {
@@ -1071,8 +1071,8 @@
   },
   "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi": {
    "ultima": "2026-12-23",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.pavullo-nel-frignano.mo.it/evento": {
@@ -1227,8 +1227,8 @@
   },
   "https://www.teatromassimobellini.it/eventi": {
    "ultima": "2026-12-23",
-   "eventi": 7,
-   "esito": "ok: 7 proposti, 7 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 1 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.teatrodannunziolatina.it/programmazione": {
@@ -1269,8 +1269,8 @@
   },
   "https://www.visitlmr.it/it/eventi": {
    "ultima": "2026-12-23",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
    "falliti": 0
   },
   "https://www.visitlodi.it/it/evento": {
@@ -1347,8 +1347,8 @@
   },
   "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce": {
    "ultima": "2026-12-23",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.ilmattino.it/primopiano/esteri/francia_scontri_oggi_manifestazioni_diretta_oggi-9889729.html": {
@@ -1384,7 +1384,7 @@
   "https://www.ilsole24ore.com/art/l-agenda-lunedi-16-novembre-AJWUmIGC": {
    "ultima": "2026-12-23",
    "eventi": 0,
-   "esito": "ok: 3 proposti, 0 superano il controllo",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.liberta.it/eventi": {
@@ -1869,14 +1869,14 @@
   },
   "https://visitciociaria.com/eventi/natale-di-luce-in-abbazia-a-montecassino-dal-29-novembre-al-6-gennaio": {
    "ultima": "2026-12-23",
-   "eventi": 5,
-   "esito": "ok: 7 proposti, 5 superano il controllo",
+   "eventi": 7,
+   "esito": "ok: 7 proposti, 7 superano il controllo",
    "falliti": 0
   },
   "https://campania.piazzainfesta.it/en/telese-terme": {
    "ultima": "2026-12-23",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "ok: 1 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://tuttocassino.it/": {
@@ -1887,8 +1887,8 @@
   },
   "https://festivalinitalia.it/festival/magico-natale-telese-terme": {
    "ultima": "2026-12-23",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi": {
@@ -1905,8 +1905,8 @@
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/il-natale-a-cassino-e-magia-il-29-novembre-l-accensione-delle-luminarie-e-dell-albero-133792-1-711d3d837bed39ce8f01fdedb09c3230": {
    "ultima": "2026-12-23",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/la-musica-abita-qui-a-cassino-tre-appuntamenti-imperdibili-tra-concerti-magia-del-natale-e-133718-1-946e76864e1dcc6368fd2d3f1bb7f181": {
@@ -1918,7 +1918,7 @@
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/io-frate-francesco-a-cassino-un-viaggio-straordinario-tra-fede-storia-e-spiritualita-a-800-133724-1-d06f9f81e9a743fd8c03a59c43490fc7": {
    "ultima": "2026-12-23",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "ok: 1 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/l-arte-della-bella-scrittura-rivive-a-montecassino-tre-giorni-alla-scoperta-della-magia-della-133396-1-fb8e97d5c7061f968defe338c1b432f9": {

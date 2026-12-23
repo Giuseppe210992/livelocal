@@ -755345,5 +755345,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-23",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ed-io-che-sono-bologna",
+    "titolo": "Ed io che sono?",
+    "categoria": "mostra",
+    "inizio": "2026-12-21",
+    "fine": "2027-01-06",
+    "luogo": "luoghi vari",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra con inaugurazione prevista per il 21 dicembre alle ore 19:00. Si svolge in più sedi della città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "si-me-trae-tutto-tanto-e-bello-bologna",
+    "titolo": "sì me trae tutto tanto è bello!",
+    "categoria": "mostra",
+    "inizio": "2026-03-29",
+    "fine": "2027-01-10",
+    "luogo": "Basilica di San Francesco",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra a cura di Elena Alberio e Marco Braghin. Esplora la ricerca di Cristo in Francesco attraverso gli affreschi della Basilica inferiore di Assisi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "d-amore-profumi-e-melagrane-bologna",
+    "titolo": "D'Amore Profumi e Melagrane",
+    "categoria": "mostra",
+    "inizio": "2026-09-06",
+    "fine": "2027-01-10",
+    "luogo": "Museo Ebraico di Bologna",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che presenta tre sguardi femminili sul Cantico dei Cantici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-23"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-23",
+    "inseritoDa": "consegna"
   }
 ]
