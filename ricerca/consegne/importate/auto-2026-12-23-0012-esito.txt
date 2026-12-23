@@ -1,0 +1,12 @@
+Consegna auto-2026-12-23-0012.txt: 11 eventi letti, 7 validi, 4 scartati.
+  ok   2026-12-23 uffic XXV MOSTRA PRESEPI
+  ok   2026-12-27 uffic M.U.R. - Mercatino dell’usato e del riciclo
+  ok   2027-01-09 uffic Mercato della terra
+  ok   2026-12-28 uffic A Christmas Carol di Charles Dickens
+  ok   2026-12-30 uffic Storie sotto l’albero
+  ok   2027-01-04 uffic Storie di neve
+  ok   2026-12-24 uffic Dolce Rinfresco di Natale
+  KO   Capodanno in piazza → doppione di un evento già presente (stesso titolo e data)
+  KO   Inaugurazione - Il Lavatoio Restaurato → già finito
+  KO   Galà di Natale 2026: musica, canto e danza per festeggiare i → già finito; la fine è prima dell'inizio; inizio e fine: o tutti e due con l'ora o tutti e due senza; doppione di «Gala' di Natale 2026» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Natale a Nicolosi → doppione di «Mercatini di Natale a Nicolosi» (stesso comune, giorno e luogo, titolo molto simile)
