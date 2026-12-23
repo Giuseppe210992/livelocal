@@ -47,7 +47,7 @@ jobs:
           ATTIVO: ${{ vars.ATTIVO }}
           ORE: ${{ vars.ORE_BIGLIETTI }}
         run: |
-          ORE="${ORE:-4}"
+          ORE="${ORE:-6}"
           if [ "$EVENTO" = "schedule" ] || [ "$EVENTO" = "workflow_run" ]; then
             if [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
             # Si parte se l'ultimo salvataggio dei portali ha più di (ORE-1) ore: così un'esecuzione saltata da GitHub non fa perdere il giro.
