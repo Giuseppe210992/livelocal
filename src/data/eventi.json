@@ -762427,5 +762427,897 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-24",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "feste-di-natale-a-cittadella-cittadella",
+    "titolo": "Feste di Natale a Cittadella",
+    "categoria": "mercatino",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-06",
+    "luogo": "Centro storico",
+    "indirizzo": "Cittadella",
+    "cap": null,
+    "comune": "028032",
+    "frazione": null,
+    "lat": 45.65463,
+    "lon": 11.7688,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 28 novembre 2026 al 6 gennaio 2027 il centro storico di Cittadella si trasforma in un villaggio natalizio con pista di pattinaggio, trenino, Babbo Natale, letture per bambini, concerti di cori e bande, mercatino vintage \"La Soffitta\" e spettacoli di fuochi d'artificio. L'evento è aperto a tutti e prevede numerose attività per grandi e piccini, tra cui accensione dell'albero, giri in slitta e spettacoli di danza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunecittadella_official",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgN3AWbC2Z2",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-nelle-foglie-rassegna-di-circo-contemporaneo-aulla",
+    "titolo": "Teatro nelle Foglie: rassegna di circo contemporaneo",
+    "categoria": "teatro",
+    "inizio": "2026-12-26",
+    "fine": "2027-01-10",
+    "luogo": "Parco La Camilla – Piazza Saragat, Viale della Resistenza",
+    "indirizzo": "Aulla",
+    "cap": null,
+    "comune": "045001",
+    "frazione": null,
+    "lat": 44.20234,
+    "lon": 9.99115,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di spettacoli di circo contemporaneo con acrobazie, clown, cabaret e teatro di figura. Si svolge in un tendone riscaldato allestito nel Parco La Camilla. Biglietti a pagamento per adulti e bambini.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro nelle Foglie",
+    "fonti": [
+      {
+        "nome": "@comunediaulla",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhNGv0pxakj",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gruppo-di-lettura-di-bardolino-il-libro-del-mese-bardolino",
+    "titolo": "Gruppo di lettura di Bardolino – Il libro del mese",
+    "categoria": "conferenza",
+    "inizio": "2027-01-11T18:30",
+    "fine": null,
+    "luogo": "Biblioteca comunale di Bardolino – Villa Carrara Bottagisio",
+    "indirizzo": "Bardolino",
+    "cap": null,
+    "comune": "023006",
+    "frazione": null,
+    "lat": 45.53899,
+    "lon": 10.69617,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento mensile del Gruppo di lettura della Biblioteca comunale. Il libro scelto per l'incontro è \"La strada\" di Cormac McCarthy, un romanzo post apocalittico che esplora i legami umani e la sopravvivenza. La partecipazione è libera e gratuita.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca comunale di Bardolino",
+    "fonti": [
+      {
+        "nome": "@comunedibardolino",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhKbJAsFDxW",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-incantato-biancavilla",
+    "titolo": "Villaggio Incantato",
+    "categoria": "bambini",
+    "inizio": "2026-12-26T10:00",
+    "fine": "2026-12-26T20:30",
+    "luogo": "Piazza Roma",
+    "indirizzo": "Piazza Roma",
+    "cap": null,
+    "comune": "087008",
+    "frazione": null,
+    "lat": 37.67044,
+    "lon": 14.90075,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio dedicato ai bambini e alle famiglie con giochi, animazione e dolci. Include gonfiabili tematici, zucchero filato, elfi e una casetta di Babbo Natale. I partecipanti possono ricevere un attestato di elfo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Biancavilla",
+    "fonti": [
+      {
+        "nome": "@comunedibiancavilla",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhS4KvFq7Y-",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cantata-della-nuvera-biancavilla-24-12",
+    "titolo": "Cantata della Nuvera",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-24T18:00",
+    "fine": null,
+    "luogo": "Piazza Roma",
+    "indirizzo": "Piazza Roma",
+    "cap": null,
+    "comune": "087008",
+    "frazione": null,
+    "lat": 37.67044,
+    "lon": 14.90075,
+    "coordinateApprossimate": true,
+    "descrizione": "Cantata tradizionale della Nuvera accompagnata da una riflessione spirituale a cura del Prevosto don Agrippino Salerno. L'evento si svolge ogni sera in piazza durante il periodo natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Biancavilla",
+    "fonti": [
+      {
+        "nome": "@comunedibiancavilla",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dg9-NvRNA47",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pranzo-sociale-dell-epifania-2027-bolgare",
+    "titolo": "Pranzo Sociale dell’Epifania 2027",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-06T12:00",
+    "fine": null,
+    "luogo": "Area Feste",
+    "indirizzo": "Via Manzoni, 26",
+    "cap": null,
+    "comune": "016028",
+    "frazione": null,
+    "lat": 45.63145,
+    "lon": 9.81886,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Comune di Bolgare organizza un pranzo di fine anno per i cittadini ultra settantenni. L'iniziativa è pensata come un momento di convivialità e festa per la comunità. La partecipazione richiede prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Bolgare",
+    "fonti": [
+      {
+        "nome": "@comunedibolgare",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhMyPWWsv6O",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ricordo-dell-83-anniversario-del-bombardamento-borgo-san-lorenzo",
+    "titolo": "Ricordo dell'83° anniversario del bombardamento",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-30T16:30",
+    "fine": null,
+    "luogo": "Palazzo Comunale",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia per commemorare le vittime civili del bombardamento. Comprende la partenza del corteo per la deposizione delle corone al Monumento Civili di tutte le guerre e alla targa commemorativa in via Giotto Ulivi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Borgo San Lorenzo",
+    "fonti": [
+      {
+        "nome": "@comunediborgosanlorenzo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPnpj4jE9f",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "santa-messa-in-memoria-dei-caduti-borgo-san-lorenzo",
+    "titolo": "Santa Messa in memoria dei caduti",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-30T18:00",
+    "fine": null,
+    "luogo": "Pieve di San Lorenzo",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione della Santa Messa in memoria dei caduti, parte delle iniziative per l'83° anniversario del bombardamento, per rinnovare il ricordo delle vittime civili.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Borgo San Lorenzo",
+    "fonti": [
+      {
+        "nome": "@comunediborgosanlorenzo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPnpj4jE9f",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-orchestra-camerata-de-bardi-borgo-san-lorenzo",
+    "titolo": "Concerto Orchestra Camerata de' Bardi",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T21:00",
+    "fine": null,
+    "luogo": "Cinema Teatro Don Bosco",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto per l'anniversario del bombardamento eseguito dall'Orchestra Camerata de' Bardi, diretta da Gabriele Centorbi. Saranno eseguiti brani di Beethoven.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Borgo San Lorenzo",
+    "fonti": [
+      {
+        "nome": "@comunediborgosanlorenzo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPnpj4jE9f",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-santo-con-la-penna-borgosatollo",
+    "titolo": "Un santo con la penna",
+    "categoria": "teatro",
+    "inizio": "2027-01-15T20:00",
+    "fine": null,
+    "luogo": "Sede Gruppo Alpini di Borgosatollo",
+    "indirizzo": "Borgosatollo",
+    "cap": null,
+    "comune": "017021",
+    "frazione": null,
+    "lat": 45.47848,
+    "lon": 10.23938,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale dedicato a Don Carlo Gnocchi e alla sua esperienza come cappellano militare durante la Seconda guerra mondiale. L'evento ripercorre la ritirata di Russia e il ruolo di Gnocchi come primo donatore di cornee in Italia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gruppo Alpini di Borgosatollo",
+    "fonti": [
+      {
+        "nome": "@comunediborgosatollo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhTLMHzIyxk",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cantata-di-natale-international-christmas-song-casapesenna",
+    "titolo": "Cantata di Natale – International Christmas Song",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T19:00",
+    "fine": null,
+    "luogo": "Chiesa di Santa Croce",
+    "indirizzo": "Piazza Agostino Petrillo",
+    "cap": null,
+    "comune": "061103",
+    "frazione": null,
+    "lat": 40.98914,
+    "lon": 14.1357,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento musicale per le festività a Casapesenna. Saranno presenti le voci di Michela Montalto e Arturo Caccavale, insieme all'Ensemble Collegium philharmonicum diretto dal Maestro Filomena Piccolo. L'evento è aperto a tutta la comunità per un momento di tradizione e condivisione. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedicasapesenna_official",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSvPGOogal",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-di-villa-pomini-castellanza",
+    "titolo": "Apertura straordinaria di Villa Pomini",
+    "categoria": "mostra",
+    "inizio": "2026-12-27T10:00",
+    "fine": "2026-12-27T18:30",
+    "luogo": "Villa Pomini",
+    "indirizzo": "via don Luigi Testori 14",
+    "cap": null,
+    "comune": "012042",
+    "frazione": null,
+    "lat": 45.611,
+    "lon": 8.89867,
+    "coordinateApprossimate": true,
+    "descrizione": "La Villa Pomini è visitabile durante le festività. L'ingresso è gratuito e nelle sale è possibile ascoltare i podcast dedicati alle opere della donazione Pomini, tra cui quadri giapponesi. L'orario previsto per la domenica 27 dicembre è dalle 10 alle 12 e dalle 15 alle 18.30.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedicastellanza",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhTb57tF3vp",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-di-villa-pomini-castellanza-03-01",
+    "titolo": "Apertura straordinaria di Villa Pomini",
+    "categoria": "mostra",
+    "inizio": "2027-01-03T10:00",
+    "fine": "2027-01-03T18:30",
+    "luogo": "Villa Pomini",
+    "indirizzo": "via don Luigi Testori 14",
+    "cap": null,
+    "comune": "012042",
+    "frazione": null,
+    "lat": 45.611,
+    "lon": 8.89867,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura della villa in occasione delle feste con accesso alle sale per la visione della collezione. L'ingresso è gratuito e si può ascoltare la storia delle opere tramite podcast. L'orario per la domenica 3 gennaio è dalle 10 alle 12 e dalle 15 alle 18.30.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedicastellanza",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhTb57tF3vp",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-di-villa-pomini-castellanza-06-01",
+    "titolo": "Apertura straordinaria di Villa Pomini",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-06T15:00",
+    "fine": "2027-01-06T18:30",
+    "luogo": "Villa Pomini",
+    "indirizzo": "via don Luigi Testori 14",
+    "cap": null,
+    "comune": "012042",
+    "frazione": null,
+    "lat": 45.611,
+    "lon": 8.89867,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercoledì 6 gennaio la Villa Pomini sarà aperta al pubblico in forma straordinaria. L'ingresso è gratuito e si ha la possibilità di visitare le sale e ascoltare i podcast relativi alle opere della donazione. L'orario è dalle 15 alle 18.30.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedicastellanza",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhTb57tF3vp",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-del-coro-san-paolo-della-croce-ceccano",
+    "titolo": "Concerto di Natale del Coro San Paolo della Croce",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T18:00",
+    "fine": null,
+    "luogo": "Chiesa Parrocchiale San Paolo della Croce, Badia, Ceccano",
+    "indirizzo": "Ceccano",
+    "cap": null,
+    "comune": "060024",
+    "frazione": null,
+    "lat": 41.56648,
+    "lon": 13.3312,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Coro Parrocchiale San Paolo della Croce terrà un Concerto di Natale con il patrocinio del Comune di Ceccano. L'esibizione sarà accompagnata al pianoforte dal M° Arcangelo Cicciarelli e avrà la voce solista del mezzosoprano Alessandra Ciriaci. I bambini del catechismo apriranno il concerto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Coro Parrocchiale San Paolo della Croce",
+    "fonti": [
+      {
+        "nome": "@comunediceccano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhUuTO5h6Jj",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-fabbrica-di-storie-anteprima-festival-tra-le-righe-kids-cecina",
+    "titolo": "La Fabbrica di storie anteprima Festival Tra le Righe Kids",
+    "categoria": "bambini",
+    "inizio": "2026-12-28",
+    "fine": "2026-12-30",
+    "luogo": "Biblioteca Comunale E. Levi",
+    "indirizzo": "Cecina",
+    "cap": null,
+    "comune": "049007",
+    "frazione": null,
+    "lat": 43.31469,
+    "lon": 10.51955,
+    "coordinateApprossimate": true,
+    "descrizione": "Tre appuntamenti dedicati ai più piccoli per esplorare il mondo della scrittura, delle storie animate e del pensiero critico. L'evento è un'anteprima del Festival Tra le Righe e si svolge presso la biblioteca comunale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cecina",
+    "fonti": [
+      {
+        "nome": "@comunedicecina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhP0X23le9e",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pinocchiaccio-la-seconda-vita-di-lucignolo-e-pinocchio-cecina",
+    "titolo": "Pinocchiaccio - la seconda vita di Lucignolo e Pinocchio",
+    "categoria": "teatro",
+    "inizio": "2026-12-28T21:00",
+    "fine": null,
+    "luogo": "Foyer del Teatro Comunale De Filippo",
+    "indirizzo": "Cecina",
+    "cap": null,
+    "comune": "049007",
+    "frazione": null,
+    "lat": 43.31469,
+    "lon": 10.51955,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale a cura di Fabrizio Parrini che racconta la seconda vita dei personaggi di Pinocchio. L'appuntamento è previsto per la serata di lunedì 28 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fabrizio Parrini",
+    "fonti": [
+      {
+        "nome": "@comunedicecina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNT97kDgvO",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-cellole",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2026-12-26",
+    "fine": "2026-12-26",
+    "luogo": "Cellole",
+    "indirizzo": "Cellole",
+    "cap": null,
+    "comune": "061102",
+    "frazione": null,
+    "lat": 41.20293,
+    "lon": 13.83373,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Comune di Cellole comunica che è confermato lo svolgimento del mercato settimanale nella giornata di sabato 26 dicembre 2026.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cellole",
+    "fonti": [
+      {
+        "nome": "@comunedicellole_official",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhTnDSsBdSE",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiaccolata-della-vigilia-di-natale-chiari",
+    "titolo": "Fiaccolata della Vigilia di Natale",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-24T17:00",
+    "fine": null,
+    "luogo": "Sede del Gruppo Alpini di Chiari",
+    "indirizzo": "Chiari",
+    "cap": null,
+    "comune": "017052",
+    "frazione": null,
+    "lat": 45.53312,
+    "lon": 9.9182,
+    "coordinateApprossimate": true,
+    "descrizione": "Processione natalizia organizzata dagli Alpini di Chiari. La fiaccolata accompagna il Bambin Gesù fino alla capanna della Natività. L'evento è accompagnato musicalmente dalla Banda Musicale G.B. Pedersoli e aperto a tutta la cittadinanza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gruppo Alpini di Chiari",
+    "fonti": [
+      {
+        "nome": "@comunedichiari",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhUuVmrpcMw",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "premiazione-balconi-di-natale-2026-chiari",
+    "titolo": "Premiazione Balconi di Natale 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-24T10:00",
+    "fine": null,
+    "luogo": "Sala Repossi – Palazzo Comunale",
+    "indirizzo": "Chiari",
+    "cap": null,
+    "comune": "017052",
+    "frazione": null,
+    "lat": 45.53312,
+    "lon": 9.9182,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia di premiazione del concorso Balconi di Natale. Saranno mostrate le decorazioni natalizie realizzate dai partecipanti e consegnati i riconoscimenti ai classificati. La cerimonia è aperta a tutta la cittadinanza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Chiari",
+    "fonti": [
+      {
+        "nome": "@comunedichiari",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhS7pnYAYG9",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepio-vivente-appuntamento-25-dicembre-chiari",
+    "titolo": "Presepio Vivente - Appuntamento 25 dicembre",
+    "categoria": "mostra",
+    "inizio": "2026-12-25T08:00",
+    "fine": "2026-12-25T11:00",
+    "luogo": "Oratorio San Bernardino – Via Palazzolo 1",
+    "indirizzo": "Via Palazzolo 1",
+    "cap": null,
+    "comune": "017052",
+    "frazione": null,
+    "lat": 45.53312,
+    "lon": 9.9182,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione della Natività con oltre 80 comparse nell'atmosfera dei chiostri di San Bernardino. La manifestazione si articula su più date: 24 dicembre, 25 dicembre e 6 gennaio, e si arricchisce della partecipazione degli Zampognari La Zerla.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gruppo Alpini di Chiari",
+    "fonti": [
+      {
+        "nome": "@comunedichiari",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPrnvbt6-E",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepio-vivente-appuntamento-6-gennaio-chiari",
+    "titolo": "Presepio Vivente - Appuntamento 6 gennaio",
+    "categoria": "mostra",
+    "inizio": "2027-01-06T08:00",
+    "fine": "2027-01-06T11:00",
+    "luogo": "Oratorio San Bernardino – Via Palazzolo 1",
+    "indirizzo": "Via Palazzolo 1",
+    "cap": null,
+    "comune": "017052",
+    "frazione": null,
+    "lat": 45.53312,
+    "lon": 9.9182,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione della Natività con oltre 80 comparse nell'atmosfera dei chiostri di San Bernardino. L'evento del 6 gennaio include l'arrivo dei Re Magi a cavallo dopo la Messa dei ragazzi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gruppo Alpini di Chiari",
+    "fonti": [
+      {
+        "nome": "@comunedichiari",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPrnvbt6-E",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-natale-danzante-chivasso",
+    "titolo": "Un Natale danzante",
+    "categoria": "teatro",
+    "inizio": "2026-12-27",
+    "fine": null,
+    "luogo": "PalaLancia",
+    "indirizzo": "Chivasso",
+    "cap": null,
+    "comune": "001082",
+    "frazione": null,
+    "lat": 45.20589,
+    "lon": 7.89588,
+    "coordinateApprossimate": true,
+    "descrizione": "La Città di Chivasso patrocina una giornata dedicata alla danza, alla cultura e all'inclusione promossa da Dance ABC Dance. Il programma include laboratori didattici gratuiti e una rassegna internazionale di danza con scuole e associazioni. Ospite speciale è Nikita Perotti, vicecampione di Ballando con le Stelle 2026, insieme alla ballerina Sophia Berto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Dance ABC Dance",
+    "fonti": [
+      {
+        "nome": "@comunedichivasso",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSaERDB5Vj",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pippi-calzelunghe-chivasso",
+    "titolo": "Pippi Calzelunghe",
+    "categoria": "teatro",
+    "inizio": "2026-12-26T15:30",
+    "fine": null,
+    "luogo": "Teatro Carletti",
+    "indirizzo": "Via Don Dublino 16",
+    "cap": null,
+    "comune": "001082",
+    "frazione": null,
+    "lat": 45.20589,
+    "lon": 7.89588,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo della compagnia Teatro d’Aosta tratto dall'omonimo romanzo di Astrid Lindgren. Lo spettacolo unisce recitazione, musica, illustrazioni e animazioni video dal vivo ed è pensato per un pubblico di bambini. Le repliche sono alle ore 15:30 e 17:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro d’Aosta",
+    "fonti": [
+      {
+        "nome": "@comunedichivasso",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSZVVnBEfx",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "auguri-di-natale-cologne",
+    "titolo": "Auguri di Natale",
+    "categoria": "concerto",
+    "inizio": "2026-12-24T15:00",
+    "fine": null,
+    "luogo": "Sala multimediale del Centro Culturale Paolo Borsellino",
+    "indirizzo": "Cologne",
+    "cap": null,
+    "comune": "017059",
+    "frazione": null,
+    "lat": 45.57712,
+    "lon": 9.93147,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa di musica e incontro rivolta alla cittadinanza, organizzata dal Coro Il Coretto. Si terrà nella sala multimediale del centro culturale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Coretto",
+    "fonti": [
+      {
+        "nome": "@comunedicologne",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNT9-5gBc_",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-cologne",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2026-12-30T13:30",
+    "fine": "2026-12-30T18:00",
+    "luogo": "Piazza Giuseppe Garibaldi",
+    "indirizzo": "Cologne",
+    "cap": null,
+    "comune": "017059",
+    "frazione": null,
+    "lat": 45.57712,
+    "lon": 9.93147,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato settimanale spostato per le festività natalizie. Si tiene dalle 13:30 alle 18:00. Ingresso libero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedicologne",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhFmLiSCAe9",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-vivente-in-viaggio-verso-il-natale-copparo",
+    "titolo": "Presepe Vivente: In viaggio verso il Natale",
+    "categoria": "teatro",
+    "inizio": "2026-12-24T22:00",
+    "fine": null,
+    "luogo": "Sagrato della chiesa parrocchiale dei Santi Pietro e Paolo",
+    "indirizzo": "Copparo",
+    "cap": null,
+    "comune": "038007",
+    "frazione": null,
+    "lat": 44.90255,
+    "lon": 11.86089,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione in forma ridotta della natività a cura dell'associazione Avip Copparo. L'appuntamento si tiene la sera della Vigilia, in attesa della messa di mezzanotte. Al termine, i presenti potranno condividere dolci e bevande calde.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Avip Copparo",
+    "fonti": [
+      {
+        "nome": "@comunedicopparo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSltxqiPnG",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
   }
 ]
