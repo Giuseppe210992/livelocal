@@ -760143,5 +760143,104 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-24",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "manzoni-da-favola-roma-23-12",
+    "titolo": "Manzoni da Favola",
+    "categoria": "bambini",
+    "inizio": "2026-12-23",
+    "fine": "2027-01-01",
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna dedicata ai bambini della Manzoni da favola, in programma al Teatro Manzoni di Roma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cooperteatro 85 srl",
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "uno-nessuno-e-centomila-massa",
+    "titolo": "Uno, nessuno e centomila",
+    "categoria": "teatro",
+    "inizio": "2027-02-12T21:00",
+    "fine": null,
+    "luogo": "Teatro Guglielmi",
+    "indirizzo": "Piazza del Teatro 1",
+    "cap": null,
+    "comune": "045010",
+    "frazione": null,
+    "lat": 44.05499,
+    "lon": 10.16134,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo tratto dal romanzo di Luigi Pirandello, interpretato da Enrico Lo Verso. La regia è di Alessandra Pizzi e la produzione di Ergo Sum. L'evento è previsto per il 12 febbraio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ergo Sum",
+    "fonti": [
+      {
+        "nome": "Teatro Guglielmi (Comune di Massa)",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroguglielmi.it/spettacoli",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gli-itinerari-didattici-sui-luoghi-storici-della-pieve-di-santa-maria-bassano-del-grappa",
+    "titolo": "Gli itinerari didattici sui luoghi storici della Pieve di Santa Maria in Colle",
+    "categoria": "visita-guidata",
+    "inizio": "2026-10-10",
+    "fine": "2026-12-24",
+    "luogo": "Pieve di Santa Maria in Colle",
+    "indirizzo": "Bassano del Grappa",
+    "cap": null,
+    "comune": "024012",
+    "frazione": null,
+    "lat": 45.77409,
+    "lon": 11.70721,
+    "coordinateApprossimate": true,
+    "descrizione": "Itinerari didattici dedicati ai luoghi identitari della Bassano medievale, specificamente il Duomo di Santa Maria in Colle e il Corpo di Guardia del Castello degli Ezzelini. L'attività è aperta ai visitatori a partire da ottobre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Musei Biblioteca Archivio di Bassano del Grappa",
+    "fonti": [
+      {
+        "nome": "Musei Biblioteca Archivio di Bassano del Grappa",
+        "tipo": "ufficiale",
+        "url": "https://www.museibassano.it/it/eventi",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
   }
 ]
