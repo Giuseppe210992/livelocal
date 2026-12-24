@@ -764806,5 +764806,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-24",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-dell-epifania-alzano-lombardo",
+    "titolo": "Concerto dell'Epifania",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T16:30",
+    "fine": null,
+    "luogo": "Teatro degli Storti",
+    "indirizzo": "Alzano Lombardo",
+    "cap": null,
+    "comune": "016008",
+    "frazione": null,
+    "lat": 45.75259,
+    "lon": 9.71662,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in occasione dell'Epifania a cura dell'associazione ABC. L'appuntamento è riservato a tutto il pubblico e prevede una performance musicale. L'evento si chiude a fine gennaio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "ABC",
+    "fonti": [
+      {
+        "nome": "Comune di Alzano Lombardo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.alzano.bg.it/vivere-il-comune/eventi/abc-concerto-dellepifania",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-lo-schiaccianoci-alzano-lombardo",
+    "titolo": "Concerto di Capodanno \"Lo Schiaccianoci\"",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T15:30",
+    "fine": "2027-01-01T18:00",
+    "luogo": "Teatro degli Storti",
+    "indirizzo": "Alzano Lombardo",
+    "cap": null,
+    "comune": "016008",
+    "frazione": null,
+    "lat": 45.75259,
+    "lon": 9.71662,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di musica classica per il Nuovo Anno, interpretato dall'ABC. Sono previste due repliche pomeridiane: la prima alle 15.30 e la seconda alle 18.00. L'ingresso è gratuito ma con obbligo di prenotazione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "ABC",
+    "fonti": [
+      {
+        "nome": "Comune di Alzano Lombardo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.alzano.bg.it/vivere-il-comune/eventi/abc-concerto-di-capodanno-lo-schiaccianoci",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
   }
 ]
