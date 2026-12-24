@@ -763979,5 +763979,832 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-24",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-natale-curno",
+    "titolo": "Villaggio di Natale",
+    "categoria": "mercatino",
+    "inizio": "2026-12-27T10:00",
+    "fine": "2026-12-27T19:00",
+    "luogo": "Piazza Papa Giovanni XXIII e Largo Vittoria",
+    "indirizzo": "Curno",
+    "cap": null,
+    "comune": "016089",
+    "frazione": null,
+    "lat": 45.68638,
+    "lon": 9.60687,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatini di Natale con oltre venti stand hobbisti del territorio e giochi invernali per tutte le età. L'evento si svolge nella piazza centrale del paese con la chiusura delle strade limitata all'area della piazza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Curno",
+    "fonti": [
+      {
+        "nome": "@comunedicurno",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSfosjtkOp",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-presepe-artistico-force",
+    "titolo": "Apertura Presepe Artistico",
+    "categoria": "mostra",
+    "inizio": "2026-12-24T09:30",
+    "fine": "2027-01-31T19:00",
+    "luogo": "Cripta della Chiesa di San Francesco",
+    "indirizzo": "Force",
+    "cap": null,
+    "comune": "044021",
+    "frazione": null,
+    "lat": 42.96182,
+    "lon": 13.49517,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione del Presepe Artistico con apertura giornaliera al pubblico nel periodo natalizio e successivamente. Le visite sono possibili in orari specifici nei giorni feriale e prefestivi, mentre le visite a partire da febbraio 2027 sono esclusivamente su prenotazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunediforce",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgxALEgs7Tm",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quadro-o-cornice-guastalla",
+    "titolo": "Quadro o cornice?",
+    "categoria": "mostra",
+    "inizio": "2027-03-07",
+    "fine": null,
+    "luogo": "Palazzo Ducale",
+    "indirizzo": "Guastalla",
+    "cap": null,
+    "comune": "035024",
+    "frazione": null,
+    "lat": 44.90511,
+    "lon": 10.68148,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra aperta al pubblico che presenta circa cento opere dalle collezioni dello Studiolo Rivi. L'esposizione colloca l'arte informale e astratta degli anni '50 e '60 in dialogo con cornici antiche. Include una sala video e un catalogo edito da Corsiero Editore.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunediguastalla",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSl7IhDUG-",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-del-coro-civico-citta-di-guastalla-guastalla",
+    "titolo": "Concerto di Natale del Coro Civico Città di Guastalla",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T16:00",
+    "fine": null,
+    "luogo": "Duomo",
+    "indirizzo": "Guastalla",
+    "cap": null,
+    "comune": "035024",
+    "frazione": null,
+    "lat": 44.90511,
+    "lon": 10.68148,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettaccolo musicale con la partecipazione del Coro Civico Città di Guastalla diretto da Simona Longhi. Sul palco si esibiscono anche Renato Giorgi alle tastiere, Luigi Carra al clarinetto e Dino Rosa al violino. L'evento include la partecipazione delle Voci Bianche e dell'ensemble In-Canto.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Coro Civico Città di Guastalla",
+    "fonti": [
+      {
+        "nome": "@comunediguastalla",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSXPiIPdUk",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "commemorazione-quarto-camurri-guastalla",
+    "titolo": "Commemorazione Quarto Camurri",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-27T10:00",
+    "fine": null,
+    "luogo": "Cimitero di Guastalla",
+    "indirizzo": "Guastalla",
+    "cap": null,
+    "comune": "035024",
+    "frazione": null,
+    "lat": 44.90511,
+    "lon": 10.68148,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazioni per l'83° anniversario dell'eccidio dei Sette Fratelli Cervi e di Quarto Camurri. L'omaggio alla tomba prevede i saluti del sindaco, del presidente ANPI e del presidente dell'Istituto Alcide Cervi. La commemorazione prosegue successivamente davanti alla stele in Piazza Matteotti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Guastalla e Istituto Alcide Cervi",
+    "fonti": [
+      {
+        "nome": "@comunediguastalla",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhQV6ezlg8G",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-del-corpo-filarmonico-giuseppe-bonarini-guastalla",
+    "titolo": "Concerto di Natale del Corpo Filarmonico Giuseppe Bonarini",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T17:00",
+    "fine": null,
+    "luogo": "Teatro Ruggeri",
+    "indirizzo": "Guastalla",
+    "cap": null,
+    "comune": "035024",
+    "frazione": null,
+    "lat": 44.90511,
+    "lon": 10.68148,
+    "coordinateApprossimate": true,
+    "descrizione": "Il tradizionale Concerto di Natale si terrà con la partecipazione del Corpo Filarmonico Giuseppe Bonarini diretto dal Maestro Cristiano Boschesi. Lo spettacolo è arricchito dalla partecipazione speciale di Andrea Valli e Manuela Gardini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Corpo Filarmonico Giuseppe Bonarini",
+    "fonti": [
+      {
+        "nome": "@comunediguastalla",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhQCoHdlpJb",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-dei-big-soul-mama-latina",
+    "titolo": "Concerto dei Big Soul Mama",
+    "categoria": "concerto",
+    "inizio": "2026-12-25T18:00",
+    "fine": null,
+    "luogo": "Piazza del Popolo",
+    "indirizzo": "Piazza del Popolo",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica gospel a cura dei Big Soul Mama. Lo spettacolo si terrà nel cuore della città nell'ambito del programma di eventi natalizi. L'evento è aperto al pubblico e mira a diffondere atmosfere di condivisione e celebrazione per il periodo delle feste.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedilatina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVC578NaYP",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-in-via-don-morosini-latina",
+    "titolo": "Spettacolo in via Don Morosini",
+    "categoria": "teatro",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Via Don Morosini",
+    "indirizzo": "Via Don Morosini",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo confermato per il 3 gennaio, inizialmente previsto per il 19 dicembre ma rinviato a causa del maltempo. L'evento fa parte della programmazione degli appuntamenti natalizi della città. Il post non specifica il tipo di performance, gli artisti o la durata dell'evento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedilatina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSj-dho3XP",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "latina-drone-show-latina",
+    "titolo": "Latina Drone Show",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T17:30",
+    "fine": null,
+    "luogo": "Area del Mercato del Martedì",
+    "indirizzo": "Ingresso Piazzale dei Mercanti da Via Isonzo",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di luci e droni con il tema \"Dalla Memoria al Futuro\". La serata prevede un omaggio ad Amatrice alle ore 17:30 e un momento dedicato al futuro alle ore 18:30. L'ingresso è gratuito e l'evento illumina la notte della città con effetti suggestivi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedilatina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhVQrOSDDXU",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "notte-di-capodanno-con-l-orchestra-italiana-latina",
+    "titolo": "Notte di Capodanno con L'Orchestra Italiana",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:00",
+    "fine": null,
+    "luogo": "Piazza del Popolo",
+    "indirizzo": "Piazza del Popolo",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione per la notte di Capodanno con L'Orchestra Italiana originale di Renzo Arbore. Il programma include un dj set a cura di Niccro e uno spettacolo pirotecnico scenografico. L'evento è aperto al pubblico per cantare e ballare salutando il nuovo anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedilatina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhNiTKXpLtT",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gruppo-di-lettura-riscopriamo-i-classici-leffe",
+    "titolo": "Gruppo di lettura: Riscopriamo i classici",
+    "categoria": "conferenza",
+    "inizio": "2027-01-22T16:00",
+    "fine": null,
+    "luogo": "Biblioteca",
+    "indirizzo": "Leffe",
+    "cap": null,
+    "comune": "016124",
+    "frazione": null,
+    "lat": 45.79036,
+    "lon": 9.88235,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento del gruppo di lettura curato dalla professoressa Antonia Bertoni. La sessione è dedicata all'analisi del romanzo 'Il deserto dei Tartari' di Dino Buzzati.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedileffe",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhH9NLNsiJ2",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-notte-dei-miracoli-leffe",
+    "titolo": "La notte dei miracoli",
+    "categoria": "teatro",
+    "inizio": "2026-12-28T20:45",
+    "fine": null,
+    "luogo": "Cinema Teatro Centrale",
+    "indirizzo": "Leffe",
+    "cap": null,
+    "comune": "016124",
+    "frazione": null,
+    "lat": 45.79036,
+    "lon": 9.88235,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo 'La notte dei miracoli': una favola musicale natalizia a cura della compagnia Il Magico Baule, diretta dal regista e maestro Marcelli Merlini. L'evento è promosso dall'assessorato alla Cultura in collaborazione con la Parrocchia e il Cinema.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia Il Magico Baule",
+    "fonti": [
+      {
+        "nome": "@comunedileffe",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhK9dsZB32R",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lazise-on-ice-spettacolo-e-open-day-lazise",
+    "titolo": "Lazise on Ice – Spettacolo e Open Day",
+    "categoria": "sport",
+    "inizio": "2026-12-24T14:00",
+    "fine": null,
+    "luogo": "Pista di pattinaggio – Parco Prà del Principe",
+    "indirizzo": "Lazise",
+    "cap": null,
+    "comune": "023043",
+    "frazione": null,
+    "lat": 45.4859,
+    "lon": 10.71083,
+    "coordinateApprossimate": true,
+    "descrizione": "Giovedì 24 dicembre la pista di pattinaggio ospiterà un’esibizione di pattinaggio artistico. L’evento sarà seguito da un Open Day per tutti coloro che desiderano avvicinarsi a questa disciplina e imparare a pattinare. È un pomeriggio dedicato allo sport e al divertimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedilaziseofficial",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhP6rfFhMGr",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-itinerante-per-le-vie-di-lazise-lazise",
+    "titolo": "Concerto itinerante per le vie di Lazise",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T17:30",
+    "fine": null,
+    "luogo": "Vie del centro storico",
+    "indirizzo": "Lazise",
+    "cap": null,
+    "comune": "023043",
+    "frazione": null,
+    "lat": 45.4859,
+    "lon": 10.71083,
+    "coordinateApprossimate": true,
+    "descrizione": "Sabato 2 gennaio le voci del Coro Costabella accompagneranno cittadini e visitatori lungo le vie del centro storico di Lazise. Le esibizioni si svolgeranno in diversi luoghi, tra cui Lungolago Marconi, Piazza Vittorio Emanuele II e vicino all’albero di Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Coro Costabella",
+    "fonti": [
+      {
+        "nome": "@comunedilaziseofficial",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPlKlYMoD8",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "oltre-le-nuvole-e-il-vento-lazise",
+    "titolo": "Oltre le nuvole e il vento",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T16:30",
+    "fine": null,
+    "luogo": "Dogana Veneta",
+    "indirizzo": "Lazise",
+    "cap": null,
+    "comune": "023043",
+    "frazione": null,
+    "lat": 45.4859,
+    "lon": 10.71083,
+    "coordinateApprossimate": true,
+    "descrizione": "Domenica 3 gennaio la Dogana Veneta ospiterà il concerto della Banda Musicale Cittadina di Peschiera del Garda, diretta dal Maestro Andrea Loss. Il viaggio musicale esplora colonne sonore dell’animazione giapponese, da Studio Ghibli a Lupin III. L’evento è promosso dal Comune di Lazise e l’ingresso è libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Lazise",
+    "fonti": [
+      {
+        "nome": "@comunedilaziseofficial",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSqHdCFRfd",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tra-memoria-e-attesa-legnano",
+    "titolo": "Tra memoria e attesa",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T21:00",
+    "fine": "2026-12-27T21:00",
+    "luogo": "Parrocchia SS. Martiri",
+    "indirizzo": "Via Venezia 2",
+    "cap": null,
+    "comune": "015118",
+    "frazione": null,
+    "lat": 45.59371,
+    "lon": 8.90777,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica sacra a cura di MusiCuMozart con quartetto d'archi, soprano, pianista e coro. Il programma spazia da Händel e Schubert a Verdi e Mozart, concludendo con canti natalizi. L'ingresso è libero fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "MusiCuMozart",
+    "fonti": [
+      {
+        "nome": "@comunedilegnano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNK92VP8mj",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visite-guidate-gratuite-per-adulti-alla-mostra-scorci-di-giappone-meij-legnano",
+    "titolo": "Visite guidate gratuite per adulti alla mostra Scorci di Giappone Meiji",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T16:00",
+    "fine": "2027-01-03T16:00",
+    "luogo": "Palazzo Leone da Perego",
+    "indirizzo": "Via Gilardelli 10",
+    "cap": null,
+    "comune": "015118",
+    "frazione": null,
+    "lat": 45.59371,
+    "lon": 8.90777,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla mostra dedicata all'arte e alla cultura giapponese. L'evento è aperto al pubblico adulto con ingresso libero e senza necessità di prenotazione. Si tengono altri appuntamenti nelle domeniche del 24 e 31 gennaio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico di Legnano",
+    "fonti": [
+      {
+        "nome": "@comunedilegnano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhST6YivWkt",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "animali-fantastici-e-dove-trovarli-legnano",
+    "titolo": "Animali Fantastici e dove trovarli",
+    "categoria": "bambini",
+    "inizio": "2027-01-10T16:00",
+    "fine": "2027-01-10T16:00",
+    "luogo": "Palazzo Leone da Perego",
+    "indirizzo": "Via Gilardelli 10",
+    "cap": null,
+    "comune": "015118",
+    "frazione": null,
+    "lat": 45.59371,
+    "lon": 8.90777,
+    "coordinateApprossimate": true,
+    "descrizione": "Esperienza dedicata ai bambini di età superiore ai 6 anni che combina una visita alla mostra con un laboratorio. I partecipanti esplorano il mondo degli animali fantastici ispirandosi all'immaginario giapponese. È necessaria la prenotazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico di Legnano",
+    "fonti": [
+      {
+        "nome": "@comunedilegnano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhST6YivWkt",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "animali-fantastici-e-dove-trovarli-legnano-17-01",
+    "titolo": "Animali Fantastici e dove trovarli",
+    "categoria": "bambini",
+    "inizio": "2027-01-17T16:00",
+    "fine": "2027-01-17T16:00",
+    "luogo": "Palazzo Leone da Perego",
+    "indirizzo": "Via Gilardelli 10",
+    "cap": null,
+    "comune": "015118",
+    "frazione": null,
+    "lat": 45.59371,
+    "lon": 8.90777,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività per bambini che unisce una visita alla mostra di arte giapponese con un laboratorio creativo. Il tema riguarda gli animali fantastici e l'immaginario nipponico. L'evento è consigliabile per bambini dai 6 anni in su.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Civico di Legnano",
+    "fonti": [
+      {
+        "nome": "@comunedilegnano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhST6YivWkt",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concorso-dei-presepi-narzole",
+    "titolo": "Concorso dei Presepi",
+    "categoria": "mostra",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Area verde di Viale Rimembranza",
+    "indirizzo": "Narzole",
+    "cap": null,
+    "comune": "004147",
+    "frazione": null,
+    "lat": 44.59616,
+    "lon": 7.87297,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa aperta a famiglie, bambini, associazioni e cittadini per la realizzazione di presepi. Le opere saranno esposte nella zona verde e fotografate per la votazione sui canali social del Comune, restando visibili fino a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedinarzole",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgoygjWFGWT",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsa-di-santo-stefano-sant-ilario-milanese-nerviano",
+    "titolo": "Corsa di Santo Stefano – Sant'Ilario Milanese",
+    "categoria": "sport",
+    "inizio": "2026-12-26T10:40",
+    "fine": null,
+    "luogo": "Sant'Ilario Milanese",
+    "indirizzo": "Nerviano",
+    "cap": null,
+    "comune": "015154",
+    "frazione": null,
+    "lat": 45.55273,
+    "lon": 8.9803,
+    "coordinateApprossimate": true,
+    "descrizione": "La 41ª edizione della gara podistica non competitiva si snoda lungo le principali vie della frazione di Nerviano su un percorso di 5,3 km. Le iscrizioni sono aperte il giorno stesso dalle 9:30 alle 10:30, offrendo un momento di sport e condivisione per la comunità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedinerviano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPko39g6s_",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-in-movimento-e-la-casa-di-babbo-natale-nerviano",
+    "titolo": "Presepe in movimento e La casa di Babbo Natale",
+    "categoria": "mostra",
+    "inizio": "2026-12-06",
+    "fine": "2027-01-31",
+    "luogo": "Cortile della Parrocchia di Sant'Ilario Vescovo – Piazza della Chiesa",
+    "indirizzo": "Sant'Ilario Milanese",
+    "cap": null,
+    "comune": "015154",
+    "frazione": null,
+    "lat": 45.55273,
+    "lon": 8.9803,
+    "coordinateApprossimate": true,
+    "descrizione": "Allestito nel cortile della Parrocchia in Piazza della Chiesa, il presepe in movimento e la casa di Babbo Natale saranno visitabili fino alla fine di gennaio. L'iniziativa è promossa dalla Parrocchia di Sant'Ilario Vescovo con il patrocinio del Comune di Nerviano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Parrocchia di Sant'Ilario Vescovo",
+    "fonti": [
+      {
+        "nome": "@comunedinerviano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgwzi3Zgem6",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "impara-ad-imparare-ormea",
+    "titolo": "Impara ad imparare",
+    "categoria": "bambini",
+    "inizio": "2026-12-28",
+    "fine": "2026-12-29",
+    "luogo": "Scuola vecchia in via Bassi",
+    "indirizzo": "via Bassi",
+    "cap": null,
+    "comune": "004155",
+    "frazione": null,
+    "lat": 44.15613,
+    "lon": 7.86729,
+    "coordinateApprossimate": true,
+    "descrizione": "Corso pratico pensato per i bambini della scuola elementare, dai 6 agli 11 anni circa, per conoscere un metodo di studio più efficiente. Le sessioni si svolgono in due mattine consecutive a cura della dott.ssa Giorgia Garzo. Il progetto è promosso dalla Ri-Generazione con il supporto della Fondazione CRC.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ri-Generazione",
+    "fonti": [
+      {
+        "nome": "@comunediormea",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhUyra5gLCi",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-libro-con-le-ande-nel-cuore-memorie-di-un-esule-cile-paglieta",
+    "titolo": "Presentazione del libro: Con le Ande nel cuore – Memorie di un esule cileno",
+    "categoria": "conferenza",
+    "inizio": "2026-12-29T18:00",
+    "fine": null,
+    "luogo": "Sala Polivalente",
+    "indirizzo": "Paglieta",
+    "cap": null,
+    "comune": "069059",
+    "frazione": null,
+    "lat": 42.16941,
+    "lon": 14.49031,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro per presentare il memoir dell'autore Jorge Yanez Candia, che racconta la sua storia di esule cileno dopo il golpe del 1973. La presentazione è promossa dal Comune di Paglieta in collaborazione con la Biblioteca Comunale, con saluti istituzionali del Sindaco Ernesto Graziani e moderazione della nipote dell'autore, Anaid Yanez. L'evento fa parte delle iniziative natalizie del paese.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Paglieta e Biblioteca Comunale",
+    "fonti": [
+      {
+        "nome": "@comunedipaglieta",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhTN5hOBjUS",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-vivente-di-panettieri-panettieri-06-01",
+    "titolo": "Presepe Vivente di Panettieri",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T17:00",
+    "fine": "2027-01-06T20:00",
+    "luogo": "Panettieri",
+    "indirizzo": "Panettieri",
+    "cap": null,
+    "comune": "078090",
+    "frazione": null,
+    "lat": 39.07847,
+    "lon": 16.45935,
+    "coordinateApprossimate": true,
+    "descrizione": "Ultimo appuntamento della rappresentazione della Natività a tema \"Cura del creato\". Ingressi dalle ore 17:00 alle ore 20:00.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Panettieri",
+    "fonti": [
+      {
+        "nome": "@comunedipanettieri",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Df2L22JDLFC",
+        "consultata": "2026-12-24"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-24",
+    "inseritoDa": "consegna"
   }
 ]
