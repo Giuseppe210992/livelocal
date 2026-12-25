@@ -772022,5 +772022,402 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-25",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cenone-san-silvestro-riccione",
+    "titolo": "Cenone San Silvestro",
+    "categoria": "sagra",
+    "inizio": "2026-12-31T20:30",
+    "fine": "2026-12-31T22:30",
+    "luogo": "Riccione",
+    "indirizzo": "Riccione",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "Cena di Capodanno in programma a Riccione. La pagina di dettaglio non è fornita, quindi non sono disponibili informazioni specifiche sul menù o sul luogo esatto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Riccione",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/emilia-romagna/rimini/riccione",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "raffaella-sognando-la-carra-venaria-reale",
+    "titolo": "Raffaella! Sognando La Carrà",
+    "categoria": "concerto",
+    "inizio": "2027-01-10T17:00",
+    "fine": "2027-01-10T19:00",
+    "luogo": "Teatro Concordia",
+    "indirizzo": "Corso Puccini",
+    "cap": null,
+    "comune": "001292",
+    "frazione": null,
+    "lat": 45.14091,
+    "lon": 7.61898,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale che omaggia Raffaella Carrà interpretando le sue canzoni più celebri. Sul palco saranno presenti una band di cinque musicisti dal vivo e sei performer che si alternano tra canto e recitazione. L'evento è organizzato da Produzioni Teatro Verdi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Produzioni Teatro Verdi",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Venaria Reale",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-raffaella-sognando-la-carra-venaria-reale-to",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giuseppe-giacobazzi-osteria-giacobazzi-venaria-reale",
+    "titolo": "Giuseppe Giacobazzi - Osteria Giacobazzi",
+    "categoria": "teatro",
+    "inizio": "2027-02-20T21:00",
+    "fine": "2027-02-20T23:00",
+    "luogo": "Teatro della Concordia",
+    "indirizzo": "Venaria Reale",
+    "cap": null,
+    "comune": "001292",
+    "frazione": null,
+    "lat": 45.14091,
+    "lon": 7.61898,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Giuseppe Giacobazzi intitolato 'Osteria Giacobazzi'. La pagina elenca l'evento come parte del tour 2027, indicando il teatro della Concordia a Venaria Reale come sede dello spettacolo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Venaria Reale",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/torino/venaria-reale",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "vog-christmas-castelfranco-veneto",
+    "titolo": "Vog Christmas",
+    "categoria": "concerto",
+    "inizio": "2026-12-25T22:30",
+    "fine": "2026-12-26T00:30",
+    "luogo": "Castelfranco Veneto",
+    "indirizzo": "Castelfranco Veneto",
+    "cap": null,
+    "comune": "026012",
+    "frazione": null,
+    "lat": 45.66695,
+    "lon": 11.93462,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento musicale con la partecipazione di Tommy Vee. La serata si svolge nella serata di Natale con inizio alle 22:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Castelfranco Veneto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/castelfranco-veneto",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "comedy-show-marco-e-pippo-incalmati-castelfranco-veneto",
+    "titolo": "COMEDY SHOW Marco e Pippo - Incalmati",
+    "categoria": "teatro",
+    "inizio": "2027-03-20T21:00",
+    "fine": "2027-03-20T23:00",
+    "luogo": "Arena Events",
+    "indirizzo": "Via Staizza, 63",
+    "cap": null,
+    "comune": "026012",
+    "frazione": null,
+    "lat": 45.66695,
+    "lon": 11.93462,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico del trio Marco, Pippo e Gaetano, noto come Incalmati. Lo show alterna italiano e dialetto, personaggi iconici e improvvisazione, rivolto a un pubblico di tutte le età.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Arena Events",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Castelfranco Veneto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-comedy-show-marco-e-pippo-incalmati-castelfranco-veneto-tv",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "hype-arya-s-club-26-12-2026-castelfranco-veneto",
+    "titolo": "HYPE Arya's Club 26.12.2026",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T22:00",
+    "fine": "2026-12-27T00:00",
+    "luogo": "Arya's",
+    "indirizzo": "Via Circonvallazione Est, 38",
+    "cap": null,
+    "comune": "026012",
+    "frazione": null,
+    "lat": 45.66695,
+    "lon": 11.93462,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica dance con generi come trap, reggaeton, dembow e baile funk. L'ingresso prevede un costo diverso per uomini e donne, comprensivo di un drink.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "HYPE, Arya's",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Castelfranco Veneto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-hype-aryas-club-26122026-castelfranco-veneto-tv",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-castelfranco-veneto-tv-con-radio-bellla-monella-castelfranco-veneto",
+    "titolo": "Capodanno A Castelfranco Veneto (Tv) Con Radio Bellla & Monella!",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T21:30",
+    "fine": "2026-12-31T23:30",
+    "luogo": "Castelfranco Veneto",
+    "indirizzo": "Castelfranco Veneto",
+    "cap": null,
+    "comune": "026012",
+    "frazione": null,
+    "lat": 45.66695,
+    "lon": 11.93462,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento di Capodanno con la partecipazione di Radio Bellla & Monella. La serata si svolge nella notte tra il 31 dicembre e il 1 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Castelfranco Veneto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/castelfranco-veneto",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dj-set-e-diretta-inaugurazione-nuovo-mcdonald-s-castelfranco-veneto-tv-castelfranco-veneto",
+    "titolo": "Dj Set e Diretta - Inaugurazione Nuovo McDonald's Castelfranco Veneto TV",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T17:00",
+    "fine": "2027-01-09T19:00",
+    "luogo": "McDonald's",
+    "indirizzo": "Castelfranco Veneto",
+    "cap": null,
+    "comune": "026012",
+    "frazione": null,
+    "lat": 45.66695,
+    "lon": 11.93462,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione del nuovo locale McDonald's a Castelfranco Veneto con dj set e diretta. L'evento è aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Castelfranco Veneto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/castelfranco-veneto",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "piterpan-90210-arya-s-club-castelfranco-veneto-tv-castelfranco-veneto",
+    "titolo": "Piterpan 90210 - Arya's Club Castelfranco Veneto TV",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T23:30",
+    "fine": "2027-01-06T01:30",
+    "luogo": "Arya's Club",
+    "indirizzo": "Castelfranco Veneto",
+    "cap": null,
+    "comune": "026012",
+    "frazione": null,
+    "lat": 45.66695,
+    "lon": 11.93462,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata musicale al club Arya's con il tema Piterpan 90210. L'evento si svolge in tarda serata.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Castelfranco Veneto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/castelfranco-veneto",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-2027-el-paraiso-del-perreo-castelfranco-veneto",
+    "titolo": "Capodanno 2027 - El Paraíso Del Perreo",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:00",
+    "fine": "2027-01-01T01:00",
+    "luogo": "Castelfranco Veneto",
+    "indirizzo": "Castelfranco Veneto",
+    "cap": null,
+    "comune": "026012",
+    "frazione": null,
+    "lat": 45.66695,
+    "lon": 11.93462,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa di Capodanno con il tema El Paraíso Del Perreo. La serata si estende fino alle prime ore del nuovo anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Castelfranco Veneto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/castelfranco-veneto",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "arya-s-sabato-02-01-reggaeton-history-ciso-jr-castelfranco-veneto",
+    "titolo": "Arya's Sabato 02.01 Reggaeton History - Ciso Jr",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T23:30",
+    "fine": "2027-01-03T01:30",
+    "luogo": "Arya's",
+    "indirizzo": "Castelfranco Veneto",
+    "cap": null,
+    "comune": "026012",
+    "frazione": null,
+    "lat": 45.66695,
+    "lon": 11.93462,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata dedicata alla storia del reggaeton con la presenza di Ciso Jr. L'evento si tiene al club Arya's.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Castelfranco Veneto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/castelfranco-veneto",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ciaspolando-al-tramonto-a-poggio-san-romualdo-fabriano",
+    "titolo": "Ciaspolando Al Tramonto A Poggio San Romualdo",
+    "categoria": "sport",
+    "inizio": "2027-01-16T14:30",
+    "fine": "2027-01-16T17:30",
+    "luogo": "Frazione Poggio San Romualdo",
+    "indirizzo": "Strada Provinciale Senigallia Albacina",
+    "cap": null,
+    "comune": "042017",
+    "frazione": null,
+    "lat": 43.33179,
+    "lon": 12.9065,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione invernale con le ciaspole che parte da Poggio San Romualdo e si dirige verso la Foresta Demaniale di Pian della Meta, alle pendici del Monte Pietroso. Il percorso, adatto anche ai principianti, attraversa prati e strade forestali con poco dislivello, permettendo di assistere al tramonto e di rientrare al buio con le torce frontali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Natura in Movimento",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Fabriano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-ciaspolando-al-tramonto-a-poggio-san-romualdo-fabriano-an",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
   }
 ]
