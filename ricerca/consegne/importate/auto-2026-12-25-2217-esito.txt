@@ -1,0 +1,27 @@
+Consegna auto-2026-12-25-2217.txt: 26 eventi letti, 18 validi, 8 scartati.
+  ok   2026-12-25 aggre Concerto Gospel sotto l'Albero
+  ok   2026-12-26 aggre Nel Casino
+  ok   2027-01-01 aggre Buon Anno Policoro
+  ok   2026-12-26 aggre Presepe Vivente a Campagna
+  ok   2026-12-26 aggre Presepe Vivente 2026
+  ok   2026-12-27 aggre e venne l’Acqua – la Neviera ritrovata
+  ok   2026-12-25 aggre Cinema a Riva del Garda
+  ok   2026-12-25 aggre Le Grandi Maratone Di Natale 2026
+  ok   2026-12-26 aggre La Grande Maratona Afro 2026
+  ok   2026-12-27 aggre Mercatini di Natale
+  ok   2027-02-08 aggre La prova del 9
+  ok   2027-03-15 aggre Cirilli & Family
+  ok   2027-03-29 aggre Appartamento vista Mario
+  ok   2027-04-17 aggre Le pornoprecarie
+  ok   2027-05-03 aggre Tutto esaurito
+  ok   2026-12-26 aggre Rejoice X Besana in Brianza
+  ok   2026-12-27 aggre Il Villaggio di Babbo Natale
+  ok   2026-12-28 aggre Rappresentazione vivente della Natività di Gesù
+  KO   Presepe vivente → doppione di un evento già presente (stesso titolo e data)
+  KO   Presepe vivente nella selva dei Frati Minori → doppione di «Presepe vivente nella Selva dei Frati Minori, 34ª edizione» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Presepe Vivente di Grottammare → doppione di «NATALE DA FAVOLA A GROTTAMMARE-XX Presepe Vivente» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Natale da Favola a Grottammare - Festa della Famiglia → doppione di un evento già presente (stesso titolo e data); doppione di «NATALE DA FAVOLA A GROTTAMMARE-Festa della Famiglia» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Natale da Favola a Grottammare - 1946 Donne di sana e robust → doppione di un evento già presente (stesso titolo e data); doppione di «NATALE DA FAVOLA A GROTTAMMARE-1946 Donne di sana e robusta Costituzione» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Camminata nei musei sulle orme di Pericle Fazzini → doppione di «CAMMINATA DEI MUSEI» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Presepe Vivente → doppione di un evento già presente (stesso titolo e data)
+  KO   Concerto di Natale → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto di Natale del Gruppo Corale Schola Cantorum» (stesso comune, giorno e luogo, titolo molto simile)
