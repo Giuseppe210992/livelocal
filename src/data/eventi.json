@@ -771261,5 +771261,72 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-25",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-babbo-natale-gallarate-23-12",
+    "titolo": "Villaggio di Babbo Natale",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-23",
+    "fine": "2027-01-06",
+    "luogo": "Gallarate",
+    "indirizzo": "Gallarate",
+    "cap": null,
+    "comune": "012070",
+    "frazione": null,
+    "lat": 45.66305,
+    "lon": 8.7929,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio a Gallarate. La pagina indica la fascia oraria indicativa delle 13:00. Il periodo copre le festività di fine anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Gallarate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/varese/gallarate",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rovigo-xmas-run-2026-corsa-e-camminata-natalizia-rovigo-27-12",
+    "titolo": "Rovigo Xmas Run 2026 – corsa e camminata natalizia",
+    "categoria": "sport",
+    "inizio": "2026-12-27T09:30",
+    "fine": "2026-12-27T11:30",
+    "luogo": "Piazza Vittorio Emanuele II",
+    "indirizzo": "Piazza Vittorio Emanuele II, 41 - 45100 Rovigo (RO)",
+    "cap": null,
+    "comune": "029041",
+    "frazione": null,
+    "lat": 45.06959,
+    "lon": 11.79521,
+    "coordinateApprossimate": true,
+    "descrizione": "Corso di 5 o 10 km con partenza da Piazza Vittorio Emanuele II. Include cappellino natalizio in omaggio e ristoro finale. Si tratta di un tappa della serie 'Road to Rovigo in Love'.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Rovigo in Love",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rovigo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-rovigo-xmas-run-corsa-e-camminata-natalizia-ro-2",
+        "consultata": "2026-12-25"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-25",
+    "inseritoDa": "consegna"
   }
 ]
