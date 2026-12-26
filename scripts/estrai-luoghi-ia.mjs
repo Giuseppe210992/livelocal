@@ -114,7 +114,7 @@ async function chiediAlModello(prompt) {
   if (simula) return JSON.parse(readFileSync(simula, 'utf8'));
   for (let t = 1; t <= MODELLI.length + 1; t++) {
     const modello = MODELLI[Math.min(t - 1, MODELLI.length - 1)]; // a ogni nuovo tentativo si passa al modello successivo
-    const corpo = { model: modello, temperature: 0, max_tokens: modello.startsWith('agnes-2.5') ? 8500 : 2500, messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
+    const corpo = { model: modello, ...(modello.startsWith('agnes-2.5') ? { reasoning_effort: 'low' } : {}), temperature: 0, max_tokens: modello.startsWith('agnes-2.5') ? 8500 : 2500, messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
     if (t === MODELLI.length + 1) delete corpo.response_format;
     let r;
     try { r = await fetch(`${BASE}/chat/completions`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${CHIAVE}` }, body: JSON.stringify(corpo), signal: AbortSignal.timeout(90000) }); }

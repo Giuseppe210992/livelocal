@@ -43,6 +43,8 @@ const MODELLI = (process.env.FREELLMAPI_MODEL || 'gpt-oss-120b,agnes-2.5-flash,q
 // Prova su due testi con 13 eventi: agnes-2.5-flash 13 giusti, agnes-3.0-flash 10 (2 persi, 1 anno sbagliato). Per questo ora è la prima riserva.
 // agnes-2.5-flash «ragiona» prima di rispondere (circa 3.000 token che contano nel limite): gli si dà più spazio, altrimenti il JSON arriva tagliato.
 const spazio = (modello, limite) => (modello.startsWith('agnes-2.5') ? limite + 6000 : limite);
+// Sulle pagine lunghe ragionava fino a finire lo spazio o i 60 secondi del router (2 volte su 12 nella prova del 26/12): si chiede di ragionare poco.
+const ragiona = (modello) => (modello.startsWith('agnes-2.5') ? { reasoning_effort: 'low' } : {});
 // Dopo un «troppo occupato» si aspetta solo se si riprova lo stesso modello: se si passa a un altro, l'attesa non serve.
 const attesa429 = (tentativo) => (tentativo < MODELLI.length ? 1500 : 15000);
 const MODELLO = MODELLI[0];
@@ -234,7 +236,7 @@ async function chiediAlModello(prompt, limite = 6000, accetta = () => true) {
   if (!CHIAVE) throw new Error('manca FREELLMAPI_KEY');
   for (let tentativo = 1; tentativo <= MODELLI.length + 1; tentativo++) {
     const modello = MODELLI[Math.min(tentativo - 1, MODELLI.length - 1)]; // a ogni nuovo tentativo si passa al modello successivo
-    const corpo = { model: modello, temperature: 0, max_tokens: spazio(modello, limite), messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
+    const corpo = { model: modello, ...ragiona(modello), temperature: 0, max_tokens: spazio(modello, limite), messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
     if (tentativo === MODELLI.length + 1) delete corpo.response_format;
     let r;
     try { r = await fetch(`${BASE}/chat/completions`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${CHIAVE}` }, body: JSON.stringify(corpo), signal: AbortSignal.timeout(90000) }); }
