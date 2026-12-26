@@ -628878,9 +628878,9 @@
     "lat": 41.30489,
     "lon": 13.52773,
     "coordinateApprossimate": true,
-    "descrizione": "Festa di Capodanno nella tensostruttura dalle 23 alle 3.",
+    "descrizione": "Il Comune di Itri saluta il 2027 al coperto, nella tensostruttura di via della Repubblica: dalle 23 alle 3 si balla con The Big Show di Mario Ciacciarella, tra musica degli anni Ottanta, Novanta e Duemila. L'ingresso è gratuito.",
     "prezzo": {
-      "tipo": "non-indicato"
+      "tipo": "gratuito"
     },
     "prenotazione": null,
     "organizzatore": "Comune di Itri",
@@ -628890,6 +628890,12 @@
         "tipo": "stampa",
         "url": "https://rottadiulisse.it/itri-d-inverno/",
         "consultata": "2026-12-12"
+      },
+      {
+        "nome": "@comune_itri",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNUg89DmsO",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -727825,39 +727831,6 @@
         "nome": "@comune_itri",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhNz02YkUF0",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "the-big-show-di-mario-ciacciarella-itri",
-    "titolo": "The Big Show di Mario Ciacciarella",
-    "categoria": "concerto",
-    "inizio": "2026-12-31",
-    "fine": null,
-    "luogo": "Tensostruttura di via della Repubblica",
-    "indirizzo": "via della Repubblica",
-    "cap": null,
-    "comune": "059010",
-    "frazione": null,
-    "lat": 41.30489,
-    "lon": 13.52773,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo per il Capodanno con Mario Ciacciarella. L'evento si svolge al chiuso nella tensostruttura di via della Repubblica e l'ingresso è gratuito.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "@comune_itri",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhNUg89DmsO",
         "consultata": "2026-12-22"
       }
     ],
