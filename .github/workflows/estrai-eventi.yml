@@ -22,7 +22,7 @@ permissions:
   actions: write   # per richiamare la Regia
 
 concurrency:
-  group: estrai-eventi
+  group: confronto-modelli
   queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
 
 jobs:
@@ -53,19 +53,20 @@ jobs:
           CONCORRENZA: '3'
           TZ: Europe/Rome
         run: |
-          if [ "${{ inputs.prova }}" = "true" ]; then
-            node scripts/estrai-eventi-ia.mjs --prova | tee giro.txt
-          else
-            node scripts/estrai-eventi-ia.mjs | tee giro.txt
-          fi
+          # SOLO CONFRONTO (ramo confronto-modelli): stesse pagine, due modelli, niente viene salvato.
+          for m in agnes-3.0-flash agnes-2.5-flash; do
+            t0=$(date +%s)
+            FREELLMAPI_MODEL=$m node scripts/estrai-eventi-ia.mjs --prova > "giro-$m.txt" 2>&1 || true
+            { echo "##### $m: $(( $(date +%s) - t0 )) secondi"; grep -E "^(titolo|comune|luogo|inizio|fine): " "giro-$m.txt" | paste -d'|' - - - - - ; sed -n '/=== ESITO PER FONTE/,$p' "giro-$m.txt" | cut -c1-220; } | tee -a giro.txt
+          done
       - name: Controlla che il sito si costruisca
-        if: ${{ !inputs.prova }}
+        if: ${{ false }}
         run: npm run build
         env:
           TZ: Europe/Rome
           SENZA_IMMAGINI: '1'   # qui il sito si costruisce solo per controllarlo
       - name: Salva
-        if: ${{ !inputs.prova }}
+        if: ${{ false }}
         run: |
           git config user.name "livelocal-bot"
           git config user.email "livelocal-bot@users.noreply.github.com"
@@ -93,10 +94,3 @@ jobs:
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           cat giro.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
-      # GitHub non sveglia da sola la Regia quando finisce un giro avviato da lei: la si richiama qui, anche se il giro è fallito.
-      - name: Richiama la Regia
-        if: ${{ always() }}
-        continue-on-error: true
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh workflow run regia.yml --repo "$GITHUB_REPOSITORY" --ref main -f da="$GITHUB_RUN_ID"
