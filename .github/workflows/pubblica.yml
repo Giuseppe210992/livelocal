@@ -1,14 +1,18 @@
 # Pubblica il sito su GitHub Pages.
-# Parte: a ogni modifica sul branch main, ogni ora (così "oggi", "concluso" e la mappa restano aggiornati)
-# e a mano dalla scheda Actions → "Pubblica il sito" → Run workflow.
+# Parte: a ogni modifica sul branch main, quando lo chiede la Regia (dati nuovi, giorno cambiato, o dopo 3 ore: vedi regia.yml)
+# e a mano dalla scheda Actions → "Pubblica il sito" → Run workflow. L'orario qui sotto è solo una riserva: GitHub ne salta molti.
 name: Pubblica il sito
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: '17 * * * *'
+    - cron: '17 */3 * * *'
   workflow_dispatch:
+    inputs:
+      base:
+        description: 'Versione già online (la scrive la Regia): i motori di ricerca vengono avvisati solo di ciò che è cambiato da allora'
+        default: ''
 
 permissions:
   contents: read
@@ -42,6 +46,12 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+      # Le mappe del sito servono dopo, per avvisare i motori di ricerca solo delle pagine da indicizzare.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mappe-del-sito
+          path: dist/sitemap*.xml
+          retention-days: 1
 
   pubblica:
     needs: costruisci
@@ -60,9 +70,15 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: mappe-del-sito
+          path: mappe
       - name: Avvisa i motori di ricerca (IndexNow)
         continue-on-error: true
         run: node scripts/indexnow.mjs
         env:
-          BASE_SHA: ${{ github.event.before }}
+          BASE_SHA: ${{ github.event.before || inputs.base }}
           SITE_URL: https://livelocal.roomandrelax.it
+          SITEMAP_DIR: mappe

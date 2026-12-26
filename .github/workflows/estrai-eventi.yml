@@ -1,13 +1,12 @@
 # Estrae eventi da pagine note con un modello gratuito (FreeLLMAPI), senza passare da Claude.
-# Quattro volte al giorno (circa 3:23, 9:23, 15:23, 21:23 ora italiana) e a mano da Actions → «Estrai eventi con FreeLLMAPI» → Run workflow.
+# A mano da Actions → «Estrai eventi con FreeLLMAPI» → Run workflow.
 # Ogni giro legge le fonti rimaste indietro da più tempo (fino a 60) e lavora 3 pagine alla volta.
 # Segreto da creare: FREELLMAPI_KEY. Variabili facoltative: FREELLMAPI_URL, FREELLMAPI_MODEL.
 # Il giro SCRIVE solo se il sito si costruisce e i controlli passano (npm run build): altrimenti non salva nulla.
+# Quando parte: lo decide la Regia (regia.yml + scripts/regia.mjs), dopo tot ore dall'ultimo giro (ORE_FONTI, predefinito 8).
 name: Estrai eventi con FreeLLMAPI
 
 on:
-  schedule:
-    - cron: '23 * * * *'
   workflow_dispatch:
     inputs:
       prova:
@@ -23,44 +22,25 @@ permissions:
 
 concurrency:
   group: estrai-eventi
-  cancel-in-progress: false
+  queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
 
 jobs:
   estrai:
     runs-on: ubuntu-latest
     timeout-minutes: 150
     steps:
-      - name: Decide se partire (impostazioni di ricerca)
-        id: decide
-        env:
-          EVENTO: ${{ github.event_name }}
-          ATTIVO: ${{ vars.ATTIVO }}
-          ORE: ${{ vars.ORE_FONTI }}
-        run: |
-          ORE="${ORE:-6}"
-          H=$(date -u +%-H)
-          if [ "$EVENTO" = "schedule" ]; then
-            if [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-            if [ $((H % ORE)) -ne 0 ]; then echo "Non tocca a questo giro (si parte ogni $ORE ore)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          fi
-          echo "run=true" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
-        if: steps.decide.outputs.run == 'true'
       - uses: actions/setup-node@v4
-        if: steps.decide.outputs.run == 'true'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-        if: steps.decide.outputs.run == 'true'
       - name: Trova le agende dei giornali (Wikidata; solo i siti ancora da controllare)
-        if: steps.decide.outputs.run == 'true'
         continue-on-error: true
         env:
           MAX_GIORNALI: '300'
         run: node scripts/scopri-giornali.mjs
       - name: Estrai gli eventi
-        if: steps.decide.outputs.run == 'true'
         env:
           FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
           FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
@@ -76,12 +56,12 @@ jobs:
             node scripts/estrai-eventi-ia.mjs | tee giro.txt
           fi
       - name: Controlla che il sito si costruisca
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: npm run build
         env:
           TZ: Europe/Rome
       - name: Salva
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: |
           git config user.name "livelocal-bot"
           git config user.email "livelocal-bot@users.noreply.github.com"
@@ -98,11 +78,12 @@ jobs:
                 git rebase --abort; sleep $((i * 5)); continue
               fi
             fi
-            git push origin HEAD:main && break
+            git push origin HEAD:main && exit 0
             sleep $((i * 5))
           done
+          echo '::error::Salvataggio non riuscito dopo 4 tentativi: gli eventi di questo giro si rileggono al prossimo.'; exit 1
       - name: Riepilogo
-        if: ${{ always() && steps.decide.outputs.run == 'true' }}
+        if: ${{ always() }}
         run: |
           echo '### Giro di estrazione' >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"

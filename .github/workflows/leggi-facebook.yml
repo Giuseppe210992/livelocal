@@ -3,11 +3,10 @@
 # 8 pagine per giro, 3 post per pagina, tetto di 800 post al mese (stato in ricerca/facebook-stato.json). I post non si salvano nel repository.
 # Segreti: APIFY_TOKEN, FREELLMAPI_KEY. Per sospendere: variabile ATTIVO=false (o ricerche sospese da chat).
 # A mano: Actions → «Leggi Facebook» → Run workflow.
+# Quando parte: lo decide la Regia (regia.yml + scripts/regia.mjs), dopo tot ore dall'ultimo giro (ORE_FACEBOOK, predefinito 24).
 name: Leggi Facebook
 
 on:
-  schedule:
-    - cron: '40 5 * * *'
   workflow_dispatch:
     inputs:
       pagine:
@@ -19,7 +18,7 @@ permissions:
 
 concurrency:
   group: estrai-eventi
-  cancel-in-progress: false
+  queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
 
 jobs:
   facebook:
@@ -27,26 +26,14 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: Decide se partire
-        id: decide
-        env:
-          EVENTO: ${{ github.event_name }}
-          ATTIVO: ${{ vars.ATTIVO }}
-        run: |
-          if [ "$EVENTO" = "schedule" ] && [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          echo "run=true" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
-        if: steps.decide.outputs.run == 'true'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-        if: steps.decide.outputs.run == 'true'
       - name: Installa Tesseract (lettura delle locandine)
-        if: steps.decide.outputs.run == 'true'
         run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-ita
       - name: Leggi i post con Apify
-        if: steps.decide.outputs.run == 'true'
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
           FB_PAGINE: ${{ inputs.pagine || vars.FB_PAGINE || '8' }}
@@ -54,7 +41,6 @@ jobs:
           TZ: Europe/Rome
         run: node scripts/leggi-facebook-apify.mjs
       - name: Estrai gli eventi
-        if: steps.decide.outputs.run == 'true'
         env:
           FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
           FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
@@ -65,12 +51,10 @@ jobs:
           TZ: Europe/Rome
         run: node scripts/estrai-eventi-ia.mjs --facebook | tee giro.txt
       - name: Controlla che il sito si costruisca
-        if: steps.decide.outputs.run == 'true'
         run: npm run build
         env:
           TZ: Europe/Rome
       - name: Salva
-        if: steps.decide.outputs.run == 'true'
         run: |
           git config user.name "livelocal-bot"
           git config user.email "livelocal-bot@users.noreply.github.com"
@@ -86,11 +70,12 @@ jobs:
                 git rebase --abort; sleep $((i * 5)); continue
               fi
             fi
-            git push origin HEAD:main && break
+            git push origin HEAD:main && exit 0
             sleep $((i * 5))
           done
+          echo '::error::Salvataggio non riuscito dopo 4 tentativi: gli eventi di questo giro si rileggono al prossimo.'; exit 1
       - name: Riepilogo
-        if: ${{ always() && steps.decide.outputs.run == 'true' }}
+        if: ${{ always() }}
         run: |
           echo '### Giro Facebook' >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"

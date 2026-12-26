@@ -1,17 +1,11 @@
 # Eventi dai portali di eventi per comune (cheventi.it) e dalla ricerca web gratuita di FreeLLMAPI (Facebook, Instagram, siti dei locali, giornali).
-# Costo: zero (quota gratuita di FreeLLMAPI). Ogni ~6 ore (impostazione ORE_BIGLIETTI: parte se l'ultimo salvataggio ha più di ORE-1 ore) legge le pagine «Eventi» dei comuni da 8.000 abitanti,
+# Costo: zero (quota gratuita di FreeLLMAPI). A ogni giro legge le pagine «Eventi» dei comuni da 8.000 abitanti,
 # a rotazione, e salva solo gli eventi che superano i controlli anti-invenzione. A mano: Actions → questo flusso → Run workflow, con scelta «ricerca» o «portali».
 # Per fermarlo: variabile del repository ATTIVO = false (ferma tutte le ricerche programmate) oppure ORE_BIGLIETTI molto alto.
+# Quando parte: lo decide la Regia (regia.yml + scripts/regia.mjs), dopo tot ore dall'ultimo giro (ORE_BIGLIETTI, predefinito 8).
 name: Estrai eventi dai siti di biglietti (FreeLLMAPI)
 
 on:
-  schedule:
-    - cron: '53 * * * *'
-  # GitHub salta spesso i flussi programmati: come secondo «tic» si usa la fine della pubblicazione del sito, che avviene almeno ogni ora.
-  # Il controllo del tempo trascorso (sotto) evita partenze doppie.
-  workflow_run:
-    workflows: ["Pubblica il sito"]
-    types: [completed]
   workflow_dispatch:
     inputs:
       prova:
@@ -30,7 +24,7 @@ permissions:
 
 concurrency:
   group: estrai-eventi
-  cancel-in-progress: false
+  queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
 
 jobs:
   ricerca:
@@ -38,34 +32,12 @@ jobs:
     timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 300
-      - name: Decide se partire (impostazioni di ricerca)
-        id: decide
-        env:
-          EVENTO: ${{ github.event_name }}
-          ATTIVO: ${{ vars.ATTIVO }}
-          ORE: ${{ vars.ORE_BIGLIETTI }}
-        run: |
-          ORE="${ORE:-6}"
-          if [ "$EVENTO" = "schedule" ] || [ "$EVENTO" = "workflow_run" ]; then
-            if [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-            # Si parte se l'ultimo salvataggio dei portali ha più di (ORE-1) ore: così un'esecuzione saltata da GitHub non fa perdere il giro.
-            ULTIMO=$(git log -1 --format=%ct -- ricerca/biglietti-stato.json 2>/dev/null || true)
-            ULTIMO="${ULTIMO:-0}"
-            ADESSO=$(date +%s)
-            if [ $((ADESSO - ULTIMO)) -lt $(( (ORE - 1) * 3600 )) ]; then echo "Già eseguito da meno di $((ORE - 1)) ore."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          fi
-          echo "run=true" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
-        if: steps.decide.outputs.run == 'true'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-        if: steps.decide.outputs.run == 'true'
       - name: Cerca ed estrai
-        if: steps.decide.outputs.run == 'true'
         env:
           FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
           FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
@@ -87,12 +59,12 @@ jobs:
             node scripts/estrai-eventi-ia.mjs --$MODO $COMUNI $SOLO | tee giro.txt
           fi
       - name: Controlla che il sito si costruisca
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: npm run build
         env:
           TZ: Europe/Rome
       - name: Salva
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: |
           git config user.name "livelocal-bot"
           git config user.email "livelocal-bot@users.noreply.github.com"
@@ -108,11 +80,12 @@ jobs:
                 git rebase --abort; sleep $((i * 5)); continue
               fi
             fi
-            git push origin HEAD:main && break
+            git push origin HEAD:main && exit 0
             sleep $((i * 5))
           done
+          echo '::error::Salvataggio non riuscito dopo 4 tentativi: gli eventi di questo giro si rileggono al prossimo.'; exit 1
       - name: Riepilogo
-        if: ${{ always() && steps.decide.outputs.run == 'true' }}
+        if: ${{ always() }}
         run: |
           echo '### Giro con i portali e la ricerca web' >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"

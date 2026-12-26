@@ -1,14 +1,13 @@
 # Cerca gli eventi dei locali (pub, bar, club, locali con musica dal vivo) con un modello gratuito (FreeLLMAPI), senza passare da Claude.
 # 1) una volta al mese trova i locali in tutta Italia da OpenStreetMap (ricerca/locali.json);
-# 2) ogni 3 ore legge i post recenti dei profili Instagram professionali dei locali (API ufficiale di Meta) e le pagine eventi dei loro siti,
+# 2) a ogni giro legge i post recenti dei profili Instagram professionali dei locali (API ufficiale di Meta) e le pagine eventi dei loro siti,
 #    estrae le serate, scarta errori e doppioni e pubblica solo se il sito si costruisce senza errori.
 # Le locandine in sola immagine si leggono con Tesseract (OCR). Impostazioni modificabili dalla chat: vedi docs/avvio-da-chat.md.
 # Segreti: FREELLMAPI_KEY e META_TOKEN (già presenti). A mano da Actions → «Estrai eventi dei locali con FreeLLMAPI» → Run workflow.
+# Quando parte: lo decide la Regia (regia.yml + scripts/regia.mjs), dopo tot ore dall'ultimo giro (ORE_LOCALI, predefinito 3).
 name: Estrai eventi dei locali con FreeLLMAPI
 
 on:
-  schedule:
-    - cron: '53 * * * *'
   workflow_dispatch:
     inputs:
       prova:
@@ -28,49 +27,29 @@ permissions:
 
 concurrency:
   group: estrai-eventi
-  cancel-in-progress: false
+  queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
 
 jobs:
   estrai:
     runs-on: ubuntu-latest
     timeout-minutes: 230
     steps:
-      - name: Decide se partire (impostazioni di ricerca)
-        id: decide
-        env:
-          EVENTO: ${{ github.event_name }}
-          ATTIVO: ${{ vars.ATTIVO }}
-          ORE: ${{ vars.ORE_LOCALI }}
-        run: |
-          ORE="${ORE:-3}"
-          H=$(date -u +%-H)
-          if [ "$EVENTO" = "schedule" ]; then
-            if [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-            if [ $((H % ORE)) -ne 0 ]; then echo "Non tocca a questo giro (si parte ogni $ORE ore)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          fi
-          echo "run=true" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
-        if: steps.decide.outputs.run == 'true'
       - uses: actions/setup-node@v4
-        if: steps.decide.outputs.run == 'true'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-        if: steps.decide.outputs.run == 'true'
       - name: Installa il lettore di locandine (OCR, gratuito)
-        if: steps.decide.outputs.run == 'true'
         continue-on-error: true
         run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-ita
       - name: Trova i locali (solo se l'elenco manca o ha più di 30 giorni)
-        if: steps.decide.outputs.run == 'true'
         timeout-minutes: 100
         continue-on-error: true
         env:
           FORZA: ${{ inputs.riscopri && '1' || '' }}
         run: node scripts/scopri-locali.mjs | tee scopri.txt
       - name: Cerca gli eventi dei locali
-        if: steps.decide.outputs.run == 'true'
         env:
           FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
           FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
@@ -88,12 +67,12 @@ jobs:
             node scripts/estrai-eventi-ia.mjs --locali | tee giro.txt
           fi
       - name: Controlla che il sito si costruisca
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: npm run build
         env:
           TZ: Europe/Rome
       - name: Salva
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: |
           git config user.name "livelocal-bot"
           git config user.email "livelocal-bot@users.noreply.github.com"
@@ -109,11 +88,12 @@ jobs:
                 git rebase --abort; sleep $((i * 5)); continue
               fi
             fi
-            git push origin HEAD:main && break
+            git push origin HEAD:main && exit 0
             sleep $((i * 5))
           done
+          echo '::error::Salvataggio non riuscito dopo 4 tentativi: gli eventi di questo giro si rileggono al prossimo.'; exit 1
       - name: Riepilogo
-        if: ${{ always() && steps.decide.outputs.run == 'true' }}
+        if: ${{ always() }}
         run: |
           echo '### Giro dei locali' >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"

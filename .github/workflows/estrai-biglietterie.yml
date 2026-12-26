@@ -1,12 +1,11 @@
 # Giro delle biglietterie e dei siti di eventi (per ora Eventbrite): legge le pagine pubbliche «eventi a <città>» dei comuni da 10.000 abitanti
 # (una volta ogni 2 giorni), ricava gli eventi dai dati strutturati della pagina (senza IA) e li importa con i soliti controlli.
-# Rispetta robots.txt; se il sito chiede di rallentare si ferma. Impostazioni: ATTIVO=false ferma tutto; ORE_BIGLIETTERIE (predefinito 6); COMUNI_BIGLIETTERIE (predefinito 40).
+# Rispetta robots.txt; se il sito chiede di rallentare si ferma. Impostazioni: ATTIVO=false ferma tutto; ORE_BIGLIETTERIE; COMUNI_BIGLIETTERIE (predefinito 40).
 # Altri siti (TicketOne, Vivaticket…): docs/biglietterie.md.
+# Quando parte: lo decide la Regia (regia.yml + scripts/regia.mjs), dopo tot ore dall'ultimo giro (ORE_BIGLIETTERIE, predefinito 12).
 name: Estrai eventi dalle biglietterie
 
 on:
-  schedule:
-    - cron: '41 */2 * * *'
   workflow_dispatch:
     inputs:
       prova:
@@ -22,7 +21,7 @@ permissions:
 
 concurrency:
   group: estrai-eventi
-  cancel-in-progress: false
+  queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
 
 jobs:
   biglietterie:
@@ -30,32 +29,12 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 300
-      - name: Decide se partire
-        id: decide
-        env:
-          EVENTO: ${{ github.event_name }}
-          ATTIVO: ${{ vars.ATTIVO }}
-          ORE: ${{ vars.ORE_BIGLIETTERIE }}
-        run: |
-          ORE="${ORE:-6}"
-          if [ "$EVENTO" = "schedule" ]; then
-            if [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-            ULTIMO=$(git log -1 --format=%ct -- ricerca/biglietterie-stato.json 2>/dev/null || true)
-            ULTIMO="${ULTIMO:-0}"
-            if [ $(( $(date +%s) - ULTIMO )) -lt $(( (ORE - 1) * 3600 )) ]; then echo "Già eseguito da meno di $((ORE - 1)) ore."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          fi
-          echo "run=true" >> "$GITHUB_OUTPUT"
       - uses: actions/setup-node@v4
-        if: steps.decide.outputs.run == 'true'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-        if: steps.decide.outputs.run == 'true'
       - name: Leggi le biglietterie
-        if: steps.decide.outputs.run == 'true'
         env:
           COMUNI: ${{ inputs.comuni || vars.COMUNI_BIGLIETTERIE || '40' }}
           PROVA: ${{ inputs.prova && '1' || '' }}
@@ -63,12 +42,12 @@ jobs:
         run: |
           if [ -n "$PROVA" ]; then node scripts/estrai-biglietterie.mjs $COMUNI --prova | tee giro.txt; else node scripts/estrai-biglietterie.mjs $COMUNI | tee giro.txt; fi
       - name: Controlla che il sito si costruisca
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: npm run build
         env:
           TZ: Europe/Rome
       - name: Salva
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: |
           git config user.name "livelocal-bot"
           git config user.email "livelocal-bot@users.noreply.github.com"
@@ -84,11 +63,12 @@ jobs:
                 git rebase --abort; sleep $((i * 5)); continue
               fi
             fi
-            git push origin HEAD:main && break
+            git push origin HEAD:main && exit 0
             sleep $((i * 5))
           done
+          echo '::error::Salvataggio non riuscito dopo 4 tentativi: gli eventi di questo giro si rileggono al prossimo.'; exit 1
       - name: Riepilogo
-        if: ${{ always() && steps.decide.outputs.run == 'true' }}
+        if: ${{ always() }}
         run: |
           echo '### Giro delle biglietterie' >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"

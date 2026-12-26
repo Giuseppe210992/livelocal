@@ -5,11 +5,10 @@
 # Ogni luogo si ricontrolla dopo 30 giorni. Impostazioni modificabili dalla chat: ORE_LUOGHI (ogni quante ore), LUOGHI_PER_GIRO (quanti luoghi).
 # 3) i luoghi più noti dei paesi europei da Wikidata (ricerca/luoghi-europa.json), a tappe di 40 minuti per giro, solo per la mappa.
 # Segreto: FREELLMAPI_KEY (già presente). A mano da Actions → «Estrai luoghi da visitare con FreeLLMAPI» → Run workflow.
+# Quando parte: lo decide la Regia (regia.yml + scripts/regia.mjs), dopo tot ore dall'ultimo giro (ORE_LUOGHI, predefinito 8).
 name: Estrai luoghi da visitare con FreeLLMAPI
 
 on:
-  schedule:
-    - cron: '17 * * * *'
   workflow_dispatch:
     inputs:
       prova:
@@ -29,52 +28,32 @@ permissions:
 
 concurrency:
   group: estrai-eventi
-  cancel-in-progress: false
+  queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
 
 jobs:
   estrai:
     runs-on: ubuntu-latest
     timeout-minutes: 200
     steps:
-      - name: Decide se partire (impostazioni di ricerca)
-        id: decide
-        env:
-          EVENTO: ${{ github.event_name }}
-          ATTIVO: ${{ vars.ATTIVO }}
-          ORE: ${{ vars.ORE_LUOGHI }}
-        run: |
-          ORE="${ORE:-6}"
-          H=$(date -u +%-H)
-          if [ "$EVENTO" = "schedule" ]; then
-            if [ "$ATTIVO" = "false" ]; then echo "Ricerche programmate sospese (ATTIVO=false)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-            if [ $((H % ORE)) -ne 1 ] && [ "$ORE" != "1" ]; then echo "Non tocca a questo giro (si parte ogni $ORE ore)."; echo "run=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          fi
-          echo "run=true" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
-        if: steps.decide.outputs.run == 'true'
       - uses: actions/setup-node@v4
-        if: steps.decide.outputs.run == 'true'
         with:
           node-version: 22
           cache: npm
       - run: npm ci
-        if: steps.decide.outputs.run == 'true'
       - name: Elenca i luoghi da Wikidata (solo se l'elenco manca o ha più di 30 giorni)
-        if: steps.decide.outputs.run == 'true'
         timeout-minutes: 40
         continue-on-error: true
         env:
           FORZA: ${{ inputs.riscopri && '1' || '' }}
         run: node scripts/scopri-luoghi.mjs | tee scopri.txt
       - name: Elenca i luoghi minori da OpenStreetMap (solo se l'elenco manca o ha più di 45 giorni)
-        if: steps.decide.outputs.run == 'true'
         timeout-minutes: 110
         continue-on-error: true
         env:
           FORZA: ${{ inputs.riscopri && '1' || '' }}
         run: node scripts/scopri-luoghi-osm.mjs | tee scopri-osm.txt
       - name: Elenca i luoghi d'Europa da Wikidata (a tappe, riprende da dove era arrivato)
-        if: steps.decide.outputs.run == 'true'
         timeout-minutes: 60
         continue-on-error: true
         env:
@@ -82,7 +61,6 @@ jobs:
           BUDGET_MINUTI: '40'
         run: node scripts/scopri-luoghi-europa.mjs | tee scopri-europa.txt
       - name: Leggi i siti ufficiali ed estrai orari e costi
-        if: steps.decide.outputs.run == 'true'
         env:
           FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
           FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
@@ -98,12 +76,12 @@ jobs:
             node scripts/estrai-luoghi-ia.mjs | tee giro.txt
           fi
       - name: Controlla che il sito si costruisca
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: npm run build
         env:
           TZ: Europe/Rome
       - name: Salva
-        if: ${{ steps.decide.outputs.run == 'true' && !inputs.prova }}
+        if: ${{ !inputs.prova }}
         run: |
           git config user.name "livelocal-bot"
           git config user.email "livelocal-bot@users.noreply.github.com"
@@ -119,11 +97,12 @@ jobs:
                 git rebase --abort; sleep $((i * 5)); continue
               fi
             fi
-            git push origin HEAD:main && break
+            git push origin HEAD:main && exit 0
             sleep $((i * 5))
           done
+          echo '::error::Salvataggio non riuscito dopo 4 tentativi: gli eventi di questo giro si rileggono al prossimo.'; exit 1
       - name: Riepilogo
-        if: ${{ always() && steps.decide.outputs.run == 'true' }}
+        if: ${{ always() }}
         run: |
           echo '### Giro dei luoghi da visitare' >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
