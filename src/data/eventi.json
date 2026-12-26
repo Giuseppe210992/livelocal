@@ -779878,5 +779878,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-26",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "appuntamento-natalizio-a-santa-maria-infante-minturno",
+    "titolo": "Appuntamento natalizio a Santa Maria Infante",
+    "categoria": "bambini",
+    "inizio": "2027-01-02T15:30",
+    "fine": "2027-01-02T20:30",
+    "luogo": "Santa Maria Infante",
+    "indirizzo": "Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Sabato 2 gennaio 2027, dalle 15:30 alle 20:30, Santa Maria Infante, frazione di Minturno, ospita un pomeriggio natalizio con laboratorio creativo per bambini, presepe vivente e tombolata. L’evento si svolge tra le vie del borgo, con botteghe artigianali e area food, e prevede navetta gratuita da Piazza Kennedy. L’ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@viviminturnoscauri",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhCyICKgxm9",
+        "consultata": "2026-12-22"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-22",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "funtastic-christmas-park-olgiate-olona",
+    "titolo": "Funtastic! Christmas Park",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-21",
+    "fine": "2027-01-06",
+    "luogo": "Olgiate Olona",
+    "indirizzo": "Olgiate Olona",
+    "cap": null,
+    "comune": "012108",
+    "frazione": null,
+    "lat": 45.62986,
+    "lon": 8.87752,
+    "coordinateApprossimate": true,
+    "descrizione": "Grande villaggio natalizio con attrazioni, spettacoli, giostre e pattinaggio sul ghiaccio. Include l'incontro con Babbo Natale. Aperto a tutte le famiglie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Olgiate Olona",
+        "tipo": "ufficiale",
+        "url": "https://comune.olgiateolona.va.it/eventi",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
   }
 ]
