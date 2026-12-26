@@ -775065,5 +775065,38 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-26",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-teatro-da-favola-roma-23-12",
+    "titolo": "un teatro da favola",
+    "categoria": "teatro",
+    "inizio": "2026-12-23",
+    "fine": "2027-01-01",
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna teatrale dedicata al periodo festivo. Lo spettacolo si svolge nel periodo natalizio presso la sede del teatro in via Monte Zebio. L'evento è parte del programma del cartellone invernale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Manzoni Roma",
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
   }
 ]
