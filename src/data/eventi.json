@@ -776880,5 +776880,605 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-26",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gran-concerto-di-fine-anno-goito",
+    "titolo": "Gran Concerto di Fine Anno",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T20:45",
+    "fine": null,
+    "luogo": "Sala Verde",
+    "indirizzo": "Goito",
+    "cap": null,
+    "comune": "020026",
+    "frazione": null,
+    "lat": 45.25036,
+    "lon": 10.66094,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di fine anno tenuto dall'Orchestra dei Colli Morenici. L'evento si svolge nella Sala Verde di Goito e la prenotazione avviene tramite QR code.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Goito",
+    "fonti": [
+      {
+        "nome": "Comune di Goito",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.goito.mn.it/it-it/vivere-il-comune/eventi/gran-concerto-di-fine-anno-134658-1-59a19d682679f2e8bbc5a86cd49e9235",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "insieme-e-natale-aspettando-la-befana-porto-recanati",
+    "titolo": "Insieme è Natale – Aspettando la Befana",
+    "categoria": "mercatino",
+    "inizio": "2026-11-29",
+    "fine": "2027-01-06",
+    "luogo": "Corso Giacomo Matteotti",
+    "indirizzo": "Porto Recanati",
+    "cap": null,
+    "comune": "043042",
+    "frazione": null,
+    "lat": 43.43632,
+    "lon": 13.64503,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario delle festività che include i mercatini natalizi con bancarelle di artigianato e prodotti tipici lungo Corso Matteotti. La manifestazione comprende anche l'apertura della Casetta di Babbo Natale e la cerimonia tradizionale dello Scioglimento delle Ciurme presso la Chiesa del Suffragio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "My Love Eventi",
+    "fonti": [
+      {
+        "nome": "Comune di Porto Recanati",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.porto-recanati.mc.it/vivere-il-comune/eventi/insieme-e-natale-aspettando-la-befana-2",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "collettiv-arte-winter-2026-porto-recanati",
+    "titolo": "Collettiv’Arte Winter 2026",
+    "categoria": "mostra",
+    "inizio": "2026-12-15",
+    "fine": "2027-01-20",
+    "luogo": "Castello Svevo",
+    "indirizzo": "Porto Recanati",
+    "cap": null,
+    "comune": "043042",
+    "frazione": null,
+    "lat": 43.43632,
+    "lon": 13.64503,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra collettiva di arte contemporanea che riunisce pittura, scultura e fotografia di autori italiani e internazionali. L'esposizione si tiene negli ambienti storici del Castello Svevo, offrendo un percorso che affianca tecniche tradizionali e linguaggi visivi più sperimentali.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Porto Recanati",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.porto-recanati.mc.it/vivere-il-comune/eventi/collettivarte-winter-2026",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatini-natalizi-dj-set-in-piazza-porto-recanati",
+    "titolo": "Mercatini Natalizi & Dj Set in piazza",
+    "categoria": "mercatino",
+    "inizio": "2026-12-27T09:00",
+    "fine": "2026-12-27T20:00",
+    "luogo": "Corso Matteotti",
+    "indirizzo": "Porto Recanati",
+    "cap": null,
+    "comune": "043042",
+    "frazione": null,
+    "lat": 43.43632,
+    "lon": 13.64503,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata dedicata allo shopping natalizio con bancarelle di artigianato, idee regalo e prodotti tipici curate da My Love Eventi. La giornata include intrattenimento pomeridiano per famiglie e si conclude con un DJ set serale in Piazza Brancondi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "My Love Eventi",
+    "fonti": [
+      {
+        "nome": "Comune di Porto Recanati",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.porto-recanati.mc.it/vivere-il-comune/eventi/mercatini-natalizi-dj-set-in-piazza",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ti-porto-capodanno-benvenuto-2027-porto-recanati",
+    "titolo": "Ti Porto… Capodanno – Benvenuto 2027",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:00",
+    "fine": null,
+    "luogo": "Piazza Fratelli Brancondi",
+    "indirizzo": "Porto Recanati",
+    "cap": null,
+    "comune": "043042",
+    "frazione": null,
+    "lat": 43.43632,
+    "lon": 13.64503,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento gratuito per il conto alla rovescia di mezzanotte con musica dal vivo di Veronica Kay e la sua band. Il concerto, che spazia dai classici degli anni '80 e '90 alle hit del momento, si svolge ai piedi del Castello Svevo e include il brindisi collettivo per salutare il nuovo anno.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Porto Recanati",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.porto-recanati.mc.it/vivere-il-comune/eventi/ti-porto-capodanno-benvenuto-2027",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lettori-si-diventa-villasanta",
+    "titolo": "Lettori si diventa",
+    "categoria": "bambini",
+    "inizio": "2027-01-09T10:30",
+    "fine": "2027-01-09T11:30",
+    "luogo": "Biblioteca Civica \"Aldo Moro\"",
+    "indirizzo": "Via F. Confalonieri, 55, 20852 Villasanta MB, Italia",
+    "cap": null,
+    "comune": "108049",
+    "frazione": null,
+    "lat": 45.60704,
+    "lon": 9.30863,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di letture ad alta voce dedicate ai bambini dai 3 ai 6 anni. L'iniziativa si svolge nella Sala Ragazzi ed è organizzata dalla Biblioteca Civica \"Aldo Moro\". L'ingresso è gratuito ma è prevista la prenotazione tramite l'app specifica o telefonicamente. Ogni bambino può essere accompagnato da un adulto.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Civica \"Aldo Moro\"",
+    "fonti": [
+      {
+        "nome": "Comune di Villasanta",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.villasanta.mb.it/it/eventi/lettori-si-diventa-696275-699494-705257-727964-735752-738842",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quelli-del-sabato-gruppo-di-lettura-villasanta-16-01",
+    "titolo": "...Quelli del sabato | Gruppo di lettura",
+    "categoria": "mostra",
+    "inizio": "2027-01-16T15:00",
+    "fine": "2027-01-16T16:00",
+    "luogo": "Biblioteca Civica \"Aldo Moro\"",
+    "indirizzo": "Via F. Confalonieri, 55, 20852 Villasanta MB, Italia",
+    "cap": null,
+    "comune": "108049",
+    "frazione": null,
+    "lat": 45.60704,
+    "lon": 9.30863,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro del gruppo di lettura per discutere il libro \"Il secondo piano\" di Ritanna Armeni. L'evento si tiene nella Sala Sita Meyer Camperio, accessibile dai Giardini di Villa Camperio. È aperto a tutta la comunità e l'ingresso è libero e gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Villasanta",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.villasanta.mb.it/it/eventi/quelli-del-sabato-gruppo-di-lettura-692589-696264-699484-701663-705253-708119-726800-732428-736352-738847",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quelli-dei-classici-gruppo-di-lettura-villasanta-16-01",
+    "titolo": "...Quelli dei classici | Gruppo di lettura",
+    "categoria": "mostra",
+    "inizio": "2027-01-16T15:00",
+    "fine": "2027-01-16T16:00",
+    "luogo": "Biblioteca Civica \"Aldo Moro\"",
+    "indirizzo": "Via F. Confalonieri, 55, 20852 Villasanta MB, Italia",
+    "cap": null,
+    "comune": "108049",
+    "frazione": null,
+    "lat": 45.60704,
+    "lon": 9.30863,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro del gruppo di lettura incentrato sul romanzo \"I fratelli Karamazov\" di Fedor Dostoevskij. L'appuntamento si svolge nella Biblioteca Civica ed è aperto a tutti. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Villasanta",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.villasanta.mb.it/it/eventi/quelli-del-sabato-gruppo-di-lettura-692589-696264-699484-701663-705253-708119-726800-726801-726802-732429-736353-738849",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quelli-del-mercoledi-gruppo-di-lettura-villasanta-20-01",
+    "titolo": "...Quelli del mercoledì | Gruppo di lettura",
+    "categoria": "mostra",
+    "inizio": "2027-01-20T19:00",
+    "fine": "2027-01-20T20:00",
+    "luogo": "Biblioteca Civica \"Aldo Moro\"",
+    "indirizzo": "Via F. Confalonieri, 55, 20852 Villasanta MB, Italia",
+    "cap": null,
+    "comune": "108049",
+    "frazione": null,
+    "lat": 45.60704,
+    "lon": 9.30863,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro del gruppo di lettura per approfondire l'opera \"I giorni di vetro\" di Nicoletta Verna. L'evento si tiene nella Sala Sita Meyer Camperio ed è aperto a tutta la comunità. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Villasanta",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.villasanta.mb.it/it/eventi/quelli-del-sabato-gruppo-di-lettura-692589-696264-699484-701663-705253-708119-726800-726801-732427-736289-738846",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pattinare-in-piazza-gilm-brunico-bruneck",
+    "titolo": "Pattinare in piazza Gilm",
+    "categoria": "sport",
+    "inizio": "2026-12-26T13:00",
+    "fine": "2027-01-06T19:00",
+    "luogo": "Piazza Gilm",
+    "indirizzo": "Brunico/Bruneck",
+    "cap": null,
+    "comune": "021013",
+    "frazione": null,
+    "lat": 46.79077,
+    "lon": 11.94884,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa dell'associazione turistica nell'ambito del Mercatino di Natale che permette di pattinare ogni giorno dalle 13:00 alle 19:00 fino al 6 gennaio 2027. L'ingresso è libero, mentre il noleggio dei pattini costa 3 euro. L'evento si svolge in piazza Gilm con il sostegno del Comune e dell'Azienda Pubbliservizi Brunico.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 3
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione turistica",
+    "fonti": [
+      {
+        "nome": "Comune di Brunico/Bruneck",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brunico.bz.it/it/Vivere_a_Brunico/Eventi/Pattinare_in_piazza_Gilm",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pattinaggio-su-ghiaccio-nell-arena-brunico-brunico-bruneck",
+    "titolo": "Pattinaggio su ghiaccio nell'Arena Brunico",
+    "categoria": "sport",
+    "inizio": "2026-12-27T14:00",
+    "fine": "2026-12-27T17:00",
+    "luogo": "Intercable Arena",
+    "indirizzo": "Brunico/Bruneck",
+    "cap": null,
+    "comune": "021013",
+    "frazione": null,
+    "lat": 46.79077,
+    "lon": 11.94884,
+    "coordinateApprossimate": true,
+    "descrizione": "La Intercable Arena apre le porte al pattinaggio libero per sportivi, famiglie e appassionati. L'ingresso ha un costo di 6,00 euro per gli adulti. L'appuntamento specifico elencato nella pagina è per il 27 dicembre 2026, dalle 14:00 alle 17:00, mentre la descrizione menziona l'inizio delle attività a partire dal 2 dicembre.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 6
+    },
+    "prenotazione": null,
+    "organizzatore": "Intercable Arena",
+    "fonti": [
+      {
+        "nome": "Comune di Brunico/Bruneck",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brunico.bz.it/it/Vivere_a_Brunico/Eventi/Pattinaggio_su_ghiaccio_nell_Arena_Brunico_1",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pusterice-club-christmas-gala-per-il-20-anniversario-brunico-bruneck",
+    "titolo": "PusterIce Club: Christmas Gala per il 20° anniversario",
+    "categoria": "sport",
+    "inizio": "2026-12-27T17:00",
+    "fine": null,
+    "luogo": "Intercable Arena",
+    "indirizzo": "Brunico/Bruneck",
+    "cap": null,
+    "comune": "021013",
+    "frazione": null,
+    "lat": 46.79077,
+    "lon": 11.94884,
+    "coordinateApprossimate": true,
+    "descrizione": "Il PusterIce Club celebra il suo 20° anniversario con un gala di pattinaggio artistico sul ghiaccio. L'evento, dal titolo '20 anni, un viaggio nel tempo, un unico sogno', è interpretato dalle atlete e dagli atleti del club. L'inizio è previsto per le ore 17:00 del 27 dicembre 2026 e l'ingresso è libero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "PusterIce Club",
+    "fonti": [
+      {
+        "nome": "Comune di Brunico/Bruneck",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brunico.bz.it/it/Vivere_a_Brunico/Eventi/PusterIce_Club_Christmas_Gala_per_il_20_anniversario",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "laboratorio-natalizio-a-palazzo-traversa-bra",
+    "titolo": "Laboratorio natalizio a Palazzo Traversa",
+    "categoria": "bambini",
+    "inizio": "2026-12-28T08:30",
+    "fine": "2026-12-28T12:00",
+    "luogo": "Palazzo Traversa",
+    "indirizzo": "Bra",
+    "cap": null,
+    "comune": "004029",
+    "frazione": null,
+    "lat": 44.70706,
+    "lon": 7.825,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio creativo per bambini dai 6 ai 12 anni intitolato «Magia di carta: un biglietto d’auguri pop-up». L'attività è organizzata dal Museo civico di archeologia, storia e arte. La prenotazione è obbligatoria e il costo è di 5 euro a partecipante.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo civico di archeologia, storia e arte di Palazzo Traversa",
+    "fonti": [
+      {
+        "nome": "Comune di Bra",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bra.cn.it/it/eventi/laboratorio-natalizio-a-palazzo-traversa",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-ospite-al-museo-del-giocattolo-di-bra-bra",
+    "titolo": "La Befana ospite al Museo del Giocattolo di Bra",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T10:30",
+    "fine": "2027-01-06T18:00",
+    "luogo": "Museo del Giocattolo di Bra",
+    "indirizzo": "Via Ernesto Guala, 45, 12042 Bra CN, Italia",
+    "cap": null,
+    "comune": "004029",
+    "frazione": null,
+    "lat": 44.70706,
+    "lon": 7.825,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita speciale con l'incontro alla Befana seguita da un laboratorio creativo di autocostruzione con materiali poveri. L'evento è rivolto ai bambini. I posti sono limitati e la prenotazione è necessaria. Il costo è gratuito per i residenti a Bra.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo del Giocattolo di Bra",
+    "fonti": [
+      {
+        "nome": "Comune di Bra",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bra.cn.it/it/eventi/la-befana-ospite-al-museo-del-giocattolo-di-bra",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sciopero-ovvero-quella-volta-che-il-lupo-smise-di-lavorare-bra",
+    "titolo": "Sciopero! Ovvero quella volta che il Lupo smise di lavorare",
+    "categoria": "teatro",
+    "inizio": "2027-01-17T16:30",
+    "fine": null,
+    "luogo": "Teatro Politeama Boglione",
+    "indirizzo": "Bra",
+    "cap": null,
+    "comune": "004029",
+    "frazione": null,
+    "lat": 44.70706,
+    "lon": 7.825,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per famiglie a partire dai 5 anni. La trama racconta lo sciopero del Lupo Cattivo, offrendo un rovesciamento divertente di fiabe classiche. Lo spettacolo è una produzione della compagnia Scheda Teatro con Riccardo Colombini.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Bra",
+    "fonti": [
+      {
+        "nome": "Comune di Bra",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bra.cn.it/it/eventi/la-piccola-stagione-di-bra-tre-domeniche-per-le-famiglie-a-teatro",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nonnetti-bra",
+    "titolo": "Nonnetti",
+    "categoria": "teatro",
+    "inizio": "2027-02-07T16:30",
+    "fine": null,
+    "luogo": "Teatro Politeama Boglione",
+    "indirizzo": "Bra",
+    "cap": null,
+    "comune": "004029",
+    "frazione": null,
+    "lat": 44.70706,
+    "lon": 7.825,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico e poetico rivolto al pubblico dei bambini dai 5 anni in su. La scena raffigura la quotidianità di due anziani coniugi dai ritmi di vita opposti. La produzione è a cura della Coltelleria Einstein.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Bra",
+    "fonti": [
+      {
+        "nome": "Comune di Bra",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bra.cn.it/it/eventi/la-piccola-stagione-di-bra-tre-domeniche-per-le-famiglie-a-teatro",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "roclo-il-circo-segreto-degli-oggetti-abbandonati-bra",
+    "titolo": "Roclò, il circo segreto degli oggetti abbandonati",
+    "categoria": "teatro",
+    "inizio": "2027-03-07T16:30",
+    "fine": null,
+    "luogo": "Teatro Politeama Boglione",
+    "indirizzo": "Bra",
+    "cap": null,
+    "comune": "004029",
+    "frazione": null,
+    "lat": 44.70706,
+    "lon": 7.825,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo dedicato ai bambini dai 5 anni, che presenta due personaggi clowneschi che danno nuova vita a oggetti dismessi. Lo show promuove il riuso creativo e la fantasia. La messa in scena è firmata dalla Compagnia Claudio e Consuelo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Bra",
+    "fonti": [
+      {
+        "nome": "Comune di Bra",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bra.cn.it/it/eventi/la-piccola-stagione-di-bra-tre-domeniche-per-le-famiglie-a-teatro",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-natale-da-vivere-insieme-lanzo-torinese",
+    "titolo": "Un Natale da vivere insieme",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-06",
+    "luogo": "Lanzo Torinese",
+    "indirizzo": "Lanzo Torinese",
+    "cap": null,
+    "comune": "001128",
+    "frazione": null,
+    "lat": 45.27558,
+    "lon": 7.48014,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di appuntamenti natalizi che si protraggono fino all'Epifania. L'iniziativa copre un periodo di oltre un mese con diverse attività proposte sul territorio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Lanzo Torinese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.lanzotorinese.to.it/Eventi",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
   }
 ]
