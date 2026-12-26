@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
-export const NON_EVENTO = /guida completa|^comunicato stampa|^parcheggi|consiglio (comunale|provinciale|metropolitano)|^abbonament|^(avviso|bando|ordinanza|allerta|graduatoria|manifestazione di interesse|gift card|buono regalo)\b|chiusura (degli )?uffici|^calendario eventi( \d{4})?$|corso di formazione insegnanti|raccolta differenziata/i;
+export const NON_EVENTO = /guida completa|^comunicato stampa|^conferenza stampa|^parcheggi|consiglio (comunale|provinciale|metropolitano)|^abbonament|^(avviso|bando|ordinanza|allerta|graduatoria|manifestazione di interesse|gift card|buono regalo)\b|chiusura (degli )?uffici|^calendario eventi( \d{4})?$|corso di formazione insegnanti|raccolta differenziata/i;
 
 /** «00:00» quasi sempre vuol dire «ora non scritta»: si tiene solo la data (anche nella fine, che deve avere lo stesso formato). */
 export function sistemaOrari(inizio, fine) {
