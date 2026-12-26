@@ -787617,5 +787617,38 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-26",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "go-movie-grugliasco-31-05",
+    "titolo": "GO Movie",
+    "categoria": "teatro",
+    "inizio": "2027-05-31T21:00",
+    "fine": "2027-05-31T23:00",
+    "luogo": "Oratorio GO",
+    "indirizzo": "Viale Giustetti 12",
+    "cap": null,
+    "comune": "001120",
+    "frazione": null,
+    "lat": 45.05533,
+    "lon": 7.59322,
+    "coordinateApprossimate": true,
+    "descrizione": "Un nuovo appuntamento cinematografico per concludere il mese di maggio insieme negli spazi dell'oratorio di Grugliasco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "GO Grugliasco Oratorio",
+    "fonti": [
+      {
+        "nome": "Go Grugliasco Oratorio",
+        "tipo": "organizzatore",
+        "url": "https://www.grugliascooratorio.it/events",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
   }
 ]
