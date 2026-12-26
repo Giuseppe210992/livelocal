@@ -115,6 +115,17 @@ function linkPdf(html, base) {
   }
   return [...trovati].slice(-MAX_PDF); // gli ultimi della pagina sono di solito i più recenti
 }
+// Quante date diverse da oggi ai prossimi 6 mesi sono scritte nel testo («3 gennaio», «Domenica 3 gennaio»).
+function dateFuture(testo) {
+  const trovate = new Set();
+  for (const m of norm(testo).matchAll(new RegExp(`\\b(\\d{1,2})\\s+(${MESI.join('|')})\\b`, 'g'))) {
+    const giorno = `${String(MESI.indexOf(m[2]) + 1).padStart(2, '0')}-${m[1].padStart(2, '0')}`;
+    const anno = Number(OGGI.slice(0, 4));
+    const iso = `${anno}-${giorno}` >= OGGI ? `${anno}-${giorno}` : `${anno + 1}-${giorno}`;
+    if ((new Date(iso + 'T12:00:00Z') - new Date(OGGI + 'T12:00:00Z')) / 86400000 <= 183) trovate.add(iso);
+  }
+  return trovate.size;
+}
 async function scaricaPdf(url) {
   if (!(await consentito(url))) return { errore: 'vietato da robots.txt' };
   const file = `${tmpdir()}/livelocal-${createHash('sha1').update(url).digest('hex').slice(0, 12)}.pdf`;
@@ -208,7 +219,10 @@ Rispondi SOLO con JSON valido: {"eventi":[{"titolo":"","categoria":"","comune":"
 ${testo}`;
 }
 
-async function chiediAlModello(prompt, limite = 6000) {
+// accetta: facoltativo. Se la risposta non lo convince (es. nessun evento da un programma pieno di date) si prova il modello successivo;
+// se nessuno fa meglio vale l'ultima risposta ricevuta.
+async function chiediAlModello(prompt, limite = 6000, accetta = () => true) {
+  let riserva = null;
   if (simula) return JSON.parse(readFileSync(simula, 'utf8'));
   if (!CHIAVE) throw new Error('manca FREELLMAPI_KEY');
   for (let tentativo = 1; tentativo <= MODELLI.length + 1; tentativo++) {
@@ -224,8 +238,14 @@ async function chiediAlModello(prompt, limite = 6000) {
     let t = (j.choices?.[0]?.message?.content ?? '').trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
     const a = t.indexOf('{'), b = t.lastIndexOf('}');
     if (a < 0 || b < 0) continue;
-    try { return JSON.parse(t.slice(a, b + 1)); } catch { continue; }
+    try {
+      const risposta = JSON.parse(t.slice(a, b + 1));
+      risposta.modello = modello;
+      if (accetta(risposta)) return risposta;
+      riserva = risposta;
+    } catch { continue; }
   }
+  if (riserva) return riserva;
   throw new Error('modello non raggiungibile o troppo occupato');
 }
 
@@ -800,8 +820,18 @@ async function lavora(fonte) {
 
     const mappa = new Map(pagine.map((p) => [normUrl(p.url), p.testo]));
     if (args.includes('--prompt')) { console.log(costruisciPrompt(pagine, fonte.hint ?? '', fonte.pdf ? 30 : 15)); process.exit(0); }
-    const risposta = await chiediAlModello(costruisciPrompt(pagine, fonte.hint ?? '', fonte.pdf ? 30 : 15), fonte.pdf ? 12000 : 6000);
-    const trovati = Array.isArray(risposta.eventi) ? risposta.eventi : [];
+    // I PDF si chiedono uno alla volta: tutti insieme (26/12/2026) il modello rispondeva «nessun evento» anche con 20 appuntamenti scritti.
+    const lista = (r) => (Array.isArray(r.eventi) ? r.eventi : []);
+    const ePdf = (x) => /\.pdf$/i.test(x.url);
+    const web = pagine.filter((x) => !fonte.pdf || !ePdf(x));
+    const trovati = lista(await chiediAlModello(costruisciPrompt(web, fonte.hint ?? '')));
+    for (const x of fonte.pdf ? pagine.filter(ePdf) : []) {
+      const date = dateFuture(x.testo);
+      if (!date) { righe.push(`       ${x.url.split('/').pop()}: nessuna data futura, saltato`); continue; }
+      const r = await chiediAlModello(costruisciPrompt([x], fonte.hint ?? '', 30), 12000, (y) => lista(y).length >= Math.min(2, date));
+      righe.push(`       ${x.url.split('/').pop()}: ${date} date future, ${lista(r).length} eventi proposti (${r.modello ?? 'simulato'})`);
+      trovati.push(...lista(r));
+    }
     let buoni = 0;
     for (const e of trovati) {
       if (fonte.locale) { e.luogo = fonte.locale.nome; e.comune = fonte.locale.comune; e.provincia = fonte.locale.sigla; e.organizzatore = fonte.locale.nome; }
