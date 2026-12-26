@@ -1491,12 +1491,6 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-favole-di-luce-gaeta-lt",
         "consultata": "2026-11-30"
-      },
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
-        "consultata": "2026-12-17"
       }
     ],
     "inserito": "2026-11-03",
@@ -108598,6 +108592,12 @@
         "tipo": "ufficiale",
         "url": "https://francavillafontana.comune.digital/eventi/c/0/i/98400909/-lisistrata-lella-costa-sipario-ore-21-00",
         "consultata": "2026-11-09"
+      },
+      {
+        "nome": "Comune di Francavilla Fontana",
+        "tipo": "ufficiale",
+        "url": "https://francavillafontana.comune.digital/eventi",
+        "consultata": "2026-12-06"
       }
     ],
     "stato": "pubblicato",
@@ -151457,40 +151457,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "beethoven-e-rodrigo-ritmo-e-passione-latina",
-    "titolo": "Beethoven e Rodrigo: ritmo e passione",
-    "categoria": "concerto",
-    "inizio": "2026-12-27T18:00",
-    "fine": null,
-    "luogo": "Teatro Comunale di Latina",
-    "indirizzo": "Viale Umberto I, 41/43",
-    "cap": null,
-    "comune": "059011",
-    "frazione": null,
-    "lat": 41.46631,
-    "lon": 12.87793,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di musica classica che accosta Beethoven e Rodrigo, proposto nella stagione concertistica del Teatro Comunale per adulti.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 10
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Teatro Gabriele D'Annunzio",
-        "tipo": "ufficiale",
-        "url": "https://www.teatrodannunziolatina.it/programmazione",
-        "consultata": "2026-11-13"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-13",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "apertura-sinagoga-gorizia",
     "titolo": "Apertura sinagoga",
     "categoria": "apertura-straordinaria",
@@ -180611,39 +180577,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "capodanno-2026-a-gaeta-paolo-belli-e-luminarie-gaeta",
-    "titolo": "Capodanno 2026 a Gaeta: Paolo Belli e luminarie",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:30",
-    "fine": null,
-    "luogo": "Piazza della Libertà",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "La serata di San Silvestro in Piazza della Libertà prevede un dj set di apertura con i Black Ball Boogie, il brindisi di mezzanotte e il concerto della Paolo Belli Big Band. In contemporanea, al Molo Sanità, si terrà un palco elettronico con selezioni di dj locali. L'evento è gratuito e aperto al pubblico.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
-        "consultata": "2026-11-14"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-14",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "nata-con-la-guepiere-valentina-persia-al-teatro-europa-latina",
     "titolo": "Nata con la Guepiere: Valentina Persia al Teatro Europa",
     "categoria": "teatro",
@@ -204717,10 +204650,17 @@
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DfWu1SojTXb/",
         "consultata": "2026-11-15"
+      },
+      {
+        "nome": "@teatrogaribaldimodica",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhFbI4Tx7tZ",
+        "consultata": "2026-12-21"
       }
     ],
     "inserito": "2026-11-15",
-    "inseritoDa": "ia"
+    "inseritoDa": "ia",
+    "fine": "2027-01-06T19:00"
   },
   {
     "slug": "inteatrofamily-re-leone-teatro-garibaldi-modica-2027-02-21",
@@ -252205,39 +252145,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "capodanno-2026-concerto-paolo-belli-big-band-gaeta",
-    "titolo": "Capodanno 2026: Concerto Paolo Belli Big Band",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:30",
-    "fine": "2027-01-01T00:00",
-    "luogo": "Piazza della Libertà",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Festa di San Silvestro con dj set iniziale, esibizione dei Black Ball Boogie e concerto della Paolo Belli Big Band. Il programma include il brindisi di mezzanotte. L'evento è gratuito e aperto al pubblico, con un palcoscenico dedicato al Molo Sanità per musica elettronica.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
-        "consultata": "2026-11-19"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-19",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "maria-zanni-le-fotografie-dimenticate-fano",
     "titolo": "Maria Zanni – Le fotografie dimenticate",
     "categoria": "mostra",
@@ -279332,39 +279239,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "lo-schiaccianoci-ragusa",
-    "titolo": "Lo Schiaccianoci",
-    "categoria": "teatro",
-    "inizio": "2027-01-15T21:00",
-    "fine": "2027-01-15T23:00",
-    "luogo": "Teatro Duemila",
-    "indirizzo": "Viale Sicilia, 97100 Ragusa (RG)",
-    "cap": null,
-    "comune": "088009",
-    "frazione": null,
-    "lat": 36.90686,
-    "lon": 14.66391,
-    "coordinateApprossimate": true,
-    "descrizione": "Rappresentazione de Lo Schiaccianoci, classico balletto di repertorio, in programma per il gennaio 2027 a Ragusa. Lo spettacolo prevede coreografie e musiche ispirate all'opera di Čajkovskij, adatto a un pubblico vasto.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Ragusa",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/sicilia/ragusa/ragusa",
-        "consultata": "2026-11-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-21",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "k-pop-dream-missione-natale-ragusa",
     "titolo": "K - Pop Dream - Missione Natale",
     "categoria": "teatro",
@@ -286596,6 +286470,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-capodanno-2027-vigevano-francesco-tesei-pv",
         "consultata": "2026-11-21"
+      },
+      {
+        "nome": "Comune di Vigevano",
+        "tipo": "ufficiale",
+        "url": "https://comune.vigevano.pv.it/eventi/il-mentalista-francesco-tesei",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -311779,39 +311659,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "capodanno-paolo-belli-big-band-e-dj-set-gaeta",
-    "titolo": "Capodanno: Paolo Belli Big Band e dj set",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:30",
-    "fine": null,
-    "luogo": "Piazza della Libertà",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Celebrazione della notte di San Silvestro con concerto gratuito della Paolo Belli Big Band. La serata apre alle 22:30 con dj set e esibizione dei Black Ball Boogie.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
-        "consultata": "2026-11-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-22",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "la-festa-dell-olio-nuovo-ad-artimino-signa",
     "titolo": "La festa dell'olio nuovo ad Artimino",
     "categoria": "sagra",
@@ -314089,6 +313936,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-raperonzola-teatro-fanin-san-giovanni-in-persiceto-bo",
         "consultata": "2026-11-23"
+      },
+      {
+        "nome": "Ricerca web: San Giovanni in Persiceto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/san-giovanni-in-persiceto",
+        "consultata": "2026-12-23"
       }
     ],
     "stato": "pubblicato",
@@ -347845,6 +347698,12 @@
         "tipo": "ufficiale",
         "url": "https://comune.nichelino.to.it/eventi/scrooge-teatro-superga",
         "consultata": "2026-11-25"
+      },
+      {
+        "nome": "Ricerca web: Nichelino",
+        "tipo": "aggregatore",
+        "url": "https://eventaly.it/e/scrooge-nichelino-2026-12-27",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -416964,72 +416823,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "serata-di-capodanno-2026-gaeta",
-    "titolo": "Serata di Capodanno 2026",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:30",
-    "fine": null,
-    "luogo": "Piazza della Libertà",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Celebrazione del Capodanno a Gaeta con inizio previsto per le ore 22:30. La serata prevede un dj set, l'esibizione dei Black Ball Boogie, il brindisi di mezzanotte e il concerto della Paolo Belli Big Band.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
-        "consultata": "2026-11-30"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-30",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "palco-elettronico-al-molo-sanita-gaeta",
-    "titolo": "Palco elettronico al Molo Sanità",
-    "categoria": "concerto",
-    "inizio": "2026-12-31",
-    "fine": null,
-    "luogo": "Molo Sanità",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Area musicale dedicata alla musica elettronica durante la serata di Capodanno a Gaeta. Sono previste selezioni musicali a cura del dj Mauro Marino e di dj locali.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
-        "consultata": "2026-11-30"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-30",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "intelligenza-artificiale-al-lavoro-rescaldina",
     "titolo": "Intelligenza artificiale al lavoro",
     "categoria": "conferenza",
@@ -438015,39 +437808,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "moda-ancona",
-    "titolo": "Modà",
-    "categoria": "concerto",
-    "inizio": "2027-04-10T21:00",
-    "fine": "2027-04-10T23:00",
-    "luogo": "Palaprometeo",
-    "indirizzo": "Ancona",
-    "cap": null,
-    "comune": "042002",
-    "frazione": null,
-    "lat": 43.57276,
-    "lon": 13.49201,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto dal vivo della storica band italiana Modà, ospitato nella grande struttura del Palaprometeo ad Ancona.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Ancona",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/marche/ancona/ancona",
-        "consultata": "2026-12-01"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-01",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "gio-evan-ancona",
     "titolo": "Gio Evan",
     "categoria": "concerto",
@@ -444985,7 +444745,8 @@
     "coordinateApprossimate": true,
     "descrizione": "Operetta di Johann Strauss II. Nel programma «Cremona che Incanta» del Comune.",
     "prezzo": {
-      "tipo": "non-indicato"
+      "tipo": "euro",
+      "importo": 32
     },
     "prenotazione": null,
     "organizzatore": "Comune di Cremona",
@@ -444995,6 +444756,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.cremona.it/vivere-comune/eventi/cremona-che-incanta-un-natale-tutto-vivere",
         "consultata": "2026-12-01"
+      },
+      {
+        "nome": "Ricerca web: Cremona",
+        "tipo": "aggregatore",
+        "url": "https://cremonatodo.it/eventi/il-pipistrello-2026",
+        "consultata": "2026-12-21"
       }
     ],
     "stato": "pubblicato",
@@ -516384,39 +516151,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "afterhours-venaria-reale",
-    "titolo": "Afterhours",
-    "categoria": "concerto",
-    "inizio": "2027-02-05T20:00",
-    "fine": "2027-02-05T22:00",
-    "luogo": "Teatro Concordia",
-    "indirizzo": "Corso Puccini - 10078 Venaria Reale (TO)",
-    "cap": null,
-    "comune": "001292",
-    "frazione": null,
-    "lat": 45.14091,
-    "lon": 7.61898,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto del gruppo Afterhours. Il tour 'Quello che non c'è' porta in scena i brani dell'omonimo progetto discografico e i successi della band torinese, in un live di musica rock e alternativa.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Venaria Reale",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/torino/venaria-reale",
-        "consultata": "2026-12-05"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-05",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "filippo-caccamo-fuori-di-tela-rende",
     "titolo": "Filippo Caccamo - Fuori Di Tela",
     "categoria": "teatro",
@@ -521178,6 +520912,12 @@
         "tipo": "stampa",
         "url": "https://www.abruzzo24ore.tv/news/Natale-a-Roseto-il-programma-tra-le-frazioni-e-il-concerto-di-Filippo-Graziani/215395.htm",
         "consultata": "2026-12-05"
+      },
+      {
+        "nome": "Ricerca web: Roseto degli Abruzzi",
+        "tipo": "aggregatore",
+        "url": "https://abruzzoinvacanza.net/blog/eventi-in-abruzzo-dicembre",
+        "consultata": "2026-12-23"
       }
     ],
     "stato": "pubblicato",
@@ -536993,39 +536733,6 @@
         "nome": "Comune di Brescia",
         "tipo": "ufficiale",
         "url": "https://www.comune.brescia.it/it/eventi/rassegna-ligasacchi-2026-2521165",
-        "consultata": "2026-12-06"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-06",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "lisistrata-lella-costa-francavilla-fontana",
-    "titolo": "\"Lisistrata\" Lella Costa",
-    "categoria": "teatro",
-    "inizio": "2027-01-12T21:00",
-    "fine": null,
-    "luogo": "Teatro Italia",
-    "indirizzo": "Via Santa Cesarea, Francavilla Fontana",
-    "cap": null,
-    "comune": "074008",
-    "frazione": null,
-    "lat": 40.52981,
-    "lon": 17.56353,
-    "coordinateApprossimate": true,
-    "descrizione": "Rappresentazione teatrale della commedia \"Lisistrata\" interpretata da Lella Costa. Lo spettacolo è in scena al Teatro Italia con inizio alle 21:00.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Comune di Francavilla Fontana",
-        "tipo": "ufficiale",
-        "url": "https://francavillafontana.comune.digital/eventi",
         "consultata": "2026-12-06"
       }
     ],
@@ -581686,39 +581393,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "beatlestory-ascoli-piceno",
-    "titolo": "Beatlestory",
-    "categoria": "concerto",
-    "inizio": "2027-01-31T21:00",
-    "fine": "2027-01-31T23:00",
-    "luogo": "Teatro Ventidio Basso",
-    "indirizzo": "Ascoli Piceno (AP)",
-    "cap": null,
-    "comune": "044007",
-    "frazione": null,
-    "lat": 42.85123,
-    "lon": 13.56875,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto tributo ai Beatles in programma al Teatro Ventidio Basso di Ascoli Piceno. L'evento si intitola Beatlestory.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Ascoli Piceno",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/ascoli-piceno",
-        "consultata": "2026-12-08"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-08",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "danze-dal-mondo-ascoli-piceno",
     "titolo": "Danze Dal Mondo",
     "categoria": "teatro",
@@ -604431,39 +604105,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "abbadream-cuneo",
-    "titolo": "ABBAdream",
-    "categoria": "concerto",
-    "inizio": "2027-04-15T21:00",
-    "fine": "2027-04-15T23:00",
-    "luogo": "Teatro Toselli",
-    "indirizzo": "Cuneo",
-    "cap": null,
-    "comune": "004078",
-    "frazione": null,
-    "lat": 44.41638,
-    "lon": 7.55293,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto del gruppo ABBAdream al Teatro Toselli di Cuneo. L'esibizione è prevista per il 15 aprile 2027, con inizio alle 21:00 e termine alle 23:00.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Cuneo",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/cuneo/cuneo",
-        "consultata": "2026-12-10"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-10",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "marco-travaglio-cornuti-e-contenti-cuneo",
     "titolo": "Marco Travaglio \"Cornuti e contenti\"",
     "categoria": "teatro",
@@ -604488,72 +604129,6 @@
         "nome": "cheventi.it: Cuneo",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/regioni/piemonte/cuneo/cuneo",
-        "consultata": "2026-12-10"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-10",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "black-ball-boogie-dj-set-di-apertura-gaeta",
-    "titolo": "Black Ball Boogie – DJ set di apertura",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:30",
-    "fine": null,
-    "luogo": "Piazza della Libertà",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Dj set di apertura della serata di Capodanno con l’esibizione dei Black Ball Boogie, inizia alle 22:30 nella Piazza della Libertà.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
-        "consultata": "2026-12-10"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-10",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "set-elettronico-al-molo-sanita-gaeta",
-    "titolo": "Set elettronico al Molo Sanità",
-    "categoria": "concerto",
-    "inizio": "2026-12-31",
-    "fine": null,
-    "luogo": "Molo Sanità",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Proposta musicale di taglio elettronico con il dj Mauro Marino e selezioni di dj locali, nell’area del porto al Molo Sanità durante la notte di Capodanno.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
         "consultata": "2026-12-10"
       }
     ],
@@ -633639,6 +633214,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-beatlestory-18122026-teatro-ventidio-basso-ap",
         "consultata": "2026-12-12"
+      },
+      {
+        "nome": "cheventi.it: Ascoli Piceno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/ascoli-piceno",
+        "consultata": "2026-12-08"
       }
     ],
     "stato": "pubblicato",
@@ -637764,6 +637345,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/afterhours-quello-che-non-ce-tour-2027-venaria-reale-to-teatro-concordia",
         "consultata": "2026-12-12"
+      },
+      {
+        "nome": "cheventi.it: Venaria Reale",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/torino/venaria-reale",
+        "consultata": "2026-12-05"
       }
     ],
     "stato": "pubblicato",
@@ -646226,6 +645813,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-beatlestory-teatro-dannunzio-lt-latina",
         "consultata": "2026-12-13"
+      },
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-17"
       }
     ],
     "stato": "pubblicato",
@@ -650545,39 +650138,6 @@
     "lon": 16.823495,
     "coordinateApprossimate": false,
     "descrizione": "Una notte di San Silvestro all'insegna del mistero e del divertimento con l'evento a tema Capodanno Lussuria – Il circo dei desideri.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Demodè Club",
-    "fonti": [
-      {
-        "nome": "Demodè Club",
-        "tipo": "organizzatore",
-        "url": "https://demodeclub.it/eventi",
-        "consultata": "2026-12-13"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-13",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "disco-glitter-cenone-modugno",
-    "titolo": "Disco Glitter – Cenone",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:00",
-    "fine": null,
-    "luogo": "Demodè Club",
-    "indirizzo": "Via dei Cedri 14",
-    "cap": null,
-    "comune": "072027",
-    "frazione": null,
-    "lat": 41.071338,
-    "lon": 16.823495,
-    "coordinateApprossimate": false,
-    "descrizione": "Festeggia l'arrivo del nuovo anno con il Disco Glitter, la serata che combina il cenone di Capodanno e la musica dance del club.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -656053,6 +655613,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-abbadream-spoleto-teatro-nuovo-gian-carlo-menotti-pg",
         "consultata": "2026-12-13"
+      },
+      {
+        "nome": "cheventi.it: Spoleto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/umbria/perugia/spoleto",
+        "consultata": "2026-12-17"
       }
     ],
     "stato": "pubblicato",
@@ -667909,39 +667475,6 @@
         "nome": "cheventi.it: Nichelino",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/regioni/piemonte/torino/nichelino",
-        "consultata": "2026-12-14"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-14",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "panpers-san-benedetto-del-tronto",
-    "titolo": "Panpers",
-    "categoria": "teatro",
-    "inizio": "2027-01-28T21:00",
-    "fine": "2027-01-28T23:00",
-    "luogo": "PalaRiviera",
-    "indirizzo": "San Benedetto del Tronto",
-    "cap": null,
-    "comune": "044066",
-    "frazione": null,
-    "lat": 42.92929,
-    "lon": 13.87764,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo di Panpers in programma alla Palariviera di San Benedetto del Tronto a gennaio.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: San Benedetto del Tronto",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/san-benedetto-del-tronto",
         "consultata": "2026-12-14"
       }
     ],
@@ -685860,40 +685393,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "the-piano-odissey-busto-arsizio",
-    "titolo": "The Piano Odissey",
-    "categoria": "concerto",
-    "inizio": "2027-01-22T21:00",
-    "fine": "2027-01-22T22:40",
-    "luogo": "Teatro Sociale",
-    "indirizzo": "Via Dante Alighieri, 20",
-    "cap": null,
-    "comune": "012026",
-    "frazione": null,
-    "lat": 45.6062,
-    "lon": 8.84181,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di Matthew Lee che unisce classici del passato e successi contemporanei in un viaggio di cent'anni di musica. Il pianista, noto per il suo stile eclettico che spazia dal Rock'n'Roll al Country, presenta un concept show con i suoi musicisti. L'evento dura 100 minuti.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 28
-    },
-    "prenotazione": null,
-    "organizzatore": "Il Teatro Sociale S.r.l.",
-    "fonti": [
-      {
-        "nome": "Teatro Sociale di Busto Arsizio, Accabadora",
-        "tipo": "ufficiale",
-        "url": "https://www.teatrosociale.it/spettacoli/the-piano-odissey",
-        "consultata": "2026-12-17"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-17",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "isis-d-annunzio-la-scuola-incontra-il-territorio-gorizia",
     "titolo": "Isis D’Annunzio: La scuola incontra il territorio",
     "categoria": "conferenza",
@@ -686814,39 +686313,6 @@
         "nome": "cheventi.it: Albano Laziale",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-perunque-pavona-albano-laziale-rm",
-        "consultata": "2026-12-17"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-17",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "abbadream-spoleto",
-    "titolo": "ABBAdream",
-    "categoria": "concerto",
-    "inizio": "2027-02-05T21:00",
-    "fine": "2027-02-05T23:00",
-    "luogo": "Teatro Nuovo Gian Carlo Menotti",
-    "indirizzo": "Spoleto",
-    "cap": null,
-    "comune": "054051",
-    "frazione": null,
-    "lat": 42.73743,
-    "lon": 12.70796,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo dedicato agli Abba in programma al Teatro Nuovo Gian Carlo Menotti di Spoleto. L'evento ha biglietti disponibili.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Spoleto",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/umbria/perugia/spoleto",
         "consultata": "2026-12-17"
       }
     ],
@@ -689065,40 +688531,6 @@
     "prezzo": {
       "tipo": "euro",
       "importo": 9
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Teatro Gabriele D'Annunzio",
-        "tipo": "ufficiale",
-        "url": "https://www.teatrodannunziolatina.it/programmazione",
-        "consultata": "2026-12-17"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-17",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "beatlestory-live-show-latina",
-    "titolo": "Beatlestory Live Show",
-    "categoria": "concerto",
-    "inizio": "2027-01-22T21:00",
-    "fine": null,
-    "luogo": "Teatro comunale",
-    "indirizzo": "Viale Umberto I, 41/43",
-    "cap": null,
-    "comune": "059011",
-    "frazione": null,
-    "lat": 41.46631,
-    "lon": 12.87793,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo tributo ai Beatles con The Fabulous Tribute Show. Fa parte della sezione 'Palco comico e musica' della programmazione del teatro.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 24
     },
     "prenotazione": null,
     "organizzatore": null,
@@ -706866,39 +706298,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "la-magia-del-natale-illumina-villa-delle-tortore-ponza",
-    "titolo": "La magia del Natale illumina Villa delle Tortore",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-12-17T16:00",
-    "fine": "2026-12-31T18:30",
-    "luogo": "Villa delle Tortore",
-    "indirizzo": "Ponza",
-    "cap": null,
-    "comune": "059018",
-    "frazione": null,
-    "lat": 40.91836,
-    "lon": 12.95797,
-    "coordinateApprossimate": true,
-    "descrizione": "Villa delle Tortore è aperta al pubblico con luminarie natalizie. Passeggiate e foto ricordo tra le luci.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Amministrazione Comunale",
-    "fonti": [
-      {
-        "nome": "@comunediponzainforma",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhDkEuDH-VH",
-        "consultata": "2026-12-19"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-19",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "sfilata-de-la-banda-musicale-isola-di-ponza-ponza",
     "titolo": "Sfilata de La Banda Musicale Isola di Ponza",
     "categoria": "festa-religiosa",
@@ -709961,39 +709360,6 @@
         "nome": "Comune di Macerata",
         "tipo": "ufficiale",
         "url": "https://www.comune.macerata.it/tipi_evento/evento-sociale",
-        "consultata": "2026-12-20"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-20",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "capodanno-a-gaeta-concerti-e-festa-di-san-silvestro-gaeta",
-    "titolo": "Capodanno a Gaeta: concerti e festa di San Silvestro",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:30",
-    "fine": null,
-    "luogo": "Piazza della Libertà e Molo Sanità",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Celebrazione della notte di San Silvestro divisa tra due location: in Piazza della Libertà si apre con dj set e Black Ball Boogie, seguiti dal brindisi di mezzanotte e dal concerto della Paolo Belli Big Band. Al Molo Sanità, parallelamente, si svolge un palco elettronico con le selezioni di Mauro Marino e dj locali. L'evento è gratuito e aperto al pubblico.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
         "consultata": "2026-12-20"
       }
     ],
@@ -714284,39 +713650,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "aperture-e-eventi-a-roma-2024-roma",
-    "titolo": "Aperture e Eventi a Roma 2024",
-    "categoria": "apertura-straordinaria",
-    "inizio": "2026-12-31T23:00",
-    "fine": "2027-01-01T05:00",
-    "luogo": "Piazza Venezia",
-    "indirizzo": "Piazza Venezia, 3 - 00187 Roma (RM)",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento di apertura che celebra le iniziative culturali della capitale. Si svolge nella serata di Capodanno in Piazza Venezia, con installazioni e spettacoli vari per il pubblico.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Eventi Roma, Estate Romana - Gli Eventi Migliori",
-    "fonti": [
-      {
-        "nome": "cheventi.it: Roma",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/eventi/2026-aperture-e-eventi-a-roma-2024",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "io-vergine-tu-pesci-roma-17-01",
     "titolo": "Io Vergine, tu Pesci?",
     "categoria": "teatro",
@@ -716626,6 +715959,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-moda-100427-ancona-palaprometeo-an",
         "consultata": "2026-12-21"
+      },
+      {
+        "nome": "cheventi.it: Ancona",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ancona/ancona",
+        "consultata": "2026-12-01"
       }
     ],
     "stato": "pubblicato",
@@ -720130,39 +719469,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "biancaneve-modica",
-    "titolo": "Biancaneve",
-    "categoria": "teatro",
-    "inizio": "2027-01-06T17:00",
-    "fine": "2027-01-06T19:00",
-    "luogo": "Teatro Garibaldi",
-    "indirizzo": "C.so Umberto I, 207",
-    "cap": null,
-    "comune": "088006",
-    "frazione": null,
-    "lat": 36.85399,
-    "lon": 14.82285,
-    "coordinateApprossimate": true,
-    "descrizione": "Musical della Compagnia Nazionale del Musical scproduzioni, con la regia di Salvo Costantino, basato sulla fiaba dei fratelli Grimm. Protagonisti Valentina Spina, Samantha Pennisi e altri attori. Sono previste due repliche: alle ore 17 e alle ore 19.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Compagnia Nazionale del Musical scproduzioni",
-    "fonti": [
-      {
-        "nome": "@teatrogaribaldimodica",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhFbI4Tx7tZ",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "spettacolo-valerio-lundini-agrigento",
     "titolo": "Spettacolo Valerio Lundini",
     "categoria": "teatro",
@@ -721326,39 +720632,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "la-gabbianella-busto-arsizio",
-    "titolo": "La Gabbianella",
-    "categoria": "bambini",
-    "inizio": "2026-12-27T17:00",
-    "fine": null,
-    "luogo": "Teatro San Giovanni Bosco",
-    "indirizzo": "Busto Arsizio",
-    "cap": null,
-    "comune": "012026",
-    "frazione": null,
-    "lat": 45.6062,
-    "lon": 8.84181,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale per famiglie e bambini dai 3 anni, ispirato al racconto di Luis Sepúlveda. La compagnia Teatro Blu alterna momenti poetici, comici, mimo e videoproiezioni per mostrare il valore dell'amicizia e del rispetto per la natura.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Teatro Blu",
-    "fonti": [
-      {
-        "nome": "Ricerca web: Busto Arsizio",
-        "tipo": "aggregatore",
-        "url": "https://www.comune.bustoarsizio.va.it/it/eventi/65318/ba-teatro-spettacolo-la-gabbianella",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "postumi-natalizi-passeggiata-a-spaccasasso-grosseto",
     "titolo": "Postumi natalizi: passeggiata a Spaccasasso",
     "categoria": "visita-guidata",
@@ -721886,40 +721159,6 @@
         "nome": "Ricerca web: Lamezia Terme",
         "tipo": "aggregatore",
         "url": "https://www.comune.lamezia-terme.cz.it/it/eventi/presepe-vivente-di-zangarona-seconda-edizione",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "il-pipistrello-cremona",
-    "titolo": "Il pipistrello",
-    "categoria": "teatro",
-    "inizio": "2026-12-26T16:00",
-    "fine": null,
-    "luogo": "Teatro Ponchielli",
-    "indirizzo": "Corso Vittorio Emanuele II 52, Cremona",
-    "cap": null,
-    "comune": "019036",
-    "frazione": null,
-    "lat": 45.14092,
-    "lon": 10.02976,
-    "coordinateApprossimate": true,
-    "descrizione": "Rappresentazione dell'operetta di Johann Strauss nell'allestimento della Compagnia Corrado Abbati. Regia di Corrado Abbati, con il Balletto di Parma e direzione musicale di Alberto Orlandi. Prezzo a partire da 32 euro.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 32
-    },
-    "prenotazione": null,
-    "organizzatore": "Teatro Ponchielli",
-    "fonti": [
-      {
-        "nome": "Ricerca web: Cremona",
-        "tipo": "aggregatore",
-        "url": "https://cremonatodo.it/eventi/il-pipistrello-2026",
         "consultata": "2026-12-21"
       }
     ],
@@ -730878,39 +730117,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "scrooge-nichelino",
-    "titolo": "Scrooge",
-    "categoria": "teatro",
-    "inizio": "2026-12-27T17:00",
-    "fine": "2026-12-27T19:00",
-    "luogo": "Teatro Superga",
-    "indirizzo": "Via Superga 44, 10042 Nichelino",
-    "cap": null,
-    "comune": "001164",
-    "frazione": null,
-    "lat": 44.98999,
-    "lon": 7.62392,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale tratto dal romanzo 'Il Canto di Natale' di Charles Dickens, con testo di Omar Vetri e regia di Flaminio Perez. La storia segue l'inaspettata visita di tre fantasmi al protagonista, un uomo antipatico, che lo spinge a riflettere sulla propria vita. Lo spettacolo è adatto a un pubblico di famiglie e bambini, con ingresso libero.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Città di Nichelino / Sistema Cultura",
-    "fonti": [
-      {
-        "nome": "Ricerca web: Nichelino",
-        "tipo": "aggregatore",
-        "url": "https://eventaly.it/e/scrooge-nichelino-2026-12-27",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "xmas-musical-laser-show-in-piazza-giorgini-san-benedetto-del-tronto",
     "titolo": "Xmas Musical Laser Show in Piazza Giorgini",
     "categoria": "mostra",
@@ -733164,138 +732370,6 @@
         "nome": "@baveno_lagomaggiore",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/Dgpl_grD_gN",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "visita-guidata-gratuita-genova",
-    "titolo": "Visita guidata gratuita",
-    "categoria": "visita-guidata",
-    "inizio": "2027-01-11T17:00",
-    "fine": "2027-01-11T18:00",
-    "luogo": "Punto d’incontro al piano terra",
-    "indirizzo": "Biblioteca Berio",
-    "cap": null,
-    "comune": "010025",
-    "frazione": null,
-    "lat": 44.44135,
-    "lon": 8.89304,
-    "coordinateApprossimate": true,
-    "descrizione": "Tour gratuito all'interno della Biblioteca Berio per scoprire le sue collezioni storiche e i luoghi principali. L'accesso è libero senza necessità di prenotazione, pensato per un pubblico di appassionati e curiosi.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Biblioteca Berio",
-    "fonti": [
-      {
-        "nome": "@biblioteca_berio",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DgwyCXtCG8X",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "l-amore-non-si-butta-percorso-di-lettura-robbiate",
-    "titolo": "L'amore non si butta: percorso di lettura",
-    "categoria": "conferenza",
-    "inizio": "2027-01-23T17:00",
-    "fine": null,
-    "luogo": "Biblioteca Comunale Ilaria Alpi",
-    "indirizzo": "Robbiate",
-    "cap": null,
-    "comune": "097071",
-    "frazione": null,
-    "lat": 45.68642,
-    "lon": 9.43668,
-    "coordinateApprossimate": true,
-    "descrizione": "Percorso dedicato al tema del lutto, ispirato al libro di Giovanna Fumagalli Biollo. L'attività prevede tre incontri per fermarsi, riflettere e condividere pensieri ed emozioni. Per partecipare è necessario avere una copia del libro e l'iscrizione è obbligatoria.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Biblioteca Comunale Ilaria Alpi",
-    "fonti": [
-      {
-        "nome": "@bibliotecarobbiate",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhM5RvbirNs",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "l-amore-non-si-butta-percorso-di-lettura-robbiate-06-02",
-    "titolo": "L'amore non si butta: percorso di lettura",
-    "categoria": "conferenza",
-    "inizio": "2027-02-06T17:00",
-    "fine": null,
-    "luogo": "Biblioteca Comunale Ilaria Alpi",
-    "indirizzo": "Robbiate",
-    "cap": null,
-    "comune": "097071",
-    "frazione": null,
-    "lat": 45.68642,
-    "lon": 9.43668,
-    "coordinateApprossimate": true,
-    "descrizione": "Secondo appuntamento del percorso dedicato al tema del lutto, basato sul libro di Giovanna Fumagalli Biollo. L'evento offre lo spazio per riflettere e condividere le proprie emozioni. I partecipanti devono aver prenotato il libro in biblioteca e devono iscriversi all'incontro.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Biblioteca Comunale Ilaria Alpi",
-    "fonti": [
-      {
-        "nome": "@bibliotecarobbiate",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhM5RvbirNs",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "l-amore-non-si-butta-percorso-di-lettura-robbiate-20-02",
-    "titolo": "L'amore non si butta: percorso di lettura",
-    "categoria": "conferenza",
-    "inizio": "2027-02-20T17:00",
-    "fine": null,
-    "luogo": "Biblioteca Comunale Ilaria Alpi",
-    "indirizzo": "Robbiate",
-    "cap": null,
-    "comune": "097071",
-    "frazione": null,
-    "lat": 45.68642,
-    "lon": 9.43668,
-    "coordinateApprossimate": true,
-    "descrizione": "Terzo e ultimo incontro del percorso sul lutto. L'attività mira a riscoprire come l'amore possa continuare a circolare anche dopo una perdita. È richiesta l'iscrizione obbligatoria e la presenza della copia del libro, prenotabile presso la biblioteca.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Biblioteca Comunale Ilaria Alpi",
-    "fonti": [
-      {
-        "nome": "@bibliotecarobbiate",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhM5RvbirNs",
         "consultata": "2026-12-22"
       }
     ],
@@ -745673,39 +744747,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "capodanno-a-gaeta-paolo-belli-big-band-e-palco-elettronico-gaeta",
-    "titolo": "Capodanno a Gaeta: Paolo Belli Big Band e palco elettronico",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:30",
-    "fine": null,
-    "luogo": "Piazza della Libertà, Molo Sanità",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Programma del Capodanno 2026 a Gaeta che concentra la festa in due location. In Piazza della Libertà alle 22:30 si apre con un dj set e i Black Ball Boogie, seguito dal brindisi di mezzanotte e dal concerto della Paolo Belli Big Band. Al Molo Sanità è previsto un palco elettronico con il dj Mauro Marino e selezioni di dj locali. L'evento è gratuito e aperto al pubblico.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
-        "consultata": "2026-12-23"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-23",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "befana-dj-marathon-ravenna",
     "titolo": "Befana DJ Marathon",
     "categoria": "concerto",
@@ -751419,6 +750460,12 @@
         "tipo": "ufficiale",
         "url": "https://www.teatrosociale.it/spettacoli/the-piano-odyssey",
         "consultata": "2026-12-23"
+      },
+      {
+        "nome": "Teatro Sociale di Busto Arsizio, Accabadora",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrosociale.it/spettacoli/the-piano-odissey",
+        "consultata": "2026-12-17"
       }
     ],
     "stato": "pubblicato",
@@ -751691,39 +750738,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "raperonzola-san-giovanni-in-persiceto",
-    "titolo": "Raperonzola",
-    "categoria": "teatro",
-    "inizio": "2027-01-24T16:30",
-    "fine": "2027-01-24T18:30",
-    "luogo": "Teatro Fanin",
-    "indirizzo": "San Giovanni in Persiceto",
-    "cap": null,
-    "comune": "037053",
-    "frazione": null,
-    "lat": 44.66042,
-    "lon": 11.20334,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale in programma domenica 24 gennaio 2027. L'evento si svolge presso il Teatro Fanin di San Giovanni in Persiceto.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca web: San Giovanni in Persiceto",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/san-giovanni-in-persiceto",
-        "consultata": "2026-12-23"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-23",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "falconatale-2026-falconara-marittima",
     "titolo": "FalcoNatale 2026",
     "categoria": "sagra",
@@ -751847,39 +750861,6 @@
         "nome": "Ricerca web: Belpasso",
         "tipo": "aggregatore",
         "url": "https://sagramap.com/evento/carnevale-di-belpasso",
-        "consultata": "2026-12-23"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-23",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "soqquadro-chivasso",
-    "titolo": "Soqquadro",
-    "categoria": "teatro",
-    "inizio": "2027-01-24T16:00",
-    "fine": null,
-    "luogo": "Teatrino Civico",
-    "indirizzo": "piazza C. A. Dalla Chiesa",
-    "cap": null,
-    "comune": "001082",
-    "frazione": null,
-    "lat": 45.20589,
-    "lon": 7.89588,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo della compagnia Teatro del Piccione con Danila Barone, Dario Garofalo e Paolo Piano. L'evento fa parte della stagione teatrale domenicale del nuovo Cinecittà e include una merenda post-spettacolo per il pubblico giovane.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Teatro del Piccione",
-    "fonti": [
-      {
-        "nome": "Ricerca web: Chivasso",
-        "tipo": "aggregatore",
-        "url": "https://comune.chivasso.to.it/en/news/6487946",
         "consultata": "2026-12-23"
       }
     ],
@@ -752743,39 +751724,6 @@
         "nome": "Ricerca web: Roseto degli Abruzzi",
         "tipo": "aggregatore",
         "url": "https://abruzzoabc.it/eventi-weekend",
-        "consultata": "2026-12-23"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-23",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "strapanettone-roseto-degli-abruzzi",
-    "titolo": "Strapanettone",
-    "categoria": "sport",
-    "inizio": "2026-12-26T10:00",
-    "fine": null,
-    "luogo": "Lungomare Celommi",
-    "indirizzo": "Roseto degli Abruzzi",
-    "cap": null,
-    "comune": "067037",
-    "frazione": null,
-    "lat": 42.68116,
-    "lon": 13.97938,
-    "coordinateApprossimate": true,
-    "descrizione": "Gara podistica aperta al pubblico che si svolge in occasione delle festività di Santo Stefano. Il percorso si snoda lungo il Lungomare Celommi con partenza fissata per le 10:00 del 26 dicembre.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca web: Roseto degli Abruzzi",
-        "tipo": "aggregatore",
-        "url": "https://abruzzoinvacanza.net/blog/eventi-in-abruzzo-dicembre",
         "consultata": "2026-12-23"
       }
     ],
@@ -759008,6 +757956,12 @@
         "tipo": "ufficiale",
         "url": "https://comune.robbiate.lc.it/vivere-il-comune/eventi/lamore-non-si-butta-incontri-con-giovanna-fumagalli-biollo",
         "consultata": "2026-12-24"
+      },
+      {
+        "nome": "@bibliotecarobbiate",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhM5RvbirNs",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -759041,6 +757995,12 @@
         "tipo": "ufficiale",
         "url": "https://comune.robbiate.lc.it/vivere-il-comune/eventi/lamore-non-si-butta-incontri-con-giovanna-fumagalli-biollo-2",
         "consultata": "2026-12-24"
+      },
+      {
+        "nome": "@bibliotecarobbiate",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhM5RvbirNs",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -759074,6 +758034,12 @@
         "tipo": "ufficiale",
         "url": "https://comune.robbiate.lc.it/vivere-il-comune/eventi/lamore-non-si-butta-incontri-con-giovanna-fumagalli-biollo-3",
         "consultata": "2026-12-24"
+      },
+      {
+        "nome": "@bibliotecarobbiate",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhM5RvbirNs",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -766508,39 +765474,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "natale-a-grumo-nevano-grumo-nevano",
-    "titolo": "Natale a Grumo Nevano",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-12-26T16:00",
-    "fine": "2026-12-26T19:00",
-    "luogo": "piazza Cirillo",
-    "indirizzo": "Grumo Nevano",
-    "cap": null,
-    "comune": "063036",
-    "frazione": null,
-    "lat": 40.93464,
-    "lon": 14.2592,
-    "coordinateApprossimate": true,
-    "descrizione": "Manifestazioni natalizie rinviate al 26 dicembre a causa del maltempo. L'evento fa parte del programma 'Natale a Grumo Nevano' organizzato dal Gruppo Biesse, con attività previste dalle ore 16:00 alle ore 19:00.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Gruppo Biesse",
-    "fonti": [
-      {
-        "nome": "Ricerca web: Grumo Nevano",
-        "tipo": "aggregatore",
-        "url": "https://www.grumonevanonews.com/2025/12/23/grumo-nevanoavvisocausa-maltempo-rinviate-al-26-dicembre-le-manifestazioni-di-domani",
-        "consultata": "2026-12-25"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-25",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "sila-winter-fest-gran-tombolata-san-giovanni-in-fiore",
     "titolo": "Sila Winter Fest: Gran Tombolata",
     "categoria": "concerto",
@@ -770189,40 +769122,6 @@
         "nome": "MACTE (Fondazione MACTE)",
         "tipo": "ufficiale",
         "url": "https://www.fondazionemacte.com/it/programma",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "the-fabulous-tribute-show-beatelestory-live-show-latina",
-    "titolo": "The Fabulous Tribute Show Beatelestory Live Show",
-    "categoria": "concerto",
-    "inizio": "2027-01-22T21:00",
-    "fine": null,
-    "luogo": "Teatro D'Annunzio",
-    "indirizzo": "Latina",
-    "cap": null,
-    "comune": "059011",
-    "frazione": null,
-    "lat": 41.46631,
-    "lon": 12.87793,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo live in omaggio ai Beatles, parte della categoria palco comico e musica. Concerto tributo con prezzi a partire da 24 euro.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 24
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Teatro Gabriele D'Annunzio",
-        "tipo": "ufficiale",
-        "url": "https://www.teatrodannunziolatina.it/programmazione",
         "consultata": "2026-12-26"
       }
     ],
@@ -780787,6 +779686,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.chivasso.to.it/it/eventi/stagione-teatrale-2026-2027-2519423-2519427-2519428-2519432-2519433-2519434",
         "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Ricerca web: Chivasso",
+        "tipo": "aggregatore",
+        "url": "https://comune.chivasso.to.it/en/news/6487946",
+        "consultata": "2026-12-23"
       }
     ],
     "stato": "pubblicato",
@@ -781780,6 +780685,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.bustoarsizio.va.it/it/eventi/ba-teatro-spettacolo-la-gabbianella",
         "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Ricerca web: Busto Arsizio",
+        "tipo": "aggregatore",
+        "url": "https://www.comune.bustoarsizio.va.it/it/eventi/65318/ba-teatro-spettacolo-la-gabbianella",
+        "consultata": "2026-12-21"
       }
     ],
     "stato": "pubblicato",
@@ -784170,39 +783081,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "il-mentalista-francesco-tesei-vigevano",
-    "titolo": "Il Mentalista Francesco Tesei",
-    "categoria": "teatro",
-    "inizio": "2026-12-31T22:00",
-    "fine": "2027-01-01T01:00",
-    "luogo": "Teatro Cagnoni",
-    "indirizzo": "Corso Vittorio Emanuele II, 43",
-    "cap": null,
-    "comune": "018177",
-    "frazione": null,
-    "lat": 45.30777,
-    "lon": 8.86816,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo di mentalismo che esplora comunicazione, intuito e memoria in equilibrio tra realtà e illusione. L'evento si conclude con un brindizi collettivo alla mezzanotte per festeggiare il nuovo anno.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Il Mecenate APS",
-    "fonti": [
-      {
-        "nome": "Comune di Vigevano",
-        "tipo": "ufficiale",
-        "url": "https://comune.vigevano.pv.it/eventi/il-mentalista-francesco-tesei",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "sawa-sawa-dall-asfalto-alla-giungla-vigevano",
     "titolo": "Sawa Sawa. Dall'asfalto alla giungla",
     "categoria": "teatro",
@@ -784920,6 +783798,501 @@
         "nome": "cheventi.it: Cantù",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-visita-guidata-alla-basilica-di-san-vincenzo-e-al-battistero-di-galliano-tesori-del-romanico-a-cant-cantu-co",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-2027-a-gaeta-gran-veglione-con-radio-ibiza-gaeta",
+    "titolo": "Capodanno 2027 a Gaeta: Gran Veglione con Radio Ibiza",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:30",
+    "fine": null,
+    "luogo": "Molo Santa Maria",
+    "indirizzo": "Gaeta Medievale",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "La notte di San Silvestro a Gaeta si balla sul mare: dalle 23:30 il Molo Santa Maria, nel quartiere medievale, ospita Ibiza Live Time, il veglione di Radio Ibiza che chiude gli appuntamenti speciali delle Favole di Luce. L'ingresso è libero. Il quartiere ha la zona a traffico limitato: conviene lasciare l'auto fuori e arrivare a piedi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/evento/ibiza-live-time-capodanno-gaeta-31-dicembre-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gli-sciusci-gaetani-la-serenata-di-fine-anno-gaeta",
+    "titolo": "Gli Sciusci gaetani: la serenata di fine anno",
+    "categoria": "cerimonia",
+    "inizio": "2026-12-31T17:00",
+    "fine": "2026-12-31T21:30",
+    "luogo": "Corso Cavour, Piazza Sapienza, Piazza Capodanno e Piazza Buonomo",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.2144334,
+    "lon": 13.5710302,
+    "coordinateApprossimate": true,
+    "descrizione": "Gruppi di musicisti girano per il centro di Gaeta con strumenti spesso costruiti in casa e portano in musica gli auguri di buon anno: è la tradizione gaetana dell'ultimo giorno dell'anno. Per ascoltarli non serve prenotare, basta seguire la musica tra Corso Cavour e le piazze vicine.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/evento/sciusci-gaetani-31-dicembre-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-tuffo-nel-nuovo-anno-a-serapo-gaeta",
+    "titolo": "Un tuffo nel nuovo anno a Serapo",
+    "categoria": "sport",
+    "inizio": "2027-01-01T12:00",
+    "fine": null,
+    "luogo": "Spiaggia di Serapo, stabilimento Nave di Serapo",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "A mezzogiorno del primo giorno dell'anno ci si tuffa in mare dalla spiaggia di Serapo, davanti allo stabilimento Nave di Serapo. La partecipazione è libera e senza iscrizione, e si può andare anche solo per guardare.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Giorgio Marinaccio e Massimo Masella",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/capodanno-a-gaeta/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-gospel-di-capodanno-the-sweet-sound-gospel-choir-gaeta",
+    "titolo": "Concerto gospel di Capodanno: The Sweet Sound Gospel Choir",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T19:15",
+    "fine": "2027-01-01T21:15",
+    "luogo": "Area spettacoli di Piazza XIX Maggio",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.2146,
+    "lon": 13.5724,
+    "coordinateApprossimate": true,
+    "descrizione": "Il primo concerto dell'anno all'Arena delle Favole di Luce è un gospel: il coro The Sweet Sound canta in Piazza XIX Maggio, nel centro di Gaeta, tra le luminarie accese. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-di-droni-a-gaeta-gaeta",
+    "titolo": "Spettacolo di droni a Gaeta",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T19:00",
+    "fine": null,
+    "luogo": "Piazza della Libertà",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.2144334,
+    "lon": 13.5710302,
+    "coordinateApprossimate": true,
+    "descrizione": "I droni luminosi disegnano le loro figure sopra Piazza della Libertà. È il recupero dello spettacolo annullato il 20 dicembre per il maltempo; mezz'ora prima, alle 18:30, nella stessa piazza ci sono la Fontana di San Francesco e i fuochi. L'accesso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gaeta-explosion-con-dipinto-gaeta",
+    "titolo": "Gaeta Explosion con Dipinto",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T20:30",
+    "fine": null,
+    "luogo": "Molo Santa Maria",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica e dj set sul Molo Santa Maria, a Gaeta Medievale, alla vigilia dell'ultimo dell'anno: con Dipinto ci sono DJ Diego Vitale, Teodoro Delfino e Sissi Voice. L'ingresso è libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-trillanti-boni-bonanno-il-canto-del-buon-auspicio-gaeta",
+    "titolo": "I Trillanti: Boni Bonanno, il canto del buon auspicio",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T19:15",
+    "fine": null,
+    "luogo": "Area spettacoli di Piazza XIX Maggio",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.2146,
+    "lon": 13.5724,
+    "coordinateApprossimate": true,
+    "descrizione": "I Trillanti portano in Piazza XIX Maggio, a Gaeta, i canti popolari di augurio per l'anno che arriva. Il concerto fa parte degli appuntamenti serali delle Favole di Luce ed è a ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "refice-jazz-big-band-special-christmas-gaeta",
+    "titolo": "Refice Jazz Big Band: Special Christmas",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T19:15",
+    "fine": null,
+    "luogo": "Area spettacoli di Piazza XIX Maggio",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.2146,
+    "lon": 13.5724,
+    "coordinateApprossimate": true,
+    "descrizione": "La Refice Jazz Big Band suona il programma «Special Christmas» in Piazza XIX Maggio, nel centro di Gaeta. L'ingresso è libero; poco prima, alle 18:15, passa in Corso Cavour la sfilata degli abiti di luce.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ddm-e-vale-lambo-in-concerto-gaeta",
+    "titolo": "DDM e Vale Lambo in concerto",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T20:30",
+    "fine": null,
+    "luogo": "Molo Santa Maria",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di DDM e Vale Lambo sul Molo Santa Maria, a Gaeta Medievale, nel primo sabato dell'anno. Fa parte delle serate di Gaeta Explosion ed è a ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-vivente-del-rione-piaja-san-carlo-gaeta",
+    "titolo": "Presepe vivente del rione Piaja – San Carlo",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-03T16:30",
+    "fine": null,
+    "luogo": "Palazzo Pescatori, rione Piaja – San Carlo",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Il rione Piaja – San Carlo di Gaeta mette in scena la Natività con un presepe vivente a tappe. La prima scena è a Palazzo Pescatori, dove conviene farsi trovare all'inizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Rione Piaja – San Carlo",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "manhattan-swing-band-in-piazza-xix-maggio-gaeta",
+    "titolo": "Manhattan Swing Band in Piazza XIX Maggio",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T19:15",
+    "fine": null,
+    "luogo": "Area spettacoli di Piazza XIX Maggio",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.2146,
+    "lon": 13.5724,
+    "coordinateApprossimate": true,
+    "descrizione": "La Manhattan Swing Band recupera a Gaeta il concerto rinviato a novembre: una serata di swing all'aperto, in Piazza XIX Maggio, tra le luminarie delle Favole di Luce. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "silver-gold-tributo-agli-u2-gaeta",
+    "titolo": "Silver Gold: tributo agli U2",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T19:15",
+    "fine": "2027-01-05T21:15",
+    "luogo": "Area spettacoli di Piazza XIX Maggio",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.2146,
+    "lon": 13.5724,
+    "coordinateApprossimate": true,
+    "descrizione": "Alla vigilia della Befana la band Silver Gold suona le canzoni degli U2 in Piazza XIX Maggio, a Gaeta. Il concerto fa parte dell'Arena delle Favole di Luce ed è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "remixxo-dance-anni-80-e-90-per-la-befana-gaeta",
+    "titolo": "Remixxo: dance anni 80 e 90 per la Befana",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T19:15",
+    "fine": "2027-01-06T21:15",
+    "luogo": "Area spettacoli di Piazza XIX Maggio",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.2146,
+    "lon": 13.5724,
+    "coordinateApprossimate": true,
+    "descrizione": "L'ultimo concerto dell'Arena delle Favole di Luce, la sera dell'Epifania, è tutto da ballare: i Remixxo portano in Piazza XIX Maggio, a Gaeta, i successi dance degli anni Ottanta e Novanta. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-sfilata-degli-abiti-di-luce-gaeta",
+    "titolo": "La sfilata degli abiti di luce",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T18:15",
+    "fine": null,
+    "luogo": "Corso Cavour",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.2144334,
+    "lon": 13.5710302,
+    "coordinateApprossimate": true,
+    "descrizione": "Figure in costume luminoso sfilano da Corso Cavour verso la Fontana di San Francesco, dove alle 18:30 cominciano lo spettacolo d'acqua e i fuochi. Oltre che il 6 gennaio la sfilata è in programma anche il 27 dicembre e il 2 gennaio, sempre alle 18:15.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Gaeta – Favole di Luce",
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tuffo-di-capodanno-a-gianola-formia",
+    "titolo": "Tuffo di Capodanno a Gianola",
+    "categoria": "sport",
+    "inizio": "2027-01-01T11:00",
+    "fine": null,
+    "luogo": "Spiaggione di Gianola",
+    "indirizzo": "Formia",
+    "cap": null,
+    "comune": "059008",
+    "frazione": null,
+    "lat": 41.28458,
+    "lon": 13.6279,
+    "coordinateApprossimate": true,
+    "descrizione": "Il nuovo anno a Formia comincia con un bagno in mare: il ritrovo è alle 11 allo Spiaggione di Gianola, per il tuffo di benvenuto organizzato dall'associazione GianolAmare. Un'ora dopo c'è quello di Serapo, a Gaeta.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "GianolAmare APS",
+    "fonti": [
+      {
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/capodanno-riviera-di-ulisse/",
         "consultata": "2026-12-26"
       }
     ],

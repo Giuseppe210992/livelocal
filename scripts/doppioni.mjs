@@ -60,8 +60,21 @@ export function stessoPeriodo(x, y) {
   return giorni(da, a) >= Math.min(giorni(x.inizio, x.fine), giorni(y.inizio, y.fine)) / 2 && luoghiCompatibili(x.luogo, y.luogo, x.comune);
 }
 
+/** Stesso minuto e stesso posto preciso: basta che un titolo stia tutto nell'altro («Biancaneve» e «Biancaneve - Teatro Garibaldi»)
+ *  o, se la pagina di origine è la stessa, che abbiano 2 parole in comune («Capodanno: Paolo Belli» e «Concerto di Capodanno Paolo Belli»). */
+function stessoMinutoEPosto(x, y) {
+  if (String(x.inizio).length < 16 || String(x.inizio).slice(0, 16) !== String(y.inizio).slice(0, 16)) return false;
+  if (luogoGenerico(x.luogo, x.comune) || luogoGenerico(y.luogo, y.comune) || !luoghiCompatibili(x.luogo, y.luogo, x.comune)) return false;
+  const a = parole(x.titolo), b = parole(y.titolo);
+  let comuni = 0;
+  for (const p of a) if (b.has(p)) comuni++;
+  const stessaPagina = (x.fonti ?? []).some((f) => (y.fonti ?? []).some((g) => g.url === f.url));
+  return (comuni > 0 && comuni === Math.min(a.size, b.size)) || (stessaPagina && comuni >= 2);
+}
+
 /** true se i due eventi (oggetti con titolo, comune, inizio, luogo) sono lo stesso evento. */
 export function stessoEvento(x, y) {
+  if (x.comune === y.comune && stessoMinutoEPosto(x, y)) return true;
   if (x.comune !== y.comune || giorno(x.inizio) !== giorno(y.inizio) || !titoliSimili(x.titolo, y.titolo) || orariDiversi(x, y)) return false;
   if (luoghiCompatibili(x.luogo, y.luogo, x.comune)) return true;
   // Luoghi scritti in modo diverso (una via e un teatro) ma stesso minuto e almeno 3 parole uguali nel titolo: è lo stesso evento.

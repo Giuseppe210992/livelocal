@@ -93,6 +93,15 @@ function convertiData(v) {
   return m[2] ? `${m[1]}T${m[2].padStart(2, '0')}:${m[3]}` : m[1];
 }
 
+// Pagine con programmi vecchi o sbagliati (ricerca/pagine-escluse.json): niente eventi da lì.
+const escluse = new Set(existsSync('ricerca/pagine-escluse.json') ? JSON.parse(readFileSync('ricerca/pagine-escluse.json', 'utf8')).pagine.map((p) => p.url.replace(/\/$/, '')) : []);
+/** Articolo con la data nell'indirizzo (/2025/12/23/…) uscito più di 10 mesi prima dell'evento: parla dell'edizione dell'anno scorso. */
+const articoloVecchio = (u, inizio) => {
+  if (/\/(wp-content|uploads|files|media|sites)\//i.test(u)) return false; // cartelle di file: il numero è quello del caricamento, non dell'articolo
+  const m = String(u).match(/\/(20\d{2})\/(\d{2})\//);
+  return !!m && +m[2] >= 1 && +m[2] <= 12 && (Date.parse(inizio.slice(0, 10)) - Date.parse(`${m[1]}-${m[2]}-01`)) / 864e5 > 305;
+};
+
 lettura: for (const c of lette) {
   const err = [];
   const nome = c.titolo;
@@ -124,6 +133,8 @@ lettura: for (const c of lette) {
 
   const url = c.fonte_url;
   if (!/^https?:\/\/\S+$/.test(url)) err.push('fonte_url non valido');
+  if (escluse.has(url.replace(/\/$/, ''))) err.push('pagina esclusa (ricerca/pagine-escluse.json)');
+  if (inizio && articoloVecchio(url, inizio)) err.push('l\'articolo è di oltre 10 mesi prima: probabile programma dell\'anno scorso');
   const tipo = tipoFonte(url, c.fonte_tipo);
 
   if (c.descrizione.length < 60) err.push('descrizione troppo corta (minimo 60 caratteri)');
@@ -152,7 +163,7 @@ lettura: for (const c of lette) {
 
   if (inizio && chiaviEsistenti.has(chiave(c.titolo, inizio))) err.push('doppione di un evento già presente (stesso titolo e data)');
   if (inizio && comune) {
-    const cand = { comune: comune.codiceIstat, inizio, titolo: c.titolo, luogo: c.luogo };
+    const cand = { comune: comune.codiceIstat, inizio, titolo: c.titolo, luogo: c.luogo, fonti: [{ url }] };
     const gia = [...(perGiorno.get(`${cand.comune}|${inizio.slice(0, 10)}`) ?? []), ...nuovi.filter((n) => n.comune === cand.comune)].find((e) => stessoEvento(cand, e));
     if (gia) err.push(`doppione di «${gia.titolo}» (stesso comune, giorno e luogo, titolo molto simile)`);
     const lungo = { ...cand, fine };
