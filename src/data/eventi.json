@@ -785869,5 +785869,867 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-26",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-maranello-maranello",
+    "titolo": "Capodanno a Maranello",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:00",
+    "fine": null,
+    "luogo": "Piazza Libertà",
+    "indirizzo": "Maranello",
+    "cap": null,
+    "comune": "036019",
+    "frazione": null,
+    "lat": 44.5081,
+    "lon": 10.8701,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione del Capodanno con musica, animazioni e brindisi. Il programma prevede intrattenimento musicale dalle ore 22 e brindisi di mezzanotte con panettone per tutti. L'evento è organizzato dal Consorzio Maranello Terra del Mito e dal Comune di Maranello.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Consorzio Maranello Terra del Mito, Comune di Maranello",
+    "fonti": [
+      {
+        "nome": "@maranello.comune",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhQf2XugjDR",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "befana-burattini-fagiolino-contro-i-maligni-maranello",
+    "titolo": "Befana & Burattini: Fagiolino contro i maligni",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T10:00",
+    "fine": null,
+    "luogo": "Auditorium Enzo Ferrari",
+    "indirizzo": "Via Nazionale 78",
+    "cap": null,
+    "comune": "036019",
+    "frazione": null,
+    "lat": 44.5081,
+    "lon": 10.8701,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di burattini per bambini dai 3 anni a cura de I Burattini di Mattia. La trama segue l'eroe Fagiolino mentre affronta il mago Arcano, la strega Perfidia e il Diavolo. A ogni bambino viene omaggiato un libro e una calza della Befana.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "I Burattini di Mattia",
+    "fonti": [
+      {
+        "nome": "@maranello.comune",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPuNpWAzdT",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nicola-linfante-the-oddroots-roma",
+    "titolo": "Nicola Linfante + The Oddroots",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T21:00",
+    "fine": null,
+    "luogo": "Traffic Live Club",
+    "indirizzo": "Via Prenestina 738",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata con The Oddroots e Nicola Linfante per chiudere l'anno. La band mescola reggae, ska, funk e jazz con una sezione fiati. A seguire, il cantautore presenta soul e rhythm & blues con l'arpa di Paola Cultrera.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@martelive__",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVzRcVsJVL",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carl-white-dj-set-rieti",
+    "titolo": "CARL WHITE — DJ SET",
+    "categoria": "concerto",
+    "inizio": "2026-12-26",
+    "fine": null,
+    "luogo": "Riot",
+    "indirizzo": "Via della Verodura 8",
+    "cap": null,
+    "comune": "057059",
+    "frazione": null,
+    "lat": 42.40556,
+    "lon": 12.85055,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica elettronica con Carl White, DJ e producer che da oltre dieci anni si muove tra club culture e produzione. La serata si svolge al Riot di Rieti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@martelive__",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNsF_KRJtA",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carlo-verdone-king-of-comedy-il-re-della-commedia-milazzo",
+    "titolo": "Carlo Verdone – King of Comedy: Il re della commedia",
+    "categoria": "conferenza",
+    "inizio": "2027-03-31",
+    "fine": "2027-04-03",
+    "luogo": "Teatro Trifiletti",
+    "indirizzo": "Milazzo",
+    "cap": null,
+    "comune": "083049",
+    "frazione": null,
+    "lat": 38.20482,
+    "lon": 15.24313,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro con Carlo Verdone, ospite d'onore del 13° Milazzo Film Festival per ricevere l'Excellence Acting Award. L'attore dialoga con i direttori artistici Mario Sesti e Caterina Taricano sui suoi film, svelando retroscena e aneddoti. L'evento si svolge nell'ambito del festival che va dal 31 marzo al 3 aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Milazzo Film Festival",
+    "fonti": [
+      {
+        "nome": "@milazzofilmfestival",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dg77Vbqg7NK",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "milazzo-film-festival-milazzo",
+    "titolo": "Milazzo Film Festival",
+    "categoria": "mostra",
+    "inizio": "2027-03-31",
+    "fine": "2027-04-03",
+    "luogo": "Teatro Trifiletti",
+    "indirizzo": "Milazzo",
+    "cap": null,
+    "comune": "083049",
+    "frazione": null,
+    "lat": 38.20482,
+    "lon": 15.24313,
+    "coordinateApprossimate": true,
+    "descrizione": "La 13ª edizione del festival cinematografico che torna al Teatro Trifiletti. Include il concorso internazionale di cortometraggi e il concorso lungometraggi \"Attilio Liga\" per opere prime. Si svolgono proiezioni e premiazioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Milazzo Film Festival",
+    "fonti": [
+      {
+        "nome": "@milazzofilmfestival",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DfPUKhqDmd8",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-gratuita-all-ultimo-minuto-montecatini-terme",
+    "titolo": "Visita guidata gratuita all'ultimo minuto",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T16:00",
+    "fine": null,
+    "luogo": "Galleria civica Mo.C.A.",
+    "indirizzo": "Montecatini-Terme",
+    "cap": null,
+    "comune": "047011",
+    "frazione": null,
+    "lat": 43.89834,
+    "lon": 10.78144,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla mostra \"Giotto era il nonno di Banksy. Siamo al mondo per lasciare un segno\". L'evento è gratuito e non richiede prenotazione, accessibile a tutti gli interessati all'arte contemporanea e alla street art.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Mo.C.A.",
+    "fonti": [
+      {
+        "nome": "@mocamct",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhU7SBvtemi",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-musica-orchestra-di-fiati-tributo-ennio-morricone-monteprandone",
+    "titolo": "Natale in Musica - Orchestra di fiati Tributo Ennio Morricone",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T21:00",
+    "fine": null,
+    "luogo": "Chiesa Collegiata San Niccolò di Bari",
+    "indirizzo": "borgo storico di Monteprandone",
+    "cap": null,
+    "comune": "044045",
+    "frazione": null,
+    "lat": 42.9094,
+    "lon": 13.83998,
+    "coordinateApprossimate": true,
+    "descrizione": "L'Orchestra di fiati \"Tributo Ennio Morricone\" della Città di Offida, diretta dal maestro Eldo Zazzetti, esegue colonne sonore di Ennio Morricone e Hans Zimmer e melodie natalizie. Ospiti della serata il soprano Valentina Corradetti e il tenore Paolo Rossetti, con Mauro Moretti a guidare l'ascolto. L'evento è aperto al pubblico senza prenotazione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Monteprandone",
+    "fonti": [
+      {
+        "nome": "@monteprandoneturismo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPw01fRAaS",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-grinch-sulle-tracce-di-cindy-lou-monteprandone",
+    "titolo": "Il Grinch sulle tracce di Cindy Lou",
+    "categoria": "teatro",
+    "inizio": "2026-12-27T18:00",
+    "fine": null,
+    "luogo": "Piazza dell'Aquila",
+    "indirizzo": "borgo storico di Monteprandone",
+    "cap": null,
+    "comune": "044045",
+    "frazione": null,
+    "lat": 42.9094,
+    "lon": 13.83998,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale realizzato dagli allievi della scuola di teatro comunale con la regia di Marco Santamaria. L'appuntamento è il secondo di una serie che si svolge nel borgo storico come parte delle iniziative natalizie del Centopercento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "scuola di teatro comunale",
+    "fonti": [
+      {
+        "nome": "@monteprandoneturismo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNb_ruxyGO",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-magia-del-presepe-31-mostra-nazionale-di-arte-presepiale-monteprandone",
+    "titolo": "La Magia del Presepe - 31ª Mostra Nazionale di Arte Presepiale",
+    "categoria": "mostra",
+    "inizio": "2026-12-06",
+    "fine": "2027-01-06",
+    "luogo": "Palazzo Parissi",
+    "indirizzo": "borgo storico",
+    "cap": null,
+    "comune": "044045",
+    "frazione": null,
+    "lat": 42.9094,
+    "lon": 13.83998,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata all'arte presepiale che presenta paesaggi in miniatura, personaggi e scene della Natività. L'inaugurazione è prevista per domenica 6 dicembre alle ore 11. Le visite sono aperte dalle 15:30 alle 19:30 nei giorni festivi e prefestivi fino al 24 dicembre e ogni giorno dal 25 dicembre al 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "associazione Segui la Cometa",
+    "fonti": [
+      {
+        "nome": "@monteprandoneturismo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgiRnnikRj9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-al-centopercento-monteprandone",
+    "titolo": "Natale al Centopercento",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-06",
+    "fine": "2027-01-06",
+    "luogo": "piazza dell'Unità e Nuova Sala Riunioni",
+    "indirizzo": "Centobuchi",
+    "cap": null,
+    "comune": "044045",
+    "frazione": null,
+    "lat": 42.9094,
+    "lon": 13.83998,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione natalizia a Centobuchi che include l'apertura del Rifugio di Babbo Natale, una pista di pattinaggio, la Baita dei sapori, laboratori creativi e artisti itineranti. L'inaugurazione è prevista per domenica 6 dicembre dalle 15:30 e l'evento prosegue fino all'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "associazione Centopercento dei commercianti e degli artigiani di Centobuchi e Monteprandone",
+    "fonti": [
+      {
+        "nome": "@monteprandoneturismo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgfm-X2kWn9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-mostra-oltre-il-confine-cagliari",
+    "titolo": "Visita guidata mostra Oltre il confine",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-27T16:00",
+    "fine": null,
+    "luogo": "Galleria Comunale d'Arte",
+    "indirizzo": "Cagliari",
+    "cap": null,
+    "comune": "118006",
+    "frazione": null,
+    "lat": 39.22448,
+    "lon": 9.08817,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata tenuta dagli storici dell'arte dei Musei Civici. I partecipanti possono ammirare le opere delle collezioni permanenti e della mostra temporanea 'Oltre il confine'.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Musei Civici di Cagliari",
+    "fonti": [
+      {
+        "nome": "@museicivicicagliari",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSQYBuj4Pt",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "brunch-al-museo-cagliari",
+    "titolo": "Brunch al Museo",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-27T11:00",
+    "fine": null,
+    "luogo": "Galleria Comunale d'Arte",
+    "indirizzo": "Cagliari",
+    "cap": null,
+    "comune": "118006",
+    "frazione": null,
+    "lat": 39.22448,
+    "lon": 9.08817,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento alla Galleria Comunale d'Arte che prevede una visita guidata alle opere a cura degli storici dell'arte, seguita da un brunch in una sala dedicata. La partecipazione è soggetta a prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Musei Civici di Cagliari",
+    "fonti": [
+      {
+        "nome": "@museicivicicagliari",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhQHDWEjdcO",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-miles-davis-100-listen-to-this-cagliari",
+    "titolo": "Mostra Miles Davis 100. Listen to This!",
+    "categoria": "mostra",
+    "inizio": "2026-12-22",
+    "fine": "2027-05-02",
+    "luogo": "Palazzo di Città",
+    "indirizzo": "Cagliari",
+    "cap": null,
+    "comune": "118006",
+    "frazione": null,
+    "lat": 39.22448,
+    "lon": 9.08817,
+    "coordinateApprossimate": true,
+    "descrizione": "Omaggio al genio del jazz in occasione del centenario della nascita, ospitato a Palazzo di Città. La mostra presenta fotografie, manifesti originali e installazioni per conoscere l'artista.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Assessorato alla Cultura, Spettacolo e Turismo del Comune di Cagliari",
+    "fonti": [
+      {
+        "nome": "@museicivicicagliari",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNGyeXGzOY",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-house-of-the-milky-way-bologna",
+    "titolo": "The House of the Milky Way",
+    "categoria": "mostra",
+    "inizio": "2026-12-16",
+    "fine": "2027-03-14",
+    "luogo": "Collezione di Zoologia",
+    "indirizzo": "via Selmi 3, Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra partecipativa che immagina la Via Lattea come una casa comune per tutti i suoi abitanti. Il progetto nasce dall'incontro tra il duo artistico Antonello Ghezzi e gli studenti del corso magistrale GIOCA dell'Università di Bologna. L'evento è promosso dal Master in Innovation and Organization of Culture and the Arts in collaborazione con il Sistema Museale di Ateneo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Master in Innovation and Organization of Culture and the Arts - GIOCA del Dipartimento di Scienze Aziendali; Sistema Museale di Ateneo dell’Università di Bologna",
+    "fonti": [
+      {
+        "nome": "@museiunibo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgzoa4YjDbt",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "utagawa-kuniyoshi-xilografie-in-mostra-bologna",
+    "titolo": "Utagawa Kuniyoshi: Xilografie in mostra",
+    "categoria": "mostra",
+    "inizio": "2026-10-24",
+    "fine": "2027-02-21",
+    "luogo": "Museo di Palazzo Poggi",
+    "indirizzo": "Via Zamboni 33, Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione dedicata alle xilografie di Utagawa Kuniyoshi, artista giapponese, ospitata al Museo di Palazzo Poggi. La rassegna si sviluppa in due parti distinte, presentando le opere del maestro in due fasi espositive consecutive. Il biglietto per l'ingresso al museo consente di visitare la mostra.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Sistema Museale di Ateneo; Centro Studi d'Arte Estremo-Orientale",
+    "fonti": [
+      {
+        "nome": "@museiunibo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhQYO4NlRTx",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-visita-guidata-capitolo-i-andando-e-muna-orani",
+    "titolo": "Porte aperte al contemporaneo: visita guidata Capitolo I. Andando e Munari/Regina. Le affinità concrete",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-28T11:30",
+    "fine": null,
+    "luogo": "Museo Nivola",
+    "indirizzo": "Orani",
+    "cap": null,
+    "comune": "114034",
+    "frazione": null,
+    "lat": 40.27657,
+    "lon": 9.17251,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata gratuita dedicata alle mostre inaugurate lo scorso 28 novembre. Il percorso esplora le ricerche artistiche e i dialoghi tra le opere, i materiali e i linguaggi al centro delle esposizioni, approfondendo i capitoli della collezione e il rapporto tra Bruno Munari e Regina.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Nivola",
+    "fonti": [
+      {
+        "nome": "@museo_nivola",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVc2zNBjl9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-visita-guidata-ruth-guggenheim-nivola-sc-orani",
+    "titolo": "Porte aperte al contemporaneo: visita guidata Ruth Guggenheim Nivola. Sculture leggere",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-28T16:00",
+    "fine": null,
+    "luogo": "Museo Nivola",
+    "indirizzo": "Orani",
+    "cap": null,
+    "comune": "114034",
+    "frazione": null,
+    "lat": 40.27657,
+    "lon": 9.17251,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso di approfondimento gratuito per esplorare le ricerche artistiche legate alla figura di Ruth Guggenheim Nivola. L'evento fa parte di una settimana di iniziative dedicate all'arte contemporanea, con focus sulle sculture leggere e sui dialoghi tra opere e materiali.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Nivola",
+    "fonti": [
+      {
+        "nome": "@museo_nivola",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVc2zNBjl9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-laboratorio-la-forma-sei-tu-orani",
+    "titolo": "Porte aperte al contemporaneo: laboratorio La forma sei tu",
+    "categoria": "bambini",
+    "inizio": "2026-12-29T17:00",
+    "fine": null,
+    "luogo": "Museo Nivola",
+    "indirizzo": "Orani",
+    "cap": null,
+    "comune": "114034",
+    "frazione": null,
+    "lat": 40.27657,
+    "lon": 9.17251,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività creativa gratuita ispirata alle sculture da viaggio di Bruno Munari. I partecipanti sono invitati a esplorare le possibilità espressive della composizione sperimentando con le forme, confrontandosi con il pensiero e la ricerca dell'artista in un contesto di laboratorio pratico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Nivola",
+    "fonti": [
+      {
+        "nome": "@museo_nivola",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVc2zNBjl9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-visita-guidata-capitolo-i-andando-orani",
+    "titolo": "Porte aperte al contemporaneo: visita guidata Capitolo I. Andando",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02T11:30",
+    "fine": null,
+    "luogo": "Museo Nivola",
+    "indirizzo": "Orani",
+    "cap": null,
+    "comune": "114034",
+    "frazione": null,
+    "lat": 40.27657,
+    "lon": 9.17251,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata gratuita che conclude la settimana di iniziative dedicate all'arte contemporanea. Il percorso si concentra sul primo capitolo della collezione, offrendo l'occasione per un ulteriore approfondimento sulle mostre in corso e sui dialoghi artistici tra le opere esposte.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Nivola",
+    "fonti": [
+      {
+        "nome": "@museo_nivola",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVc2zNBjl9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-visita-guidata-ruth-guggenheim-nivola-sc-orani-03-01",
+    "titolo": "Porte aperte al contemporaneo: visita guidata Ruth Guggenheim Nivola. Sculture leggere",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T16:00",
+    "fine": null,
+    "luogo": "Museo Nivola",
+    "indirizzo": "Orani",
+    "cap": null,
+    "comune": "114034",
+    "frazione": null,
+    "lat": 40.27657,
+    "lon": 9.17251,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento gratuito per approfondire la figura di Ruth Guggenheim Nivola e le sue sculture leggere. La visita guidata si inserisce nel programma che accompagna il pubblico alla scoperta dell'arte contemporanea, con un focus specifico sulle ricerche artistiche della scultrice.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Nivola",
+    "fonti": [
+      {
+        "nome": "@museo_nivola",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVc2zNBjl9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mannight-performance-artistiche-e-dj-set-napoli",
+    "titolo": "Mannight: performance artistiche e dj set",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T20:30",
+    "fine": null,
+    "luogo": "Casa del Contemporaneo",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento aperto al pubblico con performance artistiche e dj set. L'iniziativa si svolge in tre spazi: Casa del Contemporaneo e la Santissima Community Hub, in collaborazione con il Museo Archeologico Nazionale. Il biglietto d'ingresso è richiesto per partecipare alla serata.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Archeologico Nazionale",
+    "fonti": [
+      {
+        "nome": "@museoarcheologiconapoli",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhU-z3mM76y",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-le-belle-statuine-personaggi-e-racconti-gallarate",
+    "titolo": "Porte aperte al contemporaneo: Le belle statuine. Personaggi e racconti dal mondo",
+    "categoria": "bambini",
+    "inizio": "2026-12-30T14:30",
+    "fine": "2026-12-30T16:30",
+    "luogo": "Museo MA*GA",
+    "indirizzo": "Gallarate",
+    "cap": null,
+    "comune": "012070",
+    "frazione": null,
+    "lat": 45.66305,
+    "lon": 8.7929,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio creativo dedicato alle famiglie con bambini dai 3 ai 10 anni. I partecipanti portano il proprio libro preferito per creare nuovi personaggi e storie attraverso il corpo, il gesto e il colore, nell'ambito dell'adesione del museo all'iniziativa dei Musei Amaci.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo MA*GA",
+    "fonti": [
+      {
+        "nome": "@museomaga",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVOrwgkRZ9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-leggere-le-correnti-un-percorso-tra-arte-gallarate",
+    "titolo": "Porte aperte al contemporaneo: Leggere le correnti. Un percorso tra arte e libri",
+    "categoria": "mostra",
+    "inizio": "2026-12-30T16:00",
+    "fine": "2026-12-30T17:30",
+    "luogo": "Museo MA*GA",
+    "indirizzo": "Gallarate",
+    "cap": null,
+    "comune": "012070",
+    "frazione": null,
+    "lat": 45.66305,
+    "lon": 8.7929,
+    "coordinateApprossimate": true,
+    "descrizione": "Workshop a cura di Alessandro Castiglioni e Alessia Gianforti in dialogo con la Biblioteca d'Arte del MA*GA e il Centro di Ricerca Italia 2050. L'iniziativa esplora la mostra 'Il museo delle correnti' attraverso libri, opere e documenti per scoprire connessioni tra patrimonio artistico e bibliografico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo MA*GA",
+    "fonti": [
+      {
+        "nome": "@museomaga",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVOrwgkRZ9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-che-cosa-vuol-dire-gallarate",
+    "titolo": "Porte aperte al contemporaneo: Che cosa vuol dire?",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-30T16:30",
+    "fine": "2026-12-30T17:30",
+    "luogo": "Museo MA*GA",
+    "indirizzo": "Gallarate",
+    "cap": null,
+    "comune": "012070",
+    "frazione": null,
+    "lat": 45.66305,
+    "lon": 8.7929,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata pensata per famiglie con bambini e ragazzi dai 6 ai 14 anni. L'esperienza mira ad avvicinare i partecipanti all'arte contemporanea attraverso domande, curiosità e nuove scoperte nell'ambito delle giornate di Porte Aperte.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo MA*GA",
+    "fonti": [
+      {
+        "nome": "@museomaga",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVOrwgkRZ9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-visita-guidata-alle-mostre-gallarate",
+    "titolo": "Porte aperte al contemporaneo: Visita guidata alle mostre",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-31T11:00",
+    "fine": "2026-12-31T12:00",
+    "luogo": "Museo MA*GA",
+    "indirizzo": "Gallarate",
+    "cap": null,
+    "comune": "012070",
+    "frazione": null,
+    "lat": 45.66305,
+    "lon": 8.7929,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento dedicato al pubblico adulto per approfondire i percorsi espositivi 'Jago. Corpi esposti', 'DINAMO. Comunicazione Futurismo Impresa' e 'Il museo delle correnti'. La visita permette di esplorare le opere e le diverse prospettive artistiche presenti nel museo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo MA*GA",
+    "fonti": [
+      {
+        "nome": "@museomaga",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVOrwgkRZ9",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
   }
 ]
