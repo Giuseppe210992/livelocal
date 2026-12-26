@@ -34,8 +34,8 @@ export const TEMI: Tema[] = [
   { percorso: '/capodanno/', nome: `Capodanno ${ANNO_CAPODANNO}`, h1: `Capodanno ${ANNO_CAPODANNO}: cosa fare in Italia`, breve: 'concerti in piazza, feste e fuochi del 31 dicembre',
     intro: 'Concerti in piazza, feste, veglioni e fuochi della notte del 31 dicembre, più i concerti del 1° gennaio. Prima gli appuntamenti all\'aperto, poi locali e teatri.',
     stagione: true,
-    filtro: (e) => (giorno(e) === '12-31' && (CAPODANNO.test(testo(e)) || (haOrario(e.inizio) && e.inizio.slice(11, 13) >= '19')))
-      || (giorno(e) === '01-01' && (CAPODANNO.test(testo(e)) || e.categoria === 'concerto')),
+    filtro: (e) => !/\bmercato (settimanale|di|cittadino)/i.test(e.titolo) && ((giorno(e) === '12-31' && (CAPODANNO.test(testo(e)) || (haOrario(e.inizio) && e.inizio.slice(11, 13) >= '19')))
+      || (giorno(e) === '01-01' && (CAPODANNO.test(testo(e)) || e.categoria === 'concerto'))),
     prima: (e) => (giorno(e) === '01-01' ? 2 : 0) + (IN_PIAZZA.test(`${e.titolo} ${e.luogo}`) ? 0 : 1) },
   { percorso: '/befana/', nome: 'Befana', h1: 'Befana ed Epifania: gli eventi del 5 e 6 gennaio', breve: 'feste, calze, cortei dei Magi e presepi viventi',
     intro: 'Arrivo della Befana, distribuzione delle calze, cortei dei Magi, presepi viventi e falò tra il 3 e il 6 gennaio.',
