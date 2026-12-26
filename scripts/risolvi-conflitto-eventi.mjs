@@ -3,7 +3,8 @@
 //
 // Durante un «git pull --rebase» fermo per conflitto, per ciascun file in conflitto:
 //   - src/data/eventi.json            parte dalla versione online e aggiunge solo gli eventi di QUESTO giro
-//                                     (inseritoDa = consegna) che non ci sono già;
+//                                     (inseritoDa = consegna) che non ci sono già. «Di questo giro» = assenti anche dalla versione
+//                                     di partenza: una scheda tolta o unita online nel frattempo NON deve tornare (26/12/2026);
 //   - ricerca/comuni-progresso.json   unisce i comuni: vale la versione più recente per ogni comune;
 //   - ricerca/automazione-stato.json  unisce le fonti: vale la nostra riga per le fonti lavorate in questo giro.
 // Poi il rebase può continuare. Non perde mai dati altrui e non duplica i nostri.
@@ -13,7 +14,7 @@ import { execSync } from 'node:child_process';
 import { writeFileSync } from 'node:fs';
 
 const sh = (c) => execSync(c, { encoding: 'utf8', maxBuffer: 300 * 1024 * 1024 });
-const leggi = (stadio, f) => JSON.parse(sh(`git show :${stadio}:${f}`)); // 2 = versione online («ours» nel rebase), 3 = la nostra
+const leggi = (stadio, f) => JSON.parse(sh(`git show :${stadio}:${f}`)); // 1 = versione di partenza, 2 = versione online («ours» nel rebase), 3 = la nostra
 const scrivi = (f, o, sp = 2) => writeFileSync(f, JSON.stringify(o, null, sp) + '\n');
 
 const risolutori = {
@@ -21,7 +22,10 @@ const risolutori = {
     const online = leggi(2, f), nostra = leggi(3, f);
     const slug = new Set(online.map((e) => e.slug));
     const chiavi = new Set(online.map((e) => `${e.titolo}|${e.inizio}`));
-    const nuovi = nostra.filter((e) => e.inseritoDa === 'consegna' && !slug.has(e.slug) && !chiavi.has(`${e.titolo}|${e.inizio}`));
+    let partenza = [];
+    try { partenza = leggi(1, f); } catch { /* senza versione di partenza: si ragiona solo su quella online */ }
+    const prima = new Set(partenza.map((e) => e.slug));
+    const nuovi = nostra.filter((e) => e.inseritoDa === 'consegna' && !prima.has(e.slug) && !slug.has(e.slug) && !chiavi.has(`${e.titolo}|${e.inizio}`));
     scrivi(f, [...online, ...nuovi], 2);
     return `${online.length} eventi online + ${nuovi.length} nuovi`;
   },

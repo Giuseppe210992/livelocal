@@ -37,6 +37,8 @@ for (const c of territorio.comuni) {
 }
 
 const slugEsistenti = new Set(eventi.map((e) => e.slug));
+// Indirizzi di schede già unite a un'altra: non si ricreano (altrimenti il doppione tornerebbe a ogni rilettura della stessa pagina).
+const schedeUnite = existsSync('src/data/reindirizzamenti.json') ? JSON.parse(readFileSync('src/data/reindirizzamenti.json', 'utf8')) : {};
 import { stessoEvento } from './doppioni.mjs';
 const perGiorno = new Map(); // comune|giorno → eventi già presenti (per riconoscere i doppioni anche con titoli diversi)
 for (const e of eventi) { const k = `${e.comune}|${e.inizio.slice(0, 10)}`; (perGiorno.get(k) ?? perGiorno.set(k, []).get(k)).push(e); }
@@ -157,6 +159,7 @@ lettura: for (const c of lette) {
 
   const base = `${norm(c.titolo).slice(0, 70).replace(/-+$/, '')}-${comune.slug}`.replace(/-{2,}/g, '-'); // mai due trattini di fila (il taglio a 70 caratteri può lasciarne uno in fondo)
   let slug = base;
+  if (`/evento/${inizio.slice(0, 4)}/${base}/` in schedeUnite) { scarti.push({ nome, err: ['doppione già unito a un\'altra scheda'] }); continue; }
   if (slugEsistenti.has(slug) || nuovi.some((n) => n.slug === slug)) slug = `${base}-${inizio.slice(8, 10)}-${inizio.slice(5, 7)}`;
   if (slugEsistenti.has(slug) || nuovi.some((n) => n.slug === slug)) { scarti.push({ nome, err: ['slug già usato'] }); continue; }
 
