@@ -8,6 +8,8 @@ import { TEMI, eventiDelTema } from './temi';
 import { luoghi, regioniConLuoghi, provinceConLuoghi, percorsoZona } from './luoghiDaVisitare';
 
 export interface VocePagina { percorso: string; lastmod?: string }
+/** Un evento che finisce entro questi giorni esce dalla mappa (ma resta indicizzabile): Google legge poche pagine al giorno e arriverebbe tardi. */
+const GIORNI_MINIMI_MAPPA = 7;
 const ultima = (lista: Evento[]) => lista.map((e) => e.inserito).sort().at(-1);
 const ultimaLuoghi = luoghi.map((l) => l.verificato).sort().at(-1);
 
@@ -34,7 +36,7 @@ function tutte(nome: NomeSitemap): VocePagina[] {
   // Solo gli eventi in corso o che iniziano entro GIORNI_INDICE giorni (gli altri hanno «noindex»): i conclusi restano online come archivio (e raggiungibili dai link),
   // ma non vanno in mappa. Così i motori di ricerca spendono le visite sulle pagine che servono a chi cerca
   // un evento oggi, e non sulle migliaia già finite (quasi il 43% del totale).
-  if (nome === 'eventi') return eventi.filter((e) => e.indicizzabile).map((e) => ({ percorso: e.percorso, lastmod: e.inserito }));
+  if (nome === 'eventi') return eventi.filter((e) => e.indicizzabile && e.fineIstante.getTime() > Date.now() + GIORNI_MINIMI_MAPPA * 86400000).map((e) => ({ percorso: e.percorso, lastmod: e.inserito }));
   return luoghi.map((l) => ({ percorso: l.percorso, lastmod: l.verificato }));
 }
 /** Mappe che hanno almeno una pagina (in fase 1 restano solo quelle principali). */

@@ -36,14 +36,14 @@ const elencoLd = {
   '@context': 'https://schema.org',
   '@type': 'ItemList',
   name: `Eventi ${minuscolo}: ${quando}`,
-  itemListElement: mostrati.map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: urlAssoluto(e.percorso), name: e.titolo })),
+  itemListElement: mostrati.filter((e) => e.indicizzabile).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: urlAssoluto(e.percorso), name: e.titolo })),
 };
 ---
 <Base
   titolo={`Eventi ${minuscolo} in Italia: ${quandoBreve} | ${SITO.nome}`}
   descrizione={`${lista.length.toLocaleString('it-IT')} eventi ${minuscolo} in Italia (${quandoBreve}): concerti, mostre, sagre e visite guidate divisi per regione${gratuiti > 0 ? `, ${gratuiti.toLocaleString('it-IT')} gratuiti` : ''}. Aggiornato più volte al giorno.`}
   percorso={percorso}
-  jsonLd={[jsonLdBriciole([{ nome: `Eventi ${minuscolo}`, percorso }]), elencoLd]}
+  jsonLd={[jsonLdBriciole([{ nome: `Eventi ${minuscolo}`, percorso }]), ...(elencoLd.itemListElement.length > 0 ? [elencoLd] : [])]}
 >
   {/* Se il sito non è ancora stato rifatto dopo mezzanotte, chi apre la pagina lo sa e trova subito il giorno giusto. */}
   <p class="avviso" data-scade={giorni[giorni.length - 1]} data-costruita={oggiData()} hidden>

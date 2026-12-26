@@ -21,14 +21,14 @@ const regioni = [...gruppi.values()].sort((a, b) => b.length - a.length).map((ev
 const mostrati = regioni.flatMap((r) => r.eventi.slice(0, PER_REGIONE));
 const elencoLd = {
   '@context': 'https://schema.org', '@type': 'ItemList', name: tema.h1,
-  itemListElement: mostrati.slice(0, 100).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: urlAssoluto(e.percorso), name: e.titolo })),
+  itemListElement: mostrati.filter((e) => e.indicizzabile).slice(0, 100).map((e, i) => ({ '@type': 'ListItem', position: i + 1, url: urlAssoluto(e.percorso), name: e.titolo })),
 };
 ---
 <Base
   titolo={`${tema.h1}${tema.h1.includes(':') ? '' : `: ${tema.breve}`} | ${SITO.nome}`}
   descrizione={`${lista.length.toLocaleString('it-IT')} eventi in programma: ${tema.breve}, divisi per regione. Gratis, aggiornato più volte al giorno.`}
   percorso={tema.percorso}
-  jsonLd={[jsonLdBriciole([{ nome: tema.nome, percorso: tema.percorso }]), elencoLd]}
+  jsonLd={[jsonLdBriciole([{ nome: tema.nome, percorso: tema.percorso }]), ...(elencoLd.itemListElement.length > 0 ? [elencoLd] : [])]}
 >
   <section class="apertura">
     <h1>{tema.h1}</h1>

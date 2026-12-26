@@ -1,5 +1,6 @@
 ---
 // Una riga dell'elenco eventi: riquadro con la data, categoria, titolo, quando e dove.
+// Le schede fuori dall'indice hanno il link «nofollow»: vedi relInterno in src/lib/hub.ts.
 import type { Evento } from '../lib/eventi';
 import { localita } from '../lib/eventi';
 import { quandoBreve, riquadroData } from '../lib/date';
@@ -21,7 +22,7 @@ const senzaFrazione = !!e.frazioneDati && e.luogo.toLowerCase().endsWith(e.frazi
   <div>
     <span class="scheda__categoria">{e.categoriaDati.nome}</span>
     {e.etichettaStato && <span class={`stato stato--${classeStato}`}>{e.etichettaStato}</span>}
-    <h3 class="scheda__titolo"><a href={href(e.percorso)}>{e.titolo}</a></h3>
+    <h3 class="scheda__titolo"><a href={href(e.percorso)} rel={e.indicizzabile ? undefined : 'nofollow'}>{e.titolo}</a></h3>
     <p class="scheda__info">
       {quandoBreve(e.inizio, e.fine)} · {e.luogo}{mostraLocalita && <>, {senzaFrazione ? `${e.comuneDati.nome} (${e.provinciaDati.sigla})` : localita(e)}</>}
     </p>

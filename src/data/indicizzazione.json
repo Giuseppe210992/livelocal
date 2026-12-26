@@ -1,4 +1,4 @@
 {
   "fase": 2,
-  "_note": "Quanto del sito si fa indicizzare ai motori di ricerca. Fase 1: solo le 5 pagine principali. Fase 2: in più le schede evento migliori entro 60 giorni e le pagine di zona con più eventi. Fase 3: anche tutte le altre pagine non-evento. Le pagine fuori fase restano online con «noindex». Cambiare solo il numero «fase»."
+  "_note": "Quanto del sito si fa indicizzare ai motori di ricerca. Fase 1: solo le 5 pagine principali. Fase 2: in più le schede evento migliori entro 60 giorni e le pagine di zona elencate in pagine-stabili.json. Fase 3: anche tutte le altre pagine non-evento. Le pagine fuori fase restano online con «noindex». Cambiare solo il numero «fase»."
 }

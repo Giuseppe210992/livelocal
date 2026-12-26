@@ -120,6 +120,15 @@ for (const u of inMappa) {
   else if (/<meta name="robots" content="noindex/.test(readFileSync(f, 'utf8'))) errori.push(`sitemap: /${percorso} è in mappa ma ha noindex`);
 }
 
+// Pagine di zona proposte a Google: l'elenco è fisso (src/data/pagine-stabili.json) e non deve svuotarsi da solo.
+const zone = [...sitemap.matchAll(/<loc>[^<]*\/eventi\/[^<]*<\/loc>/g)].length;
+if (FASE >= 2 && zone < 100) errori.push(`sitemap: solo ${zone} pagine di zona in mappa (attese almeno 100)`);
+// Il feed fa scoprire indirizzi a Google: deve citare solo schede da indicizzare.
+for (const [, u] of readFileSync(join(DIST, 'feed.xml'), 'utf8').matchAll(/<link>([^<]*\/evento\/[^<]*)<\/link>/g)) {
+  const f = join(DIST, new URL(u).pathname.slice(BASE.length), 'index.html');
+  if (!existsSync(f) || /<meta name="robots" content="noindex/.test(readFileSync(f, 'utf8'))) errori.push(`feed.xml cita una scheda fuori dall'indice: ${u}`);
+}
+
 if (errori.length) {
   console.error(`\n✗ Controlli NON superati (${errori.length}):\n- ${errori.join('\n- ')}\n`);
   process.exit(1);

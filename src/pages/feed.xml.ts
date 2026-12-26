@@ -1,4 +1,5 @@
-// Feed RSS: i nuovi eventi inseriti, dal più recente.
+// Feed RSS: le ultime 100 schede complete inserite. Google scopre indirizzi anche dai feed: fino al 26/12/2026 qui c'erano tutti gli eventi,
+// compresi quelli con «noindex», e finivano tra le pagine «rilevate ma non indicizzate».
 import type { APIRoute } from 'astro';
 import { eventi, localita } from '../lib/eventi';
 import { quandoEsteso, istante, maiuscola } from '../lib/date';
@@ -7,7 +8,7 @@ import { SITO, urlAssoluto } from '../lib/sito';
 const xml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 
 export const GET: APIRoute = () => {
-  const ordinati = [...eventi].sort((a, b) => b.inserito.localeCompare(a.inserito) || b.inizio.localeCompare(a.inizio));
+  const ordinati = eventi.filter((e) => e.indicizzabile).sort((a, b) => b.inserito.localeCompare(a.inserito) || b.inizio.localeCompare(a.inizio)).slice(0, 100);
   const voci = ordinati.map((e) => `
     <item>
       <title>${xml(`${e.titolo} – ${localita(e)}`)}</title>

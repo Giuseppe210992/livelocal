@@ -26,9 +26,9 @@ export function introZona(nome: string, lista: Evento[]): string {
 let diOggi: Evento[] | null = null; // calcolati una volta sola: le pagine sono migliaia
 const eventiOggi = () => (diOggi ??= eventiDei([oggiData()]));
 
-/** Elenco per i motori di ricerca (schema.org ItemList), oppure null se non c'è nulla in programma. */
+/** Elenco per i motori di ricerca (schema.org ItemList): solo schede proposte a Google, oppure null se non ce ne sono. */
 export function elencoLd(nome: string, lista: Evento[]) {
-  const futuri = futuriOrdinati(lista);
+  const futuri = futuriOrdinati(lista).filter((e) => e.indicizzabile);
   if (futuri.length === 0) return null;
   return {
     '@context': 'https://schema.org', '@type': 'ItemList', name: `Prossimi eventi a ${nome}`,

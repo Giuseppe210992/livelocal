@@ -53,7 +53,7 @@ const archivio = passati(lista).slice(0, PASSATI);
   <section aria-labelledby="titolo-gratuiti">
     <h2 id="titolo-gratuiti">Eventi gratuiti {nomeLuogo} <small>({gratuiti.length})</small></h2>
     <ul class="nota" style="padding-left: 32px">
-      {gratuiti.slice(0, GRATUITI).map((e) => <li><a href={href(e.percorso)}>{e.titolo}</a> · {quandoBreve(e.inizio, e.fine)}{mostraLocalita && `, ${e.comuneDati.nome}`}</li>)}
+      {gratuiti.slice(0, GRATUITI).map((e) => <li><a href={href(e.percorso)} rel={e.indicizzabile ? undefined : 'nofollow'}>{e.titolo}</a> · {quandoBreve(e.inizio, e.fine)}{mostraLocalita && `, ${e.comuneDati.nome}`}</li>)}
     </ul>
   </section>
 )}

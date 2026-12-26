@@ -8,6 +8,7 @@ import SpazioSponsor from '../../../../components/SpazioSponsor.astro';
 import { eventi, prossimi, eventiDelComune, localita, percorsoLocalita, testoPrezzo, riassunto, ETICHETTA_FONTE } from '../../../../lib/eventi';
 import type { Evento } from '../../../../lib/eventi';
 import { eventiVicini } from '../../../../lib/vicini';
+import { relInterno } from '../../../../lib/hub';
 import { briciole, distanzaKm } from '../../../../lib/luoghi';
 import { quandoEsteso, dataSemplice, dataCorta, maiuscola } from '../../../../lib/date';
 import { jsonLdEvento, jsonLdBriciole } from '../../../../lib/jsonld';
@@ -62,7 +63,7 @@ const titoloPagina = `${e.titolo} · ${dataCorta(e.inizio, e.fine)} | ${SITO.nom
         <dt>Dove</dt>
         <dd>
           {e.luogo}
-          <small>{mostraIndirizzo && `${e.indirizzo} · `}<a href={href(percorsoLocalita(e))}>{localita(e)}</a></small>
+          <small>{mostraIndirizzo && `${e.indirizzo} · `}<a href={href(percorsoLocalita(e))} rel={relInterno(percorsoLocalita(e))}>{localita(e)}</a></small>
           <small><a href={href(`/mappa/?giorno=${e.inizio.slice(0, 10)}`)}>Vedi sulla mappa con gli altri eventi del giorno</a></small>
         </dd>
       </div>
