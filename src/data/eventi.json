@@ -1467,10 +1467,10 @@
     "coordinateApprossimate": true,
     "descrizione": "Undicesima edizione delle luminarie di Gaeta, dal 7 novembre 2026 al 10 gennaio 2027, con 26 installazioni luminose in tutta la città. Si parte sabato 7 novembre alle 16 con lo spettacolo «Caieta: corpi di luce», da Piazza XIX Maggio a Piazza della Libertà. Ogni sabato e domenica, dalle 17, artisti di strada in Corso Cavour e, alle 18:30, lo spettacolo della Fontana di San Francesco con i fuochi. Nei fine settimana si ritirano ingressi omaggio per la Cappella d'Oro, fino a esaurimento. La posizione sulla mappa indica il centro, non un luogo preciso.",
     "prezzo": {
-      "tipo": "non-indicato"
+      "tipo": "gratuito"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Sagre nel Centro Sud",
     "stato": "pubblicato",
     "inizioPrecedente": null,
     "fonti": [
@@ -1485,6 +1485,18 @@
         "tipo": "organizzatore",
         "url": "https://www.facebook.com/LuminariediGaeta/posts/-ci-siamo-lattesa-sta-per-finire-mancano-pochissimi-giorni-allundicesima-edizion/1543998781108054/",
         "consultata": "2026-11-03"
+      },
+      {
+        "nome": "cheventi.it: Gaeta",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-favole-di-luce-gaeta-lt",
+        "consultata": "2026-11-30"
+      },
+      {
+        "nome": "Gaeta.it",
+        "tipo": "stampa",
+        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
+        "consultata": "2026-12-17"
       }
     ],
     "inserito": "2026-11-03",
@@ -9089,6 +9101,12 @@
         "tipo": "organizzatore",
         "url": "https://www.palazzoesposizioniroma.it/",
         "consultata": "2026-11-03"
+      },
+      {
+        "nome": "Instagram @roma",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dfo5j_Vl2Om/",
+        "consultata": "2026-11-13"
       }
     ],
     "inserito": "2026-11-03",
@@ -11587,6 +11605,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.como.it/vivere-il-comune/eventi/Morazzone-a-Como-00001/",
         "consultata": "2026-11-04"
+      },
+      {
+        "nome": "Comune di Como",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.como.it/vivere-il-comune/eventi",
+        "consultata": "2026-11-09"
       }
     ],
     "stato": "pubblicato",
@@ -11610,7 +11634,8 @@
     "coordinateApprossimate": true,
     "descrizione": "Mostra alla Pinacoteca Civica sui disegni dell'architetto futurista Antonio Sant'Elia, dalla «Torre faro» fino al Monumento ai Caduti di Terragni. In esposizione bozzetti, tavole, fotografie, documenti d'archivio e un modello 3D. Inaugurazione giovedì 19 novembre alle 18.00; aperta da martedì a domenica.",
     "prezzo": {
-      "tipo": "non-indicato"
+      "tipo": "euro",
+      "importo": 6.5
     },
     "prenotazione": null,
     "organizzatore": "Musei civici di Como",
@@ -11620,6 +11645,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.como.it/vivere-il-comune/eventi/SantElia.-Gli-anni-Trenta-tra-Razionalismo-e-Astrattismo-00001/",
         "consultata": "2026-11-04"
+      },
+      {
+        "nome": "La Provincia",
+        "tipo": "stampa",
+        "url": "https://www.laprovinciadicomo.it/eventi/agenda-degli-appuntamenti/dettaglio/arte/como/santelia-gli-anni-30-tra-razionalismo-e-astrattismo_307694",
+        "consultata": "2026-11-20"
       }
     ],
     "stato": "pubblicato",
@@ -17348,7 +17379,7 @@
     "coordinateApprossimate": true,
     "descrizione": "Nuova installazione nell'agorà del museo, presentata il 3 dicembre, che apre la riorganizzazione della collezione permanente.",
     "prezzo": {
-      "tipo": "non-indicato"
+      "tipo": "gratuito"
     },
     "prenotazione": null,
     "organizzatore": "MUDEC - Museo delle Culture",
@@ -17358,6 +17389,12 @@
         "tipo": "ufficiale",
         "url": "https://www.mudec.it/mostre-in-corso-2/",
         "consultata": "2026-11-04"
+      },
+      {
+        "nome": "Banglita News",
+        "tipo": "stampa",
+        "url": "https://banglita.news/it/articolo/876/agenda-araba-di-dicembre-marcel-khalife-a-milano-nidhal-chamekh-al-mudec-e-la-festa-della-lingua-araba",
+        "consultata": "2026-12-18"
       }
     ],
     "stato": "pubblicato",
@@ -42021,7 +42058,7 @@
     "slug": "sorella-arte-san-francesco-tra-medioevo-e-contemporaneo-bologna",
     "titolo": "Sorella arte. San Francesco tra Medioevo e contemporaneo",
     "categoria": "mostra",
-    "inizio": "2026-10-17",
+    "inizio": "2026-09-17",
     "fine": "2027-01-17",
     "luogo": "Museo Civico Medievale",
     "indirizzo": "Bologna",
@@ -44654,6 +44691,12 @@
         "tipo": "ufficiale",
         "url": "https://touristofficeapp.com/it/caorle/eventi/caorle-christmas-time?id=0c223060-d6ba-4c53-bdd0-08deccf693f0",
         "consultata": "2026-11-04"
+      },
+      {
+        "nome": "@comunedicaorle",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhQbp2piTAu",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -47870,39 +47913,6 @@
         "nome": "Cultura Veneto (Regione Veneto)",
         "tipo": "ufficiale",
         "url": "https://www.culturaveneto.it/cultura-tradizione/feste-popolari-rievocazioni/73832d16-81ac-49ae-9063-77375f1e6023",
-        "consultata": "2026-11-04"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-04",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "luci-sul-trasimeno-castiglione-del-lago-2026",
-    "titolo": "Luci sul Trasimeno: un Natale speciale a Castiglione del Lago",
-    "categoria": "cerimonia",
-    "inizio": "2026-12-06",
-    "fine": "2027-01-06",
-    "luogo": "Lago Trasimeno",
-    "indirizzo": "Castiglione del Lago",
-    "cap": null,
-    "comune": "054009",
-    "frazione": null,
-    "lat": 43.10495,
-    "lon": 12.01709,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento natalizio sul Lago Trasimeno con un grande albero di Natale realizzato sull'acqua, a Castiglione del Lago dal 6 dicembre al 6 gennaio.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Lago Trasimeno Consorzio URAT",
-        "tipo": "aggregatore",
-        "url": "https://www.lagotrasimeno.net/it/eventi",
         "consultata": "2026-11-04"
       }
     ],
@@ -66007,6 +66017,12 @@
         "tipo": "ufficiale",
         "url": "https://www.museodellacittalivorno.it/eventi/",
         "consultata": "2026-11-05"
+      },
+      {
+        "nome": "Ricerca web: Livorno",
+        "tipo": "aggregatore",
+        "url": "https://www.comune.livorno.it/it/eventi",
+        "consultata": "2026-12-21"
       }
     ],
     "stato": "pubblicato",
@@ -94786,6 +94802,12 @@
         "tipo": "ufficiale",
         "url": "https://www.instagram.com/p/DfFZvlglP-v/",
         "consultata": "2026-11-06"
+      },
+      {
+        "nome": "Visit Bertinoro",
+        "tipo": "ufficiale",
+        "url": "https://www.visitbertinoro.it/it/eventi",
+        "consultata": "2026-11-10"
       }
     ],
     "inserito": "2026-11-06",
@@ -95948,6 +95970,12 @@
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DfPgrirIou_/",
         "consultata": "2026-11-07"
+      },
+      {
+        "nome": "Comune di Piacenza su Instagram",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DgPoWbXkTGt/",
+        "consultata": "2026-11-29"
       }
     ],
     "inserito": "2026-11-07",
@@ -101584,6 +101612,12 @@
         "tipo": "ufficiale",
         "url": "https://teatromanzoniroma.it/programma/categorie/manzoni-eventi",
         "consultata": "2026-11-08"
+      },
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-11-11"
       }
     ],
     "stato": "pubblicato",
@@ -106229,39 +106263,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "incontro-con-l-autore-rovato",
-    "titolo": "Incontro con l'autore",
-    "categoria": "conferenza",
-    "inizio": "2027-01-28T20:30",
-    "fine": null,
-    "luogo": "Via Martinengo Cesaresco",
-    "indirizzo": "Rovato",
-    "cap": null,
-    "comune": "017166",
-    "frazione": null,
-    "lat": 45.54554,
-    "lon": 10.0106,
-    "coordinateApprossimate": true,
-    "descrizione": "Incontro con l'autore del libro \"Papà il mio cavallo è ancora morto?\". L'evento si concentra su come un narratore racconti la verità ai propri figli.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Comune di Rovato",
-        "tipo": "ufficiale",
-        "url": "https://www.comune.rovato.bs.it/vivere-il-comune/eventi/evento-culturale/incontro-con-l-autore",
-        "consultata": "2026-11-08"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-08",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "polentata-benefica-avis-a-san-nicolo-rottofreno",
     "titolo": "Polentata benefica AVIS a San Nicolò",
     "categoria": "sagra",
@@ -107612,39 +107613,6 @@
     ],
     "inserito": "2026-11-08",
     "inseritoDa": "ia"
-  },
-  {
-    "slug": "morazzone-a-como-como",
-    "titolo": "Morazzone a Como",
-    "categoria": "mostra",
-    "inizio": "2026-09-30",
-    "fine": "2026-12-31",
-    "luogo": "Como",
-    "indirizzo": "Como",
-    "cap": null,
-    "comune": "013075",
-    "frazione": null,
-    "lat": 45.80459,
-    "lon": 9.08099,
-    "coordinateApprossimate": true,
-    "descrizione": "Esposizione organizzata in occasione del quarto centenario della morte di Pier Francesco Mazzucchelli, noto come il Morazzone.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Comune di Como",
-        "tipo": "ufficiale",
-        "url": "https://www.comune.como.it/vivere-il-comune/eventi",
-        "consultata": "2026-11-09"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-09",
-    "inseritoDa": "consegna"
   },
   {
     "slug": "micro-macro-viaggio-nel-tempo-e-nello-spazio-concesio",
@@ -114262,7 +114230,7 @@
     "titolo": "Teatro Comunale di Cesenatico: La Stagione Teatrale 2026/2027",
     "categoria": "teatro",
     "inizio": "2026-11-20",
-    "fine": "2027-04-13",
+    "fine": "2027-05-02",
     "luogo": "Teatro Comunale di Cesenatico",
     "indirizzo": "Cesenatico",
     "cap": null,
@@ -114276,7 +114244,7 @@
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Teatro Comunale di Cesenatico",
     "fonti": [
       {
         "nome": "Visit Cesenatico",
@@ -122249,39 +122217,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "capodanno-2026-a-bertinoro-bertinoro",
-    "titolo": "Capodanno 2026 a Bertinoro",
-    "categoria": "teatro",
-    "inizio": "2026-12-31",
-    "fine": null,
-    "luogo": "Bertinoro",
-    "indirizzo": "Bertinoro",
-    "cap": null,
-    "comune": "040003",
-    "frazione": null,
-    "lat": 44.15685,
-    "lon": 12.14525,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo comico e musicale per festeggiare l'ultimo giorno dell'anno in compagnia di artisti e intrattenimento dal vivo.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Visit Bertinoro",
-        "tipo": "ufficiale",
-        "url": "https://www.visitbertinoro.it/it/eventi",
-        "consultata": "2026-11-10"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-10",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "giulio-cesare-o-la-notte-della-repubblica-asti",
     "titolo": "Giulio Cesare o La notte della Repubblica",
     "categoria": "teatro",
@@ -127025,6 +126960,12 @@
         "tipo": "ufficiale",
         "url": "https://www.scopri.gorizia.it/eventi/a-gorizia-la-dag-digital-art-gallery-la-galleria-digitale-piu-grande-deuropa-fino-a-dicembre-2026-in-mostra-lopera-immersiva-data-tunnel-di-refik-anadol",
         "consultata": "2026-11-13"
+      },
+      {
+        "nome": "Scopri Gorizia",
+        "tipo": "ufficiale",
+        "url": "https://www.scopri.gorizia.it/eventi",
+        "consultata": "2026-11-24"
       }
     ],
     "stato": "pubblicato",
@@ -127846,6 +127787,12 @@
         "tipo": "ufficiale",
         "url": "https://www.visitbrescia.it/eventi/mostra-cristina-mittermeier-brescia",
         "consultata": "2026-11-11"
+      },
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/la-grande-saggezza-2521634",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -127912,6 +127859,12 @@
         "tipo": "ufficiale",
         "url": "https://www.visitbrescia.it/eventi/mostra-franca-ghitti-una-storia-di-altri-alfabeti",
         "consultata": "2026-11-11"
+      },
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/una-storia-di-altri-alfabeti-2516594-2521633",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -128724,44 +128677,11 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "in-to-reveal-roma-29-12",
-    "titolo": "In to reveal",
-    "categoria": "teatro",
-    "inizio": "2026-12-29",
-    "fine": null,
-    "luogo": "Teatro Manzoni",
-    "indirizzo": "via Monte Zebio 14",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo di prosa sperimentale che esplora temi di identità e scoperta, in programmazione al Teatro Manzoni di Roma.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Teatro Manzoni",
-        "tipo": "ufficiale",
-        "url": "https://teatromanzoniroma.it/programma",
-        "consultata": "2026-11-11"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-11",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "e-tornato-carosello-roma",
     "titolo": "È TORNATO CAROSELLO!",
     "categoria": "teatro",
     "inizio": "2026-12-29",
-    "fine": null,
+    "fine": "2027-01-17",
     "luogo": "Teatro Manzoni",
     "indirizzo": "via Monte Zebio 14",
     "cap": null,
@@ -128794,7 +128714,7 @@
     "titolo": "FIORE DI CACTUS",
     "categoria": "teatro",
     "inizio": "2027-01-21",
-    "fine": null,
+    "fine": "2027-02-07",
     "luogo": "Teatro Manzoni",
     "indirizzo": "via Monte Zebio 14",
     "cap": null,
@@ -128827,7 +128747,7 @@
     "titolo": "SOGNO DI UNA NOTTE DI MEZZA ESTATE",
     "categoria": "teatro",
     "inizio": "2027-02-11",
-    "fine": null,
+    "fine": "2027-02-28",
     "luogo": "Teatro Manzoni",
     "indirizzo": "via Monte Zebio 14",
     "cap": null,
@@ -128860,7 +128780,7 @@
     "titolo": "L’INVISIBILE CHE C’È",
     "categoria": "teatro",
     "inizio": "2027-03-04",
-    "fine": null,
+    "fine": "2027-03-21",
     "luogo": "Teatro Manzoni",
     "indirizzo": "via Monte Zebio 14",
     "cap": null,
@@ -128893,7 +128813,7 @@
     "titolo": "SUGO FINTO",
     "categoria": "teatro",
     "inizio": "2027-04-08",
-    "fine": null,
+    "fine": "2027-04-25",
     "luogo": "Teatro Manzoni",
     "indirizzo": "via Monte Zebio 14",
     "cap": null,
@@ -143936,39 +143856,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "fireworks-ileana-sonnabend-e-il-boom-dell-arte-contemporanea-roma",
-    "titolo": "Fireworks. Ileana Sonnabend e il boom dell’arte contemporanea",
-    "categoria": "mostra",
-    "inizio": "2026-11-12",
-    "fine": "2027-04-04",
-    "luogo": "Palazzo Esposizioni Roma",
-    "indirizzo": "via Nazionale 194",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra di 54 opere di 35 artisti, tra cui Jasper Johns e Andy Warhol, che esplora l'impatto di Ileana Sonnabend sull'arte contemporanea.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Assessorato alla Cultura di Roma Capitale",
-    "fonti": [
-      {
-        "nome": "Instagram @roma",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/Dfo5j_Vl2Om/",
-        "consultata": "2026-11-13"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-13",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "mostra-beato-luciani-uno-sguardo-profetico-sull-uomo-di-oggi-pescantina",
     "titolo": "Mostra \"Beato Luciani: uno sguardo profetico sull'uomo di oggi\"",
     "categoria": "mostra",
@@ -150513,6 +150400,12 @@
         "tipo": "ufficiale",
         "url": "https://comune.olgiateolona.va.it/eventi/3677582/funtastic-christmas-park-arriva-olgiate-olona",
         "consultata": "2026-11-13"
+      },
+      {
+        "nome": "Comune di Olgiate Olona",
+        "tipo": "ufficiale",
+        "url": "https://comune.olgiateolona.va.it/eventi",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -151623,6 +151516,12 @@
         "tipo": "ufficiale",
         "url": "https://www.scopri.gorizia.it/eventi/la-sinagoga-aperta-la-domenica-con-ingresso-gratuito",
         "consultata": "2026-11-13"
+      },
+      {
+        "nome": "Let's Go Gorizia (Comune di Gorizia)",
+        "tipo": "ufficiale",
+        "url": "https://letsgo.gorizia.it/events/la-sinagoga-aperta-la-domenica-con-ingresso-gratuito",
+        "consultata": "2026-12-11"
       }
     ],
     "stato": "pubblicato",
@@ -169432,39 +169331,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "gioca-mira-2026-mira",
-    "titolo": "Gioca Mira 2026",
-    "categoria": "bambini",
-    "inizio": "2026-11-13T16:45",
-    "fine": "2026-12-30T19:45",
-    "luogo": "Biblioteca di Oriago",
-    "indirizzo": "Via Venezia, 171",
-    "cap": null,
-    "comune": "027023",
-    "frazione": null,
-    "lat": 45.41284,
-    "lon": 12.18556,
-    "coordinateApprossimate": true,
-    "descrizione": "Ciclo di pomeriggi dedicati ai giochi di società e di ruolo per bambini dai 8 ai 14 anni nelle biblioteche del territorio. Accessi liberi e gratuiti.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Mira; VeneziaComix",
-    "fonti": [
-      {
-        "nome": "Comune di Mira",
-        "tipo": "ufficiale",
-        "url": "https://www.comune.mira.ve.it/vivere-il-comune/eventi/gioca-mira-2026",
-        "consultata": "2026-11-14"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-14",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "x-giornata-mondiale-dei-poveri-mira",
     "titolo": "X Giornata Mondiale dei Poveri",
     "categoria": "festa-religiosa",
@@ -181420,8 +181286,8 @@
     "slug": "josef-albers-meditations-varese",
     "titolo": "Josef Albers – Meditations",
     "categoria": "mostra",
-    "inizio": "2026-06-24",
-    "fine": "2027-01-30",
+    "inizio": "2026-04-09",
+    "fine": "2027-01-10",
     "luogo": "Villa e Collezione Panza",
     "indirizzo": "Piazza Litta 1",
     "cap": null,
@@ -181443,6 +181309,12 @@
         "tipo": "stampa",
         "url": "https://www.prealpina.it/evento/agenda/509010/meditations.html",
         "consultata": "2026-11-14"
+      },
+      {
+        "nome": "la Prealpina",
+        "tipo": "stampa",
+        "url": "https://www.prealpina.it/sezioni/1150/agenda",
+        "consultata": "2026-11-26"
       }
     ],
     "stato": "pubblicato",
@@ -205754,7 +205626,7 @@
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Musei Biblioteca Archivio di Bassano del Grappa",
     "fonti": [
       {
         "nome": "Musei Biblioteca Archivio di Bassano del Grappa",
@@ -256213,40 +256085,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "sant-elia-gli-anni-30-tra-razionalismo-e-astrattismo-como",
-    "titolo": "Sant'Elia: gli anni 30 tra Razionalismo e Astrattismo",
-    "categoria": "mostra",
-    "inizio": "2026-11-20T10:00",
-    "fine": "2027-01-31T18:00",
-    "luogo": "Pinacoteca civica",
-    "indirizzo": "via Diaz 84",
-    "cap": null,
-    "comune": "013075",
-    "frazione": null,
-    "lat": 45.80459,
-    "lon": 9.08099,
-    "coordinateApprossimate": true,
-    "descrizione": "Retrospettiva dedicata all'architetto Antonio Sant'Elia, che esplora l'influenza dei suoi disegni futuristi sull'architettura e la pittura astrattista degli anni Trenta. La mostra include bozzetti, documenti e un modello 3D.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 6.5
-    },
-    "prenotazione": null,
-    "organizzatore": "Musei civici di Como",
-    "fonti": [
-      {
-        "nome": "La Provincia",
-        "tipo": "stampa",
-        "url": "https://www.laprovinciadicomo.it/eventi/agenda-degli-appuntamenti/dettaglio/arte/como/santelia-gli-anni-30-tra-razionalismo-e-astrattismo_307694",
-        "consultata": "2026-11-20"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-20",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "la-controversia-tra-pace-e-guerra-como",
     "titolo": "La controversia tra pace e guerra",
     "categoria": "conferenza",
@@ -279010,7 +278848,7 @@
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Marco Travaglio",
     "fonti": [
       {
         "nome": "cheventi.it: Busto Arsizio",
@@ -285649,39 +285487,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "moka-club-natale-zero-pare-imola-imola",
-    "titolo": "Moka Club@Natale Zero Pare – Imola",
-    "categoria": "concerto",
-    "inizio": "2026-12-30T21:30",
-    "fine": "2026-12-30T23:30",
-    "luogo": "Natale Zero Pare",
-    "indirizzo": "Viale Domenico Rivalta, 14 - 40026 Imola (BO) - Italia",
-    "cap": null,
-    "comune": "037032",
-    "frazione": null,
-    "lat": 44.38779,
-    "lon": 11.7161,
-    "coordinateApprossimate": true,
-    "descrizione": "Appuntamento festivo organizzato dal Moka Club in occasione delle festività natalizie, denominato 'Zero Pare'.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Moka Club",
-    "fonti": [
-      {
-        "nome": "cheventi.it: Imola",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/eventi/2026-moka-clubnatale-zero-pare-imola-bo",
-        "consultata": "2026-11-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-21",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "de-andre-la-storia-imola-teatro-osservanza-imola",
     "titolo": "DE ANDRÉ – La Storia IMOLA, Teatro Osservanza",
     "categoria": "concerto",
@@ -285939,6 +285744,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-pavia-fabio-concato-in-concerto-altro-di-me-tour-pv",
         "consultata": "2026-11-21"
+      },
+      {
+        "nome": "cheventi.it: Pavia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/pavia/pavia",
+        "consultata": "2026-12-07"
       }
     ],
     "stato": "pubblicato",
@@ -286176,6 +285987,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-christmas-gospel-concert-a-potenza-i-edizione-pz",
         "consultata": "2026-11-21"
+      },
+      {
+        "nome": "cheventi.it: Potenza",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/basilicata/potenza/potenza",
+        "consultata": "2026-12-01"
       }
     ],
     "stato": "pubblicato",
@@ -286508,6 +286325,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-simone-cristicchi-franciscus-caltanissetta-cl",
         "consultata": "2026-11-21"
+      },
+      {
+        "nome": "cheventi.it: Caltanissetta",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/sicilia/caltanissetta/caltanissetta",
+        "consultata": "2026-12-01"
       }
     ],
     "stato": "pubblicato",
@@ -287574,6 +287397,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-guarire-dalle-radici-costellazioni-familiari-sciamanesimo-e-kinesiologia-emozionale-san-severo-fg",
         "consultata": "2026-11-21"
+      },
+      {
+        "nome": "cheventi.it: San Severo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/puglia/foggia/san-severo",
+        "consultata": "2026-12-01"
       }
     ],
     "stato": "pubblicato",
@@ -292566,6 +292395,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-marco-masini-teatri-torino-rivoli-to",
         "consultata": "2026-11-21"
+      },
+      {
+        "nome": "cheventi.it: Rivoli",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/torino/rivoli",
+        "consultata": "2026-12-17"
       }
     ],
     "stato": "pubblicato",
@@ -294590,10 +294425,17 @@
         "tipo": "aggregatore",
         "url": "https://amarche.it/eventi-marche/",
         "consultata": "2026-11-22"
+      },
+      {
+        "nome": "cheventi.it: Macerata",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/macerata/macerata",
+        "consultata": "2026-12-02"
       }
     ],
     "inserito": "2026-11-22",
-    "inseritoDa": "ia"
+    "inseritoDa": "ia",
+    "indirizzo": "Macerata"
   },
   {
     "slug": "apertura-festival-delle-diverse-abilita-pianezza",
@@ -303408,7 +303250,7 @@
     "titolo": "Max Forever Max Pezzali LIVE @BOLOGNA",
     "categoria": "concerto",
     "inizio": "2027-02-05T21:00",
-    "fine": "2027-02-08T23:30",
+    "fine": "2027-02-09T23:30",
     "luogo": "Unipol Arena",
     "indirizzo": "Via Gino Cervi",
     "cap": null,
@@ -303417,7 +303259,7 @@
     "lat": 44.471,
     "lon": 11.2654,
     "coordinateApprossimate": true,
-    "descrizione": "Nuovo show di Max Pezzali nel circuito dei palazzetti. L'evento è previsto per le date di febbraio 2027 presso l'Unipol Arena di Bologna.",
+    "descrizione": "Max Pezzali porta il nuovo spettacolo del tour Max Forever all'Unipol Arena di Casalecchio di Reno, alle porte di Bologna. Quattro serate alle 21: il 5, 6, 8 e 9 febbraio 2027.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -303429,6 +303271,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-max-forever-max-pezzali-live-bologna-unipol-arena-casalecchio-di-reno-bo",
         "consultata": "2026-11-22"
+      },
+      {
+        "nome": "cheventi.it: Casalecchio di Reno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/casalecchio-di-reno",
+        "consultata": "2026-12-07"
       }
     ],
     "stato": "pubblicato",
@@ -308829,39 +308677,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "gioca-mira-2026-mira-27-11",
-    "titolo": "Gioca Mira 2026",
-    "categoria": "bambini",
-    "inizio": "2026-11-27",
-    "fine": "2026-12-30",
-    "luogo": "Biblioteche di Mira e Oriago",
-    "indirizzo": "Mira",
-    "cap": null,
-    "comune": "027023",
-    "frazione": null,
-    "lat": 45.41284,
-    "lon": 12.18556,
-    "coordinateApprossimate": true,
-    "descrizione": "Iniziativa che propone giochi di società e di ruolo nelle biblioteche comunali di Mira e Oriago, dedicata al tempo libero e all'intrattenimento.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Biblioteche di Mira e Oriago",
-    "fonti": [
-      {
-        "nome": "Comune di Mira",
-        "tipo": "ufficiale",
-        "url": "https://www.comune.mira.ve.it/tutti-gli-eventi",
-        "consultata": "2026-11-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-22",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "fiera-di-sant-andrea-2026-cappuccetto-rosso-portogruaro",
     "titolo": "Fiera di Sant'Andrea 2026 - Cappuccetto Rosso",
     "categoria": "bambini",
@@ -311032,6 +310847,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-ora-o-mai-piu-il-nuovo-spettacolo-teatrale-di-andrea-scanzi-alba-cn",
         "consultata": "2026-11-22"
+      },
+      {
+        "nome": "cheventi.it: Alba",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/cuneo/alba",
+        "consultata": "2026-12-12"
       }
     ],
     "stato": "pubblicato",
@@ -328551,39 +328372,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "dag-digital-art-gallery-la-galleria-digitale-piu-grande-d-europa-data-gorizia",
-    "titolo": "DAG – Digital Art Gallery, la galleria digitale più grande d’Europa: Data Tunnel di Refik Anadol",
-    "categoria": "mostra",
-    "inizio": "2026-12-17",
-    "fine": "2026-12-31",
-    "luogo": "Gorizia",
-    "indirizzo": "Gorizia",
-    "cap": null,
-    "comune": "031007",
-    "frazione": null,
-    "lat": 45.94416,
-    "lon": 13.59889,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra immersiva \"Data Tunnel\" dell'artista Refik Anadol. L'installazione occupa oltre 300 metri di percorso, di cui 100 trasformati in un ambiente visivo rivestito da LED di ultima generazione, all'interno della Digital Art Gallery.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Scopri Gorizia",
-        "tipo": "ufficiale",
-        "url": "https://www.scopri.gorizia.it/eventi",
-        "consultata": "2026-11-24"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-24",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "sinagoga-aperta-la-domenica-con-ingresso-gratuito-gorizia",
     "titolo": "Sinagoga aperta la domenica con ingresso gratuito",
     "categoria": "apertura-straordinaria",
@@ -340981,6 +340769,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-le-grandi-maratone-di-natale-25-26-27-dicembre-3-maratone-di-musica-lonigo-vi",
         "consultata": "2026-11-25"
+      },
+      {
+        "nome": "Ricerca web: Lonigo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/vicenza/lonigo",
+        "consultata": "2026-12-25"
       }
     ],
     "stato": "pubblicato",
@@ -341506,34 +341300,6 @@
     "comune": "027042",
     "lat": 45.46695,
     "lon": 12.34601
-  },
-  {
-    "stato": "pubblicato",
-    "inserito": "2026-11-25",
-    "inseritoDa": "ia",
-    "coordinateApprossimate": true,
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "slug": "jfk-on-ice-pista-di-pattinaggio-ravenna-2026-11-14",
-    "titolo": "JFK on Ice: pista di pattinaggio al coperto a Ravenna",
-    "categoria": "sport",
-    "inizio": "2026-11-14",
-    "fine": "2027-01-17",
-    "luogo": "Centro storico",
-    "organizzatore": "Comune di Ravenna",
-    "descrizione": "Pista di pattinaggio su ghiaccio coperta nel centro di Ravenna, aperta dal 14 novembre al 17 gennaio 2027.",
-    "fonti": [
-      {
-        "nome": "RavennaToday",
-        "tipo": "stampa",
-        "url": "https://www.ravennatoday.it/eventi/",
-        "consultata": "2026-11-25"
-      }
-    ],
-    "comune": "039014",
-    "lat": 44.41269,
-    "lon": 12.19304
   },
   {
     "stato": "pubblicato",
@@ -345699,12 +345465,18 @@
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Comune di Ravenna",
     "fonti": [
       {
         "nome": "Comune di Ravenna",
         "tipo": "ufficiale",
         "url": "https://comune.ravenna.it/vivere-il-comune/eventi/evento-sociale",
+        "consultata": "2026-11-25"
+      },
+      {
+        "nome": "RavennaToday",
+        "tipo": "stampa",
+        "url": "https://www.ravennatoday.it/eventi/",
         "consultata": "2026-11-25"
       }
     ],
@@ -355592,39 +355364,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "a-villa-e-collezione-panza-capolavori-quasi-mai-esposti-varese-26-11",
-    "titolo": "A Villa e Collezione Panza capolavori quasi mai esposti",
-    "categoria": "mostra",
-    "inizio": "2026-11-26",
-    "fine": "2027-01-10",
-    "luogo": "Villa e Collezione Panza",
-    "indirizzo": "Varese",
-    "cap": null,
-    "comune": "012133",
-    "frazione": null,
-    "lat": 45.8243,
-    "lon": 8.81294,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra dedicata alla meditazione cromatica di Josef Albers, con capolavori quasi mai esposti al pubblico. L'esposizione si protrarrà fino al 10 gennaio.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "la Prealpina",
-        "tipo": "stampa",
-        "url": "https://www.prealpina.it/sezioni/1150/agenda",
-        "consultata": "2026-11-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-26",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "una-stanza-tutta-per-le-sfumature-di-josef-albers-varese-26-11",
     "titolo": "Una stanza tutta per le sfumature di Josef Albers",
     "categoria": "mostra",
@@ -362116,39 +361855,6 @@
         "nome": "Pro Loco Città di Colleferro, agenda eventi",
         "tipo": "organizzatore",
         "url": "https://www.prolococolleferro.it/event-details/mercatini-dellartigianato-a-colleferro-1",
-        "consultata": "2026-11-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-26",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "natale-al-naturart-village-pistoia",
-    "titolo": "Natale al Naturart Village",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-11-29",
-    "fine": "2027-01-06",
-    "luogo": "Naturart Village",
-    "indirizzo": "Via Toscana 101, Chiazzano",
-    "cap": null,
-    "comune": "047014",
-    "frazione": null,
-    "lat": 43.97694,
-    "lon": 10.91555,
-    "coordinateApprossimate": true,
-    "descrizione": "Inaugurazione del Villaggio di Natale con accensione dell'albero, Babbo Natale e esibizione del Corpo Musicale G. Verdi di Fanano. Il periodo festivo include apertura dello Shop Green e dell'Area Food.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Visit Pistoia",
-        "tipo": "ufficiale",
-        "url": "https://www.visitpistoia.eu/evento/accensione-dellalbero-di-natale-2026-al-naturart-village-2026",
         "consultata": "2026-11-26"
       }
     ],
@@ -403511,34 +403217,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "armando-spadini-pittore-moderno-del-novecento-galleria-ricci-oddi-piacenza-2026-11-27",
-    "titolo": "Mostra «Armando Spadini. Pittore moderno del Novecento»",
-    "categoria": "mostra",
-    "inizio": "2026-11-27",
-    "fine": "2027-02-28",
-    "luogo": "Galleria d'Arte Moderna Ricci Oddi",
-    "comune": "033032",
-    "lat": 45.04154,
-    "lon": 9.71813,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra dedicata ad Armando Spadini, visitabile fino al 28 febbraio 2027 alla Galleria d'Arte Moderna Ricci Oddi di Piacenza.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "organizzatore": "Comune di Piacenza",
-    "stato": "pubblicato",
-    "fonti": [
-      {
-        "nome": "Comune di Piacenza su Instagram",
-        "tipo": "ufficiale",
-        "url": "https://www.instagram.com/p/DgPoWbXkTGt/",
-        "consultata": "2026-11-29"
-      }
-    ],
-    "inserito": "2026-11-29",
-    "inseritoDa": "ia"
-  },
-  {
     "slug": "mercatino-di-natale-battaglia-terme-2026-12-06",
     "titolo": "Mercatino di Natale a Battaglia Terme",
     "categoria": "mercatino",
@@ -404384,6 +404062,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.cascina.pi.it/it/eventi/mandarini-spicchi-di-scienza-esperimenti-e-giochi-in-allegria",
         "consultata": "2026-11-29"
+      },
+      {
+        "nome": "Ricerca web: Cascina",
+        "tipo": "aggregatore",
+        "url": "https://www.comune.cascina.pi.it/index.php/it/eventi",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -416532,6 +416216,12 @@
         "tipo": "stampa",
         "url": "https://www.arte.it/calendario-arte/bologna/2026/12/",
         "consultata": "2026-11-30"
+      },
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -416598,6 +416288,12 @@
         "tipo": "stampa",
         "url": "https://www.arte.it/calendario-arte/bologna/2026/12/",
         "consultata": "2026-11-30"
+      },
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-17"
       }
     ],
     "stato": "pubblicato",
@@ -416625,39 +416321,6 @@
     },
     "prenotazione": null,
     "organizzatore": "CUBO Unipol",
-    "fonti": [
-      {
-        "nome": "Arte.it",
-        "tipo": "stampa",
-        "url": "https://www.arte.it/calendario-arte/bologna/2026/12/",
-        "consultata": "2026-11-30"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-30",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "viva-varda-il-cinema-e-donna-galleria-modernissimo-bologna",
-    "titolo": "VIVA VARDA! Il cinema è donna",
-    "categoria": "mostra",
-    "inizio": "2026-11-26",
-    "fine": "2027-01-10",
-    "luogo": "Galleria Modernissimo",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra monografica dedicata ad Agnès Varda, prima regista donna insignita dell'Oscar alla carriera.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Cineteca di Bologna",
     "fonti": [
       {
         "nome": "Arte.it",
@@ -430414,39 +430077,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "favole-di-luce-2026-gaeta-lt-gaeta",
-    "titolo": "Favole di Luce 2026. Gaeta (LT)",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-11-07T16:00",
-    "fine": "2027-01-10T23:59",
-    "luogo": "Via Firenze",
-    "indirizzo": "04024 Gaeta (LT) - Italia",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Festival delle luminarie di Gaeta, undicesima edizione. Comprende installazioni luminose, spettacoli e concerti gratuiti. L'inaugurazione avviene con danza, musica e voce.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Sagre nel Centro Sud",
-    "fonti": [
-      {
-        "nome": "cheventi.it: Gaeta",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/eventi/2026-favole-di-luce-gaeta-lt",
-        "consultata": "2026-11-30"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-30",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "la-notte-di-natale-concerto-per-bambini-teatro-di-corte-monza",
     "titolo": "La Notte di Natale: concerto per bambini al Teatro di Corte",
     "categoria": "bambini",
@@ -437967,6 +437597,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-walter-ricci-in-concerto-a-salerno-sa",
         "consultata": "2026-12-01"
+      },
+      {
+        "nome": "cheventi.it: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/campania/salerno/salerno",
+        "consultata": "2026-12-13"
       }
     ],
     "stato": "pubblicato",
@@ -443815,6 +443451,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-ora-o-mai-piu-il-nuovo-spettacolo-teatrale-di-andrea-scanzi-alessandria-al",
         "consultata": "2026-12-01"
+      },
+      {
+        "nome": "cheventi.it: Alessandria",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/alessandria/alessandria",
+        "consultata": "2026-12-13"
       }
     ],
     "stato": "pubblicato",
@@ -444493,39 +444135,6 @@
         "nome": "cheventi.it: Carpi",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-giulio-cesare-o-la-notte-della-repubblica-carpi-mo",
-        "consultata": "2026-12-01"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-01",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "christmas-gospel-concert-a-potenza-potenza",
-    "titolo": "Christmas Gospel Concert a Potenza",
-    "categoria": "concerto",
-    "inizio": "2026-12-28T21:00",
-    "fine": "2026-12-28T23:00",
-    "luogo": "Potenza",
-    "indirizzo": "Potenza",
-    "cap": null,
-    "comune": "076063",
-    "frazione": null,
-    "lat": 40.65935,
-    "lon": 15.80666,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto gospel natalizio della prima edizione previsto a Potenza. L'evento si svolge in data unica con orario specifico indicato nella scheda.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Potenza",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/basilicata/potenza/potenza",
         "consultata": "2026-12-01"
       }
     ],
@@ -445749,6 +445358,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.cremona.it/vivere-comune/eventi/cremona-che-incanta-un-natale-tutto-vivere",
         "consultata": "2026-12-01"
+      },
+      {
+        "nome": "Ricerca web: Cremona",
+        "tipo": "aggregatore",
+        "url": "https://www.comune.cremona.it/vivere-comune/eventi/babbo-natale",
+        "consultata": "2026-12-21"
       }
     ],
     "stato": "pubblicato",
@@ -446553,39 +446168,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "simone-cristicchi-franciscus-caltanissetta",
-    "titolo": "Simone Cristicchi Franciscus",
-    "categoria": "teatro",
-    "inizio": "2027-03-11T20:30",
-    "fine": "2027-03-11T22:30",
-    "luogo": "Caltanissetta",
-    "indirizzo": "Caltanissetta",
-    "cap": null,
-    "comune": "085004",
-    "frazione": null,
-    "lat": 37.4696,
-    "lon": 14.00735,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale di Simone Cristicchi intitolato Franciscus, in programma a Caltanissetta. L'evento è aperto al pubblico con biglietti disponibili.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Caltanissetta",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/sicilia/caltanissetta/caltanissetta",
-        "consultata": "2026-12-01"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-01",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "ragione-e-sentimento-savona",
     "titolo": "Ragione e sentimento",
     "categoria": "mostra",
@@ -446717,6 +446299,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2027-cosmo-il-fiore-del-futuro-tour-molfetta-ba",
         "consultata": "2026-12-01"
+      },
+      {
+        "nome": "cheventi.it: Molfetta",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/puglia/bari/molfetta",
+        "consultata": "2026-12-16"
       }
     ],
     "stato": "pubblicato",
@@ -447090,39 +446678,6 @@
         "nome": "cheventi.it: Cuneo",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-oscar-sabato-5-dicembre-ore-21-cuneo-cn",
-        "consultata": "2026-12-01"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-01",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "guarire-dalle-radici-san-severo",
-    "titolo": "Guarire dalle radici",
-    "categoria": "conferenza",
-    "inizio": "2027-01-24T09:30",
-    "fine": "2027-01-24T18:30",
-    "luogo": "San Severo",
-    "indirizzo": "San Severo",
-    "cap": null,
-    "comune": "071051",
-    "frazione": null,
-    "lat": 41.65628,
-    "lon": 15.42363,
-    "coordinateApprossimate": true,
-    "descrizione": "Incontro sulle costellazioni familiari, lo sciamanesimo e la kinesiologia emozionale. L'evento si svolge a San Severo in un contesto di crescita personale e benessere.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: San Severo",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/puglia/foggia/san-severo",
         "consultata": "2026-12-01"
       }
     ],
@@ -448795,6 +448350,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-davide-van-de-sfroos-folkestra-lecco-21112026-lc",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "cheventi.it: Lecco",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
+        "consultata": "2026-12-08"
       }
     ],
     "stato": "pubblicato",
@@ -448961,6 +448522,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-cari-genitori-con-giulio-scarpati-e-stefania-sandrelli-vercelli-vc",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "cheventi.it: Vercelli",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/vercelli/vercelli",
+        "consultata": "2026-12-12"
       }
     ],
     "stato": "pubblicato",
@@ -453891,39 +453458,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "macerata-jazz-winter-karima-walter-ricci-macerata",
-    "titolo": "Macerata Jazz Winter Karima & Walter Ricci",
-    "categoria": "concerto",
-    "inizio": "2027-01-05T21:15",
-    "fine": "2027-01-05T23:15",
-    "luogo": "Circolo Dong",
-    "indirizzo": "Macerata",
-    "cap": null,
-    "comune": "043023",
-    "frazione": null,
-    "lat": 43.30328,
-    "lon": 13.45191,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto del festival Macerata Jazz Winter con Karima e Walter Ricci. Biglietti disponibili per l'evento.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Macerata",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/marche/macerata/macerata",
-        "consultata": "2026-12-02"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-02",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "concerto-per-il-nuovo-anno-macerata",
     "titolo": "Concerto Per Il Nuovo Anno",
     "categoria": "concerto",
@@ -454247,6 +453781,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-brahma-clubship-capodanno-giovedi-31122026-civitanova-marche-mc",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "cheventi.it: Civitanova Marche",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/macerata/civitanova-marche",
+        "consultata": "2026-12-08"
       }
     ],
     "stato": "pubblicato",
@@ -454313,6 +453853,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-cari-genitori-con-giulio-scarpati-e-amanda-sandrelli-fasano-br",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "cheventi.it: Fasano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/puglia/brindisi/fasano",
+        "consultata": "2026-12-06"
       }
     ],
     "stato": "pubblicato",
@@ -454346,6 +453892,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-cari-genitori-con-giulio-scarpati-e-stefania-sandrelli-fasano-br",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "cheventi.it: Fasano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/puglia/brindisi/fasano",
+        "consultata": "2026-12-06"
       }
     ],
     "stato": "pubblicato",
@@ -454511,6 +454063,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-ora-o-mai-piu-il-nuovo-spettacolo-teatrale-di-andrea-scanzi-spoleto-pg",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "cheventi.it: Spoleto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/umbria/perugia/spoleto",
+        "consultata": "2026-12-17"
       }
     ],
     "stato": "pubblicato",
@@ -458811,6 +458369,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-voglio-tornare-negli-anni-90r-capodanno-ladispoli-rm",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "cheventi.it: Ladispoli",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lazio/roma/ladispoli",
+        "consultata": "2026-12-04"
       }
     ],
     "stato": "pubblicato",
@@ -460305,39 +459869,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "presepe-vivente-pezze-di-greco-fasano-2026-12-26",
-    "titolo": "Presepe Vivente a Pezze di Greco",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-12-26T16:00",
-    "fine": "2027-01-06T21:00",
-    "luogo": "Pezze di Greco",
-    "indirizzo": "Pezze di Greco, Fasano",
-    "cap": null,
-    "comune": "074007",
-    "frazione": null,
-    "lat": 40.82512,
-    "lon": 17.40486,
-    "coordinateApprossimate": true,
-    "descrizione": "Presepe vivente a Pezze di Greco, dal 26 dicembre al 6 gennaio dalle 16 alle 21, con un percorso di circa due ore.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Pezze di Greco",
-    "fonti": [
-      {
-        "nome": "Viva la Puglia",
-        "tipo": "stampa",
-        "url": "https://vivalapuglia.it/eventi/presepe-vivente-a-pezze-di-greco",
-        "consultata": "2026-12-02"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-02",
-    "inseritoDa": "ia"
-  },
-  {
     "slug": "presepe-vivente-xviii-edizione-pro-loco-jonadi-2026-12-26",
     "titolo": "Presepe Vivente – XVIII edizione a Jonadi",
     "categoria": "festa-religiosa",
@@ -460863,6 +460394,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-vog-christmas-venerdi-2512-tommy-vee-castelfranco-veneto-tv",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "cheventi.it: Castelfranco Veneto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/treviso/castelfranco-veneto",
+        "consultata": "2026-12-25"
       }
     ],
     "stato": "pubblicato",
@@ -460995,6 +460532,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-the-chemical-brothers-live-at-la-prima-estate-lido-di-camaiore-lucca-italy-lu",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "cheventi.it: Camaiore",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/toscana/lucca/camaiore",
+        "consultata": "2026-12-07"
       }
     ],
     "stato": "pubblicato",
@@ -461824,6 +461367,12 @@
         "tipo": "stampa",
         "url": "https://www.culturabologna.it/events/antologica-presepi-e-opere-di-ivan-dimitrov",
         "consultata": "2026-12-02"
+      },
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -462156,6 +461705,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2027-16-09-31-ifmf-fine-mutuo-festival-a-bank-odissey",
         "consultata": "2026-12-03"
+      },
+      {
+        "nome": "cheventi.it: Pontedera",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/toscana/pisa/pontedera",
+        "consultata": "2026-12-08"
       }
     ],
     "stato": "pubblicato",
@@ -464443,39 +463998,6 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.castellarano.re.it/it/eventi/vintage-christmas-2026",
         "consultata": "2026-11-19"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-03",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "teatro-comunale-di-cesenatico-la-stagione-teatrale-2026-2027-cesenatico-16-12",
-    "titolo": "Teatro Comunale di Cesenatico: la stagione teatrale 2026/2027",
-    "categoria": "teatro",
-    "inizio": "2026-12-16",
-    "fine": "2027-05-02",
-    "luogo": "Teatro Comunale Cesenatico",
-    "indirizzo": "via Mazzini 10",
-    "cap": null,
-    "comune": "040008",
-    "frazione": null,
-    "lat": 44.17575,
-    "lon": 12.38003,
-    "coordinateApprossimate": true,
-    "descrizione": "Cartellone della stagione teatrale che include spettacoli di prosa e teatro moderno con attori come Geppy Gleijeses, Massimo Venturiello e Valerio Aprea. La programmazione spazia dai classici alla drammaturgia contemporanea.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Teatro Comunale di Cesenatico",
-    "fonti": [
-      {
-        "nome": "Visit Cesenatico",
-        "tipo": "ufficiale",
-        "url": "https://visitcesenatico.it/vivi-cesenatico/eventi",
-        "consultata": "2026-12-03"
       }
     ],
     "stato": "pubblicato",
@@ -470679,6 +470201,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-nuzzo-e-di-biase-041226-terni-palaterni-tr",
         "consultata": "2026-12-03"
+      },
+      {
+        "nome": "cheventi.it: Terni",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/umbria/terni/terni",
+        "consultata": "2026-12-13"
       }
     ],
     "stato": "pubblicato",
@@ -474165,6 +473693,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-adagios-in-classical-jazz-danilo-rea-ramin-bahrami-marsala-tp",
         "consultata": "2026-12-03"
+      },
+      {
+        "nome": "cheventi.it: Marsala",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/sicilia/trapani/marsala",
+        "consultata": "2026-12-18"
       }
     ],
     "stato": "pubblicato",
@@ -494458,6 +493992,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-citta-condivise-sanremo-im-3",
         "consultata": "2026-12-18"
+      },
+      {
+        "nome": "cheventi.it: Sanremo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/liguria/imperia/sanremo",
+        "consultata": "2026-12-18"
       }
     ],
     "stato": "pubblicato",
@@ -497794,6 +497334,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-voglio-tornare-negli-anni-90-r-capodanno-fondi-lt",
         "consultata": "2026-12-04"
+      },
+      {
+        "nome": "Ricerca web: Fondi",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lazio/latina/fondi",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -498192,39 +497738,6 @@
         "nome": "cheventi.it: Conegliano",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-the-scarlet-dew-solo-set-live-at-bar-radio-golden-conegliano-tv",
-        "consultata": "2026-12-04"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-04",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "voglio-tornare-negli-anni-90r-capodanno-ladispoli-rm-ladispoli",
-    "titolo": "Voglio Tornare Negli Anni 90r - Capodanno - Ladispoli (RM)",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T23:55",
-    "fine": "2027-01-01T01:55",
-    "luogo": "Hyn Space",
-    "indirizzo": "Ladispoli",
-    "cap": null,
-    "comune": "058116",
-    "frazione": null,
-    "lat": 41.9538,
-    "lon": 12.09825,
-    "coordinateApprossimate": true,
-    "descrizione": "Serata musicale dedicata alla musica anni 90 per festeggiare il Capodanno a Ladispoli. L'evento prevede una linea temporale specifica di inizio e fine notturna.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Ladispoli",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lazio/roma/ladispoli",
         "consultata": "2026-12-04"
       }
     ],
@@ -504265,39 +503778,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "made-in-social-comicita-da-algoritmo-bologna-bologna",
-    "titolo": "Made in social. Comicità da algoritmo BOLOGNA",
-    "categoria": "teatro",
-    "inizio": "2027-01-20T21:00",
-    "fine": "2027-01-20T23:00",
-    "luogo": "Bologna",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo di comicità dal vivo che esplora il tema dei social media e dell'influenza degli algoritmi sulla percezione della realtà. L'evento, intitolato \"Made in social\", è una performance di intrattenimento e riflessione satirica prevista per gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Bologna",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/bologna",
-        "consultata": "2026-12-05"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-05",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "follakzoid-live-bologna",
     "titolo": "Follakzoid live",
     "categoria": "concerto",
@@ -504821,6 +504301,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-il-piccolo-principe-il-musical-a-salerno-sa",
         "consultata": "2026-12-05"
+      },
+      {
+        "nome": "cheventi.it: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/campania/salerno/salerno",
+        "consultata": "2026-12-13"
       }
     ],
     "stato": "pubblicato",
@@ -521219,6 +520705,12 @@
         "tipo": "ufficiale",
         "url": "https://www.visitpistoia.eu/evento/natale-al-naturart-village-2026",
         "consultata": "2026-12-05"
+      },
+      {
+        "nome": "Visit Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitpistoia.eu/evento/accensione-dellalbero-di-natale-2026-al-naturart-village-2026",
+        "consultata": "2026-11-26"
       }
     ],
     "stato": "pubblicato",
@@ -527427,72 +526919,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "capodalba-2027-spettacolo-cenone-e-djset-ad-alba-alba",
-    "titolo": "CapodAlba 2027 - Spettacolo, cenone e djset ad Alba",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T18:30",
-    "fine": "2026-12-31T20:30",
-    "luogo": "Alba",
-    "indirizzo": "Alba (CN)",
-    "cap": null,
-    "comune": "004003",
-    "frazione": null,
-    "lat": 44.68794,
-    "lon": 8.03089,
-    "coordinateApprossimate": true,
-    "descrizione": "Festa di Capodanno con spettacolo, cenone e djset. Presenti lo show di Gabriele Rigo e la serata 'Tuttafuffa' con Fauzia.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Alba",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/cuneo/alba",
-        "consultata": "2026-12-05"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-05",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "fabio-concato-alba",
-    "titolo": "Fabio Concato",
-    "categoria": "concerto",
-    "inizio": "2027-05-02T21:00",
-    "fine": "2027-05-02T23:00",
-    "luogo": "Alba",
-    "indirizzo": "Alba (CN)",
-    "cap": null,
-    "comune": "004003",
-    "frazione": null,
-    "lat": 44.68794,
-    "lon": 8.03089,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto del cantautore Fabio Concato. L'evento si svolge nella città di Alba.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Alba",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/cuneo/alba",
-        "consultata": "2026-12-05"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-05",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "eccellenze-agricole-e-gastronomiche-il-13-dicembre-a-carmagnola-carmagnola",
     "titolo": "Eccellenze agricole e gastronomiche il 13 dicembre a Carmagnola",
     "categoria": "festa-religiosa",
@@ -531568,6 +530994,18 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.mira.ve.it/vivere-il-comune/eventi/gioca-mira-2026-2",
         "consultata": "2026-12-06"
+      },
+      {
+        "nome": "Comune di Mira",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.mira.ve.it/vivere-il-comune/eventi/gioca-mira-2026",
+        "consultata": "2026-11-14"
+      },
+      {
+        "nome": "Comune di Mira",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.mira.ve.it/tutti-gli-eventi",
+        "consultata": "2026-11-22"
       }
     ],
     "stato": "pubblicato",
@@ -544529,6 +543967,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-davide-van-de-sfroos-folkestra-lecco-20112026-lc",
         "consultata": "2026-12-06"
+      },
+      {
+        "nome": "cheventi.it: Lecco",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
+        "consultata": "2026-12-08"
       }
     ],
     "stato": "pubblicato",
@@ -549292,72 +548736,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "cari-genitori-con-giulio-scarpati-e-amanda-sandrelli-fasano",
-    "titolo": "CARI GENITORI con Giulio Scarpati e Amanda Sandrelli",
-    "categoria": "teatro",
-    "inizio": "2027-02-19T20:30",
-    "fine": "2027-02-19T22:00",
-    "luogo": "Fasano (BR)",
-    "indirizzo": "Fasano",
-    "cap": null,
-    "comune": "074007",
-    "frazione": null,
-    "lat": 40.82512,
-    "lon": 17.40486,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale con la partecipazione di Giulio Scarpati e Amanda Sandrelli. L'evento si svolge a Fasano nel periodo previsto.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Fasano",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/puglia/brindisi/fasano",
-        "consultata": "2026-12-06"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-06",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "cari-genitori-con-giulio-scarpati-e-stefania-sandrelli-fasano",
-    "titolo": "CARI GENITORI con Giulio Scarpati e Stefania Sandrelli",
-    "categoria": "teatro",
-    "inizio": "2027-02-16T21:00",
-    "fine": "2027-02-16T23:00",
-    "luogo": "Fasano (BR)",
-    "indirizzo": "Fasano",
-    "cap": null,
-    "comune": "074007",
-    "frazione": null,
-    "lat": 40.82512,
-    "lon": 17.40486,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale con la partecipazione di Giulio Scarpati e Stefania Sandrelli. L'evento si svolge a Fasano nel periodo previsto.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Fasano",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/puglia/brindisi/fasano",
-        "consultata": "2026-12-06"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-06",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "the-night-of-the-obscure-rituals-live-sedna-sonum-thysia-schio",
     "titolo": "The Night of the Obscure Rituals Live Sedna Sonum Thysia",
     "categoria": "concerto",
@@ -550532,40 +549910,6 @@
     },
     "prenotazione": null,
     "organizzatore": "Associazione Eleomai",
-    "fonti": [
-      {
-        "nome": "Il Caffè",
-        "tipo": "stampa",
-        "url": "https://ilcaffe.tv/articolo/267880/latina-si-illumina-per-natale-dal-28-novembre-luci-mercatini-spettacoli-e-una-ruota-panoramica-ancora-piu-grande",
-        "consultata": "2026-12-06"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-06",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "capodanno-con-l-orchestra-italiana-di-renzo-arbore-latina-2026-12-31",
-    "titolo": "Capodanno con l'Orchestra Italiana di Renzo Arbore",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:00",
-    "fine": null,
-    "luogo": "Piazza del Popolo",
-    "indirizzo": "Piazza del Popolo, Latina",
-    "cap": null,
-    "comune": "059011",
-    "frazione": null,
-    "lat": 41.467,
-    "lon": 12.904,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di Capodanno dell'Orchestra Italiana fondata da Arbore, con dj set d'apertura.",
-    "prezzo": {
-      "tipo": "non-indicato",
-      "importo": null
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Latina",
     "fonti": [
       {
         "nome": "Il Caffè",
@@ -554431,6 +553775,12 @@
         "tipo": "stampa",
         "url": "https://www.vivienna.it/2026/12/04/enna-un-natale-di-eventi-e-una-stagione-teatrale-alle-stelle-ecco-tutti-gli-appuntamenti/",
         "consultata": "2026-12-07"
+      },
+      {
+        "nome": "SagraMap (da Radio Luce)",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/ennatale-a-enna",
+        "consultata": "2026-12-12"
       }
     ],
     "stato": "pubblicato",
@@ -554539,6 +553889,12 @@
         "tipo": "stampa",
         "url": "https://www.vivienna.it/2026/12/04/enna-un-natale-di-eventi-e-una-stagione-teatrale-alle-stelle-ecco-tutti-gli-appuntamenti/",
         "consultata": "2026-12-07"
+      },
+      {
+        "nome": "SagraMap (da Radio Luce)",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/ennatale-a-enna",
+        "consultata": "2026-12-12"
       }
     ],
     "stato": "pubblicato",
@@ -561625,6 +560981,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-davide-van-de-sfroos-folkestra-asti-13022027-at",
         "consultata": "2026-12-07"
+      },
+      {
+        "nome": "cheventi.it: Asti",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/asti/asti",
+        "consultata": "2026-12-18"
       }
     ],
     "stato": "pubblicato",
@@ -562326,39 +561688,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "fabio-concato-in-concerto-altro-di-me-tour-2027-pavia",
-    "titolo": "Fabio Concato in concerto - Altro di Me Tour 2027",
-    "categoria": "concerto",
-    "inizio": "2027-01-21T21:00",
-    "fine": "2027-01-21T23:00",
-    "luogo": "Pavia",
-    "indirizzo": "Pavia (PV)",
-    "cap": null,
-    "comune": "018110",
-    "frazione": null,
-    "lat": 45.19776,
-    "lon": 9.16492,
-    "coordinateApprossimate": true,
-    "descrizione": "Concertone del cantautore Fabio Concato nel tour 'Altro di Me'. L'evento si terrà a Pavia e offre biglietti disponibili per la serata live.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Pavia",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lombardia/pavia/pavia",
-        "consultata": "2026-12-07"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-07",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "gianmarco-carroccia-emozioni-tour-pavia-teatro-fraschini-pavia",
     "titolo": "Gianmarco Carroccia - Emozioni Tour Pavia Teatro Fraschini",
     "categoria": "concerto",
@@ -562416,39 +561745,6 @@
         "nome": "cheventi.it: Pavia",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/regioni/lombardia/pavia/pavia",
-        "consultata": "2026-12-07"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-07",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "moka-club-natale-zero-pare-imola",
-    "titolo": "Moka Club@Natale Zero Pare",
-    "categoria": "concerto",
-    "inizio": "2026-12-30T21:30",
-    "fine": "2026-12-30T23:30",
-    "luogo": "Imola",
-    "indirizzo": "Imola",
-    "cap": null,
-    "comune": "037032",
-    "frazione": null,
-    "lat": 44.38779,
-    "lon": 11.7161,
-    "coordinateApprossimate": true,
-    "descrizione": "Serata musicale a tema natalizio organizzata dal Moka Club, con esibizioni dal vivo e atmosfera festosa dedicata alla stagione delle feste.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Moka Club",
-    "fonti": [
-      {
-        "nome": "cheventi.it: Imola",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/imola",
         "consultata": "2026-12-07"
       }
     ],
@@ -563498,6 +562794,12 @@
         "tipo": "stampa",
         "url": "https://citynow.it/reggio-s-accende-programma-comune-natale-2026",
         "consultata": "2026-12-07"
+      },
+      {
+        "nome": "CityNow",
+        "tipo": "stampa",
+        "url": "https://www.citynow.it/eventi",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -567133,39 +566435,6 @@
     "lon": 11.2654,
     "coordinateApprossimate": true,
     "descrizione": "Incontro sul tema dell'allattamento (LLL), rivolto probabilmente a genitori e bambini. Si svolge nella mattinata a Casalecchio di Reno.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Casalecchio di Reno",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/casalecchio-di-reno",
-        "consultata": "2026-12-07"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-07",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "max-forever-max-pezzali-live-bologna-unipol-arena-casalecchio-di-reno",
-    "titolo": "Max Forever Max Pezzali LIVE @BOLOGNA Unipol Arena",
-    "categoria": "concerto",
-    "inizio": "2027-02-05T21:00",
-    "fine": "2027-02-09T23:30",
-    "luogo": "Casalecchio di Reno",
-    "indirizzo": "Casalecchio di Reno",
-    "cap": null,
-    "comune": "037011",
-    "frazione": null,
-    "lat": 44.471,
-    "lon": 11.2654,
-    "coordinateApprossimate": true,
-    "descrizione": "Tour di Max Pezzali presso l'Unipol Arena a Bologna. L'evento spazia dal 5 al 9 febbraio 2027, con orario giornaliero dalle 21:00 alle 23:30.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -571982,39 +571251,6 @@
         "nome": "cheventi.it: Gubbio",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-gubbio-la-vetta-al-monte-foce-e-lalbero-di-natale-piu-grande-del-mondo-pg",
-        "consultata": "2026-12-07"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-07",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "the-chemical-brothers-live-at-la-prima-estate-camaiore",
-    "titolo": "The Chemical Brothers live at La Prima Estate",
-    "categoria": "concerto",
-    "inizio": "2027-06-18T19:30",
-    "fine": "2027-06-18T21:30",
-    "luogo": "Lido di Camaiore",
-    "indirizzo": "Camaiore",
-    "cap": null,
-    "comune": "046005",
-    "frazione": null,
-    "lat": 43.92801,
-    "lon": 10.32101,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto live del duo techno The Chemical Brothers in programma a Lido di Camaiore. L'appuntamento è previsto per la sera del 18 giugno 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Camaiore",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/toscana/lucca/camaiore",
         "consultata": "2026-12-07"
       }
     ],
@@ -577957,39 +577193,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "davide-van-de-sfroos-folkestra-legnano-mi-20-03-2027-legnano",
-    "titolo": "Davide Van De Sfroos & Folkestra - Legnano (Mi) 20.03.2027",
-    "categoria": "concerto",
-    "inizio": "2027-03-20T21:00",
-    "fine": "2027-03-20T23:00",
-    "luogo": "Legnano",
-    "indirizzo": "Legnano",
-    "cap": null,
-    "comune": "015118",
-    "frazione": null,
-    "lat": 45.59371,
-    "lon": 8.90777,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di Davide Van De Sfroos con la Folkestra, in programma a Legnano nel marzo 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Legnano",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lombardia/milano/legnano",
-        "consultata": "2026-12-08"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-08",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "festival-del-gioco-e-del-giocattolo-foligno",
     "titolo": "Festival del Gioco e del Giocattolo",
     "categoria": "mostra",
@@ -582980,72 +582183,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "davide-van-de-sfroos-folkestra-lecco",
-    "titolo": "Davide Van De Sfroos & Folkestra",
-    "categoria": "concerto",
-    "inizio": "2027-03-06T20:30",
-    "fine": "2027-03-06T22:30",
-    "luogo": "Lecco",
-    "indirizzo": "Lecco",
-    "cap": null,
-    "comune": "097042",
-    "frazione": null,
-    "lat": 45.85777,
-    "lon": 9.42254,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di Davide Van De Sfroos con la Folkestra. Evento musicale dal vivo con biglietti disponibili.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Lecco",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
-        "consultata": "2026-12-08"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-08",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "davide-van-de-sfroos-folkestra-lecco-05-03",
-    "titolo": "Davide Van De Sfroos & Folkestra",
-    "categoria": "concerto",
-    "inizio": "2027-03-05T20:30",
-    "fine": "2027-03-05T23:30",
-    "luogo": "Lecco",
-    "indirizzo": "Lecco",
-    "cap": null,
-    "comune": "097042",
-    "frazione": null,
-    "lat": 45.85777,
-    "lon": 9.42254,
-    "coordinateApprossimate": true,
-    "descrizione": "Lecco, Lecco, 05/03. Concerto di Davide Van De Sfroos con la Folkestra. Evento musicale dal vivo con biglietti disponibili.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Lecco",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
-        "consultata": "2026-12-08"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-08",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "dove-l-anima-si-fa-voce-pensieri-scomposti-e-parole-mai-dette-di-franc-lecco",
     "titolo": "Dove l'anima si fa voce Pensieri scomposti e parole mai dette di Francesca Falciani",
     "categoria": "teatro",
@@ -583060,72 +582197,6 @@
     "lon": 9.42254,
     "coordinateApprossimate": true,
     "descrizione": "Spettacolo teatrale di Francesca Falciani. Evento culturale aperto al pubblico.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Lecco",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
-        "consultata": "2026-12-08"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-08",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "ale-e-franz-capitol-ho-lecco",
-    "titolo": "Ale E Franz - Capitol'ho",
-    "categoria": "concerto",
-    "inizio": "2027-01-16T20:30",
-    "fine": "2027-01-16T22:30",
-    "luogo": "Lecco",
-    "indirizzo": "Lecco",
-    "cap": null,
-    "comune": "097042",
-    "frazione": null,
-    "lat": 45.85777,
-    "lon": 9.42254,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto del duo comico e musicale Ale E Franz. Evento dal vivo con biglietti disponibili.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Lecco",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
-        "consultata": "2026-12-08"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-08",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "ale-e-franz-capitol-ho-lecco-17-01",
-    "titolo": "Ale E Franz - Capitol'ho",
-    "categoria": "concerto",
-    "inizio": "2027-01-17T20:30",
-    "fine": "2027-01-17T22:30",
-    "luogo": "Lecco",
-    "indirizzo": "Lecco",
-    "cap": null,
-    "comune": "097042",
-    "frazione": null,
-    "lat": 45.85777,
-    "lon": 9.42254,
-    "coordinateApprossimate": true,
-    "descrizione": "Lecco, Lecco, 17/01. Concerto del duo comico e musicale Ale E Franz. Evento dal vivo con biglietti disponibili.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -589356,39 +588427,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "brahma-clubship-capodanno-2026-civitanova-marche",
-    "titolo": "Brahma clubship CAPODANNO 2026",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T21:00",
-    "fine": "2027-01-01T04:30",
-    "luogo": "Civitanova Marche",
-    "indirizzo": "Civitanova Marche",
-    "cap": null,
-    "comune": "043013",
-    "frazione": null,
-    "lat": 43.31338,
-    "lon": 13.68494,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento serale per il Capodanno 2026. La scheda elenca la categoria 'Cibo' ma non specifica la location esatta né il programma dettagliato oltre alla data e all'orario di inizio e fine.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Civitanova Marche",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/marche/macerata/civitanova-marche",
-        "consultata": "2026-12-08"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-08",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "corso-di-danze-popolari-a-schio-schio",
     "titolo": "Corso di danze popolari a Schio",
     "categoria": "sport",
@@ -591955,6 +590993,12 @@
         "tipo": "ufficiale",
         "url": "https://visitarezzo.com/it/eventi-ad-arezzo/varchi-di-natale-2026-a-montevarchi-oltre-un-mese-di-eventi",
         "consultata": "2026-12-08"
+      },
+      {
+        "nome": "Ricerca web: Montevarchi",
+        "tipo": "aggregatore",
+        "url": "https://toscana.piazzainfesta.it/montevarchi",
+        "consultata": "2026-12-23"
       }
     ],
     "stato": "pubblicato",
@@ -593804,39 +592848,6 @@
         "nome": "cheventi.it: Treviglio",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2027-revel-potter-days",
-        "consultata": "2026-12-08"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-08",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "ifmf-fine-mutuo-festival-pontedera",
-    "titolo": "iFMF! - Fine Mutuo Festival",
-    "categoria": "concerto",
-    "inizio": "2027-01-06T00:15",
-    "fine": "2027-01-06T02:15",
-    "luogo": "Bank Odissey",
-    "indirizzo": "Pontedera",
-    "cap": null,
-    "comune": "050029",
-    "frazione": null,
-    "lat": 43.64662,
-    "lon": 10.64699,
-    "coordinateApprossimate": true,
-    "descrizione": "Festival che include l'evento iFMF! - Fine Mutuo Festival. Appuntamento musicale in programma a Pontedera.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Pontedera",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/toscana/pisa/pontedera",
         "consultata": "2026-12-08"
       }
     ],
@@ -598237,39 +597248,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "max-forever-max-pezzali-live-milano-unipol-dome-santa-giulia-milano-22-03",
-    "titolo": "Max Forever Max Pezzali LIVE @MILANO Unipol Dome (Santa Giulia)",
-    "categoria": "concerto",
-    "inizio": "2026-03-22T21:00",
-    "fine": "2026-12-30T23:30",
-    "luogo": "Unipol Dome (Santa Giulia)",
-    "indirizzo": "Milano",
-    "cap": null,
-    "comune": "015146",
-    "frazione": null,
-    "lat": 45.46841,
-    "lon": 9.17304,
-    "coordinateApprossimate": true,
-    "descrizione": "Serie di concerti di Max Pezzali presso l'Unipol Dome di Santa Giulia, con date dal 22 marzo al 30 dicembre 2026. Evento aperto al pubblico con ingresso a pagamento.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Milano",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lombardia/milano/milano",
-        "consultata": "2026-12-09"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-09",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "be-comics-be-games-be-xmas-torino",
     "titolo": "Be Comics! Be Games! Be XMAS!",
     "categoria": "mostra",
@@ -598460,6 +597438,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-made-in-social-comicita-da-algoritmo-bologna-bo",
         "consultata": "2026-12-09"
+      },
+      {
+        "nome": "cheventi.it: Bologna",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/bologna",
+        "consultata": "2026-12-05"
       }
     ],
     "stato": "pubblicato",
@@ -601685,39 +600669,6 @@
     "lon": 13.3312,
     "coordinateApprossimate": true,
     "descrizione": "Seconda edizione delle proiezioni natalizie in piazza, dalle 17 alle 19; dalle 15 alle 21 apre La Bottega di Babbo Natale tra piazza Municipio e via San Giovanni.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Ceccano",
-    "fonti": [
-      {
-        "nome": "Frosinone Today (programma del Comune di Ceccano)",
-        "tipo": "stampa",
-        "url": "https://www.frosinonetoday.it/eventi/natale-a-ceccano-2026.html",
-        "consultata": "2026-12-09"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-09",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "concerto-del-coro-san-paolo-della-croce-ceccano",
-    "titolo": "Concerto del Coro San Paolo della Croce",
-    "categoria": "concerto",
-    "inizio": "2026-12-27T18:00",
-    "fine": null,
-    "luogo": "Chiesa di Santa Maria di Corniano",
-    "indirizzo": "Chiesa di Santa Maria di Corniano, Ceccano",
-    "cap": null,
-    "comune": "060024",
-    "frazione": null,
-    "lat": 41.56648,
-    "lon": 13.3312,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto del coro parrocchiale.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -607195,39 +606146,6 @@
         "nome": "cheventi.it: San Benedetto del Tronto",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-enrico-brignano-30-e-31-gennaio-san-benedetto-del-tronto-palariviera-ap",
-        "consultata": "2026-12-10"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-10",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "panpers-28-01-27-san-benedetto-del-tronto",
-    "titolo": "Panpers - 28.01.27",
-    "categoria": "concerto",
-    "inizio": "2027-01-28T21:00",
-    "fine": "2027-01-28T23:00",
-    "luogo": "PalaRiviera",
-    "indirizzo": "Via Nicolò Paganini",
-    "cap": null,
-    "comune": "044066",
-    "frazione": null,
-    "lat": 42.92929,
-    "lon": 13.87764,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto della band rock Panpers. La formazione presenta il proprio repertorio live in uno dei palasport più grandi della regione Marche.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: San Benedetto del Tronto",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/san-benedetto-del-tronto",
         "consultata": "2026-12-10"
       }
     ],
@@ -617105,7 +616023,7 @@
     "coordinateApprossimate": true,
     "descrizione": "Una settimana di concerti, spettacoli per bambini e musica dal vivo, con cena di beneficenza il 24 dicembre insieme a Caritas e Croce Rossa; tra gli ospiti Skiantos, Gem Boy e gli U2 Achtung Baby.",
     "prezzo": {
-      "tipo": "non-indicato"
+      "tipo": "gratuito"
     },
     "prenotazione": null,
     "organizzatore": "Comune di Imola",
@@ -617115,6 +616033,12 @@
         "tipo": "ufficiale",
         "url": "https://comune.imola.bo.it/vivere-imola/eventi/2026/imola-a-natale",
         "consultata": "2026-12-11"
+      },
+      {
+        "nome": "Ricerca web: Imola",
+        "tipo": "aggregatore",
+        "url": "https://turismoimolese.cittametropolitana.bo.it/it/eventi/celebrazioni-ricorrenze/natale-zero-pare",
+        "consultata": "2026-12-21"
       }
     ],
     "stato": "pubblicato",
@@ -623951,39 +622875,6 @@
         "nome": "Let's Go Gorizia (Comune di Gorizia)",
         "tipo": "ufficiale",
         "url": "https://letsgo.gorizia.it/events/isa-replay",
-        "consultata": "2026-12-11"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-11",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "apertura-straordinaria-della-sinagoga-gorizia",
-    "titolo": "Apertura straordinaria della Sinagoga",
-    "categoria": "visita-guidata",
-    "inizio": "2026-10-01",
-    "fine": "2026-12-31",
-    "luogo": "Sinagoga di Gorizia",
-    "indirizzo": "via Ascoli",
-    "cap": null,
-    "comune": "031007",
-    "frazione": null,
-    "lat": 45.94416,
-    "lon": 13.59889,
-    "coordinateApprossimate": true,
-    "descrizione": "Periodo di apertura della più antica sinagoga del Friuli Venezia Giulia. Il tempio è visitabile ogni domenica dalle 11 alle 16 con ingresso gratuito. Sono possibili accordi per gruppi in altri orari.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Let's Go Gorizia (Comune di Gorizia)",
-        "tipo": "ufficiale",
-        "url": "https://letsgo.gorizia.it/events/la-sinagoga-aperta-la-domenica-con-ingresso-gratuito",
         "consultata": "2026-12-11"
       }
     ],
@@ -634914,6 +633805,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-panpers-280127-san-bendetto-del-tronto-palariviera-san-benedetto-del-tronto-ap",
         "consultata": "2026-12-12"
+      },
+      {
+        "nome": "cheventi.it: San Benedetto del Tronto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/san-benedetto-del-tronto",
+        "consultata": "2026-12-10"
       }
     ],
     "stato": "pubblicato",
@@ -635013,6 +633910,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-venerdi-1-gennaio-e-tutti-i-venerdi-venerdi-country-oltrestazione-nichelino-to-old-wild-west",
         "consultata": "2026-12-12"
+      },
+      {
+        "nome": "cheventi.it: Nichelino",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/torino/nichelino",
+        "consultata": "2026-12-14"
       }
     ],
     "stato": "pubblicato",
@@ -635276,39 +634179,6 @@
         "nome": "cheventi.it: Paderno Dugnano",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-carpathian-forest-guests-tba-slaughter-club-milano-paderno-dugnano-mi",
-        "consultata": "2026-12-12"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-12",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "cari-genitori-vercelli",
-    "titolo": "Cari Genitori",
-    "categoria": "teatro",
-    "inizio": "2027-03-06T21:00",
-    "fine": "2027-03-06T22:30",
-    "luogo": "Vercelli",
-    "indirizzo": "Vercelli",
-    "cap": null,
-    "comune": "002158",
-    "frazione": null,
-    "lat": 45.31988,
-    "lon": 8.41124,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale con la partecipazione degli attori Giulio Scarpati e Stefania Sandrelli, in programma a Vercelli.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Vercelli",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/vercelli/vercelli",
         "consultata": "2026-12-12"
       }
     ],
@@ -636345,72 +635215,6 @@
         "nome": "La Gazzetta Ennese",
         "tipo": "stampa",
         "url": "https://lagazzettaennese.it/natale-fundrisi-2026-programma-eventi-quartiere",
-        "consultata": "2026-12-12"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-12",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "stidda-di-l-orienti-carlo-muratori-enna-2026-12-28",
-    "titolo": "«Stidda di l'Orienti» con Carlo Muratori a Enna",
-    "categoria": "concerto",
-    "inizio": "2026-12-28",
-    "fine": null,
-    "luogo": "Enna",
-    "indirizzo": "Enna",
-    "cap": null,
-    "comune": "086009",
-    "frazione": null,
-    "lat": 37.51765,
-    "lon": 14.29013,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo di Carlo Muratori nel programma «EnNatale 2026».",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Enna",
-    "fonti": [
-      {
-        "nome": "SagraMap (da Radio Luce)",
-        "tipo": "aggregatore",
-        "url": "https://sagramap.com/evento/ennatale-a-enna",
-        "consultata": "2026-12-12"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-12",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "giovanni-caccamo-piano-e-voce-enna-2027-01-06",
-    "titolo": "Giovanni Caccamo «Piano e voce» a Enna",
-    "categoria": "concerto",
-    "inizio": "2027-01-06",
-    "fine": null,
-    "luogo": "Enna",
-    "indirizzo": "Enna",
-    "cap": null,
-    "comune": "086009",
-    "frazione": null,
-    "lat": 37.51765,
-    "lon": 14.29013,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto con incasso destinato all'associazione Bom Bom.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Enna",
-    "fonti": [
-      {
-        "nome": "SagraMap (da Radio Luce)",
-        "tipo": "aggregatore",
-        "url": "https://sagramap.com/evento/ennatale-a-enna",
         "consultata": "2026-12-12"
       }
     ],
@@ -639325,6 +638129,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-villaland-il-capodanno-dei-bambini-a-villafranca-di-verona-vr",
         "consultata": "2026-12-12"
+      },
+      {
+        "nome": "cheventi.it: Villafranca di Verona",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/verona/villafranca-di-verona",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -642864,39 +641674,6 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-12",
     "inseritoDa": "ia"
-  },
-  {
-    "slug": "ora-o-mai-piu-alba",
-    "titolo": "ORA O MAI PIÙ",
-    "categoria": "teatro",
-    "inizio": "2027-01-08T21:00",
-    "fine": "2027-01-08T23:00",
-    "luogo": "Alba",
-    "indirizzo": "Alba",
-    "cap": null,
-    "comune": "004003",
-    "frazione": null,
-    "lat": 44.68794,
-    "lon": 8.03089,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale di Andrea Scanzi. L'evento è in programma per il venerdì 8 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Alba",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/cuneo/alba",
-        "consultata": "2026-12-12"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-12",
-    "inseritoDa": "consegna"
   },
   {
     "slug": "awed-dadda-e-dose-a-teatro-alba",
@@ -647324,72 +646101,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "walter-ricci-in-concerto-salerno",
-    "titolo": "Walter Ricci in concerto",
-    "categoria": "concerto",
-    "inizio": "2026-12-27T18:00",
-    "fine": "2026-12-27T20:00",
-    "luogo": "Salerno",
-    "indirizzo": "Salerno",
-    "cap": null,
-    "comune": "065116",
-    "frazione": null,
-    "lat": 40.67793,
-    "lon": 14.80995,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto solista in cui Walter Ricci presenta le sue canzoni in un'appuntamento musicale live.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Salerno",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/campania/salerno/salerno",
-        "consultata": "2026-12-13"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-13",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "il-piccolo-principe-il-musical-salerno",
-    "titolo": "Il Piccolo Principe, Il Musical",
-    "categoria": "teatro",
-    "inizio": "2027-01-03T17:30",
-    "fine": "2027-01-03T19:30",
-    "luogo": "Salerno",
-    "indirizzo": "Salerno",
-    "cap": null,
-    "comune": "065116",
-    "frazione": null,
-    "lat": 40.67793,
-    "lon": 14.80995,
-    "coordinateApprossimate": true,
-    "descrizione": "Adattamento musical dell'opera di Saint-Exupéry, pensato per il pubblico di tutte le età.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Salerno",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/campania/salerno/salerno",
-        "consultata": "2026-12-13"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-13",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "umberto-galimberti-il-mondo-delle-emozioni-monza",
     "titolo": "Umberto Galimberti Il Mondo delle Emozioni",
     "categoria": "conferenza",
@@ -647745,39 +646456,6 @@
         "nome": "cheventi.it: Trento",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-incontro-del-gruppo-rainbow-trento-tn-2",
-        "consultata": "2026-12-13"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-13",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "nuzzo-e-di-biase-04-12-26-terni",
-    "titolo": "Nuzzo e Di Biase - 04.12.26",
-    "categoria": "concerto",
-    "inizio": "2027-01-07T21:00",
-    "fine": "2027-01-07T23:00",
-    "luogo": "Palaterni",
-    "indirizzo": "Terni",
-    "cap": null,
-    "comune": "055032",
-    "frazione": null,
-    "lat": 42.57959,
-    "lon": 12.66045,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di Nuzzo e Di Biase presso il Palaterni di Terni, con repertorio di brani jazz e pop, previsto per il 7 gennaio 2027. L'evento è aperto al pubblico.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Terni",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/umbria/terni/terni",
         "consultata": "2026-12-13"
       }
     ],
@@ -653958,6 +652636,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-il-villaggio-di-natale-pesaro-pu",
         "consultata": "2026-12-13"
+      },
+      {
+        "nome": "cheventi.it: Pesaro",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-il-villaggio-di-natale-pesaro-pu-2",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -654164,39 +652848,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "ora-o-mai-piu-alessandria",
-    "titolo": "ORA O MAI PIÙ",
-    "categoria": "teatro",
-    "inizio": "2027-03-18T21:00",
-    "fine": "2027-03-18T23:00",
-    "luogo": "Alessandria",
-    "indirizzo": "Alessandria",
-    "cap": null,
-    "comune": "006003",
-    "frazione": null,
-    "lat": 44.90901,
-    "lon": 8.64441,
-    "coordinateApprossimate": true,
-    "descrizione": "Il nuovo spettacolo teatrale di Andrea Scanzi, che ripercorre la sua carriera e le sue storie, in scena ad Alessandria.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Alessandria",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/alessandria/alessandria",
-        "consultata": "2026-12-13"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-13",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "sigfrido-ranucci-diario-di-un-trapezista-alessandria",
     "titolo": "Sigfrido Ranucci - Diario di un trapezista",
     "categoria": "teatro",
@@ -654211,39 +652862,6 @@
     "lon": 8.64441,
     "coordinateApprossimate": true,
     "descrizione": "Spettacolo di Sigfrido Ranucci che racconta le sue esperienze e riflessioni come giornalista e conduttore, in un monologo teatrale.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Alessandria",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/alessandria/alessandria",
-        "consultata": "2026-12-13"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-13",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "luca-bono-l-illusionista-alessandria",
-    "titolo": "Luca Bono - L'illusionista",
-    "categoria": "teatro",
-    "inizio": "2026-12-27T17:30",
-    "fine": "2026-12-27T19:30",
-    "luogo": "Alessandria",
-    "indirizzo": "Alessandria",
-    "cap": null,
-    "comune": "006003",
-    "frazione": null,
-    "lat": 44.90901,
-    "lon": 8.64441,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo di illusionismo e comicità con Luca Bono, che incanta il pubblico con effetti speciali e performance acrobatiche.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -654659,39 +653277,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "happy-n-y-ultimo-dell-anno-con-anima-sound-ingresso-libero-fiumicino",
-    "titolo": "Happy N.y. Ultimo Dell'anno Con Anima Sound - Ingresso Libero",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T19:00",
-    "fine": "2026-12-31T21:00",
-    "luogo": "Fiumicino",
-    "indirizzo": "Fiumicino",
-    "cap": null,
-    "comune": "058120",
-    "frazione": null,
-    "lat": 41.88765,
-    "lon": 12.22823,
-    "coordinateApprossimate": true,
-    "descrizione": "Celebrazione del nuovo anno con la musica di Anima Sound. L'evento è a ingresso libero. Essendo basata solo sull'elenco senza scheda di dettaglio, il luogo preciso non è specificato oltre al comune di Fiumicino.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Fiumicino",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lazio/roma/fiumicino",
-        "consultata": "2026-12-13"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-13",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "nel-regno-dell-aurora-boreale-con-startrekk-fiumicino",
     "titolo": "Nel Regno Dell'aurora Boreale Con Startrekk",
     "categoria": "mostra",
@@ -654750,6 +653335,18 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-moka-club-natale-zero-pare-imola-bo",
         "consultata": "2026-12-13"
+      },
+      {
+        "nome": "cheventi.it: Imola",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-moka-clubnatale-zero-pare-imola-bo",
+        "consultata": "2026-11-21"
+      },
+      {
+        "nome": "cheventi.it: Imola",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/emilia-romagna/bologna/imola",
+        "consultata": "2026-12-07"
       }
     ],
     "stato": "pubblicato",
@@ -669321,39 +667918,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "venerdi-country-nichelino",
-    "titolo": "Venerdi Country",
-    "categoria": "sport",
-    "inizio": "2027-01-01T21:30",
-    "fine": "2027-01-02T00:00",
-    "luogo": "OLD WILD WEST",
-    "indirizzo": "Nichelino",
-    "cap": null,
-    "comune": "001164",
-    "frazione": null,
-    "lat": 44.98999,
-    "lon": 7.62392,
-    "coordinateApprossimate": true,
-    "descrizione": "Rassegna di country che si svolge ogni venerdì, incluso il 1° gennaio 2027. L'appuntamento inizia alle 21:30 presso l'Old Wild West di Nichelino.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "OLD WILD WEST",
-    "fonti": [
-      {
-        "nome": "cheventi.it: Nichelino",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/torino/nichelino",
-        "consultata": "2026-12-14"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-14",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "panpers-san-benedetto-del-tronto",
     "titolo": "Panpers",
     "categoria": "teatro",
@@ -675427,39 +673991,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "mostra-dei-presepi-25a-edizione-cinisello-balsamo-12-06",
-    "titolo": "Mostra dei Presepi, 25ª edizione",
-    "categoria": "mostra",
-    "inizio": "2026-12-06",
-    "fine": "2027-01-06",
-    "luogo": "Villa Casati Stampa",
-    "indirizzo": "Piazza Soncino 5",
-    "cap": null,
-    "comune": "015077",
-    "frazione": null,
-    "lat": 45.55739,
-    "lon": 9.21809,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra dei presepi nel periodo natalizio.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Cinisello Balsamo – Natale a Cinisello",
-    "fonti": [
-      {
-        "nome": "Quindicinews – Natale 2026 a Cinisello Balsamo",
-        "tipo": "stampa",
-        "url": "https://quindicinews.it/2026/12/04/natale-2026-a-cinisello-balsamo-dallaccensione-dellalbero-alla-motobefana",
-        "consultata": "2026-12-14"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-14",
-    "inseritoDa": "ia"
-  },
-  {
     "slug": "auguri-in-musica-con-la-filarmonica-paganelli-cinisello-balsamo-12-19",
     "titolo": "«Auguri in musica» con la Filarmonica Paganelli",
     "categoria": "concerto",
@@ -675717,6 +674248,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-capodalba-2027-spettacolo-cenone-e-djset-ad-alba-gabriele-rigo-show-tuttafuffa-e-fauzia-djset-cn",
         "consultata": "2026-12-14"
+      },
+      {
+        "nome": "cheventi.it: Alba",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/cuneo/alba",
+        "consultata": "2026-12-05"
       }
     ],
     "stato": "pubblicato",
@@ -678968,39 +677505,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "l-orchestra-italiana-latina",
-    "titolo": "L'Orchestra Italiana",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T23:00",
-    "fine": "2027-01-01T02:00",
-    "luogo": "Latina",
-    "indirizzo": "Latina",
-    "cap": null,
-    "comune": "059011",
-    "frazione": null,
-    "lat": 41.46631,
-    "lon": 12.87793,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto dell'Orchestra Italiana in programma a Latina. L'evento è aperto al pubblico e si svolge in luogo fisico. La pagina di elenco indica la data e l'orario, ma non riporta un luogo specifico con nome, solo il riferimento al comune.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Latina",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lazio/latina/latina",
-        "consultata": "2026-12-15"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-15",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "giuseppe-ninno-mandrake-citofonare-casa-imbarazzi-teatro-g-d-annunzio-latina",
     "titolo": "Giuseppe Ninno Mandrake \"Citofonare Casa Imbarazzi\" Teatro G. D'Annunzio - Latina",
     "categoria": "teatro",
@@ -681772,6 +680276,12 @@
         "tipo": "ufficiale",
         "url": "https://www.facebook.com/cittadiformia/posts/pfbid034N4b9JnRNznPW6ZJxDQhu9o74ybjqRPbnyvhKhESfqDjs3m5Fpjt6GnWttonRyuVl",
         "consultata": "2026-12-16"
+      },
+      {
+        "nome": "@prolococittadiformia",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhKmo7ziHga",
+        "consultata": "2026-12-21"
       }
     ],
     "stato": "pubblicato",
@@ -681969,39 +680479,6 @@
         "nome": "cheventi.it: Viareggio",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/regioni/toscana/lucca/viareggio",
-        "consultata": "2026-12-16"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-16",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "cosmo-il-fiore-del-futuro-tour-2027-molfetta",
-    "titolo": "Cosmo 'Il Fiore Del Futuro' Tour 2027",
-    "categoria": "concerto",
-    "inizio": "2027-02-26T21:00",
-    "fine": "2027-02-26T23:00",
-    "luogo": "Molfetta",
-    "indirizzo": "Molfetta",
-    "cap": null,
-    "comune": "072029",
-    "frazione": null,
-    "lat": 41.18285,
-    "lon": 16.57001,
-    "coordinateApprossimate": true,
-    "descrizione": "Data del tour 2027 del cantautore Cosmo. L'evento si svolgerà a Molfetta con inizio alle ore 21:00.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Cosmo",
-    "fonti": [
-      {
-        "nome": "cheventi.it: Molfetta",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/puglia/bari/molfetta",
         "consultata": "2026-12-16"
       }
     ],
@@ -684491,39 +682968,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "santo-stefano-roc-live-visconti-opening-vnove-musicipercaso-piacenza-piacenza",
-    "titolo": "SANTO STEFANO ROC! Live Visconti opening Vnove - MusiciPercaso, Piacenza",
-    "categoria": "concerto",
-    "inizio": "2026-12-26T22:00",
-    "fine": "2026-12-27T00:00",
-    "luogo": "Kiosko",
-    "indirizzo": "Piacenza",
-    "cap": null,
-    "comune": "033032",
-    "frazione": null,
-    "lat": 45.04154,
-    "lon": 9.71813,
-    "coordinateApprossimate": true,
-    "descrizione": "Serata live con il gruppo Vnove in apertura e la band Santo Stefano Roc!. L'appuntamento si tiene presso lo spazio MusiciPercaso, con ingresso a pagamento tramite acquisto biglietti.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Piacenza",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/emilia-romagna/piacenza/piacenza",
-        "consultata": "2026-12-17"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-17",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "all-inclusive-festival-multidisciplinare-2026-roma",
     "titolo": "ALL INCLUSIVE Festival Multidisciplinare 2026",
     "categoria": "teatro",
@@ -686467,6 +684911,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-ale-e-franz-capitolho-lecco-16012027-lc",
         "consultata": "2026-12-17"
+      },
+      {
+        "nome": "cheventi.it: Lecco",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
+        "consultata": "2026-12-08"
       }
     ],
     "stato": "pubblicato",
@@ -686500,6 +684950,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-ale-e-franz-capitolho-lecco-17012027-lc",
         "consultata": "2026-12-17"
+      },
+      {
+        "nome": "cheventi.it: Lecco",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/lecco/lecco",
+        "consultata": "2026-12-08"
       }
     ],
     "stato": "pubblicato",
@@ -686831,39 +685287,6 @@
         "nome": "cheventi.it: Gallarate",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-gioele-dix-arrivati-a-questo-punto-gallarate-va",
-        "consultata": "2026-12-17"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-17",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "marco-masini-teatri-2027-rivoli",
-    "titolo": "Marco Masini - Teatri 2027",
-    "categoria": "concerto",
-    "inizio": "2027-04-22T21:30",
-    "fine": "2027-04-22T23:30",
-    "luogo": "Rivoli",
-    "indirizzo": "Rivoli",
-    "cap": null,
-    "comune": "001219",
-    "frazione": null,
-    "lat": 45.06705,
-    "lon": 7.52328,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di Marco Masini nell'ambito del tour Teatri 2027. L'evento si svolge a Rivoli. La pagina indica la data e gli orari, ma non specifica il nome del luogo esatto né ulteriori dettagli sul programma.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Rivoli",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/torino/rivoli",
         "consultata": "2026-12-17"
       }
     ],
@@ -687495,39 +685918,6 @@
         "nome": "Let's Go Gorizia (Comune di Gorizia)",
         "tipo": "ufficiale",
         "url": "https://letsgo.gorizia.it/events/isis-dannunzio-la-scuola-incontra-il-territorio",
-        "consultata": "2026-12-17"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-17",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "favole-di-luce-2026-2027-gaeta",
-    "titolo": "Favole di Luce 2026-2027",
-    "categoria": "mostra",
-    "inizio": "2026-11-07",
-    "fine": "2027-01-10",
-    "luogo": "Piazza della Libertà",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Rassegna delle luminarie di Gaeta che si svolge nel centro storico, a Corso Cavour e sul lungomare Cabuto. L'inaugurazione ufficiale è prevista il 7 novembre alle 16:00 con lo spettacolo di Armonie in movimento a cura del coreografo Mwula Sungani. Il percorso prevede oltre 26 installazioni luminose distribuite in vari siti cittadini.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
         "consultata": "2026-12-17"
       }
     ],
@@ -688433,39 +686823,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "ora-o-mai-piu-andrea-scanzi-spoleto",
-    "titolo": "ORA O MAI PIÙ - Andrea Scanzi",
-    "categoria": "teatro",
-    "inizio": "2027-02-02T21:00",
-    "fine": "2027-02-02T23:00",
-    "luogo": "Spoleto",
-    "indirizzo": "Spoleto",
-    "cap": null,
-    "comune": "054051",
-    "frazione": null,
-    "lat": 42.73743,
-    "lon": 12.70796,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale di Andrea Scanzi in programma a Spoleto. L'evento prevede biglietti disponibili e si svolge con orario serale.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Spoleto",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/umbria/perugia/spoleto",
-        "consultata": "2026-12-17"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-17",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "abbadream-spoleto",
     "titolo": "ABBAdream",
     "categoria": "concerto",
@@ -688524,6 +686881,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-nde-obr-spoleto-pg",
         "consultata": "2026-12-17"
+      },
+      {
+        "nome": "cheventi.it: Spoleto",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/umbria/perugia/spoleto",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -689142,39 +687505,6 @@
     "lon": 11.3333,
     "coordinateApprossimate": true,
     "descrizione": "Intervento artistico ospitato presso il Museo Civico Medievale. L'esposizione rimane aperta al pubblico dal 28 ottobre 2026 al 10 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-17"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-17",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "garden-of-eden-bologna",
-    "titolo": "Garden of Eden",
-    "categoria": "mostra",
-    "inizio": "2026-12-10",
-    "fine": "2027-01-10",
-    "luogo": "Museo d'arte Lercaro",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra personale dell'artista Chiara Lecca. L'esposizione è ospitata presso il Museo d'arte Lercaro e si tiene dal 10 dicembre 2026 al 10 gennaio 2027.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -692461,39 +690791,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "davide-van-de-sfroos-folkestra-asti",
-    "titolo": "Davide Van De Sfroos & Folkestra",
-    "categoria": "concerto",
-    "inizio": "2027-02-13T21:00",
-    "fine": "2027-02-13T23:00",
-    "luogo": "Asti",
-    "indirizzo": "Asti",
-    "cap": null,
-    "comune": "005005",
-    "frazione": null,
-    "lat": 44.91343,
-    "lon": 8.19438,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di Davide Van De Sfroos insieme alla Folkestra, previsto per il 13 febbraio 2027 ad Asti. La scheda riporta la disponibilità dei biglietti per l'evento.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Asti",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/piemonte/asti/asti",
-        "consultata": "2026-12-18"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-18",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "omaggio-a-morricone-musiche-da-oscar-asti",
     "titolo": "Omaggio A Morricone - Musiche Da Oscar",
     "categoria": "concerto",
@@ -692825,39 +691122,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "lecce-fabio-concato-in-concerto-altro-di-me-tour-2027-lecce",
-    "titolo": "Lecce - Fabio Concato in concerto - Altro di Me Tour 2027",
-    "categoria": "concerto",
-    "inizio": "2027-01-15T21:00",
-    "fine": "2027-01-15T23:00",
-    "luogo": "Lecce",
-    "indirizzo": "Lecce",
-    "cap": null,
-    "comune": "075035",
-    "frazione": null,
-    "lat": 40.40294,
-    "lon": 18.17419,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di Fabio Concato in tour 'Altro di Me'. L'appuntamento musicale è programmato per le 21:00 con conclusione prevista alle 23:00.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Lecce",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/puglia/lecce/lecce",
-        "consultata": "2026-12-18"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-18",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "mostra-la-materia-dei-sogni-mondi-e-visioni-dall-opera-di-shakespeare-lecce",
     "titolo": "mostra LA MATERIA DEI SOGNI Mondi e visioni dall'opera di Shakespeare",
     "categoria": "mostra",
@@ -692991,39 +691255,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "adagios-in-classical-jazz-marsala",
-    "titolo": "Adagios In Classical Jazz",
-    "categoria": "concerto",
-    "inizio": "2027-01-20T21:15",
-    "fine": "2027-01-20T23:15",
-    "luogo": "Marsala",
-    "indirizzo": "Marsala",
-    "cap": null,
-    "comune": "081011",
-    "frazione": null,
-    "lat": 37.81472,
-    "lon": 12.53995,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto jazz classico con Danilo Rea e Ramin Bahrami. L'evento è previsto per mercoledì 20 gennaio 2027 con inizio alle 21:15 e fine alle 23:15. Biglietti disponibili.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Marsala",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/sicilia/trapani/marsala",
-        "consultata": "2026-12-18"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-18",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "rejoice-gospel-choir-m-gianluca-sambataro-rejoice-comedy-christmas-sho-busto-arsizio",
     "titolo": "Rejoice Gospel Choir & M° Gianluca Sambataro - Rejoice Comedy & Christmas Show",
     "categoria": "concerto",
@@ -693109,39 +691340,6 @@
     },
     "prenotazione": null,
     "organizzatore": "Downtown Boys",
-    "fonti": [
-      {
-        "nome": "cheventi.it: Busto Arsizio",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lombardia/varese/busto-arsizio",
-        "consultata": "2026-12-18"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-18",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "cornuti-e-contenti-il-nuovo-spettacolo-di-marco-travaglio-busto-arsizi-busto-arsizio",
-    "titolo": "'Cornuti e contenti' il nuovo spettacolo di Marco Travaglio BUSTO ARSIZIO",
-    "categoria": "teatro",
-    "inizio": "2027-01-18T21:00",
-    "fine": "2027-01-18T23:00",
-    "luogo": "Busto Arsizio",
-    "indirizzo": "Busto Arsizio (VA)",
-    "cap": null,
-    "comune": "012026",
-    "frazione": null,
-    "lat": 45.6062,
-    "lon": 8.84181,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo di Marco Travaglio intitolato 'Cornuti e contenti'. Si tratta di una performance teatrale/monologo del giornalista, parte del suo tour invernale.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Marco Travaglio",
     "fonti": [
       {
         "nome": "cheventi.it: Busto Arsizio",
@@ -693355,39 +691553,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "a-villa-e-collezione-panza-capolavori-quasi-mai-esposti-varese-18-12",
-    "titolo": "A Villa e Collezione Panza capolavori quasi mai esposti",
-    "categoria": "mostra",
-    "inizio": "2026-12-18",
-    "fine": "2027-01-10",
-    "luogo": "Villa e Collezione Panza",
-    "indirizzo": "Varese",
-    "cap": null,
-    "comune": "012133",
-    "frazione": null,
-    "lat": 45.8243,
-    "lon": 8.81294,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra dedicata a Josef Albers che presenta capolavori raramente esposti. Il percorso espositivo offre un viaggio nella meditazione cromatica dell'artista. L'evento è ospitato presso la Villa e Collezione Panza di Varese.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "la Prealpina",
-        "tipo": "stampa",
-        "url": "https://www.prealpina.it/sezioni/1150/agenda",
-        "consultata": "2026-12-18"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-18",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "una-stanza-tutta-per-le-sfumature-di-josef-albers-varese-18-12",
     "titolo": "Una stanza tutta per le sfumature di Josef Albers",
     "categoria": "mostra",
@@ -693445,39 +691610,6 @@
         "nome": "la Prealpina",
         "tipo": "stampa",
         "url": "https://www.prealpina.it/sezioni/1150/agenda",
-        "consultata": "2026-12-18"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-18",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "installazione-d-altronde-siamo-di-qui-milano",
-    "titolo": "Installazione D'altronde, siamo di qui",
-    "categoria": "mostra",
-    "inizio": "2026-12-03",
-    "fine": "2027-09-26",
-    "luogo": "MUDEC, via Tortona 56",
-    "indirizzo": "via Tortona 56",
-    "cap": null,
-    "comune": "015146",
-    "frazione": null,
-    "lat": 45.46841,
-    "lon": 9.17304,
-    "coordinateApprossimate": true,
-    "descrizione": "L'installazione di Nidhal Chamekh trasforma le vetrate dell'agorà del MUDEC in uno schermo bianco e nero con disegni e fotografie. Il lavoro mescola oggetti delle collezioni del museo e documenti per riflettere sul colonialismo occidentale. L'evento è a cura di Sara Rizzo.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Nidhal Chamekh",
-    "fonti": [
-      {
-        "nome": "Banglita News",
-        "tipo": "stampa",
-        "url": "https://banglita.news/it/articolo/876/agenda-araba-di-dicembre-marcel-khalife-a-milano-nidhal-chamekh-al-mudec-e-la-festa-della-lingua-araba",
         "consultata": "2026-12-18"
       }
     ],
@@ -694503,40 +692635,6 @@
         "nome": "cheventi.it: Sanremo",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-bagno-di-gong-al-forte-santa-tecla-sanremo-im-3",
-        "consultata": "2026-12-18"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-18",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "citta-condivise-sanremo-31-12",
-    "titolo": "Città Condivise",
-    "categoria": "mostra",
-    "inizio": "2026-12-31T17:00",
-    "fine": "2027-01-13T20:00",
-    "luogo": "Forte Santa Tecla",
-    "indirizzo": "Via Giardini di Vittorio Veneto, snc",
-    "cap": null,
-    "comune": "008055",
-    "frazione": null,
-    "lat": 43.83796,
-    "lon": 7.76725,
-    "coordinateApprossimate": true,
-    "descrizione": "Prolungamento della mostra Città Condivise a cura di B14 Lab. Il secondo periodo espositivo va da giovedì 31 dicembre 2026 a mercoledì 13 gennaio 2027, con gli stessi orari e tariffe del periodo precedente.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 5
-    },
-    "prenotazione": null,
-    "organizzatore": "Forte Santa Tecla",
-    "fonti": [
-      {
-        "nome": "cheventi.it: Sanremo",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/liguria/imperia/sanremo",
         "consultata": "2026-12-18"
       }
     ],
@@ -698813,6 +696911,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-morte-tua-vita-mea-anonima-gr-bari-ba",
         "consultata": "2026-12-19"
+      },
+      {
+        "nome": "cheventi.it: Bari",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/puglia/bari/bari",
+        "consultata": "2026-12-21"
       }
     ],
     "stato": "pubblicato",
@@ -701856,6 +699960,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-dal-8-dicembre-al-6-gennaio-villaggio-di-babbo-natale-gallarate-va",
         "consultata": "2026-12-19"
+      },
+      {
+        "nome": "cheventi.it: Gallarate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/varese/gallarate",
+        "consultata": "2026-12-25"
       }
     ],
     "stato": "pubblicato",
@@ -704830,6 +702940,12 @@
         "tipo": "stampa",
         "url": "https://corriereempolese.it/inaugurati-gli-eventi-di-empoli-citta-del-natale",
         "consultata": "2026-12-19"
+      },
+      {
+        "nome": "Ricerca web: Empoli",
+        "tipo": "aggregatore",
+        "url": "https://toscana.piazzainfesta.it/empoli",
+        "consultata": "2026-12-22"
       }
     ],
     "stato": "pubblicato",
@@ -714066,6 +712182,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-alba-cn-fabio-concato-in-concerto-altro-di-me-tour",
         "consultata": "2026-12-20"
+      },
+      {
+        "nome": "cheventi.it: Alba",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/cuneo/alba",
+        "consultata": "2026-12-05"
       }
     ],
     "stato": "pubblicato",
@@ -716030,39 +714152,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "natale-all-ombra-della-torre-formia",
-    "titolo": "Natale all’ombra della Torre",
-    "categoria": "mostra",
-    "inizio": "2026-12-19",
-    "fine": "2026-12-27",
-    "luogo": "Torre di Mola – Sala Franco Miele, Archivio Storico",
-    "indirizzo": "Formia",
-    "cap": null,
-    "comune": "059008",
-    "frazione": null,
-    "lat": 41.28458,
-    "lon": 13.6279,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra natalizia situata nel Borgo di Mola che unisce storia, arte e tradizioni. L'evento, ospitato nell'Archivio Storico, è un'occasione per riscoprire i luoghi e le radici locali nella magica atmosfera del Natale.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Pro Loco Città di Formia",
-    "fonti": [
-      {
-        "nome": "@prolococittadiformia",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhKmo7ziHga",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "secondo-percorso-guidato-e-giornata-conclusiva-della-mostra-formia",
     "titolo": "Secondo percorso guidato e giornata conclusiva della mostra",
     "categoria": "mostra",
@@ -717973,39 +716062,6 @@
         "nome": "cheventi.it: Firenze",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/regioni/toscana/firenze/firenze",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "morte-tua-vita-mea-anonima-g-r-bari",
-    "titolo": "Morte Tua, Vita Mea Anonima G.r.",
-    "categoria": "teatro",
-    "inizio": "2026-12-25",
-    "fine": "2027-01-06",
-    "luogo": "Teatro Anonimo (G.r.)",
-    "indirizzo": "Bari",
-    "cap": null,
-    "comune": "072006",
-    "frazione": null,
-    "lat": 41.10302,
-    "lon": 16.84576,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento teatrale a più date che si tiene dal 25 dicembre 2026 al 6 gennaio 2027. L'ora di inizio indicata è le 19:00. La pagina non specifica l'indirizzo preciso del teatro, ma indica il comune di Bari. Biglietti disponibili.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Bari",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/puglia/bari/bari",
         "consultata": "2026-12-21"
       }
     ],
@@ -720375,39 +718431,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "mostra-pinocchio-le-avventure-visive-di-un-burattino-livorno",
-    "titolo": "Mostra Pinocchio. Le avventure visive di un burattino",
-    "categoria": "mostra",
-    "inizio": "2026-12-22",
-    "fine": "2027-01-10",
-    "luogo": "Museo della Città",
-    "indirizzo": "Livorno",
-    "cap": null,
-    "comune": "049009",
-    "frazione": null,
-    "lat": 43.5221,
-    "lon": 10.34831,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra a tema Pinocchio al Museo della Città. L'esposizione prosegue fino al 10 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Livorno",
-    "fonti": [
-      {
-        "nome": "Ricerca web: Livorno",
-        "tipo": "aggregatore",
-        "url": "https://www.comune.livorno.it/it/eventi",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "officina-creativa-degli-elfi-natale-tralenuvole-ravenna",
     "titolo": "Officina Creativa degli Elfi | Natale Tralenuvole",
     "categoria": "bambini",
@@ -721532,39 +719555,6 @@
         "nome": "Ricerca web: Piacenza",
         "tipo": "aggregatore",
         "url": "https://vivipiacenza.it/weekend",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "santo-stefano-roc-live-visconti-piacenza",
-    "titolo": "SANTO STEFANO ROC! Live: Visconti",
-    "categoria": "concerto",
-    "inizio": "2026-12-26T22:00",
-    "fine": null,
-    "luogo": "Musici Per Caso",
-    "indirizzo": "Piazzale Marconi 32",
-    "cap": null,
-    "comune": "033032",
-    "frazione": null,
-    "lat": 45.04154,
-    "lon": 9.71813,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento musicale dal vivo con lo show del cantautore Visconti e l'apertura di Vnove, pensato per il pubblico di riferimento con un tono energico. L'ingresso è libero esclusivamente per chi possiede la tessera di iscrizione alla discoteca, che ha un costo di iscrizione indicato nell'annuncio.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Musici Per Caso",
-    "fonti": [
-      {
-        "nome": "Ricerca web: Piacenza",
-        "tipo": "aggregatore",
-        "url": "https://stayhappening.com/e/santo-stefano-roc-live-visconti-opening-vnove-%E2%80%A2-musicipercaso-piacenza-E2IT064RV8T",
         "consultata": "2026-12-21"
       }
     ],
@@ -723905,39 +721895,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "babbo-natale-il-musical-cremona",
-    "titolo": "Babbo Natale - Il Musical",
-    "categoria": "teatro",
-    "inizio": "2026-12-27T17:00",
-    "fine": null,
-    "luogo": "Arena Infinity 1",
-    "indirizzo": "Piazza Zelioli Lanzini, 1, 26100 Cremona",
-    "cap": null,
-    "comune": "019036",
-    "frazione": null,
-    "lat": 45.14092,
-    "lon": 10.02976,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo per famiglie che va in scena a fine dicembre. Il biglietto può essere acquistato online o alla biglietteria del teatro. Prezzo a partire da 28 euro.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca web: Cremona",
-        "tipo": "aggregatore",
-        "url": "https://www.comune.cremona.it/vivere-comune/eventi/babbo-natale",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "il-pipistrello-cremona",
     "titolo": "Il pipistrello",
     "categoria": "teatro",
@@ -724234,39 +722191,6 @@
         "nome": "Ricerca web: Pavia",
         "tipo": "aggregatore",
         "url": "https://mailticket.it/evento/56180/mami-christmas-edition",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "natale-zero-pare-imola-25-12",
-    "titolo": "Natale Zero Pare",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-12-25",
-    "fine": "2026-12-31",
-    "luogo": "Mercato Ortofrutticolo",
-    "indirizzo": "Viale Domenico Rivalta 10",
-    "cap": null,
-    "comune": "037032",
-    "frazione": null,
-    "lat": 44.38779,
-    "lon": 11.7161,
-    "coordinateApprossimate": true,
-    "descrizione": "Il Mercato Ortofrutticolo di Imola ospita il villaggio natalizio con concerti, spettacoli e street food. L'evento offre musica, intrattenimento e animazione per tutte le età durante la settimana delle festività.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca web: Imola",
-        "tipo": "aggregatore",
-        "url": "https://turismoimolese.cittametropolitana.bo.it/it/eventi/celebrazioni-ricorrenze/natale-zero-pare",
         "consultata": "2026-12-21"
       }
     ],
@@ -724907,171 +722831,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "repertorio-arte-a-palazzo-vasse-bologna-12-12",
-    "titolo": "REPERTORIO. Arte a Palazzo Vassé",
-    "categoria": "mostra",
-    "inizio": "2026-12-12",
-    "fine": "2027-01-06",
-    "luogo": "Palazzo Vassè Pietramellara",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Esposizione di oltre trenta opere, tra dipinti, sculture e oggetti d'arte, dal Quattrocento al Novecento, ospitata nel Palazzo Vassè Pietramellara. La mostra è aperta a tutti e non prevede un prezzo d'ingresso.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "antologica-presepi-e-opere-di-ivan-dimitrov-bologna",
-    "titolo": "Antologica - Presepi e opere di Ivan Dimitrov",
-    "categoria": "mostra",
-    "inizio": "2026-12-04",
-    "fine": "2027-01-06",
-    "luogo": "Sala Museale “Possati”- Complesso del Baraccano",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Esposizione di icone in terracotta, sculture, bronzi e dipinti, tra cui opere inedite di Ivan Dimitrov. La mostra è collocata nella Sala Museale “Possati” del Complesso del Baraccano e aperta al pubblico.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "i-close-my-eyes-and-see-a-flock-of-birds-bologna-21-12",
-    "titolo": "I close my eyes and see a flock of birds",
-    "categoria": "mostra",
-    "inizio": "2026-12-21",
-    "fine": "2027-01-06",
-    "luogo": "Palazzo Boncompagni",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra dell'artista Alice Zanin presso il Palazzo Boncompagni. L'evento presenta una serie di opere che esplorano la percezione visiva e il movimento.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "magnus-eroi-e-no-bologna",
-    "titolo": "Magnus: eroi e no",
-    "categoria": "mostra",
-    "inizio": "2026-03-29",
-    "fine": "2027-01-10",
-    "luogo": "Palazzo Fava. Palazzo delle Esposizioni",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra dedicata al maestro del fumetto italiano Magnus, in occasione del trentennale della sua scomparsa. Le opere sono esposte al Palazzo Fava, Palazzo delle Esposizioni, con ingresso libero.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "le-macchine-di-leonardo-da-vinci-genio-e-innovazione-bologna-18-12",
-    "titolo": "Le macchine di Leonardo da Vinci. Genio e innovazione",
-    "categoria": "mostra",
-    "inizio": "2026-12-18",
-    "fine": "2027-01-17",
-    "luogo": "Palazzo Pallavicini",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Esposizione di una trentina di macchine realizzate in legno e altri materiali, ispirate ai disegni originali di Leonardo da Vinci. La mostra si svolge al Palazzo Pallavicini ed è aperta al pubblico senza costi.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "uno-nessuno-e-centomila-incontro-massa",
     "titolo": "Uno, nessuno e centomila - Incontro",
     "categoria": "teatro",
@@ -725163,39 +722922,6 @@
         "nome": "Let's Go Gorizia (Comune di Gorizia)",
         "tipo": "ufficiale",
         "url": "https://letsgo.gorizia.it/events/sul-bordo-della-braida",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "incontrarsi-al-museo-di-bassano-bassano-del-grappa",
-    "titolo": "Incontrarsi al Museo di Bassano",
-    "categoria": "conferenza",
-    "inizio": "2026-11-07",
-    "fine": "2027-05-20",
-    "luogo": "Musei di Bassano del Grappa",
-    "indirizzo": "Bassano del Grappa",
-    "cap": null,
-    "comune": "024012",
-    "frazione": null,
-    "lat": 45.77409,
-    "lon": 11.70721,
-    "coordinateApprossimate": true,
-    "descrizione": "Ciclo di conferenze dedicate ai musei, alle mostre e ai restauri. L'iniziativa riprende a novembre 2026 e prosegue fino al maggio 2027, approfondendo gli aspetti tecnici e culturali della conservazione delle collezioni.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Musei Biblioteca Archivio di Bassano del Grappa",
-    "fonti": [
-      {
-        "nome": "Musei Biblioteca Archivio di Bassano del Grappa",
-        "tipo": "ufficiale",
-        "url": "https://www.museibassano.it/it/eventi",
         "consultata": "2026-12-22"
       }
     ],
@@ -728714,39 +726440,6 @@
         "nome": "cheventi.it: Fiumicino",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-emilio-stella-cantautore-live-a-santo-stefano-alle-22-fiumicino-rm",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "capolavori-quasi-mai-esposti-josef-albers-a-villa-panza-varese",
-    "titolo": "Capolavori quasi mai esposti: Josef Albers a Villa Panza",
-    "categoria": "mostra",
-    "inizio": "2026-12-22",
-    "fine": "2027-01-10",
-    "luogo": "Villa e Collezione Panza",
-    "indirizzo": "Varese",
-    "cap": null,
-    "comune": "012133",
-    "frazione": null,
-    "lat": 45.8243,
-    "lon": 8.81294,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra dedicata alla meditazione cromatica di Josef Albers. L'esposizione presenta capolavori dell'artista raramente visti al pubblico. La visita si svolge presso la Villa e Collezione Panza di Varese.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "la Prealpina",
-        "tipo": "stampa",
-        "url": "https://www.prealpina.it/sezioni/1150/agenda",
         "consultata": "2026-12-22"
       }
     ],
@@ -733783,39 +731476,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "empoli-citta-del-natale-2026-empoli",
-    "titolo": "Empoli Città del Natale 2026",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-11-14",
-    "fine": "2027-01-17",
-    "luogo": "Empoli",
-    "indirizzo": "Empoli",
-    "cap": null,
-    "comune": "048014",
-    "frazione": null,
-    "lat": 43.69853,
-    "lon": 10.94477,
-    "coordinateApprossimate": true,
-    "descrizione": "Manifestazione natalizia in corso che include mercatini, luminarie e spettacoli. Il programma si estende dal novembre 2026 a gennaio 2027. Le pagine collegata descrivono le attrazioni come il Ludicomix Village e il mercato del centro.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca web: Empoli",
-        "tipo": "aggregatore",
-        "url": "https://toscana.piazzainfesta.it/empoli",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "l-arte-si-fa-sentire-vercelli",
     "titolo": "L'arte si fa sentire",
     "categoria": "mostra",
@@ -734931,13 +732591,19 @@
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Cineteca di Bologna",
     "fonti": [
       {
         "nome": "Calendario del Comune di Bologna (culturabologna.it)",
         "tipo": "ufficiale",
         "url": "https://www.culturabologna.it/agenda",
         "consultata": "2026-12-22"
+      },
+      {
+        "nome": "Arte.it",
+        "tipo": "stampa",
+        "url": "https://www.arte.it/calendario-arte/bologna/2026/12/",
+        "consultata": "2026-11-30"
       }
     ],
     "stato": "pubblicato",
@@ -735890,39 +733556,6 @@
     },
     "prenotazione": null,
     "organizzatore": "Comune di Cascina",
-    "fonti": [
-      {
-        "nome": "Ricerca web: Cascina",
-        "tipo": "aggregatore",
-        "url": "https://www.comune.cascina.pi.it/index.php/it/eventi",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "mandarini-spicchi-di-scienza-cascina",
-    "titolo": "Mandarini Spicchi di Scienza",
-    "categoria": "bambini",
-    "inizio": "2026-12-28",
-    "fine": "2026-12-29",
-    "luogo": "Cascina",
-    "indirizzo": "Cascina",
-    "cap": null,
-    "comune": "050008",
-    "frazione": null,
-    "lat": 43.6642,
-    "lon": 10.49876,
-    "coordinateApprossimate": true,
-    "descrizione": "Iniziativa dedicata agli esperimenti scientifici e ai giochi per divertirsi, pensata per un pubblico che va dai 6 ai 106 anni. Si tratta di un evento di due giorni a fine dicembre.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
     "fonti": [
       {
         "nome": "Ricerca web: Cascina",
@@ -737588,6 +735221,12 @@
         "tipo": "aggregatore",
         "url": "https://www.apuliaticket.it/evento/fasano/presepe-vivente-pezze-di-greco-38a-edizione/43",
         "consultata": "2026-12-22"
+      },
+      {
+        "nome": "Viva la Puglia",
+        "tipo": "stampa",
+        "url": "https://vivalapuglia.it/eventi/presepe-vivente-a-pezze-di-greco",
+        "consultata": "2026-12-02"
       }
     ],
     "stato": "pubblicato",
@@ -738356,39 +735995,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "nde-obr-spoleto",
-    "titolo": "Nde Obr",
-    "categoria": "visita-guidata",
-    "inizio": "2027-01-09T14:00",
-    "fine": "2027-01-10T18:00",
-    "luogo": "Spoleto (PG)",
-    "indirizzo": "Spoleto",
-    "cap": null,
-    "comune": "054051",
-    "frazione": null,
-    "lat": 42.73743,
-    "lon": 12.70796,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento culturale in programma a Spoleto nel gennaio 2027. La pagina elenca l'evento senza fornire ulteriori dettagli sul programma specifico o sugli artisti coinvolti.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Spoleto",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/umbria/perugia/spoleto",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "minerali-in-fiera-minerali-cristalli-e-fossili-codevilla-voghera",
     "titolo": "Minerali in Fiera - Minerali, cristalli e fossili Codevilla",
     "categoria": "mostra",
@@ -738480,171 +736086,6 @@
         "nome": "cheventi.it: Carini",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-archeotrekking-nel-bosco-di-santa-venera-necropoli-grotte-e-antiche-chiesette-carini-pa",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "repertorio-arte-a-palazzo-vasse-bologna-04-12",
-    "titolo": "REPERTORIO. Arte a Palazzo Vassé",
-    "categoria": "mostra",
-    "inizio": "2026-12-04",
-    "fine": "2027-01-06",
-    "luogo": "Palazzo Vassè Pietramellara",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Esposizione di oltre trenta opere, tra dipinti, sculture e oggetti d'arte dal Quattrocento al Novecento, ospitata al Palazzo Vassè Pietramellara. La mostra è aperta dal 4 dicembre 2026 al 6 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "antologica-presepi-e-opere-di-ivan-dimitrov-bologna-01-12",
-    "titolo": "Antologica - Presepi e opere di Ivan Dimitrov",
-    "categoria": "mostra",
-    "inizio": "2026-12-01",
-    "fine": "2027-01-09",
-    "luogo": "Sala Museale “Possati”- Complesso del Baraccano",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Esposizione delle iconiche Natività in terracotta, sculture, bronzi e dipinti di Ivan Dimitrov nella Sala Museale “Possati” del Complesso del Baraccano. Aperta dal 1 dicembre 2026 al 9 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "magnus-eroi-e-no-bologna-11-12",
-    "titolo": "Magnus: eroi e no",
-    "categoria": "mostra",
-    "inizio": "2026-12-11",
-    "fine": "2027-01-10",
-    "luogo": "Palazzo Fava. Palazzo delle Esposizioni",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra dedicata al fumettista Magnus, organizzata al Palazzo Fava, Palazzo delle Esposizioni. L'esposizione è prevista dal 11 dicembre 2026 al 10 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "statuette-presepi-storici-della-tradizione-bolognese-bologna-29-03",
-    "titolo": "Statuette. Presepi storici della tradizione bolognese",
-    "categoria": "mostra",
-    "inizio": "2026-03-29",
-    "fine": "2027-01-10",
-    "luogo": "Casa Saraceni",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Esposizione di statuette da presepio dei secoli XVIII-XIX, allestita nella Casa Saraceni. La mostra è aperta dal 29 marzo 2026 al 10 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "viva-varda-il-cinema-e-donna-bologna-10-12",
-    "titolo": "VIVA VARDA! Il cinema è donna",
-    "categoria": "mostra",
-    "inizio": "2026-12-10",
-    "fine": "2027-01-10",
-    "luogo": "Galleria Modernissimo (ex Sottopasso di Piazza Re Enzo)",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra monografica dedicata al cinema femminile, ospitata nella Galleria Modernissimo (ex Sottopasso di Piazza Re Enzo). In corso dal 10 dicembre 2026 al 10 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
         "consultata": "2026-12-22"
       }
     ],
@@ -747531,39 +744972,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "voglio-tornare-negli-anni-90-r-capodanno-fondi-fondi",
-    "titolo": "Voglio Tornare Negli Anni 90 r – Capodanno – Fondi",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T23:00",
-    "fine": "2027-01-01T01:00",
-    "luogo": "Fondi",
-    "indirizzo": "Fondi",
-    "cap": null,
-    "comune": "059007",
-    "frazione": null,
-    "lat": 41.33594,
-    "lon": 13.40963,
-    "coordinateApprossimate": true,
-    "descrizione": "Appuntamento per il Capodanno a Fondi. L'evento, denominato 'Voglio Tornare Negli Anni 90 r', si svolge nella serata di San Silvestro con inizio alle 23:00 e conclusione alle 01:00 del giorno successivo.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca web: Fondi",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lazio/latina/fondi",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "cristiano-godano-il-suono-della-rabbia-francavilla-fontana",
     "titolo": "Cristiano Godano: Il Suono della Rabbia",
     "categoria": "concerto",
@@ -747995,39 +745403,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "villaland-il-capodanno-dei-bambini-villafranca-di-verona",
-    "titolo": "Villaland - Il Capodanno dei Bambini",
-    "categoria": "bambini",
-    "inizio": "2026-12-31T14:30",
-    "fine": "2026-12-31T18:00",
-    "luogo": "Villafranca di Verona",
-    "indirizzo": "Villafranca di Verona",
-    "cap": null,
-    "comune": "023096",
-    "frazione": null,
-    "lat": 45.35986,
-    "lon": 10.84986,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento rivolto ai bambini in occasione del Capodanno. Si svolge a Villafranca di Verona giovedì 31 dicembre 2026. La pagina elenca l'appuntamento nella sezione eventi per la città senza fornire ulteriori dettagli sul programma specifico.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Villafranca di Verona",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/veneto/verona/villafranca-di-verona",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "open-mic-jam-session-santa-maria-capua-vetere-28-12",
     "titolo": "Open Mic - Jam Session",
     "categoria": "concerto",
@@ -748079,13 +745454,19 @@
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Comune di Cinisello Balsamo – Natale a Cinisello",
     "fonti": [
       {
         "nome": "Comune di Cinisello Balsamo",
         "tipo": "ufficiale",
         "url": "https://www.comune.cinisello-balsamo.mi.it/spip.php?article40683",
         "consultata": "2026-12-23"
+      },
+      {
+        "nome": "Quindicinews – Natale 2026 a Cinisello Balsamo",
+        "tipo": "stampa",
+        "url": "https://quindicinews.it/2026/12/04/natale-2026-a-cinisello-balsamo-dallaccensione-dellalbero-alla-motobefana",
+        "consultata": "2026-12-14"
       }
     ],
     "stato": "pubblicato",
@@ -754079,39 +751460,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "luminarie-favole-di-luce-2026-2027-gaeta",
-    "titolo": "Luminarie Favole di Luce 2026-2027",
-    "categoria": "mostra",
-    "inizio": "2026-11-07",
-    "fine": "2027-01-10",
-    "luogo": "Centro storico, Corso Cavour, Lungomare Caboto",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "La rassegna delle luminarie Favole di Luce propone oltre 26 installazioni luminose distribuite tra il centro storico, il lungomare e piazze principali. Il percorso include Villa delle Sirene, Piazza XIX Maggio e Piazza della Libertà. L'inaugurazione si terrà il 7 novembre con lo spettacolo Armonie in movimento.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Gaeta",
-    "fonti": [
-      {
-        "nome": "Gaeta.it",
-        "tipo": "stampa",
-        "url": "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce",
-        "consultata": "2026-12-23"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-23",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "tour-di-galatina-e-presepe-in-pietra-galatina",
     "titolo": "Tour di Galatina e Presepe in pietra",
     "categoria": "visita-guidata",
@@ -755635,39 +752983,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "ci-sono-storie-nel-paesaggio-montevarchi",
-    "titolo": "Ci sono storie nel paesaggio",
-    "categoria": "mostra",
-    "inizio": "2026-12-05",
-    "fine": "2027-01-10",
-    "luogo": "Montevarchi",
-    "indirizzo": "Montevarchi",
-    "cap": null,
-    "comune": "051026",
-    "frazione": null,
-    "lat": 43.50066,
-    "lon": 11.55145,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra espositiva intitolata 'Ci sono storie nel paesaggio' aperta al pubblico a Montevarchi. L'evento si protrarrà fino al 10 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca web: Montevarchi",
-        "tipo": "aggregatore",
-        "url": "https://toscana.piazzainfesta.it/montevarchi",
-        "consultata": "2026-12-23"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-23",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "quella-notte-a-betlemme-montevarchi",
     "titolo": "Quella notte a Betlemme",
     "categoria": "teatro",
@@ -756819,6 +754134,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.rovato.bs.it/vivere-il-comune/eventi/evento-culturale/papa-il-mio-cavallo-e-ancora-morto",
         "consultata": "2026-12-24"
+      },
+      {
+        "nome": "Comune di Rovato",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rovato.bs.it/vivere-il-comune/eventi/evento-culturale/incontro-con-l-autore",
+        "consultata": "2026-11-08"
       }
     ],
     "stato": "pubblicato",
@@ -759938,39 +757259,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "manzoni-da-favola-roma-23-12",
-    "titolo": "Manzoni da Favola",
-    "categoria": "bambini",
-    "inizio": "2026-12-23",
-    "fine": "2027-01-01",
-    "luogo": "Teatro Manzoni",
-    "indirizzo": "via Monte Zebio 14",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Rassegna dedicata ai bambini della Manzoni da favola, in programma al Teatro Manzoni di Roma.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Cooperteatro 85 srl",
-    "fonti": [
-      {
-        "nome": "Teatro Manzoni",
-        "tipo": "ufficiale",
-        "url": "https://teatromanzoniroma.it/programma",
-        "consultata": "2026-12-24"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-24",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "uno-nessuno-e-centomila-massa",
     "titolo": "Uno, nessuno e centomila",
     "categoria": "teatro",
@@ -761152,6 +758440,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.castiglione-del-lago.pg.it/it/eventi/luci-sul-trasimeno-il-natale-delle-meraviglie-733589-733590-733592-733594-733595-733597-733599-733600-733601-733602-733603-733604-733605-733606-733607-733608-733609",
         "consultata": "2026-12-24"
+      },
+      {
+        "nome": "Lago Trasimeno Consorzio URAT",
+        "tipo": "aggregatore",
+        "url": "https://www.lagotrasimeno.net/it/eventi",
+        "consultata": "2026-11-04"
       }
     ],
     "stato": "pubblicato",
@@ -762710,6 +760004,12 @@
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhUuTO5h6Jj",
         "consultata": "2026-12-24"
+      },
+      {
+        "nome": "Frosinone Today (programma del Comune di Ceccano)",
+        "tipo": "stampa",
+        "url": "https://www.frosinonetoday.it/eventi/natale-a-ceccano-2026.html",
+        "consultata": "2026-12-09"
       }
     ],
     "stato": "pubblicato",
@@ -764076,7 +761376,7 @@
     "titolo": "Notte di Capodanno con L'Orchestra Italiana",
     "categoria": "concerto",
     "inizio": "2026-12-31T22:00",
-    "fine": null,
+    "fine": "2027-01-01T02:00",
     "luogo": "Piazza del Popolo",
     "indirizzo": "Piazza del Popolo",
     "cap": null,
@@ -764090,13 +761390,25 @@
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Comune di Latina",
     "fonti": [
       {
         "nome": "@comunedilatina",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/reel/DhNiTKXpLtT",
         "consultata": "2026-12-24"
+      },
+      {
+        "nome": "Il Caffè",
+        "tipo": "stampa",
+        "url": "https://ilcaffe.tv/articolo/267880/latina-si-illumina-per-natale-dal-28-novembre-luci-mercatini-spettacoli-e-una-ruota-panoramica-ancora-piu-grande",
+        "consultata": "2026-12-06"
+      },
+      {
+        "nome": "cheventi.it: Latina",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lazio/latina/latina",
+        "consultata": "2026-12-15"
       }
     ],
     "stato": "pubblicato",
@@ -770084,6 +767396,18 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-santo-stefano-roc-live-visconti-opening-vnove-musicipercaso-piacenza-pc",
         "consultata": "2026-12-25"
+      },
+      {
+        "nome": "Ricerca web: Piacenza",
+        "tipo": "aggregatore",
+        "url": "https://stayhappening.com/e/santo-stefano-roc-live-visconti-opening-vnove-%E2%80%A2-musicipercaso-piacenza-E2IT064RV8T",
+        "consultata": "2026-12-21"
+      },
+      {
+        "nome": "cheventi.it: Piacenza",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/emilia-romagna/piacenza/piacenza",
+        "consultata": "2026-12-17"
       }
     ],
     "stato": "pubblicato",
@@ -771056,39 +768380,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "villaggio-di-babbo-natale-gallarate-23-12",
-    "titolo": "Villaggio di Babbo Natale",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-12-23",
-    "fine": "2027-01-06",
-    "luogo": "Gallarate",
-    "indirizzo": "Gallarate",
-    "cap": null,
-    "comune": "012070",
-    "frazione": null,
-    "lat": 45.66305,
-    "lon": 8.7929,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento natalizio a Gallarate. La pagina indica la fascia oraria indicativa delle 13:00. Il periodo copre le festività di fine anno.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Gallarate",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lombardia/varese/gallarate",
-        "consultata": "2026-12-25"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-25",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "rovigo-xmas-run-2026-corsa-e-camminata-natalizia-rovigo-27-12",
     "titolo": "Rovigo Xmas Run 2026 – corsa e camminata natalizia",
     "categoria": "sport",
@@ -771685,39 +768976,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "max-pianta-tributo-a-renato-zero-marcon",
-    "titolo": "MAX PIANTA Tributo a Renato Zero",
-    "categoria": "concerto",
-    "inizio": "2026-12-26T21:45",
-    "fine": "2026-12-26T23:45",
-    "luogo": "Marcon",
-    "indirizzo": "Marcon",
-    "cap": null,
-    "comune": "027020",
-    "frazione": null,
-    "lat": 45.5516,
-    "lon": 12.32703,
-    "coordinateApprossimate": true,
-    "descrizione": "Secondo appuntamento per la data del 26 dicembre dedicato al tributo di Max Pianta a Renato Zero. La locandina indica un orario di inizio leggermente posteriore rispetto all'evento omologo.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca web: Marcon",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/veneto/venezia/marcon",
-        "consultata": "2026-12-25"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-25",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "pratomagno-trekking-dei-panettoni-viventi-reggello",
     "titolo": "Pratomagno trekking dei panettoni viventi",
     "categoria": "visita-guidata",
@@ -771907,39 +769165,6 @@
         "nome": "cheventi.it: Venaria Reale",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/regioni/piemonte/torino/venaria-reale",
-        "consultata": "2026-12-25"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-25",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "vog-christmas-castelfranco-veneto",
-    "titolo": "Vog Christmas",
-    "categoria": "concerto",
-    "inizio": "2026-12-25T22:30",
-    "fine": "2026-12-26T00:30",
-    "luogo": "Castelfranco Veneto",
-    "indirizzo": "Castelfranco Veneto",
-    "cap": null,
-    "comune": "026012",
-    "frazione": null,
-    "lat": 45.66695,
-    "lon": 11.93462,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento musicale con la partecipazione di Tommy Vee. La serata si svolge nella serata di Natale con inizio alle 22:30.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "cheventi.it: Castelfranco Veneto",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/veneto/treviso/castelfranco-veneto",
         "consultata": "2026-12-25"
       }
     ],
@@ -772436,39 +769661,6 @@
         "nome": "Ricerca web: Riva del Garda",
         "tipo": "aggregatore",
         "url": "https://www.trentinospettacoli.it/tag_eventi/cinema-riva-del-garda",
-        "consultata": "2026-12-25"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-25",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "le-grandi-maratone-di-natale-2026-lonigo",
-    "titolo": "Le Grandi Maratone Di Natale 2026",
-    "categoria": "concerto",
-    "inizio": "2026-12-25",
-    "fine": "2026-12-28",
-    "luogo": "Lonigo",
-    "indirizzo": "Lonigo",
-    "cap": null,
-    "comune": "024052",
-    "frazione": null,
-    "lat": 45.38572,
-    "lon": 11.383,
-    "coordinateApprossimate": true,
-    "descrizione": "Tre maratone di musica in programma a Lonigo per le festività natalizie. L'evento si svolge dal 25 al 28 dicembre 2026.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca web: Lonigo",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/veneto/vicenza/lonigo",
         "consultata": "2026-12-25"
       }
     ],
@@ -773107,40 +770299,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "il-villaggio-di-natale-pesaro-29-11",
-    "titolo": "il Villaggio di Natale",
-    "categoria": "mercatino",
-    "inizio": "2026-11-29T15:00",
-    "fine": "2027-01-03T22:00",
-    "luogo": "Azienda Agricola il Giardino dei Colori",
-    "indirizzo": "Via Domenico Guerrini, 25",
-    "cap": null,
-    "comune": "041044",
-    "frazione": null,
-    "lat": 43.87297,
-    "lon": 12.85592,
-    "coordinateApprossimate": true,
-    "descrizione": "Il Villaggio di Natale trasforma il Giardino dei Colori in un luogo incantato con luci, installazioni luminose, giochi, laboratori didattici e la Fabbrica dei Giocattoli. Babbo Natale, gli elfi e personaggi come il Grinch accolgono i visitatori, mentre i bambini possono partecipare a un percorso guidato con passaporto natalizio. Sono disponibili aree riscaldate per mangiare specialità natalizie. L'evento è aperto a famiglie e bambini, con ingresso a pagamento ma gratuito per i più piccoli, over 70 e persone con disabilità.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 8
-    },
-    "prenotazione": null,
-    "organizzatore": "Il Giardino dei Colori",
-    "fonti": [
-      {
-        "nome": "cheventi.it: Pesaro",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/eventi/2026-il-villaggio-di-natale-pesaro-pu-2",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "opter-ensemble-catanzaro",
     "titolo": "Opter Ensemble",
     "categoria": "concerto",
@@ -773200,6 +770358,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/lecce-fabio-concato-in-concerto-altro-di-me-tour-2027",
         "consultata": "2026-12-26"
+      },
+      {
+        "nome": "cheventi.it: Lecce",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/puglia/lecce/lecce",
+        "consultata": "2026-12-18"
       }
     ],
     "stato": "pubblicato",
@@ -773233,6 +770397,12 @@
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-luca-bono-lillusionista-alessandria-al",
         "consultata": "2026-12-26"
+      },
+      {
+        "nome": "cheventi.it: Alessandria",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/piemonte/alessandria/alessandria",
+        "consultata": "2026-12-13"
       }
     ],
     "stato": "pubblicato",
@@ -773571,44 +770741,11 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "raf-in-concerto-reggio-di-calabria",
-    "titolo": "Raf in concerto",
-    "categoria": "concerto",
-    "inizio": "2027-01-05",
-    "fine": null,
-    "luogo": "Reggio di Calabria",
-    "indirizzo": "Reggio di Calabria",
-    "cap": null,
-    "comune": "080063",
-    "frazione": null,
-    "lat": 38.11279,
-    "lon": 15.71818,
-    "coordinateApprossimate": true,
-    "descrizione": "Raf sarà ospite di un concerto a Reggio Calabria alla vigilia dell'Epifania. L'evento, definito come una grande occasione per la musica, si svolgerà in una location non specificata nella pagina ma con sede nella città.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "CityNow",
-        "tipo": "stampa",
-        "url": "https://www.citynow.it/eventi",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "spettacoli-di-burattini-a-palazzo-pepoli-bologna-21-12",
-    "titolo": "Spettacoli di burattini a Palazzo Pepoli",
+    "titolo": "Il magico volo della Befana: burattini a Palazzo Pepoli",
     "categoria": "teatro",
-    "inizio": "2026-12-21",
-    "fine": "2027-01-06",
+    "inizio": "2027-01-06T16:00",
+    "fine": "2027-01-06T18:15",
     "luogo": "Palazzo Pepoli. Museo della Storia di Bologna",
     "indirizzo": "Bologna",
     "cap": null,
@@ -773617,75 +770754,10 @@
     "lat": 44.49802,
     "lon": 11.3333,
     "coordinateApprossimate": true,
-    "descrizione": "Rassegna che presenta il repertorio classico dei burattini della scuola bolognese. L'iniziativa si svolge nel periodo che va dal 21 dicembre 2026 al 6 gennaio 2027.",
+    "descrizione": "Fagiolino e Sganapino incontrano la Befana nello spettacolo di burattini bolognesi del 6 gennaio, nella Sala della Cultura del Museo della Storia di Bologna. Due repliche, alle 16 e alle 17.30, di 45 minuti l'una, consigliate dai 4-5 anni. Il biglietto intero costa 10 euro, il ridotto 8, e comprende l'ingresso al museo: serve la prenotazione online.",
     "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "ed-io-che-sono-bologna-12-12",
-    "titolo": "Ed io che sono?",
-    "categoria": "mostra",
-    "inizio": "2026-12-12",
-    "fine": "2027-01-06",
-    "luogo": "luoghi vari",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Inaugurazione prevista per il lunedì 21 dicembre alle ore 19.00. L'evento è programmato dal 12 dicembre 2026 al 6 gennaio 2027 in luoghi vari.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
-        "tipo": "ufficiale",
-        "url": "https://www.culturabologna.it/agenda",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "i-close-my-eyes-and-see-a-flock-of-birds-bologna-01-12",
-    "titolo": "I close my eyes and see a flock of birds",
-    "categoria": "mostra",
-    "inizio": "2026-12-01",
-    "fine": "2027-01-09",
-    "luogo": "Palazzo Boncompagni",
-    "indirizzo": "Bologna",
-    "cap": null,
-    "comune": "037006",
-    "frazione": null,
-    "lat": 44.49802,
-    "lon": 11.3333,
-    "coordinateApprossimate": true,
-    "descrizione": "Mostra personale di Alice Zanin. L'esposizione è aperta al pubblico dal 1 dicembre 2026 al 9 gennaio 2027.",
-    "prezzo": {
-      "tipo": "non-indicato"
+      "tipo": "euro",
+      "importo": 10
     },
     "prenotazione": null,
     "organizzatore": null,
@@ -774861,10 +771933,10 @@
   },
   {
     "slug": "un-teatro-da-favola-roma-23-12",
-    "titolo": "un teatro da favola",
+    "titolo": "Un teatro da favola",
     "categoria": "teatro",
-    "inizio": "2026-12-23",
-    "fine": "2027-01-01",
+    "inizio": "2026-09-19",
+    "fine": "2027-03-07",
     "luogo": "Teatro Manzoni",
     "indirizzo": "via Monte Zebio 14",
     "cap": null,
@@ -774873,7 +771945,7 @@
     "lat": 41.88539,
     "lon": 12.46072,
     "coordinateApprossimate": true,
-    "descrizione": "Rassegna teatrale dedicata al periodo festivo. Lo spettacolo si svolge nel periodo natalizio presso la sede del teatro in via Monte Zebio. L'evento è parte del programma del cartellone invernale.",
+    "descrizione": "Rassegna di spettacoli per famiglie del Teatro Manzoni di Roma, a cura di Pietro Clementi, il sabato e la domenica dal 19 settembre 2026 al 7 marzo 2027. I titoli e gli orari di ogni fine settimana sono nel programma del teatro.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -776468,39 +773540,6 @@
         "nome": "@comunedicaorle",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhSQYUTDTSq",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "caorle-christmas-time-caorle",
-    "titolo": "Caorle Christmas Time",
-    "categoria": "mercatino",
-    "inizio": "2026-12-23",
-    "fine": "2027-01-06",
-    "luogo": "Caorle",
-    "indirizzo": "Caorle",
-    "cap": null,
-    "comune": "027005",
-    "frazione": null,
-    "lat": 45.63963,
-    "lon": 12.87008,
-    "coordinateApprossimate": true,
-    "descrizione": "Festa di Natale che prevede l'accensione delle luci nelle calli, la presenza di mercatini e attrazioni nei pressi del mare. L'evento è accessibile ogni giorno dalle 10:00 alle 20:00, comprese le date del 25 dicembre e del 1° gennaio. Il programma include iniziative dedicate alle feste e alla passeggiata nel centro storico illuminato.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "@comunedicaorle",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhQbp2piTAu",
         "consultata": "2026-12-26"
       }
     ],
@@ -779673,39 +776712,6 @@
         "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
         "tipo": "ufficiale",
         "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "funtastic-christmas-park-olgiate-olona",
-    "titolo": "Funtastic! Christmas Park",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-11-21",
-    "fine": "2027-01-06",
-    "luogo": "Olgiate Olona",
-    "indirizzo": "Olgiate Olona",
-    "cap": null,
-    "comune": "012108",
-    "frazione": null,
-    "lat": 45.62986,
-    "lon": 8.87752,
-    "coordinateApprossimate": true,
-    "descrizione": "Grande villaggio natalizio con attrazioni, spettacoli, giostre e pattinaggio sul ghiaccio. Include l'incontro con Babbo Natale. Aperto a tutte le famiglie.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Comune di Olgiate Olona",
-        "tipo": "ufficiale",
-        "url": "https://comune.olgiateolona.va.it/eventi",
         "consultata": "2026-12-26"
       }
     ],
@@ -784574,72 +781580,6 @@
         "nome": "Comune di Brescia",
         "tipo": "ufficiale",
         "url": "https://www.comune.brescia.it/it/eventi/cavallerizza-100-autori-2521631-2521704",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "una-storia-di-altri-alfabeti-brescia-22-12",
-    "titolo": "Una storia di Altri Alfabeti",
-    "categoria": "mostra",
-    "inizio": "2026-12-22T10:00",
-    "fine": "2026-12-27T17:15",
-    "luogo": "Museo di Santa Giulia",
-    "indirizzo": "Via dei Musei, 81/b",
-    "cap": null,
-    "comune": "017029",
-    "frazione": null,
-    "lat": 45.53256,
-    "lon": 10.22562,
-    "coordinateApprossimate": true,
-    "descrizione": "Prima monografica site-specific dedicata a Franca Ghitti, artista della plastica contemporanea. Le sue opere, provenienti da archivi e collezioni, sono proposte in dialogo con le testimonianze storiche del monastero di San Salvatore e Santa Giulia, intrecciando scultura, pittura e architettura con il percorso permanente del museo.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Comune di Brescia",
-        "tipo": "ufficiale",
-        "url": "https://www.comune.brescia.it/it/eventi/una-storia-di-altri-alfabeti-2516594-2521633",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "la-grande-saggezza-brescia-22-12",
-    "titolo": "La grande saggezza",
-    "categoria": "mostra",
-    "inizio": "2026-12-22T10:00",
-    "fine": "2026-12-27T17:15",
-    "luogo": "Grande Miglio del Castello",
-    "indirizzo": "Via del Castello, 9",
-    "cap": null,
-    "comune": "017029",
-    "frazione": null,
-    "lat": 45.53256,
-    "lon": 10.22562,
-    "coordinateApprossimate": true,
-    "descrizione": "Retrospettiva personale di Cristina Mittermeier, fotografa e ambientalista, che presenta oltre 80 scatti. La mostra celebra la bellezza del pianeta e la sua fauna selvatica, invitando il pubblico a riconoscere nella natura un patrimonio di conoscenze costruito in milioni di anni di evoluzione.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Comune di Brescia",
-        "tipo": "ufficiale",
-        "url": "https://www.comune.brescia.it/it/eventi/la-grande-saggezza-2521634",
         "consultata": "2026-12-26"
       }
     ],

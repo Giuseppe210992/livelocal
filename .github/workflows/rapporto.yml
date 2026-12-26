@@ -34,7 +34,7 @@ jobs:
           git config user.email "livelocal-bot@users.noreply.github.com"
           for i in 1 2 3 4; do
             git fetch -q origin main && git reset -q --hard origin/main
-            node scripts/unisci-doppioni.mjs --applica | tail -3
+            node scripts/unisci-doppioni.mjs --attivi --applica | tail -3
             node scripts/non-eventi.mjs --applica | tail -3
             if git diff --quiet; then echo "Nessun doppione da unire."; exit 0; fi
             git add src/data/eventi.json src/data/reindirizzamenti.json
