@@ -4,18 +4,28 @@ Obiettivo (richiesta di Giuseppe del 6/12/2026): il sito deve andare avanti da s
 
 ## Cosa gira già da solo (GitHub Actions, nessun token di Claude)
 
-| Lavoro | Action | Quando |
+Dal 26/12/2026 comanda la **Regia** (`regia.yml` + `scripts/regia.mjs`). Prima ogni ricerca aveva il suo orario, ma GitHub ne saltava la maggior parte
+e i giri si cancellavano a vicenda (quello dei locali era fermo da 44 ore). Ora la Regia guarda da quanto tempo ogni giro non lavora e fa partire
+quello più in ritardo; ogni giro, quando finisce, la richiama. Le ricerche stanno in una fila unica e nessuna viene più cancellata.
+
+| Lavoro | Action | Ogni quanto (impostazione) |
 |---|---|---|
-| Eventi dalle pagine note | `estrai-eventi.yml` | 4 volte al giorno |
-| Eventi dei comuni da 5.000 abitanti | `estrai-comuni.yml` | ogni 3 ore |
-| Eventi di locali **e degli account Instagram di enti e Pro Loco** (dal 6/12) | `estrai-locali.yml` | ogni 3 ore |
-| Portali e ricerca web gratuita | `estrai-ricerca.yml` | ogni ~6 ore |
-| Luoghi da visitare | `estrai-luoghi.yml` | secondo `ORE_LUOGHI` |
-| Posizione esatta dei luoghi (Nominatim) | `geocodifica.yml` | ogni 3 ore |
-| Link Instagram e scoperta di nuovi profili | `controlla-instagram.yml` | ogni ora |
-| Pubblicazione + IndexNow | `pubblica.yml` | a ogni modifica e ogni ora |
+| Eventi di locali e degli account Instagram di enti e Pro Loco | `estrai-locali.yml` | 3 ore (`ORE_LOCALI`) |
+| Eventi dei comuni da 5.000 abitanti | `estrai-comuni.yml` | 4 ore (`ORE_COMUNI`) |
+| Portali di eventi | `estrai-ricerca.yml` | 6 ore (`ORE_PORTALI`) |
+| Siti di biglietti, con la ricerca web | `estrai-biglietti.yml` | 8 ore (`ORE_BIGLIETTI`) |
+| Eventi dalle pagine note | `estrai-eventi.yml` | 8 ore (`ORE_FONTI`) |
+| Luoghi da visitare | `estrai-luoghi.yml` | 8 ore (`ORE_LUOGHI`) |
+| Biglietterie (Eventbrite) | `estrai-biglietterie.yml` | 12 ore (`ORE_BIGLIETTERIE`) |
+| Pagine Facebook (Apify) | `leggi-facebook.yml` | 24 ore (`ORE_FACEBOOK`) |
+| Posizione esatta dei luoghi (Nominatim) | `geocodifica.yml` | 6 ore |
+| **Pubblicazione** + avviso ai motori di ricerca | `pubblica.yml` | quando ci sono dati nuovi (al massimo ogni 25 minuti), **subito dopo mezzanotte**, e comunque ogni 3 ore |
 | Controllo del sito online | `controlla-online.yml` | dopo ogni pubblicazione e ogni giorno |
-| **Rapporto serale + avvisi di scadenza** (dal 6/12) | `rapporto.yml` | ogni sera, 20:13 circa |
+| Link Instagram e scoperta di nuovi profili | `controlla-instagram.yml` | ogni ora, quando GitHub lo concede |
+| Rapporto serale, avvisi di scadenza, doppioni e pulizia | `rapporto.yml` | ogni sera, 20:13 circa |
+
+Le frequenze scritte sopra sono quelle predefinite: valgono solo se la variabile del repository non dice altro. `ATTIVO=false` ferma le ricerche, non la pubblicazione.
+**Per vedere cosa sta facendo**: GitHub → Actions → «Regia» → ultima esecuzione: c'è l'elenco dei giri con «ultimo X ore fa». Con «Run workflow» e la casella «Solo prova» dice cosa farebbe senza avviare niente.
 
 Il rapporto arriva come commento sull'avviso GitHub «Rapporto giornaliero LiveLocal», quindi per email. Sostituisce il riepilogo serale che mandava Claude.
 

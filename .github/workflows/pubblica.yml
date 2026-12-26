@@ -36,9 +36,18 @@ jobs:
       - run: npm ci
       - id: pages
         uses: actions/configure-pages@v5
+      # Le anteprime degli eventi già disegnate si riusano: ridisegnarle tutte prendeva più di metà del tempo.
+      - uses: actions/cache@v4
+        with:
+          path: .cache/immagini
+          key: immagini-${{ github.run_id }}
+          restore-keys: immagini-
       - name: Costruisci il sito e fai i controlli
-        run: npm run build
+        run: |
+          npm run build
+          find .cache/immagini -type f -mmin +120 -delete   # via quelle degli eventi finiti
         env:
+          CACHE_IMMAGINI: .cache/immagini
           # Indirizzo e sottocartella li dà GitHub Pages (es. https://giuseppe210992.github.io + /livelocal).
           # Con un dominio proprio (es. livelocal.it) diventeranno https://livelocal.it e niente sottocartella, da soli.
           SITE_URL: ${{ steps.pages.outputs.origin }}

@@ -56,10 +56,10 @@ async function avvia(env, cmd, quantiGrezzo) {
 // Il token deve avere il permesso «Variables: lettura e scrittura» sul repository.
 const IMPOSTAZIONI = {
   ATTIVO: { tipo: 'bool', predefinito: 'true', desc: 'true = ricerche programmate attive, false = sospese (restano possibili gli avvii a mano)' },
-  ORE_COMUNI: { min: 1, max: 24, predefinito: '3', desc: 'ogni quante ore parte il giro dei comuni' },
+  ORE_COMUNI: { min: 1, max: 24, predefinito: '4', desc: 'ogni quante ore parte il giro dei comuni' },
   ORE_LOCALI: { min: 1, max: 24, predefinito: '3', desc: 'ogni quante ore parte il giro dei locali (pub, bar, club)' },
-  ORE_LUOGHI: { min: 1, max: 24, predefinito: '6', desc: 'ogni quante ore parte la lettura dei luoghi da visitare (musei, aree archeologiche, castelli)' },
-  ORE_FONTI: { min: 1, max: 24, predefinito: '6', desc: 'ogni quante ore parte la rilettura delle pagine fisse (teatri, musei, Comuni)' },
+  ORE_LUOGHI: { min: 1, max: 24, predefinito: '8', desc: 'ogni quante ore parte la lettura dei luoghi da visitare (musei, aree archeologiche, castelli)' },
+  ORE_FONTI: { min: 1, max: 24, predefinito: '8', desc: 'ogni quante ore parte la rilettura delle pagine fisse (teatri, musei, Comuni)' },
   COMUNI_PER_GIRO: { min: 10, max: 400, predefinito: '240', desc: 'quanti comuni per giro' },
   LOCALI_PER_GIRO: { min: 10, max: 200, predefinito: '80', desc: 'quanti locali per giro' },
   LUOGHI_PER_GIRO: { min: 5, max: 200, predefinito: '60', desc: 'quanti luoghi da visitare per giro' },

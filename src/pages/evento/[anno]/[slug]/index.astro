@@ -89,6 +89,10 @@ const titoloPagina = `${e.titolo} · ${dataCorta(e.inizio, e.fine)} | ${SITO.nom
           <svg viewBox="0 0 24 24" aria-hidden="true" class="icona-cuore"><path d="M12 20.5s-7.5-4.6-9.4-9.3C1.3 8 3.1 4.9 6.3 4.9c2 0 3.2 1.1 3.7 2.2.5-1.1 1.7-2.2 3.7-2.2 3.2 0 5 3.1 3.7 6.3-1.9 4.7-9.4 9.3-9.4 9.3Z"/></svg>
           <span data-testo-cuore>Salva nei preferiti</span>
         </button>
+        <a class="bottone bottone--whatsapp" href={`https://wa.me/?text=${encodeURIComponent(`${e.titolo}: ${quando}, ${e.luogo}, ${localita(e)} ${urlAssoluto(e.percorso)}`)}`} rel="noopener nofollow" target="_blank">
+          <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.3-4A8.2 8.2 0 1 1 8.4 19L4 20Z"/><path d="M9 9.2c0 3 2.8 5.8 5.8 5.8l1-1.7-2-1-1 .8a5 5 0 0 1-2-2l.8-1-1-2L9 9.2Z"/></svg>
+          Manda su WhatsApp
+        </a>
         <button type="button" class="bottone bottone--secondario richiede-js" data-condividi data-titolo={e.titolo} data-testo={`${maiuscola(quando)} a ${localita(e)}`} data-url={urlAssoluto(e.percorso)}>
           <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="2.6"/><circle cx="6" cy="12" r="2.6"/><circle cx="18" cy="19" r="2.6"/><path d="m8.3 10.8 7.4-4.4M8.3 13.2l7.4 4.4"/></svg>
           Condividi

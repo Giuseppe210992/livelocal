@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Briciole from '../../../components/Briciole.astro';
+import Condividi from '../../../components/Condividi.astro';
 import ElencoEventi from '../../../components/ElencoEventi.astro';
 import Pastiglia from '../../../components/Pastiglia.astro';
 import { percorsoRegione, percorsoProvincia, nomeProvincia, inRegione } from '../../../lib/luoghi';
@@ -18,7 +19,7 @@ const voci = [{ nome: r.nome, percorso: percorsoRegione(r) }];
 ---
 <Base
   titolo={`Eventi ${inRegione(r)}: weekend, gratis e calendario | ${SITO.nome}`}
-  descrizione={`Mostre, visite guidate, concerti, sagre e feste ${inRegione(r)}, divisi per provincia e comune. Calendario gratuito aggiornato ogni ora.`}
+  descrizione={`Mostre, visite guidate, concerti, sagre e feste ${inRegione(r)}, divisi per provincia e comune. Calendario gratuito aggiornato più volte al giorno.`}
   percorso={percorsoRegione(r)}
   jsonLd={[jsonLdBriciole(voci)]}
 >
@@ -31,6 +32,7 @@ const voci = [{ nome: r.nome, percorso: percorsoRegione(r) }];
         <Pastiglia nome={nomeProvincia(p)} percorso={percorsoProvincia(p)} conteggio={prossimi(eventiDellaProvincia(p)).length} />
       ))}
     </ul>
+    {prossimi(eventiDellaRegione(r)).length > 0 && <Condividi testo={`Eventi ${inRegione(r)}: ${prossimi(eventiDellaRegione(r)).length} in programma`} percorso={percorsoRegione(r)} />}
   </section>
   <ElencoEventi lista={eventiDellaRegione(r)} nomeLuogo={inRegione(r)} massimo={60} />
 </Base>

@@ -66,7 +66,7 @@ export const categorie: Categoria[] = categorieDati;
 
 /** Dopo questi giorni dalla fine, la pagina di un evento non si costruisce più (alleggerisce il sito: restano l'elenco dell'archivio e i dati grezzi). */
 export const GIORNI_ARCHIVIO = 7;
-const ORA = new Date(); // momento della costruzione del sito (si rigenera ogni ora)
+const ORA = new Date(); // momento della costruzione del sito (si rigenera più volte al giorno)
 
 function errore(e: Partial<EventoGrezzo>, messaggio: string): never {
   throw new Error(`[eventi.json] Evento "${e.titolo ?? e.slug ?? '?'}": ${messaggio}`);
@@ -201,18 +201,29 @@ export const prossimi = (lista: Evento[] = eventi) => lista.filter((e) => !e.con
 /** Eventi conclusi, dal più recente. Restano online come archivio. */
 export const passati = (lista: Evento[] = eventi) => lista.filter((e) => e.concluso).reverse();
 
-export const eventiDelComune = (c: Comune) => eventi.filter((e) => e.comune === c.codiceIstat);
+// Indici per zona, calcolati una volta sola: queste funzioni si chiamano migliaia di volte durante la costruzione.
+function indice(lista: Evento[], chiave: (e: Evento) => string): Map<string, Evento[]> {
+  const m = new Map<string, Evento[]>();
+  for (const e of lista) { const k = chiave(e); const v = m.get(k); if (v) v.push(e); else m.set(k, [e]); }
+  return m;
+}
+const perComune = indice(eventi, (e) => e.comune);
+const perProvincia = indice(eventi, (e) => e.provinciaDati.codiceIstat);
+const perRegione = indice(eventi, (e) => e.regioneDati.codiceIstat);
+const comuniInArchivio = new Set(archivio.map((e) => e.comune));
+
+export const eventiDelComune = (c: Comune) => perComune.get(c.codiceIstat) ?? [];
 
 /** Comuni che hanno una pagina: quelli con almeno un evento (anche passato) o con frazioni descritte. */
 export const comuniConPagina = (lista: Comune[]) =>
-  lista.filter((c) => c.frazioni.length > 0 || eventi.some((e) => e.comune === c.codiceIstat) || archivio.some((e) => e.comune === c.codiceIstat));
+  lista.filter((c) => c.frazioni.length > 0 || perComune.has(c.codiceIstat) || comuniInArchivio.has(c.codiceIstat));
 
 /** CAP per i dati strutturati: dell'evento, della frazione o del comune (può mancare). */
 export const capEvento = (e: Evento) => e.cap ?? e.frazioneDati?.cap ?? e.comuneDati.cap ?? null;
 export const eventiDellaFrazione = (c: Comune, f: Frazione) =>
-  eventi.filter((e) => e.comune === c.codiceIstat && e.frazione === f.slug);
-export const eventiDellaProvincia = (p: Provincia) => eventi.filter((e) => e.provinciaDati.codiceIstat === p.codiceIstat);
-export const eventiDellaRegione = (r: Regione) => eventi.filter((e) => e.regioneDati.codiceIstat === r.codiceIstat);
+  eventiDelComune(c).filter((e) => e.frazione === f.slug);
+export const eventiDellaProvincia = (p: Provincia) => perProvincia.get(p.codiceIstat) ?? [];
+export const eventiDellaRegione = (r: Regione) => perRegione.get(r.codiceIstat) ?? [];
 
 /** Regioni e province hanno una pagina solo quando c'è almeno un evento: niente pagine vuote per le 110 province d'Italia. */
 export const regioniConEventi = () => regioni.filter((r) => eventiDellaRegione(r).length > 0);

@@ -10,6 +10,7 @@ import { percorsoRegione, percorsoProvincia } from '../lib/luoghi';
 import { jsonLdSito, jsonLdOrganizzazione } from '../lib/jsonld';
 import { SITO, href } from '../lib/sito';
 import SchedaEvento from '../components/SchedaEvento.astro';
+import { temiAttivi, eventiDelTema } from '../lib/temi';
 
 // Solo le regioni con eventi, dalla più ricca.
 const regioniOrdinate = regioniConEventi().sort((a, b) => prossimi(eventiDellaRegione(b)).length - prossimi(eventiDellaRegione(a)).length);
@@ -27,6 +28,9 @@ const novita = eventi.filter((e) => e.indicizzabile).sort((a, b) => b.inserito.l
   <section class="apertura apertura--home">
     <h1>Cosa fare vicino a te</h1>
     <p class="apertura__testo">Eventi, mostre, concerti e sagre di tutta Italia, e i luoghi da visitare. Gratis, senza registrazione e senza tracciamento. Tocca «Vicino a me»: la posizione resta sul tuo telefono.</p>
+    <ul class="pastiglie pastiglie--scorri" aria-label="Raccolte">
+      {temiAttivi().map((t) => <li><a class:list={['pastiglia', { 'pastiglia--stagione': t.stagione }]} href={href(t.percorso)}>{t.nome} <small>{eventiDelTema(t).length.toLocaleString('it-IT')}</small></a></li>)}
+    </ul>
   </section>
 
   <CercaEventi />

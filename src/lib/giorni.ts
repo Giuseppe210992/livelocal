@@ -1,5 +1,5 @@
 // Pagine "Oggi", "Domani" e "Questo weekend".
-// Il sito si ricostruisce ogni ora, quindi "domani" è sempre il giorno dopo la costruzione (ora italiana).
+// Il sito si ricostruisce più volte al giorno e subito dopo mezzanotte (scripts/regia.mjs), quindi "domani" è sempre il giorno dopo la costruzione (ora italiana).
 // Chi chiede a un assistente "eventi di domani" trova così una pagina già pronta, senza JavaScript.
 
 import { eventi } from './eventi';

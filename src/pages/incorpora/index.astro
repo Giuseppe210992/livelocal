@@ -1,0 +1,45 @@
+---
+// Riquadro «Eventi vicino a…» da mettere nel proprio sito con un iframe (vedi /organizzatori/).
+// Parametri: nome, lat, lon, r (raggio in km: 10, 25, 50), n (quanti eventi: 3-12). Senza parametri mostra la zona di Minturno.
+// Niente cookie, niente tracciamento, nessun dato di chi guarda: scarica solo l'elenco pubblico degli eventi della zona.
+import { SITO, href, urlAssoluto } from '../../lib/sito';
+---
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{`Eventi vicini, riquadro da incorporare | ${SITO.nome}`}</title>
+    <meta name="description" content="Riquadro con i prossimi eventi vicino a un comune italiano, da mettere gratis nel proprio sito." />
+    <meta name="robots" content="noindex, follow" />
+    <link rel="canonical" href={urlAssoluto('/incorpora/')} />
+    <style is:global>
+      :root { --carta: #fff; --testo: #1b2430; --tenue: #5a6472; --bordo: #e7e1d7; --mare: #0b5e8a; --mare-tenue: #e5f0f6; color-scheme: light dark; }
+      @media (prefers-color-scheme: dark) { :root { --carta: #19212b; --testo: #e8edf2; --tenue: #a3aebb; --bordo: #2a3440; --mare: #6db9e8; --mare-tenue: #16303f; } }
+      * { box-sizing: border-box; }
+      body { margin: 0; font: 15px/1.4 system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; color: var(--testo); background: var(--carta); }
+      .riq { border: 1px solid var(--bordo); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; height: 100vh; }
+      h1 { font-size: 1.1rem; margin: 0 0 10px; line-height: 1.25; }
+      ul { list-style: none; margin: 0; padding: 0; flex: 1; min-height: 0; overflow-y: auto; }
+      li { border-top: 1px solid var(--bordo); }
+      li a { display: grid; grid-template-columns: 52px 1fr; gap: 12px; padding: 10px 0; color: inherit; text-decoration: none; }
+      li a:hover b, li a:focus-visible b { text-decoration: underline; }
+      .g { background: var(--mare-tenue); color: var(--mare); border-radius: 10px; text-align: center; padding: 6px 0; font-size: .72rem; font-weight: 700; text-transform: uppercase; line-height: 1.2; align-self: start; }
+      .g strong { display: block; font-size: 1.25rem; }
+      b { display: block; overflow-wrap: anywhere; }
+      small { color: var(--tenue); }
+      .piede { margin: 10px 0 0; padding-top: 10px; border-top: 1px solid var(--bordo); display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: .88rem; }
+      .piede a { color: var(--mare); font-weight: 700; }
+      .piede span { color: var(--tenue); }
+    </style>
+  </head>
+  <body>
+    <main class="riq" data-riq data-base={href('/')}>
+      <h1 data-titolo>Eventi vicino a Minturno</h1>
+      <ul data-lista><li><small>Carico gli eventi…</small></li></ul>
+      <p class="piede"><a data-tutti href={href('/')} target="_blank" rel="noopener">Vedi tutti gli eventi</a><span>da LiveLocal</span></p>
+    </main>
+    <noscript><p>Gli eventi si vedono su <a href={urlAssoluto('/')}>LiveLocal</a>.</p></noscript>
+    <script>import '../../scripts/incorpora.ts';</script>
+  </body>
+</html>

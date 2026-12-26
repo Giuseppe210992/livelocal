@@ -1,0 +1,15 @@
+---
+// Pulsante «Manda su WhatsApp» per elenchi e pagine di zona: è un semplice link (funziona anche senza JavaScript), più «Condividi» per le altre app.
+// Nessun codice di WhatsApp o di altri social nella pagina: niente tracciamento.
+import { urlAssoluto } from '../lib/sito';
+interface Props { testo: string; percorso: string }
+const { testo, percorso } = Astro.props;
+const url = urlAssoluto(percorso);
+---
+<p class="condividi">
+  <a class="bottone bottone--whatsapp" href={`https://wa.me/?text=${encodeURIComponent(`${testo} ${url}`)}`} rel="noopener nofollow" target="_blank">
+    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20l1.3-4A8.2 8.2 0 1 1 8.4 19L4 20Z"/><path d="M9 9.2c0 3 2.8 5.8 5.8 5.8l1-1.7-2-1-1 .8a5 5 0 0 1-2-2l.8-1-1-2L9 9.2Z"/></svg>
+    Manda su WhatsApp
+  </a>
+  <button type="button" class="bottone bottone--secondario richiede-js" data-condividi data-titolo={testo} data-testo={testo} data-url={url}>Condividi</button>
+</p>

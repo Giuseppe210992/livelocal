@@ -1,0 +1,83 @@
+---
+// Pagina per chi organizza eventi e per chi ha un sito (Pro Loco, Comuni, strutture ricettive): segnalare un evento e mettere gli eventi della zona nel proprio sito.
+import Base from '../../layouts/Base.astro';
+import { SITO, IMPOSTAZIONI, href, urlAssoluto } from '../../lib/sito';
+const email = IMPOSTAZIONI.emailContatto;
+const codice = (q: string, nome: string) => `<iframe src="${urlAssoluto('/incorpora/')}?${q}" title="Eventi vicino a ${nome}" width="100%" height="620" loading="lazy" style="border:0;max-width:480px"></iframe>`;
+const esempio = 'nome=Minturno&lat=41.2665&lon=13.7439&r=25&n=6';
+---
+<Base
+  titolo={`Per Pro Loco, Comuni e strutture: gli eventi sul tuo sito | ${SITO.nome}`}
+  descrizione="Pubblica gratis i tuoi eventi su LiveLocal e metti nel tuo sito un riquadro con gli eventi della zona, che si aggiorna da solo. Senza registrazione."
+  percorso="/organizzatori/"
+  senzaSponsor
+>
+  <section class="apertura">
+    <p class="apertura__sopra">Pro Loco, Comuni, associazioni, B&amp;B e hotel</p>
+    <h1>I tuoi eventi su LiveLocal, gli eventi della zona sul tuo sito</h1>
+    <p class="apertura__testo">È tutto gratis e senza registrazione. Il calendario è neutro: ci stanno gli eventi di tutti, piccoli e grandi.</p>
+  </section>
+
+  <h2>1. Fai conoscere il tuo evento</h2>
+  <p>Compila il modulo in due minuti dal telefono: titolo, data, luogo e poche righe. Ti chiamiamo per verificare e lo pubblichiamo, con il tuo nome come organizzatore e il collegamento alla tua pagina.</p>
+  <p><a class="bottone bottone--evento" href={href('/segnala/modulo/')}>Segnala un evento</a></p>
+  <p>Se il tuo Comune o la tua Pro Loco ha già una pagina «Eventi» pubblica, spesso la leggiamo in automatico: basta che ogni evento abbia <b>data, ora e luogo scritti nel testo</b>, non solo nell'immagine della locandina.</p>
+
+  <h2 id="riquadro">2. Metti gli eventi della zona nel tuo sito</h2>
+  <p>Un riquadro con i prossimi eventi vicino a te, che si aggiorna da solo. Utile per il sito della Pro Loco, del Comune, di un B&amp;B o di un hotel: chi arriva trova subito cosa fare. Non usa cookie e non raccoglie dati di chi visita il tuo sito.</p>
+  <form class="riquadro-modulo richiede-js" data-crea data-comuni={href('/comuni.json')} data-pagina={urlAssoluto('/incorpora/')} data-anteprima={href('/incorpora/')}>
+    <label>Il tuo comune <input type="text" list="org-comuni" value="Minturno (LT)" data-comune autocomplete="off" /></label>
+    <datalist id="org-comuni"></datalist>
+    <label>Distanza <select data-raggio><option value="10">10 km</option><option value="25" selected>25 km</option><option value="50">50 km</option></select></label>
+    <label>Quanti eventi <select data-quanti><option>3</option><option selected>6</option><option>9</option><option>12</option></select></label>
+  </form>
+  <p><label for="codice"><b>Codice da copiare</b> e incollare nella pagina del tuo sito (in WordPress: blocco «HTML personalizzato»):</label></p>
+  <textarea id="codice" class="codice" rows="5" readonly data-codice>{codice(esempio, 'Minturno')}</textarea>
+  <p><button type="button" class="bottone richiede-js" data-copia>Copia il codice</button></p>
+  <h3>Anteprima</h3>
+  <iframe data-vista src={href(`/incorpora/?${esempio}`)} title="Anteprima del riquadro con gli eventi vicini" width="100%" height="620" loading="lazy" style="border:0;max-width:480px"></iframe>
+
+  <h2>3. Usa i dati</h2>
+  <p>Sviluppi un'app, un portale turistico o un assistente? L'elenco completo è aperto: <a href={href('/eventi.json')}>JSON</a>, <a href={href('/eventi.ics')}>calendario</a> e <a href={href('/feed.xml')}>RSS</a>. Ti chiediamo solo di citare {SITO.nome} e di lasciare il collegamento alla fonte di ogni evento.</p>
+
+  <h2>Un evento è sbagliato o cambiato?</h2>
+  <p>Scrivi a <a href={`mailto:${email}`}>{email}</a> con il collegamento della pagina: lo correggiamo o lo togliamo.</p>
+</Base>
+<script>
+  type Luogo = [string, string, string, number, number];
+  const modulo = document.querySelector<HTMLFormElement>('[data-crea]');
+  if (modulo) {
+    const comune = modulo.querySelector<HTMLInputElement>('[data-comune]')!, raggio = modulo.querySelector<HTMLSelectElement>('[data-raggio]')!, quanti = modulo.querySelector<HTMLSelectElement>('[data-quanti]')!;
+    const codice = document.querySelector<HTMLTextAreaElement>('[data-codice]')!, vista = document.querySelector<HTMLIFrameElement>('[data-vista]')!, copia = document.querySelector<HTMLButtonElement>('[data-copia]')!;
+    const elenco = document.getElementById('org-comuni') as HTMLDataListElement;
+    let luoghi: Luogo[] = [];
+    const carica = async () => {
+      if (luoghi.length) return;
+      luoghi = (await (await fetch(modulo.dataset.comuni!)).json()).luoghi;
+    };
+    const norma = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s*\([a-z]{2}\)\s*$/, '').trim();
+    const suggerisci = async () => {
+      await carica();
+      const t = norma(comune.value);
+      elenco.replaceChildren(...(t.length < 2 ? [] : luoghi.filter((l) => norma(l[1]).startsWith(t)).slice(0, 12)).map((l) => { const o = document.createElement('option'); o.value = `${l[1]} (${l[2]})`; return o; }));
+    };
+    const aggiorna = async () => {
+      await carica();
+      const sigla = comune.value.match(/\(([A-Za-z]{2})\)\s*$/)?.[1]?.toUpperCase();
+      const l = luoghi.find((x) => norma(x[1]) === norma(comune.value) && (!sigla || x[2] === sigla));
+      if (!l) return;
+      const q = new URLSearchParams({ nome: l[1], lat: l[3].toFixed(4), lon: l[4].toFixed(4), r: raggio.value, n: quanti.value }).toString();
+      const pulito = l[1].replace(/"/g, '');
+      codice.value = `<iframe src="${modulo.dataset.pagina}?${q.replace(/&/g, '&amp;')}" title="Eventi vicino a ${pulito}" width="100%" height="620" loading="lazy" style="border:0;max-width:480px"></iframe>`;
+      vista.src = `${modulo.dataset.anteprima}?${q}`;
+    };
+    comune.addEventListener('focus', () => { if (comune.value === 'Minturno (LT)') comune.value = ''; });
+    comune.addEventListener('input', () => { void suggerisci(); });
+    for (const c of [comune, raggio, quanti]) c.addEventListener('change', () => { void aggiorna(); });
+    modulo.addEventListener('submit', (e) => { e.preventDefault(); void aggiorna(); });
+    copia.addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText(codice.value); copia.textContent = 'Copiato'; } catch { codice.select(); copia.textContent = 'Selezionato: tocca «Copia»'; }
+      setTimeout(() => { copia.textContent = 'Copia il codice'; }, 2500);
+    });
+  }
+</script>

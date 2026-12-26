@@ -1,10 +1,11 @@
 // Pagine «stabili» da far indicizzare (14/12/2026): regioni, province e comuni con abbastanza eventi nei prossimi 30 giorni.
 // Perché: una scheda evento vive pochi giorni, mentre Google visita il sito poche volte al giorno e spesso arriva quando
-// l'evento è già finito. Le pagine di regione, provincia e comune hanno un indirizzo che non cambia, si aggiornano ogni ora
+// l'evento è già finito. Le pagine di regione, provincia e comune hanno un indirizzo che non cambia, si aggiornano più volte al giorno
 // e rispondono alle ricerche più comuni («eventi a Piacenza», «cosa fare in provincia di Latina»).
 import { FASE, paginaIndicizzabile } from './indicizzazione';
 import { comuni, province, regioni, percorsoRegione, percorsoProvincia, percorsoComune } from './luoghi';
 import { eventi } from './eventi';
+import { TEMI, temiAttivi } from './temi';
 
 const GIORNI_HUB = 30;
 // Soglie alzate il 22/12/2026 (erano 5 e 3): meno pagine, ma con abbastanza eventi da essere utili a chi le apre.
@@ -32,5 +33,7 @@ export const HUB: Set<string> = new Set(FASE < 2 ? [] : [
   ...comuni.filter((c) => (perComune.get(c.codiceIstat) ?? 0) >= (c.provincia === PROVINCIA_PILOTA ? MINIMO_COMUNE_PILOTA : MINIMO_COMUNE)).map(percorsoComune),
 ]);
 
-/** Pagina non-evento da far indicizzare: principali della fase, oppure pagina stabile con abbastanza eventi. */
-export const indicizzabile = (percorso: string) => paginaIndicizzabile(percorso) || HUB.has(percorso);
+const temi = new Set(TEMI.map((t) => t.percorso));
+const accesi = new Set(temiAttivi().map((t) => t.percorso));
+/** Pagina non-evento da far indicizzare: principali della fase, raccolta per tema accesa, oppure pagina stabile con abbastanza eventi. */
+export const indicizzabile = (percorso: string) => (temi.has(percorso) ? accesi.has(percorso) : paginaIndicizzabile(percorso) || HUB.has(percorso));

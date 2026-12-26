@@ -9,7 +9,8 @@ import dati from '../data/indicizzazione.json';
 
 export const FASE: number = dati.fase;
 // «Chi siamo» è nella fase 1 perché dice chi gestisce il sito e come si controllano i dati: è un segnale di fiducia.
-export const PAGINE_PRINCIPALI = ['/', '/oggi/', '/domani/', '/weekend/', '/luoghi/', '/chi-siamo/', '/natale/', '/categoria/mercatino/', '/categoria/sagra/'];
+export const PAGINE_PRINCIPALI = ['/', '/oggi/', '/domani/', '/weekend/', '/luoghi/', '/chi-siamo/', '/organizzatori/'];
+// Le raccolte per tema (Capodanno, Natale, concerti…) entrano nell'indice da sole quando hanno abbastanza eventi: vedi src/lib/temi.ts e hub.ts.
 /**
  * Giorni di anticipo con cui un evento entra nell'indice (0 = nessun evento).
  * Fino al 22/12/2026 la fase 2 usava 7 giorni: troppo pochi, perché Google visita poche pagine al giorno e arrivava a evento finito.

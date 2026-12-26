@@ -3,6 +3,7 @@
 import { SITO, IMPOSTAZIONI, href, urlAssoluto } from '../lib/sito';
 import '../styles/globale.css';
 import { indicizzabile } from '../lib/hub';
+import { percorsoAnteprima } from '../lib/anteprime';
 import SpazioSponsor from '../components/SpazioSponsor.astro';
 
 interface Props {
@@ -13,13 +14,13 @@ interface Props {
   tipoOg?: 'website' | 'article';
   senzaSponsor?: boolean;  // non mostrare la barra sponsor (pagine che hanno già il loro riquadro, mappe, moduli)
   noindex?: boolean;       // pagina online ma da non far indicizzare (es. evento lontano nel tempo o concluso)
-  immagine?: string;       // percorso dell'immagine per le anteprime (se manca: quella del sito)
+  immagine?: string;       // percorso dell'immagine per le anteprime (se manca: quella della pagina di elenco, se c'è, o quella del sito)
 }
 
-const { titolo, descrizione, percorso, jsonLd = [], tipoOg = 'website', noindex = false, senzaSponsor = false, immagine = '/condivisione.png' } = Astro.props;
+const { titolo, descrizione, percorso, jsonLd = [], tipoOg = 'website', noindex = false, senzaSponsor = false, immagine = percorsoAnteprima(percorso) ?? '/condivisione.png' } = Astro.props;
 const canonico = urlAssoluto(percorso);
 // Le pagine evento decidono da sole (noindex); per le altre conta la fase di indicizzazione (src/lib/indicizzazione.ts).
-const SENZA_BARRA = ['/', '/luoghi/', '/mappa/', '/vicino-a-me/', '/luoghi/mappa/', '/luoghi/europa/', '/sponsor/', '/segnala/', '/segnala/modulo/', '/privacy/'];
+const SENZA_BARRA = ['/', '/luoghi/', '/mappa/', '/vicino-a-me/', '/luoghi/mappa/', '/luoghi/europa/', '/sponsor/', '/segnala/', '/segnala/modulo/', '/privacy/', '/organizzatori/'];
 const barraSponsor = !senzaSponsor && !SENZA_BARRA.includes(percorso);
 const nascondi = noindex || (!percorso.startsWith('/evento/') && !indicizzabile(percorso));
 const immagineOg = urlAssoluto(immagine);
@@ -38,6 +39,8 @@ const immagineOg = urlAssoluto(immagine);
     <meta name="theme-color" content="#0b5e8a" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#11161d" media="(prefers-color-scheme: dark)" />
     <link rel="icon" href={href('/favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={href('/icone/icona-180.png')} />
+    <link rel="manifest" href={href('/manifest.webmanifest')} />
     <link rel="alternate" type="application/rss+xml" title={`${SITO.nome} – nuovi eventi`} href={href('/feed.xml')} />
     <link rel="alternate" type="application/json" title="Eventi in formato JSON" href={href('/eventi.json')} />
 
@@ -113,6 +116,7 @@ const immagineOg = urlAssoluto(immagine);
         <p class="piede__dati">
           <a href={href('/luoghi/')}>Luoghi da visitare</a>{' · '}
           <a href={href('/segnala/')}>Segnala un evento</a>{' · '}
+          <a href={href('/organizzatori/')}>Per chi organizza</a>{' · '}
           <a href={href('/sponsor/')}>Pubblicità</a>{' · '}
           <a href={href('/chi-siamo/')}>Chi siamo</a>{' · '}
           <a href={href('/privacy/')}>Privacy</a>

@@ -10,6 +10,7 @@
 // Il testo degli eventi resta quello del file: i dati vanno prima verificati sulla pagina della fonte.
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync } from 'node:fs';
+import { NON_EVENTO, sistemaOrari } from './non-eventi.mjs';
 import { basename } from 'node:path';
 
 const args = process.argv.slice(2);
@@ -103,8 +104,8 @@ lettura: for (const c of lette) {
   const comune = comuniPerNome.get(norm(c.comune) + '|' + (c.provincia ?? '').toLowerCase().trim()) ?? (vuoto(c.provincia) ? comuniPerNome.get(norm(c.comune) + '|') : null);
   if (!comune) err.push(vuoto(c.provincia) ? 'comune ambiguo o sconosciuto (scrivi anche la sigla di provincia)' : 'comune non trovato: ' + c.comune + ' (' + c.provincia + ')');
 
-  const inizio = convertiData(c.inizio);
-  const fine = vuoto(c.fine) ? null : convertiData(c.fine);
+  const { inizio, fine } = sistemaOrari(convertiData(c.inizio), vuoto(c.fine) ? null : convertiData(c.fine)); // «00:00» = ora non indicata
+  if (NON_EVENTO.test(c.titolo)) err.push('non è un evento a cui andare (elenco, atto del Comune, abbonamento…)');
   if (!inizio) err.push('inizio non valido (serve AAAA-MM-GG oppure AAAA-MM-GG HH:MM): ' + c.inizio);
   if (!vuoto(c.fine) && !fine) err.push('fine non valida: ' + c.fine);
   if (inizio) {

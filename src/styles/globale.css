@@ -110,6 +110,9 @@ main { padding-top: 20px; padding-bottom: 40px; }
 }
 .pastiglia small { color: var(--tenue); font-weight: 500; }
 a.pastiglia:hover { border-color: var(--mare); }
+.pastiglia--stagione { background: var(--sole-tenue); border-color: transparent; }
+/* Sul telefono le raccolte della home stanno su una riga che si scorre con il dito */
+@media (max-width: 640px) { .pastiglie--scorri { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; } .pastiglie--scorri .pastiglia { white-space: nowrap; } }
 
 /* Elenco eventi */
 .elenco { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
@@ -166,6 +169,14 @@ a.pastiglia:hover { border-color: var(--mare); }
 .bottone--secondario { background: transparent; color: var(--mare); }
 .bottone--evento { background: var(--cta); border-color: var(--cta); color: var(--cta-testo); }
 .scorciatoie .bottone--evento { grid-column: 1 / -1; }
+.bottone--whatsapp { background: #0f7a4a; border-color: #0f7a4a; color: #fff; }
+.condividi { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+.condividi .bottone { font: inherit; font-weight: 700; cursor: pointer; }
+/* Modulo per creare il riquadro da incorporare (/organizzatori/) */
+.riquadro-modulo { flex-wrap: wrap; gap: 12px; margin: 14px 0; }
+.riquadro-modulo label { display: grid; gap: 4px; font-weight: 600; font-size: .92rem; }
+.riquadro-modulo input, .riquadro-modulo select, .codice { font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--bordo); border-radius: 10px; background: var(--carta); color: var(--testo); min-height: 46px; }
+.codice { width: 100%; font-family: ui-monospace, monospace; font-size: 13px; resize: vertical; }
 /* Invito a segnalare un evento, in fondo a liste e pagine evento */
 .invito { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; background: var(--sole-tenue); border-radius: var(--raggio); padding: 14px 16px; margin: 28px 0 6px; }
 .invito p { margin: 0; flex: 1 1 220px; }

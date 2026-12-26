@@ -4,6 +4,7 @@ import { eventi, eventiDelComune, eventiDellaFrazione, eventiDellaProvincia, eve
 import type { Evento } from './eventi';
 import { province, comuni, percorsoRegione, percorsoProvincia, percorsoComune, percorsoFrazione } from './luoghi';
 import { indicizzabile } from './hub';
+import { TEMI, eventiDelTema } from './temi';
 import { luoghi, regioniConLuoghi, provinceConLuoghi, percorsoZona } from './luoghiDaVisitare';
 
 export interface VocePagina { percorso: string; lastmod?: string }
@@ -18,10 +19,10 @@ export function gruppo(nome: NomeSitemap): VocePagina[] {
 }
 function tutte(nome: NomeSitemap): VocePagina[] {
   if (nome === 'principali') return [
-    { percorso: '/', lastmod: ultima(eventi) }, { percorso: '/oggi/' }, { percorso: '/domani/' }, { percorso: '/weekend/' }, { percorso: '/natale/' }, { percorso: '/categoria/mercatino/' }, { percorso: '/categoria/sagra/' },
+    { percorso: '/', lastmod: ultima(eventi) }, { percorso: '/oggi/' }, { percorso: '/domani/' }, { percorso: '/weekend/' }, ...TEMI.map((t) => ({ percorso: t.percorso, lastmod: ultima(eventiDelTema(t)) })),
     { percorso: '/mappa/', lastmod: ultima(eventi) }, { percorso: '/vicino-a-me/', lastmod: ultima(eventi) },
     { percorso: '/luoghi/', lastmod: ultimaLuoghi }, { percorso: '/luoghi/mappa/' }, { percorso: '/luoghi/europa/' },
-    { percorso: '/chi-siamo/' }, { percorso: '/sponsor/' }, { percorso: '/segnala/' }, { percorso: '/segnala/modulo/' }, { percorso: '/privacy/' },
+    { percorso: '/chi-siamo/' }, { percorso: '/organizzatori/' }, { percorso: '/sponsor/' }, { percorso: '/segnala/' }, { percorso: '/segnala/modulo/' }, { percorso: '/privacy/' },
   ];
   if (nome === 'territorio') return [
     ...regioniConEventi().map((r) => ({ percorso: percorsoRegione(r), lastmod: ultima(eventiDellaRegione(r)) })),

@@ -55,6 +55,7 @@ jobs:
         run: npm run build
         env:
           TZ: Europe/Rome
+          SENZA_IMMAGINI: '1'   # qui il sito si costruisce solo per controllarlo
       - name: Salva
         if: ${{ !inputs.prova }}
         run: |

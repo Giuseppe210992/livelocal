@@ -3,9 +3,11 @@
 import Base from '../layouts/Base.astro';
 import SchedaEvento from './SchedaEvento.astro';
 import InvitoSegnala from './InvitoSegnala.astro';
+import Condividi from './Condividi.astro';
+import { temiDiStagione } from '../lib/temi';
 import { jsonLdBriciole } from '../lib/jsonld';
 import { SITO, href, urlAssoluto } from '../lib/sito';
-import { dataEstesa, eventiDei } from '../lib/giorni';
+import { dataEstesa, eventiDei, oggiData } from '../lib/giorni';
 import { percorsoRegione } from '../lib/luoghi';
 import type { Evento } from '../lib/eventi';
 
@@ -39,27 +41,36 @@ const elencoLd = {
 ---
 <Base
   titolo={`Eventi ${minuscolo} in Italia: ${quandoBreve} | ${SITO.nome}`}
-  descrizione={`${lista.length.toLocaleString('it-IT')} eventi ${minuscolo} in Italia (${quandoBreve}): concerti, mostre, sagre e visite guidate divisi per regione${gratuiti > 0 ? `, ${gratuiti.toLocaleString('it-IT')} gratuiti` : ''}. Aggiornato ogni ora.`}
+  descrizione={`${lista.length.toLocaleString('it-IT')} eventi ${minuscolo} in Italia (${quandoBreve}): concerti, mostre, sagre e visite guidate divisi per regione${gratuiti > 0 ? `, ${gratuiti.toLocaleString('it-IT')} gratuiti` : ''}. Aggiornato più volte al giorno.`}
   percorso={percorso}
   jsonLd={[jsonLdBriciole([{ nome: `Eventi ${minuscolo}`, percorso }]), elencoLd]}
 >
+  {/* Se il sito non è ancora stato rifatto dopo mezzanotte, chi apre la pagina lo sa e trova subito il giorno giusto. */}
+  <p class="avviso" data-scade={giorni[giorni.length - 1]} data-costruita={oggiData()} hidden>
+    <b>Questa pagina è di ieri.</b> Si aggiorna tra poco: intanto <a href={href(`/?quando=${percorso === '/weekend/' ? 'weekend' : percorso === '/domani/' ? 'domani' : 'oggi'}`)}>guarda qui gli eventi aggiornati</a>.
+  </p>
   <section class="apertura">
     <h1>Eventi {minuscolo} in Italia</h1>
     <p class="apertura__testo">
       {quando}. {lista.length > 0
         ? `${lista.length.toLocaleString('it-IT')} eventi in programma${gratuiti > 0 ? `, ${gratuiti} gratuiti` : ''}. Per vederli vicino a te usa «Vicino a me».`
-        : 'Non abbiamo ancora eventi per questo giorno: il calendario si aggiorna ogni ora.'}
+        : 'Non abbiamo ancora eventi per questo giorno: il calendario si aggiorna più volte al giorno.'}
     </p>
     <div class="scorciatoie">
       <a class="bottone bottone--secondario" href={href('/oggi/')}>Oggi</a>
       <a class="bottone bottone--secondario" href={href('/domani/')}>Domani</a>
       <a class="bottone bottone--secondario" href={href('/weekend/')}>Questo weekend</a>
-      <a class="bottone bottone--secondario" href={href('/natale/')}>Eventi di Natale</a>
       <a class="bottone" href={href('/vicino-a-me/')}>Vicino a me</a>
     </div>
+    {temiDiStagione().length > 0 && (
+      <ul class="pastiglie pastiglie--scorri" aria-label="Di stagione">
+        {temiDiStagione().map((t) => <li><a class="pastiglia" href={href(t.percorso)}>{t.nome}</a></li>)}
+      </ul>
+    )}
+    {lista.length > 0 && <Condividi testo={`Eventi ${minuscolo} in Italia (${quandoBreve}): ${lista.length.toLocaleString('it-IT')} appuntamenti divisi per regione`} percorso={percorso} />}
   </section>
   {lista.length > 0 && regioni.length > 1 && (
-    <nav class="pastiglie" aria-label="Regioni">
+    <nav class="pastiglie pastiglie--scorri" aria-label="Regioni">
       {regioni.map((r) => <a class="pastiglia" href={`#${r.regione.slug}`}>{r.regione.nome} <small>{r.eventi.length}</small></a>)}
     </nav>
   )}
@@ -76,3 +87,9 @@ const elencoLd = {
     : <section><h2>In programma</h2><p class="vuoto">Nessun evento per ora. Se ne organizzi uno, segnalalo qui sotto.</p></section>}
   <InvitoSegnala luogo="in Italia" />
 </Base>
+<script>
+  // La pagina è pronta in HTML e vale per il giorno in cui il sito è stato costruito: se in Italia è già un altro giorno, compare l'avviso.
+  const a = document.querySelector<HTMLElement>('[data-costruita]');
+  const oggi = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  if (a && (a.dataset.costruita ?? '') < oggi && (location.pathname.includes('/weekend/') ? (a.dataset.scade ?? '') < oggi : true)) a.hidden = false;
+</script>

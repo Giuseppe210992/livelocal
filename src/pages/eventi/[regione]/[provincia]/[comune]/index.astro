@@ -1,6 +1,7 @@
 ---
 import Base from '../../../../../layouts/Base.astro';
 import Briciole from '../../../../../components/Briciole.astro';
+import Condividi from '../../../../../components/Condividi.astro';
 import ElencoEventi from '../../../../../components/ElencoEventi.astro';
 import Pastiglia from '../../../../../components/Pastiglia.astro';
 import SchedaLuogo from '../../../../../components/SchedaLuogo.astro';
@@ -47,7 +48,7 @@ const conFrazioni = nomiFrazioni.length > 1
 ---
 <Base
   titolo={`Eventi a ${c.nome} (${p.sigla}): cosa fare oggi e nel weekend | ${SITO.nome}`}
-  descrizione={riassunto(`Calendario degli eventi a ${c.nome}${conFrazioni}: mostre, visite, concerti, sagre e feste. Gratuito, aggiornato ogni ora.`, 158)}
+  descrizione={riassunto(`Calendario degli eventi a ${c.nome}${conFrazioni}: mostre, visite, concerti, sagre e feste. Gratuito, aggiornato più volte al giorno.`, 158)}
   percorso={percorsoComune(c)}
   jsonLd={[jsonLdBriciole(voci), ...(elencoLd ? [elencoLd] : [])]}
 >
@@ -67,6 +68,7 @@ const conFrazioni = nomiFrazioni.length > 1
     ) : (
       <p class="apertura__testo">{introDati}</p>
     )}
+    {prossimi(eventiDelComune(c)).length > 0 && <Condividi testo={`Eventi a ${c.nome}: ${prossimi(eventiDelComune(c)).length} in programma`} percorso={percorsoComune(c)} />}
   </section>
   <ElencoEventi lista={eventiDelComune(c)} nomeLuogo={`a ${c.nome}`} />
 

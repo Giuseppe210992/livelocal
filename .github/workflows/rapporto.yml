@@ -28,16 +28,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Unisci gli eventi doppi
+      - name: Unisci gli eventi doppi e togli ciò che non è un evento
         run: |
           git config user.name "livelocal-bot"
           git config user.email "livelocal-bot@users.noreply.github.com"
           for i in 1 2 3 4; do
             git fetch -q origin main && git reset -q --hard origin/main
             node scripts/unisci-doppioni.mjs --applica | tail -3
+            node scripts/non-eventi.mjs --applica | tail -3
             if git diff --quiet; then echo "Nessun doppione da unire."; exit 0; fi
             git add src/data/eventi.json src/data/reindirizzamenti.json
-            git commit -q -m "Doppioni uniti automaticamente: $(date +%F)"
+            git commit -q -m "Doppioni uniti e pulizia automatica: $(date +%F)"
             if git push origin HEAD:main; then exit 0; fi
             sleep $((i * 5))
           done

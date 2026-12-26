@@ -1,6 +1,7 @@
 ---
 import Base from '../../../../layouts/Base.astro';
 import Briciole from '../../../../components/Briciole.astro';
+import Condividi from '../../../../components/Condividi.astro';
 import ElencoEventi from '../../../../components/ElencoEventi.astro';
 import Pastiglia from '../../../../components/Pastiglia.astro';
 import { province, regione, comuniDi, percorsoRegione, percorsoProvincia, percorsoComune, nomeProvincia, inProvincia } from '../../../../lib/luoghi';
@@ -23,7 +24,7 @@ const conPagina = comuniConPagina(comuniDi(p));
 ---
 <Base
   titolo={`Eventi ${inProvincia(p)} (${p.sigla}): weekend e gratis | ${SITO.nome}`}
-  descrizione={`Cosa fare ${inProvincia(p)}: eventi, sagre, mostre e concerti comune per comune. Calendario gratuito aggiornato ogni ora.`}
+  descrizione={`Cosa fare ${inProvincia(p)}: eventi, sagre, mostre e concerti comune per comune. Calendario gratuito aggiornato più volte al giorno.`}
   percorso={percorsoProvincia(p)}
   jsonLd={[jsonLdBriciole(voci)]}
 >
@@ -41,6 +42,7 @@ const conPagina = comuniConPagina(comuniDi(p));
     ) : (
       <p class="apertura__testo">Il calendario {inProvincia(p)} si sta riempiendo. Intanto guarda la <a href={href('/mappa/')}>mappa degli eventi</a>.</p>
     )}
+    {prossimi(eventiDellaProvincia(p)).length > 0 && <Condividi testo={`Eventi ${inProvincia(p)}: ${prossimi(eventiDellaProvincia(p)).length} in programma`} percorso={percorsoProvincia(p)} />}
   </section>
   <ElencoEventi lista={eventiDellaProvincia(p)} nomeLuogo={inProvincia(p)} massimo={80} />
 </Base>

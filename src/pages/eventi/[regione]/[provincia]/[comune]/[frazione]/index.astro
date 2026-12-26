@@ -1,6 +1,7 @@
 ---
 import Base from '../../../../../../layouts/Base.astro';
 import Briciole from '../../../../../../components/Briciole.astro';
+import Condividi from '../../../../../../components/Condividi.astro';
 import ElencoEventi from '../../../../../../components/ElencoEventi.astro';
 import Pastiglia from '../../../../../../components/Pastiglia.astro';
 import { comuni, provincia, regione, briciole, percorsoComune, percorsoFrazione } from '../../../../../../lib/luoghi';
@@ -26,7 +27,7 @@ const altre = c.frazioni.filter((x) => x.slug !== f.slug);
 ---
 <Base
   titolo={`Eventi a ${f.nome}, ${c.nome} (${p.sigla}) | ${SITO.nome}`}
-  descrizione={`Cosa fare a ${f.nome} (${c.nome}): eventi, sagre, concerti, mostre e feste in programma. Calendario gratuito aggiornato ogni ora.`}
+  descrizione={`Cosa fare a ${f.nome} (${c.nome}): eventi, sagre, concerti, mostre e feste in programma. Calendario gratuito aggiornato più volte al giorno.`}
   percorso={percorsoFrazione(c, f)}
   jsonLd={[jsonLdBriciole(voci)]}
 >
@@ -37,6 +38,7 @@ const altre = c.frazioni.filter((x) => x.slug !== f.slug);
     <p class="apertura__testo">
       Qui trovi solo gli eventi di {f.nome}. Per tutto il comune vai a <a href={href(percorsoComune(c))}>eventi a {c.nome}</a>.
     </p>
+    {prossimi(eventiDellaFrazione(c, f)).length > 0 && <Condividi testo={`Eventi a ${f.nome}: ${prossimi(eventiDellaFrazione(c, f)).length} in programma`} percorso={percorsoFrazione(c, f)} />}
   </section>
   <ElencoEventi lista={eventiDellaFrazione(c, f)} nomeLuogo={`a ${f.nome}`} mostraLocalita={false} />
   <h2>Le altre frazioni di {c.nome}</h2>
