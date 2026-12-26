@@ -363,7 +363,7 @@ main li { margin-bottom: .35rem; }
 }
 .chip[aria-pressed="true"] { background: var(--mare); border-color: var(--mare); color: #fff; }
 @media (prefers-color-scheme: dark) { .chip[aria-pressed="true"] { color: #08121b; } }
-.cerca__stato { margin: 14px 0 10px; color: var(--tenue); font-size: .92rem; font-weight: 600; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
+.cerca__stato { scroll-margin-top: 76px; margin: 14px 0 10px; color: var(--tenue); font-size: .92rem; font-weight: 600; display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: center; }
 .cerca__azzera { background: none; border: 0; padding: 4px 0; font: inherit; font-weight: 700; color: var(--mare); text-decoration: underline; cursor: pointer; min-height: 32px; }
 .riquadri { display: grid; gap: 10px; margin: 26px 0 18px; }
 .riquadro {

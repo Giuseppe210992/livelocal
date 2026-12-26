@@ -1,0 +1,59 @@
+---
+// Crea una locandina A4 con il QR degli eventi di un paese: per bar, edicole, B&B, Pro Loco. Disegnata nel telefono, nessun dato inviato.
+import Base from '../../layouts/Base.astro';
+import { SITO, href, urlAssoluto } from '../../lib/sito';
+---
+<Base
+  titolo={`Locandina con QR degli eventi del tuo paese, da stampare | ${SITO.nome}`}
+  descrizione="Scegli il paese e stampa gratis una locandina A4 con il codice QR degli eventi vicini. Per bar, edicole, B&B, hotel, Pro Loco e biblioteche."
+  percorso="/locandina/"
+  senzaSponsor
+>
+  <section class="apertura">
+    <p class="apertura__sopra">Bar, edicole, B&amp;B, hotel, Pro Loco</p>
+    <h1>La locandina con gli eventi del tuo paese</h1>
+    <p class="apertura__testo">Scegli il paese e stampala: chi inquadra il codice vede subito cosa c'è da fare lì vicino. È gratis e il codice non scade: gli eventi si aggiornano da soli.</p>
+  </section>
+
+  <form class="riquadro-modulo richiede-js" data-locandina data-comuni={href('/comuni.json')} data-sito={urlAssoluto('/')}>
+    <label>Paese <input type="text" list="loc-comuni" value="Minturno (LT)" data-comune autocomplete="off" /></label>
+    <datalist id="loc-comuni"></datalist>
+    <label>Il tuo nome, se vuoi <input type="text" maxlength="40" placeholder="es. Bar Centrale" data-firma autocomplete="off" /></label>
+    <button type="submit" class="bottone">Crea la locandina</button>
+  </form>
+  <noscript><p>Per creare la locandina serve JavaScript attivo nel browser.</p></noscript>
+  <p role="status" data-stato></p>
+  <img class="locandina-vista" data-vista alt="" width="2480" height="3508" hidden />
+  <div class="locandina-azioni">
+    <button type="button" class="bottone richiede-js" data-invia hidden>Invia su WhatsApp o email</button>
+    <a class="bottone bottone--evento richiede-js" data-scarica>Scarica l'immagine</a>
+    <button type="button" class="bottone richiede-js" data-stampa>Stampa</button>
+  </div>
+  <p>Dal telefono: mandala alla copisteria, oppure tocca «Stampa» e scegli la stampante o «Salva come PDF». Il foglio è un A4.</p>
+
+  <h2>Dove metterla</h2>
+  <ul>
+    <li><b>Al banco o in vetrina</b>, dove le persone si fermano: bar, edicola, panificio, farmacia.</li>
+    <li><b>In reception o in camera</b>: risponde da sola alla domanda «cosa c'è da fare stasera?».</li>
+    <li><b>Nella bacheca</b> della Pro Loco, della biblioteca o della parrocchia.</li>
+  </ul>
+  <p>Mettila solo dove hai il permesso: su muri, pali e spazi pubblici serve l'autorizzazione del Comune.</p>
+  <p>Il nome che scrivi resta sul tuo telefono: la locandina si crea lì e non ci arriva nulla.</p>
+
+  <h2>Hai un sito?</h2>
+  <p>Puoi anche mettere nelle tue pagine <a href={href('/organizzatori/#riquadro')}>un riquadro con gli eventi della zona</a>, che si aggiorna da solo.</p>
+</Base>
+<style is:global>
+  .locandina-vista { width: 100%; max-width: 420px; height: auto; border: 1px solid var(--bordo); border-radius: 8px; }
+  .locandina-vista[hidden], .locandina-azioni [hidden] { display: none; }
+  .locandina-azioni { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0; }
+  .riquadro-modulo .bottone { align-self: end; }
+  @page { size: A4; margin: 0; }
+  @media print {
+    html, body { height: 297mm; margin: 0; overflow: hidden; }
+    body * { visibility: hidden; }
+    .locandina-vista, .locandina-vista * { visibility: visible; }
+    .locandina-vista { position: fixed; inset: 0; width: 210mm; max-width: none; height: 297mm; border: 0; border-radius: 0; }
+  }
+</style>
+<script>import '../../scripts/locandina.ts';</script>

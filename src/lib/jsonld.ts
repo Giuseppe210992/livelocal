@@ -109,7 +109,8 @@ export function jsonLdSito() {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     name: SITO.nome,
-    alternateName: SITO.slogan,
+    // Nomi con cui ci cercano: «livelocal» da solo è usato da molti siti stranieri (verificato il 26/12/2026).
+    alternateName: ['LiveLocal eventi', 'LiveLocal Italia', new URL(urlAssoluto('/')).hostname],
     url: urlAssoluto('/'),
     inLanguage: SITO.lingua,
     description: SITO.descrizione,

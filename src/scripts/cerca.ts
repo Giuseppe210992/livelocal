@@ -125,6 +125,7 @@ function avvia(radice: HTMLElement) {
     const s = p.toString();
     history.replaceState(null, '', location.pathname + (s ? `?${s}` : '') + location.hash);
   }
+  // ATTENZIONE: «lat», «lon» e «dove» sono stampati nei codici QR delle locandine (/locandina/): non cambiare mai questi nomi.
   function leggiIndirizzo(): boolean {
     const p = new URLSearchParams(location.search);
     if (![...p.keys()].length) return false;
@@ -181,5 +182,11 @@ function avvia(radice: HTMLElement) {
   });
 
   // Se l'indirizzo ha già dei filtri (ricerca condivisa) si parte subito.
-  if (leggiIndirizzo()) aggiorna();
+  if (leggiIndirizzo()) {
+    // Chi arriva dal codice QR di una locandina vede subito gli eventi del paese, senza dover scorrere oltre i filtri.
+    const daLuogo = S.centro && !S.testo && !location.hash;
+    const titolo = document.querySelector('h1');
+    if (daLuogo && titolo) titolo.textContent = `Cosa fare vicino a ${S.centro!.nome}`;
+    void aggiorna().then(() => { if (daLuogo && window.scrollY < 40) stato.closest('.cerca__stato')?.scrollIntoView({ block: 'start' }); });
+  }
 }

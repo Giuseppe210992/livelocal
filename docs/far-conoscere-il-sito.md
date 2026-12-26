@@ -31,7 +31,15 @@ Google li penalizza e la posta indesiderata è vietata. Pochi messaggi al giorno
 > Agli ospiti che chiedono «cosa c'è da fare stasera?» puoi mandare la pagina del tuo paese, oppure mettere nel tuo sito il riquadro con gli eventi vicini: livelocal.roomandrelax.it/organizzatori/
 > Non costa niente e si aggiorna da solo.
 
-## 4. A un giornale locale (comunicato breve)
+## 4. A un bar, un'edicola o un negozio (di persona o su WhatsApp)
+
+> Ciao! Ho fatto un calendario gratuito degli eventi della zona. Posso lasciarti questo foglio al banco?
+> Chi inquadra il codice vede cosa c'è da fare qui vicino. In basso c'è scritto il nome del tuo locale. Non costa niente e non c'è pubblicità.
+
+La locandina si crea in un minuto dal telefono: livelocal.roomandrelax.it/locandina/ (scegli il paese, scrivi il nome del locale, «Invia» o «Stampa»).
+Solo dove c'è il permesso: niente muri, pali o spazi pubblici senza autorizzazione del Comune.
+
+## 5. A un giornale locale (comunicato breve)
 
 > **Un calendario gratuito raccoglie gli eventi dei piccoli paesi**
 > Si chiama LiveLocal ed è nato a Scauri, frazione di Minturno (Latina). Raccoglie da fonti pubbliche sagre, concerti, mostre e feste di tutta Italia, anche quelle annunciate solo con una locandina.

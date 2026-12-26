@@ -37,7 +37,11 @@ const esempio = 'nome=Minturno&lat=41.2665&lon=13.7439&r=25&n=6';
   <h3>Anteprima</h3>
   <iframe data-vista src={href(`/incorpora/?${esempio}`)} title="Anteprima del riquadro con gli eventi vicini" width="100%" height="620" loading="lazy" style="border:0;max-width:480px"></iframe>
 
-  <h2>3. Usa i dati</h2>
+  <h2>3. Stampa la locandina con il QR</h2>
+  <p>Un foglio A4 da mettere al banco, in reception o in bacheca: chi inquadra il codice vede gli eventi vicini. Scegli il paese, aggiungi se vuoi il nome del tuo locale e stampa.</p>
+  <p><a class="bottone" href={href('/locandina/')}>Crea la locandina</a></p>
+
+  <h2>4. Usa i dati</h2>
   <p>Sviluppi un'app, un portale turistico o un assistente? L'elenco completo è aperto: <a href={href('/eventi.json')}>JSON</a>, <a href={href('/eventi.ics')}>calendario</a> e <a href={href('/feed.xml')}>RSS</a>. Ti chiediamo solo di citare {SITO.nome} e di lasciare il collegamento alla fonte di ogni evento.</p>
 
   <h2>Un evento è sbagliato o cambiato?</h2>

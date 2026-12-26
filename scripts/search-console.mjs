@@ -24,6 +24,13 @@ try {
   const r = tot.rows?.[0];
   if (r) righe.push(`- Clic: ${r.clicks}, impressioni: ${r.impressions}, posizione media: ${r.position.toFixed(1)}`);
   else righe.push(tot.error ? `- Errore: ${tot.error.message}` : '- Nessun dato in questo periodo');
+  // Ricerche del nome: è il numero che dice se le persone ci cercano davvero (locandine, video, passaparola).
+  const nome = async (da, a) => {
+    const x = await chiedi({ startDate: gg(da), endDate: gg(a), dimensionFilterGroups: [{ filters: [{ dimension: 'query', operator: 'includingRegex', expression: 'live ?local' }] }] });
+    return x.error ? null : (x.rows?.[0] ?? { clicks: 0, impressions: 0 });
+  };
+  const ora28 = await nome(30, 3), prima28 = await nome(58, 31);
+  if (ora28 && prima28) righe.push(`- **Chi cerca «livelocal» (28 giorni):** ${ora28.impressions} ricerche viste e ${ora28.clicks} clic; nei 28 giorni prima ${prima28.impressions} e ${prima28.clicks}`);
   const pag = await chiedi({ startDate: gg(9), endDate: gg(3), dimensions: ['page'], rowLimit: 5 });
   for (const p of pag.rows ?? []) righe.push(`- ${p.keys[0].replace(SITO, '/')}: ${p.clicks} clic, ${p.impressions} impressioni`);
   // Controllo di indicizzazione su un campione di pagine (API «URL Inspection»): quante risultano su Google.
