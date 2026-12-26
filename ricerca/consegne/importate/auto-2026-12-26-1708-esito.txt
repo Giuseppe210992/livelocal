@@ -1,0 +1,53 @@
+Consegna auto-2026-12-26-1708.txt: 52 eventi letti, 43 validi, 9 scartati.
+  ok   2027-01-02 organ Cineforum '27 – Il robot selvaggio
+  ok   2027-01-09 organ Cineforum '27 – Jojo Rabbit
+  ok   2027-02-06 organ Cineforum '27 – Il ragazzo con i pantaloni rosa
+  ok   2027-02-20 organ Cineforum '27 – Veloce come il vento
+  ok   2027-03-06 organ Cineforum '27 – Quasi amici
+  ok   2026-12-26 organ Carissimo Pinocchio
+  ok   2026-12-30 organ Torneo di calcio a 5 di fine anno
+  ok   2026-12-27 organ Gonfiabili natalizi
+  ok   2026-12-27 organ Arimo e la magia del Natale
+  ok   2026-12-27 organ Stand Associazione Italiana Arbitri
+  ok   2026-12-27 organ Proiezioni Borgo della luce
+  ok   2026-12-23 organ Natale di talenti
+  ok   2026-12-29 organ Villaggio di Babbo Natale
+  ok   2026-12-29 organ Pulizia ambientale
+  ok   2026-12-28 organ Amministrazioni locali per la pace
+  ok   2026-12-28 organ Verso la Grotta – La Stella degli Iblei
+  ok   2026-12-27 organ Torneo di Minibasket A.D.POL. VIGOR
+  ok   2026-12-27 organ Torneo di Calcetto ASD Santa Croce Academy
+  ok   2026-12-27 organ Street Band
+  ok   2026-12-27 organ Artisti di Strada
+  ok   2026-12-27 organ Candle Light con il quartetto d'archi Dammen Quartet
+  ok   2026-12-28 organ Torneo di Minibasket A.D.POL. VIGOR - Scoiattoli Big
+  ok   2026-12-28 organ 'O presepio
+  ok   2026-12-30 organ 'O presepio
+  ok   2027-01-01 organ 'O presepio
+  ok   2027-01-02 organ 'O presepio
+  ok   2027-01-03 organ 'O presepio
+  ok   2027-01-05 organ 'O presepio
+  ok   2026-12-30 organ Il Capodanno dei bambini
+  ok   2027-01-05 organ Il Capodanno dei bambini
+  ok   2027-01-05 organ La Dimora della Befana
+  ok   2026-12-30 organ Concerto Orchestra da Camera della ICO della Magna Grecia
+  ok   2026-12-29 organ Teatro Nazionale dei Burattini
+  ok   2026-12-27 organ Visita guidata a Palazzo Pantaleo e al Museo Etnografico A. 
+  ok   2026-12-26 organ Visita al Museo Etnografico A. Majorano e laboratorio di pit
+  ok   2026-12-29 organ Stupor Festival – Lo stupore della voce
+  ok   2026-12-27 organ Christmas Carols – Tiramisù Live
+  ok   2027-01-05 organ Lettura Kamishibai in biblioteca
+  ok   2026-12-27 organ Mostra su Pinocchio
+  ok   2027-01-13 organ Lettura animata e laboratorio creativo-espressivo (3-6 anni)
+  ok   2027-01-20 organ Lettura animata e laboratorio creativo-espressivo (7-11 anni
+  ok   2026-12-26 organ Presepe Vivente di Trepuzzi
+  ok   2026-12-27 organ La luce del Natale: concerto della Banda Musicale Borghetto 
+  KO   Winter Volley → doppione di un evento già presente (stesso titolo e data); doppione di «Winter Volley» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto di Natale → doppione di un evento già presente (stesso titolo e data)
+  KO   Torneo di Minibasket A.D.POL. VIGOR - Pulcini → doppione di «Torneo di Minibasket A.D.POL. VIGOR - Scoiattoli Big» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Mercatino Al Volo → comune non trovato: Calerno (RE)
+  KO   Concerti Orchestre Giovanili Andrés Segovia e Giovani Talent → comune non trovato: Lama (TA)
+  KO   Epifania in compagnia → doppione di «Epifania in compagnia a Stra» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Mostra su Pinocchio → doppione di «Mostra su Pinocchio» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Corti in Cortile XIX Edizione → troppo lontano
+  KO   Est Film Festival Lago di Bolsena: High-Rise → già finito
