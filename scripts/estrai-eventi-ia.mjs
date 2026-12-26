@@ -135,7 +135,8 @@ async function scaricaPdf(url) {
     const dati = Buffer.from(await r.arrayBuffer());
     if (dati.length > 15_000_000 || dati.subarray(0, 5).toString() !== '%PDF-') return { errore: 'non è un PDF leggibile' };
     writeFileSync(file, dati);
-    const t = spawnSync('pdftotext', ['-enc', 'UTF-8', '-l', '6', file, '-'], { encoding: 'utf8', timeout: 20000, maxBuffer: 5_000_000 });
+    const t = spawnSync('pdftotext', ['-raw', '-enc', 'UTF-8', '-l', '6', file, '-'], { encoding: 'utf8', timeout: 20000, maxBuffer: 5_000_000 });
+    // -raw: l'ordine in cui il PDF è stato scritto. Senza, nelle pagine a colonne giorni e appuntamenti si mescolano.
     const testo = (t.stdout ?? '').normalize('NFKC').replace(/[ \t]+/g, ' ').replace(/\n{2,}/g, '\n').trim();
     return testo.length < 80 ? { errore: 'PDF senza testo (solo immagine)' } : { testo };
   } catch (e) {
@@ -291,6 +292,37 @@ function controlla(e, mappaTesti, locale = false) {
   const paroleTitolo = norm(e.titolo).split(/[^a-z0-9]+/).filter((p) => p.length >= 4);
   if (paroleTitolo.length && paroleTitolo.filter((p) => t.includes(p)).length < Math.ceil(paroleTitolo.length * 0.6)) motivi.push('il titolo non compare nella pagina');
   return motivi;
+}
+
+// Controllo in più per i PDF (26/12/2026: il modello abbinava titoli, giorni, orari e luoghi di appuntamenti diversi).
+// Nel testo l'ordine è: titolo del giorno, poi per ogni appuntamento titolo, luogo, «Ore 18.00». Si accetta l'evento solo se il titolo
+// sta sotto il SUO giorno e tra il titolo e il primo orario ci sono quel luogo e quell'ora. In dubbio si scarta.
+function controllaPdf(e, testo, testoPagina) {
+  const nz = (s) => ' ' + norm(String(s ?? '')).replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
+  const t = nz(testo), titolo = nz(e.titolo);
+  const giorni = [...t.matchAll(new RegExp(`(?:lunedi|martedi|mercoledi|giovedi|venerdi|sabato|domenica) (\\d{1,2}) (${MESI.join('|')}) `, 'g'))]
+    .map((m) => ({ da: m.index, giorno: `${String(MESI.indexOf(m[2]) + 1).padStart(2, '0')}-${m[1].padStart(2, '0')}` }));
+  if (!giorni.length) return ['programma senza titoli di giorno: non verificabile'];
+  const inizio = String(e.inizio), luogo = nz(e.luogo).split(' ').filter((x) => x.length >= 4);
+  let motivo = 'il titolo non compare sotto un giorno del programma';
+  for (let i = t.indexOf(titolo); i >= 0; i = t.indexOf(titolo, i + 1)) {
+    const n = giorni.findLastIndex((g) => g.da < i);
+    if (n < 0) continue;
+    if (giorni[n].giorno !== inizio.slice(5, 10)) { motivo = `nel programma sta sotto il giorno ${giorni[n].giorno}`; continue; }
+    const resto = t.slice(i + titolo.length - 1, giorni[n + 1]?.da ?? t.length);
+    const ora = resto.match(/ ore (\d{1,2})(?: (\d{2}))? /);
+    if (!ora) { motivo = 'nel programma manca l\'ora di questo appuntamento'; continue; }
+    if (inizio.slice(11, 16) !== `${ora[1].padStart(2, '0')}:${ora[2] ?? '00'}`) { motivo = `nel programma l'ora è ${ora[1]}:${ora[2] ?? '00'}`; continue; }
+    const pezzo = resto.slice(0, ora.index + 1);
+    if (!luogo.length || luogo.filter((x) => pezzo.includes(` ${x} `)).length < luogo.length * 0.6) { motivo = 'nel programma il luogo è un altro'; continue; }
+    motivo = '';
+    break;
+  }
+  if (motivo) return [motivo];
+  // Il PDF resta vecchio anche quando la pagina avvisa di un rinvio («La Slitta di Santa Claus – Rimandato a…»).
+  const parole = titolo.trim().split(' ').filter((x) => x.length >= 4);
+  const avviso = testoPagina.split('\n').map(nz).find((r) => /(rinviat|rimandat|annullat|spostat)/.test(r) && parole.length && parole.filter((x) => r.includes(` ${x} `)).length >= parole.length * 0.6);
+  return avviso ? ['la pagina lo dà rinviato o annullato'] : [];
 }
 
 // ---------- 4) Giro ----------
@@ -746,7 +778,9 @@ const resoconto = [`Giro del ${OGGI}: ${elenco.length} fonti, modello ${simula ?
 let fermato = false; // diventa true se la chiave o l'indirizzo non funzionano: inutile continuare
 
 // Lavora UNA fonte e restituisce le righe del resoconto e i blocchi trovati (così le fonti in parallelo non si mescolano).
-async function lavora(fonte) {
+async function lavora(fonteOriginale) {
+  // "pdf": "prova" = i PDF si leggono solo nei giri di prova, che non salvano nulla.
+  const fonte = { ...fonteOriginale, pdf: fonteOriginale.pdf === true || (prova && Boolean(fonteOriginale.pdf)) };
   const righe = [];
   const nuovi = [];
   const precedente = stato.fonti[fonte.url]?.falliti ?? 0;
@@ -802,6 +836,7 @@ async function lavora(fonte) {
         const d = await scaricaPdf(link);
         righe.push(`       PDF ${link.split('/').pop()}: ${d.errore ?? `${d.testo.length} caratteri`}`);
         if (!d.errore) pagine.push({ url: normUrl(link), testo: d.testo.slice(0, 8000) });
+        if (!d.errore && prova) console.log(`--- testo di ${link.split('/').pop()} ---\n${d.testo.slice(0, 2500)}\n---`);
       }
     }
     if (!fonte.pagineDirette && !telegram && pagine[0].testo.length < 200) { riga.esito = 'pagina vuota (probabile contenuto caricato con JavaScript)'; righe.push(`  --  ${fonte.nome}: ${riga.esito}`); return chiudi(); }
@@ -852,6 +887,7 @@ async function lavora(fonte) {
         if (piuUno(String(e.inizio)).slice(0, 10) >= OGGI) { e.inizio = piuUno(e.inizio); if (e.fine) e.fine = piuUno(e.fine); }
       }
       const motivi = controlla(e, mappa, !!fonte.locale);
+      if (fonte.pdf && /\.pdf$/i.test(String(e.fonte_url)) && !motivi.length) motivi.push(...controllaPdf(e, mappa.get(normUrl(e.fonte_url)) ?? '', web.map((x) => x.testo).join('\n')));
       // Audit del 17/12/2026: un account Instagram abbinato per nome al locale sbagliato (La Birreria di Faenza finita a Forlì). Se il post scrive una sigla di provincia diversa da quella del locale, si scarta.
       if (fonte.locale) {
         const tp = String(mappa.get(normUrl(e.fonte_url)) ?? '');
