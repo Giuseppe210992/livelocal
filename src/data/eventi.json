@@ -775098,5 +775098,137 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-26",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-corrida-del-midnight-matera",
+    "titolo": "La Corrida Del Midnight",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T20:30",
+    "fine": "2026-12-27T22:30",
+    "luogo": "MidNight Pub Live Matera",
+    "indirizzo": "Via dell'Agricoltura",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di talenti e intrattenimento al Midnight Pub Live Matera. L'evento, presentato da Lorenzo Zicaro, include esibizioni di canto, ballo, comicità e magia. Il vincitore riceve un premio di 100 euro.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "MidNight Pub Live Matera",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Matera",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-la-corrida-del-midnight-matera-mt-2",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-anni-80-matera",
+    "titolo": "Concerto Anni ’80",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T21:00",
+    "fine": "2026-12-26T23:00",
+    "luogo": "Tensostruttura",
+    "indirizzo": "Via dei Sanniti, 1",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dedicato ai successi degli Anni '80 per rivivere i grandi brani di un decennio indimenticabile. L'appuntamento si tiene presso la tensostruttura di Via dei Sanniti a Matera.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Visit Levanto",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Matera",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-concerto-anni-80-matera-mt",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "disco-party-anni-80-matera",
+    "titolo": "Disco Party Anni ’80",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T23:30",
+    "fine": "2026-12-27T01:30",
+    "luogo": "Tensostruttura",
+    "indirizzo": "Via dei Sanniti, 1",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Disco party con le hit più iconiche degli Anni '80 per continuare a ballare fino a tarda notte. L'evento si svolge presso la tensostruttura in Via dei Sanniti a Matera.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Visit Levanto",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Matera",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-disco-party-anni-80-matera-mt",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "laboratori-di-natale-al-museo-civico-sanremo-31-12",
+    "titolo": "Laboratori di Natale al Museo Civico",
+    "categoria": "bambini",
+    "inizio": "2026-12-31T11:00",
+    "fine": "2027-01-05T12:00",
+    "luogo": "Museo Civico, Palazzo Nota",
+    "indirizzo": "Piazza Nota 2",
+    "cap": null,
+    "comune": "008055",
+    "frazione": null,
+    "lat": 43.83796,
+    "lon": 7.76725,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività per bambini e ragazzi tra arte, archeologia e tradizioni natalizie. I laboratori spaziano dalla decorazione di sfere alla creazione di calze della Befana. Appuntamenti per fasce d'età dai 6 ai 12 anni con ingresso libero fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Sanremo Città della Musica",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Sanremo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-laboratori-di-natale-al-museo-civico-sanremo-im",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
   }
 ]
