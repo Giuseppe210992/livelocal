@@ -28,6 +28,10 @@ Una GitHub Action (`.github/workflows/estrai-eventi.yml`) riapre ogni giorno le 
 
 Una riga in `ricerca/fonti-automatiche.json` (`url`, `nome`, `tipo`: `ufficiale` o `organizzatore`, `dettagli`: `true` se la pagina è un elenco con link alle schede). Meglio calendari di Comuni, teatri, musei, Pro Loco e portali turistici. Claude può farlo in blocco partendo da `docs/fonti.md`. Ogni giro legge fino a 60 pagine, le meno recenti per prime, tre alla volta (circa 100 secondi per pagina, tempo massimo 100 minuti). Una pagina che non risponde o è vuota per 3 giri di fila viene messa da parte per 14 giorni (`ricerca/automazione-stato.json`, campo `falliti`).
 
+## Date «scivolate» (26/12/2026)
+
+Negli elenchi il modello a volte dà a un evento la data di quello accanto (successo su Bologna e Teatro Manzoni, con più modelli). `scripts/date-vicine.mjs` guarda da che parte del titolo la pagina scrive le date e scarta chi ha preso quella del vicino. Nel resoconto si legge «nella pagina quella data è di un altro evento».
+
 ## Limiti da conoscere
 
 - **Pagine che caricano il contenuto con JavaScript** o che bloccano i robot risultano «non lette» o «pagina vuota»: restano nell'elenco dello stato (`ricerca/automazione-stato.json`) e si possono togliere.

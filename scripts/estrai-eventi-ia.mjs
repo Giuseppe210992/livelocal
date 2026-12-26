@@ -21,6 +21,7 @@
 //   FREELLMAPI_URL    indirizzo base, es. https://ai.roomandrelax.it/v1 (variabile; è il valore predefinito)
 //   FREELLMAPI_MODEL  modello da usare (predefinito: auto)
 
+import { dateScivolate } from './date-vicine.mjs';
 import { readFileSync, writeFileSync, existsSync, mkdirSync, unlinkSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
@@ -876,6 +877,7 @@ async function lavora(fonteOriginale) {
       trovati.push(...lista(r));
     }
     let buoni = 0;
+    const scivolate = dateScivolate(trovati.filter((e) => !/\.pdf$/i.test(String(e.fonte_url))), (u) => mappa.get(normUrl(u))); // i PDF hanno già controllaPdf
     for (const e of trovati) {
       if (fonte.locale) { e.luogo = fonte.locale.nome; e.comune = fonte.locale.comune; e.provincia = fonte.locale.sigla; e.organizzatore = fonte.locale.nome; }
       // Prezzo e organizzatore solo se la pagina li scrive davvero (controllo a campione del 6/12/2026: «gratuito» dedotto e organizzatore preso da un'email).
@@ -895,6 +897,7 @@ async function lavora(fonteOriginale) {
         if (piuUno(String(e.inizio)).slice(0, 10) >= OGGI) { e.inizio = piuUno(e.inizio); if (e.fine) e.fine = piuUno(e.fine); }
       }
       const motivi = controlla(e, mappa, !!fonte.locale);
+      if (scivolate.has(e)) motivi.push('nella pagina quella data è di un altro evento');
       if (fonte.pdf && /\.pdf$/i.test(String(e.fonte_url)) && !motivi.length) motivi.push(...controllaPdf(e, mappa.get(normUrl(e.fonte_url)) ?? '', web.map((x) => x.testo).join('\n')));
       // Audit del 17/12/2026: un account Instagram abbinato per nome al locale sbagliato (La Birreria di Faenza finita a Forlì). Se il post scrive una sigla di provincia diversa da quella del locale, si scarta.
       if (fonte.locale) {
