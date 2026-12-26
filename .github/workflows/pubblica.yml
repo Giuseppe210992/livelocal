@@ -18,6 +18,7 @@ permissions:
   contents: read
   pages: write
   id-token: write
+  actions: write   # per richiamare la Regia
 
 concurrency:
   group: pages
@@ -82,3 +83,17 @@ jobs:
           BASE_SHA: ${{ github.event.before || inputs.base }}
           SITE_URL: https://livelocal.roomandrelax.it
           SITEMAP_DIR: mappe
+      # Controllo del sito vero, subito dopo la pubblicazione (un flusso avviato dalla Regia non lo farebbe partire da solo).
+      - name: Fai partire il controllo del sito online
+        if: ${{ steps.deploy.outcome == 'success' }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run controlla-online.yml --repo "$GITHUB_REPOSITORY" --ref main
+      # GitHub non sveglia da sola la Regia quando finisce un giro avviato da lei: la si richiama qui, anche se il giro è fallito.
+      - name: Richiama la Regia
+        if: ${{ always() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run regia.yml --repo "$GITHUB_REPOSITORY" --ref main -f da="$GITHUB_RUN_ID"

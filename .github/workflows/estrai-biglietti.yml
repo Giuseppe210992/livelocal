@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # per richiamare la Regia
 
 concurrency:
   group: estrai-eventi
@@ -91,3 +92,10 @@ jobs:
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           tail -80 giro.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
+      # GitHub non sveglia da sola la Regia quando finisce un giro avviato da lei: la si richiama qui, anche se il giro è fallito.
+      - name: Richiama la Regia
+        if: ${{ always() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run regia.yml --repo "$GITHUB_REPOSITORY" --ref main -f da="$GITHUB_RUN_ID"

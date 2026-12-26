@@ -1,26 +1,15 @@
 # Regia: fa partire a turno le ricerche di eventi e ripubblica il sito quando serve. La logica è in scripts/regia.mjs.
 # Sostituisce gli orari dei singoli flussi, che GitHub saltava spesso: si sveglia ogni 10 minuti (quando GitHub lo concede)
-# e ogni volta che finisce uno dei flussi elencati sotto, poi avvia il giro più in ritardo.
+# e ogni volta che finisce una ricerca, una pubblicazione o un controllo, poi avvia il giro più in ritardo.
 # Per fermare le ricerche: variabile del repository ATTIVO = false. La pubblicazione del sito continua.
 name: Regia
 
 on:
   schedule:
     - cron: '4,14,24,34,44,54 * * * *'
+  # I flussi con un orario proprio la svegliano quando finiscono; le ricerche e la pubblicazione la richiamano da sole nell'ultimo passaggio.
   workflow_run:
-    workflows:
-      - 'Pubblica il sito'
-      - 'Estrai eventi dei locali con FreeLLMAPI'
-      - 'Estrai eventi dei comuni con FreeLLMAPI'
-      - 'Estrai eventi con FreeLLMAPI'
-      - 'Estrai eventi con la ricerca web (FreeLLMAPI)'
-      - 'Estrai eventi dai siti di biglietti (FreeLLMAPI)'
-      - 'Estrai eventi dalle biglietterie'
-      - 'Estrai luoghi da visitare con FreeLLMAPI'
-      - 'Leggi Facebook'
-      - 'Controlla Instagram'
-      - 'Geocodifica i luoghi degli eventi'
-      - 'Rapporto giornaliero'
+    workflows: ['Controlla Instagram', 'Controlla il sito online', 'Rapporto giornaliero']
     types: [completed]
   workflow_dispatch:
     inputs:
@@ -28,6 +17,9 @@ on:
         description: 'Solo prova: dice cosa farebbe, senza avviare niente'
         type: boolean
         default: false
+      da:
+        description: 'Numero del giro appena finito che richiama la Regia (lo scrive il flusso)'
+        default: ''
 
 permissions:
   contents: read
@@ -51,6 +43,7 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           VARS: ${{ toJSON(vars) }}
           REGIA_PROVA: ${{ inputs.prova && '1' || '' }}
+          REGIA_DA: ${{ inputs.da }}
         run: |
           set -o pipefail
           node scripts/regia.mjs | tee regia.txt

@@ -50,11 +50,13 @@ async function api(percorso, opzioni = {}) {
 }
 const pausa = (ms) => new Promise((ok) => setTimeout(ok, ms));
 const corse = async (file, n = 20) => (await api(`/actions/workflows/${file}/runs?per_page=${n}`)).workflow_runs ?? [];
-const attiva = (c) => c.status !== 'completed';
+// Il giro che ha appena richiamato la regia sta chiudendo: non conta più come «in corso».
+const DA = process.env.REGIA_DA || '';
+const attiva = (c) => c.status !== 'completed' && String(c.id) !== DA;
 const inizio = (c) => Date.parse(c.run_started_at ?? c.created_at);
 const dataRoma = (ms) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Rome' }).format(new Date(ms));
 /** Un giro conta se ha lavorato davvero: gli annullati no, e nemmeno le vecchie partenze programmate che si fermavano subito («non tocca a me»). */
-const vera = (c) => c.conclusion !== 'cancelled' && (c.event === 'workflow_dispatch' || attiva(c) || Date.parse(c.updated_at) - inizio(c) > 120000);
+const vera = (c) => c.conclusion !== 'cancelled' && (c.event === 'workflow_dispatch' || c.status !== 'completed' || Date.parse(c.updated_at) - inizio(c) > 120000);
 
 async function avvia(file, inputs, motivo) {
   console.log(`${PROVA ? '[prova] ' : ''}→ parte ${file} (${motivo}) ${JSON.stringify(inputs)}`);
@@ -95,7 +97,8 @@ async function ricerche() {
 async function pubblicazione() {
   const lista = await corse('pubblica.yml', 30);
   if (lista.some(attiva)) { console.log('Sito: pubblicazione già in corso.'); return; }
-  const riuscita = lista.find((c) => c.conclusion === 'success');
+  // La pubblicazione che ha appena richiamato la regia non risulta ancora «riuscita» nell'elenco, ma è in chiusura.
+  const riuscita = lista.find((c) => c.conclusion === 'success' || (String(c.id) === DA && c.status !== 'completed'));
   const minuti = lista.length ? (ORA - inizio(lista[0])) / 60000 : Infinity; // anche se fallita: così un errore non si ripete a raffica
   const testa = (await api('/commits/main')).sha;
   const base = riuscita?.head_sha ?? '';
