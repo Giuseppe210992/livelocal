@@ -1,0 +1,57 @@
+Consegna auto-biglietterie-202612261402.txt: 56 eventi letti, 37 validi, 19 scartati.
+  ok   2027-01-02 aggre Concerto Gospel "Joy to the World"
+  ok   2027-01-28 aggre CORSO DI MEMORIA - VICENZA
+  ok   2027-01-09 aggre CORSO DI PRANOTERAPIA A VICENZA: LEZIONE APERTA
+  ok   2027-01-09 aggre Pilates Restart
+  ok   2027-01-17 aggre Liceo "Galilei" Ancona (17 Gennaio)
+  ok   2027-01-16 aggre Business Etiquette Masterclass | Modulo 5 — Networking
+  ok   2027-01-23 aggre Business Dress Code Masterclass | Modulo 5 — Smart Working
+  ok   2027-02-13 aggre Capsule Wardrobe — In Studio con Giada · Il corso completo i
+  ok   2026-12-27 aggre La Magia del Natale a Piacenza: visita guidata tra storia, l
+  ok   2026-12-28 aggre Pilates Matwork - prenota gratis acquista in sede il welcome
+  ok   2027-01-09 aggre Storiis di no crodi... a Nadâl (Res Zaffiro)
+  ok   2027-01-21 aggre Liceo Coreutico - PROVA PRATICA di AMMISSIONE 2026
+  ok   2027-02-13 aggre Spettacolo Teatrale Il Piçul Frankenstein, film-spettacolo i
+  ok   2027-01-08 aggre Liceo Classico Europeo - STAGE 2026
+  ok   2027-01-12 aggre Liceo Quadriennale delle Scienze Umane - STAGE 2026
+  ok   2027-01-13 aggre Liceo Scientifico Internazionale - STAGE 2026
+  ok   2026-12-31 aggre 31.12 - Capodanno 2027 - Plaza Barletta - Velvet
+  ok   2026-12-31 aggre Capodanno Grand Hotel Tiziano Lecce
+  ok   2026-12-28 aggre Godblesscomputers&Fabio Nirta - Percorso sonoro Mimmo Rotell
+  ok   2027-01-19 aggre Il tuo futuro ha più gusto!
+  ok   2027-02-20 aggre HUMANA LIVE PUNK ROCK PARTY
+  ok   2027-01-03 aggre Moonaciè - Concerto a Teatro - Pianoforte e Voce
+  ok   2027-03-06 aggre Masterclass di recitazione cinematografica
+  ok   2026-12-31 aggre MALEDETTO CAPODANNO • Ostello Bello Como
+  ok   2027-01-16 aggre Era Domani. La musica di Maurizio Aliffi
+  ok   2026-12-31 aggre Cenone di Capodanno 2027 a Como · Ristorante Bistro Hotel Ba
+  ok   2027-03-16 aggre The Three Tenors in Como - Nessun Dorma
+  ok   2026-12-31 aggre Lake Como NYE 2027: 5-Course Gala Dinner at Hotel Barchetta 
+  ok   2026-12-30 aggre PAINT&SIP - Artistic Aperitivo | Ostello Bello Como
+  ok   2027-01-15 aggre 15th January - Lake Como - Free Entry English Standup Comedy
+  ok   2026-12-31 aggre Capodanno at Casa – New Year's Eve 2026 | Casa Azul
+  ok   2026-12-28 aggre Solevoci Christmas – Il Natale in coro
+  ok   2027-01-22 aggre ødd4 at VCC - show 1
+  ok   2027-01-23 aggre Beauty Experience – Analisi cromatica e workshop di self mak
+  ok   2027-04-08 aggre La terra che trema: Ecoansia, guerre e instabilità contempor
+  ok   2027-01-09 aggre Tiziano La Bella - Circolo Arci Khorakhané - Grosseto
+  ok   2027-01-09 aggre Corso di Meditazione: La Gnosi Universale. Prossima lezione 
+  KO   AI Playground 2027 – AI, LLM & Agentic Apps → testo che sembra rivolto a un'IA (istruzioni nascoste): scartato
+  KO   Visita Guidata al Teatro Olimpico di Vicenza ed altre Meravi → doppione di un evento già presente (stesso titolo e data)
+  KO   AI Playground 2027 – AI, LLM & Agentic Apps → testo che sembra rivolto a un'IA (istruzioni nascoste): scartato
+  KO   CORSO DI MEMORIA - VICENZA → doppione di «CORSO DI MEMORIA - VICENZA» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   La Magia del Natale a Piacenza: visita guidata tra storia, l → doppione di «La Magia del Natale a Piacenza: visita guidata tra storia, leggende e tradizioni natalizie» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Business Etiquette Masterclass | Modulo 5 — Networking → doppione di «Business Etiquette Masterclass | Modulo 5 — Networking» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Business Dress Code Masterclass | Modulo 5 — Smart Working → doppione di «Business Dress Code Masterclass | Modulo 5 — Smart Working» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Capsule Wardrobe — In Studio con Giada · Il corso completo i → doppione di «Capsule Wardrobe — In Studio con Giada · Il corso completo in una giornata» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Voices from the Frozen World @ Udine → descrizione o organizzatore con «@» o con un numero di telefono: non ammesso
+  KO   Storiis di no crodi... a Nadâl (Res Zaffiro) → doppione di «Storiis di no crodi... a Nadâl (Res Zaffiro)» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Spettacolo Teatrale Il Piçul Frankenstein, film-spettacolo i → doppione di «Spettacolo Teatrale Il Piçul Frankenstein, film-spettacolo in friulano» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Godblesscomputers&Fabio Nirta - Percorso sonoro Mimmo Rotell → doppione di «Godblesscomputers&Fabio Nirta - Percorso sonoro Mimmo Rotella. Monumentale» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Il tuo futuro ha più gusto! → doppione di «Il tuo futuro ha più gusto!» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Exwide Funking 2027 - Afro Funk & Tropical New Year's Eve → doppione di un evento già presente (stesso titolo e data); doppione di «Exwide Funking 2027 – Afro Funk & Tropical New Year's Eve» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Masterclass di recitazione cinematografica → doppione di «Masterclass di recitazione cinematografica» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Era Domani. La musica di Maurizio Aliffi → doppione di «Era Domani. La musica di Maurizio Aliffi» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   Capodanno 2027 Hoperà a Treviso @ Hotel Maggior Consiglio –  → descrizione o organizzatore con «@» o con un numero di telefono: non ammesso
+  KO   Beauty Experience – Analisi cromatica e workshop di self mak → doppione di «Beauty Experience – Analisi cromatica e workshop di self make-up» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
+  KO   La terra che trema: Ecoansia, guerre e instabilità contempor → doppione di «La terra che trema: Ecoansia, guerre e instabilità contemporanea.» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
