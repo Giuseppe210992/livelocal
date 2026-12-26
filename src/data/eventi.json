@@ -781363,5 +781363,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-26",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "via-natalizia-da-prezzemolo-busca",
+    "titolo": "Vià natalizia da Prezzemolo",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-26T15:30",
+    "fine": "2026-12-26T19:30",
+    "luogo": "Busca",
+    "indirizzo": "Busca",
+    "cap": null,
+    "comune": "004034",
+    "frazione": null,
+    "lat": 44.50924,
+    "lon": 7.44984,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa pomeridiana del 26 dicembre dedicata alla Vià natalizia da Prezzemolo. La camminata o l'evento si apre alle 15.30 con rientro previsto intorno alle 19.30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Busca",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.busca.cn.it/vivere-il-comune/eventi",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "esposizione-auto-d-epoca-limbiate",
+    "titolo": "Esposizione auto d'epoca",
+    "categoria": "mostra",
+    "inizio": "2027-01-31T09:00",
+    "fine": "2027-11-28T12:00",
+    "luogo": "Piazza Aldo Moro",
+    "indirizzo": "Piazza Aldo Moro",
+    "cap": null,
+    "comune": "108027",
+    "frazione": null,
+    "lat": 45.60117,
+    "lon": 9.12118,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna mensile dedicata al mondo dei motori storici che si tiene l'ultima domenica di ogni mese nel corso del 2027. L'iniziativa offre la possibilità di ammirare vetture storiche in uno spazio pubblico aperto, rivolgendosi a cittadini, visitatori e appassionati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Limbiate in Comune",
+    "fonti": [
+      {
+        "nome": "Comune di Limbiate",
+        "tipo": "ufficiale",
+        "url": "https://comune.limbiate.mb.it/vivere-il-comune/evento/esposizione-auto-depoca",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
   }
 ]
