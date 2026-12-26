@@ -19,7 +19,7 @@ Una GitHub Action (`.github/workflows/estrai-eventi.yml`) riapre ogni giorno le 
    - Valore: la chiave. Salva.
 3. Nella stessa pagina, scheda **Variables → New repository variable** (facoltative):
    - `FREELLMAPI_URL` = l'indirizzo base con `/v1` (es. `https://ai.roomandrelax.it/v1`). Se non lo imposti, usa proprio questo.
-   - `FREELLMAPI_MODEL` = il modello. Consigliato `gpt-oss-120b` (risponde bene in JSON); se non lo imposti usa `auto`.
+   - `FREELLMAPI_MODEL` = il modello. Meglio NON impostarlo: senza, gli script provano in ordine `gpt-oss-120b`, `agnes-2.5-flash`, `qwen3.8-27b`, `auto` (ordine scelto con una prova il 26/12/2026, vedi `MODELLI` in `scripts/estrai-eventi-ia.mjs`).
 4. **Prima prova, senza salvare niente**: scheda **Actions → Estrai eventi con FreeLLMAPI → Run workflow**, spunta **Solo prova**, lascia 60 pagine (o scrivi 3 per un giro corto) e premi il pulsante verde.
 5. Quando ha finito, apri l'esecuzione: in fondo c'è il **Riepilogo** con le pagine lette, gli eventi proposti, quelli scartati e perché. Mandalo a Claude per il controllo.
 6. Se va bene, lo stesso comando **senza** «Solo prova» salva davvero. Poi gira da solo quattro volte al giorno (circa alle 3:23, 9:23, 15:23 e 21:23 ora italiana).

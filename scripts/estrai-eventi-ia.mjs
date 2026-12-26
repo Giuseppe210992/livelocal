@@ -38,7 +38,13 @@ const BASE = (process.env.FREELLMAPI_URL || 'https://ai.roomandrelax.it/v1').rep
 const CHIAVE = process.env.FREELLMAPI_KEY || '';
 // Modelli in ordine di preferenza (separati da virgola): il primo che risponde vince. «auto» (il router sceglie) è l'ultima spiaggia:
 // il 6/12/2026 sceglieva spesso un modello debole (agnes-3.0-flash) che non trovava gli eventi nei post con date e orari su righe diverse.
-const MODELLI = (process.env.FREELLMAPI_MODEL || 'gpt-oss-120b,gemini-3.8-flash,qwen3.8-27b,auto').split(',').map((m) => m.trim()).filter(Boolean);
+const MODELLI = (process.env.FREELLMAPI_MODEL || 'gpt-oss-120b,agnes-2.5-flash,qwen3.8-27b,auto').split(',').map((m) => m.trim()).filter(Boolean);
+// 26/12/2026: gpt-oss-120b finisce la quota del giorno, gemini-3.8-flash riesce nel 7% dei casi: si finiva quasi sempre su «auto» (agnes-3.0-flash).
+// Prova su due testi con 13 eventi: agnes-2.5-flash 13 giusti, agnes-3.0-flash 10 (2 persi, 1 anno sbagliato). Per questo ora è la prima riserva.
+// agnes-2.5-flash «ragiona» prima di rispondere (circa 3.000 token che contano nel limite): gli si dà più spazio, altrimenti il JSON arriva tagliato.
+const spazio = (modello, limite) => (modello.startsWith('agnes-2.5') ? limite + 6000 : limite);
+// Dopo un «troppo occupato» si aspetta solo se si riprova lo stesso modello: se si passa a un altro, l'attesa non serve.
+const attesa429 = (tentativo) => (tentativo < MODELLI.length ? 1500 : 15000);
 const MODELLO = MODELLI[0];
 const UA = 'LiveLocalBot/1.0 (+https://livelocal.roomandrelax.it)';
 const MAX_TESTO = 22000;      // caratteri della pagina principale mandati al modello
@@ -227,12 +233,12 @@ async function chiediAlModello(prompt, limite = 6000, accetta = () => true) {
   if (!CHIAVE) throw new Error('manca FREELLMAPI_KEY');
   for (let tentativo = 1; tentativo <= MODELLI.length + 1; tentativo++) {
     const modello = MODELLI[Math.min(tentativo - 1, MODELLI.length - 1)]; // a ogni nuovo tentativo si passa al modello successivo
-    const corpo = { model: modello, temperature: 0, max_tokens: limite, messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
+    const corpo = { model: modello, temperature: 0, max_tokens: spazio(modello, limite), messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
     if (tentativo === MODELLI.length + 1) delete corpo.response_format;
     let r;
     try { r = await fetch(`${BASE}/chat/completions`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${CHIAVE}` }, body: JSON.stringify(corpo), signal: AbortSignal.timeout(90000) }); }
     catch { await pausa(5000); continue; }
-    if (r.status === 429 || r.status >= 500 || r.status === 403) { await pausa(r.status === 429 ? 15000 : 3000); continue; }
+    if (r.status === 429 || r.status >= 500 || r.status === 403) { await pausa(r.status === 429 ? attesa429(tentativo) : 3000); continue; }
     if (!r.ok) { if ((r.status === 400 || r.status === 413) && tentativo <= MODELLI.length) continue; throw new Error(`modello: HTTP ${r.status}`); }
     const j = await r.json();
     let t = (j.choices?.[0]?.message?.content ?? '').trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');

@@ -22,7 +22,7 @@ const simula = opz('--simula'), htmlLocale = opz('--html'), urlLocale = opz('--u
 const BASE = (process.env.FREELLMAPI_URL || 'https://ai.roomandrelax.it/v1').replace(/\/$/, '');
 const CHIAVE = process.env.FREELLMAPI_KEY || '';
 // Modelli in ordine di preferenza: il primo che risponde vince; «auto» è l'ultima spiaggia (sceglieva spesso un modello debole).
-const MODELLI = (process.env.FREELLMAPI_MODEL || 'gpt-oss-120b,gemini-3.8-flash,qwen3.8-27b,auto').split(',').map((m) => m.trim()).filter(Boolean);
+const MODELLI = (process.env.FREELLMAPI_MODEL || 'gpt-oss-120b,agnes-2.5-flash,qwen3.8-27b,auto').split(',').map((m) => m.trim()).filter(Boolean);
 const MODELLO = MODELLI[0];
 const UA = 'LiveLocalBot/1.0 (+https://livelocal.roomandrelax.it)';
 const PER_GIRO = Number(opz('--max') ?? process.env.LUOGHI_PER_GIRO ?? 60);
@@ -114,12 +114,12 @@ async function chiediAlModello(prompt) {
   if (simula) return JSON.parse(readFileSync(simula, 'utf8'));
   for (let t = 1; t <= MODELLI.length + 1; t++) {
     const modello = MODELLI[Math.min(t - 1, MODELLI.length - 1)]; // a ogni nuovo tentativo si passa al modello successivo
-    const corpo = { model: modello, temperature: 0, max_tokens: 2500, messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
+    const corpo = { model: modello, temperature: 0, max_tokens: modello.startsWith('agnes-2.5') ? 8500 : 2500, messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
     if (t === MODELLI.length + 1) delete corpo.response_format;
     let r;
     try { r = await fetch(`${BASE}/chat/completions`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${CHIAVE}` }, body: JSON.stringify(corpo), signal: AbortSignal.timeout(90000) }); }
     catch { await pausa(5000); continue; }
-    if (r.status === 429 || r.status >= 500 || r.status === 403) { await pausa(r.status === 429 ? 15000 : 3000); continue; }
+    if (r.status === 429 || r.status >= 500 || r.status === 403) { await pausa(r.status === 429 ? (t < MODELLI.length ? 1500 : 15000) : 3000); continue; }
     if (!r.ok) { if (r.status === 400 && t <= MODELLI.length) continue; throw new Error(`modello: HTTP ${r.status}`); }
     let tx = ((await r.json()).choices?.[0]?.message?.content ?? '').trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
     const a = tx.indexOf('{'), b = tx.lastIndexOf('}');
