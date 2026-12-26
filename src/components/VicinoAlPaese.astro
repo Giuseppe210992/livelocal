@@ -1,0 +1,21 @@
+---
+// «Vicino a Scauri»: i prossimi eventi nei dintorni di un paese o di una frazione della zona pilota, dopo i suoi. Così la pagina serve anche
+// a chi arriva in un periodo tranquillo: nessuno si ferma al confine del comune.
+import SchedaEvento from './SchedaEvento.astro';
+import { eventiIntorno } from '../lib/vicini';
+import type { Evento } from '../lib/eventi';
+import { href } from '../lib/sito';
+
+interface Props { nome: string; lat: number; lon: number; propri: Evento[]; quanti?: number; raggioKm?: number }
+const { nome, lat, lon, propri, quanti = 12, raggioKm = 15 } = Astro.props;
+const lista = eventiIntorno({ lat, lon }, new Set(propri.map((e) => e.slug)), quanti, raggioKm)
+  .map((v) => v.evento).sort((a, b) => a.inizioIstante.getTime() - b.inizioIstante.getTime());
+const mappa = `${href('/')}?lat=${lat.toFixed(3)}&lon=${lon.toFixed(3)}&dove=${encodeURIComponent(nome)}`;
+---
+{lista.length > 0 && (
+  <section aria-labelledby="titolo-dintorni">
+    <h2 id="titolo-dintorni">Vicino a {nome} <small>(entro {raggioKm} km)</small></h2>
+    <ul class="elenco">{lista.map((e) => <SchedaEvento evento={e} />)}</ul>
+    <p><a href={mappa} rel="nofollow">Tutti gli eventi vicino a {nome} →</a></p>
+  </section>
+)}

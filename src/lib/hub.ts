@@ -3,7 +3,7 @@
 // l'evento è già finito. Le pagine di regione, provincia e comune hanno un indirizzo che non cambia, si aggiornano più volte al giorno
 // e rispondono alle ricerche più comuni («eventi a Piacenza», «cosa fare in provincia di Latina»).
 import { FASE, paginaIndicizzabile } from './indicizzazione';
-import { comuni, province, regioni, percorsoRegione, percorsoProvincia, percorsoComune } from './luoghi';
+import { comuni, province, regioni, percorsoRegione, percorsoProvincia, percorsoComune, percorsoFrazione } from './luoghi';
 import { eventi } from './eventi';
 import { TEMI, temiAttivi } from './temi';
 
@@ -14,6 +14,17 @@ export const MINIMO_PROVINCIA = 10;
 // Zona pilota (provincia di Latina): qui bastano meno eventi, perché è la zona seguita da vicino.
 const PROVINCIA_PILOTA = '059';
 const MINIMO_COMUNE_PILOTA = 5;
+
+// Località del Golfo sempre proposte a Google, anche nei periodi con pochi eventi: sono le pagine su cui puntiamo di più e un indirizzo che
+// entra ed esce dall'indice non si afferma mai. Non sono mai vuote, perché mostrano anche gli eventi vicini (VicinoAlPaese.astro).
+// Scauri mancava: la sua pagina aveva «noindex» e su Google «eventi scauri» non poteva portare a noi (verificato il 26/12/2026).
+export const COMUNI_PILOTA = ['Minturno', 'Formia', 'Gaeta'];
+export const FRAZIONI_PILOTA = ['scauri', 'marina-di-minturno'];
+const pilota = comuni.filter((c) => c.provincia === PROVINCIA_PILOTA);
+const FISSE = [
+  ...pilota.filter((c) => COMUNI_PILOTA.includes(c.nome)).map(percorsoComune),
+  ...pilota.flatMap((c) => c.frazioni.filter((f) => FRAZIONI_PILOTA.includes(f.slug)).map((f) => percorsoFrazione(c, f))),
+];
 
 const limite = Date.now() + GIORNI_HUB * 86400000;
 const vicini = eventi.filter((e) => !e.concluso && e.inizioIstante.getTime() <= limite);
@@ -31,6 +42,7 @@ export const HUB: Set<string> = new Set(FASE < 2 ? [] : [
   ...regioni.filter((r) => (perRegione.get(r.codiceIstat) ?? 0) > 0).map(percorsoRegione),
   ...province.filter((p) => (perProvincia.get(p.codiceIstat) ?? 0) >= MINIMO_PROVINCIA).map(percorsoProvincia),
   ...comuni.filter((c) => (perComune.get(c.codiceIstat) ?? 0) >= (c.provincia === PROVINCIA_PILOTA ? MINIMO_COMUNE_PILOTA : MINIMO_COMUNE)).map(percorsoComune),
+  ...FISSE,
 ]);
 
 const temi = new Set(TEMI.map((t) => t.percorso));

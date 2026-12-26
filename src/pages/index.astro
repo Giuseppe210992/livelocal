@@ -4,9 +4,10 @@ import CercaEventi from '../components/CercaEventi.astro';
 import Esplora from '../components/Esplora.astro';
 import SpazioSponsor from '../components/SpazioSponsor.astro';
 import Pastiglia from '../components/Pastiglia.astro';
-import { eventi, prossimi, eventiDellaRegione, eventiDellaProvincia, regioniConEventi, provinceConEventi } from '../lib/eventi';
+import { eventi, prossimi, eventiDelComune, eventiDellaFrazione, eventiDellaRegione, eventiDellaProvincia, regioniConEventi, provinceConEventi } from '../lib/eventi';
 import { totaleLuoghi } from '../lib/luoghiDaVisitare';
-import { percorsoRegione, percorsoProvincia } from '../lib/luoghi';
+import { comuni, percorsoRegione, percorsoProvincia, percorsoComune, percorsoFrazione } from '../lib/luoghi';
+import { HUB, FRAZIONI_PILOTA } from '../lib/hub';
 import { jsonLdSito, jsonLdOrganizzazione } from '../lib/jsonld';
 import { SITO, href } from '../lib/sito';
 import SchedaEvento from '../components/SchedaEvento.astro';
@@ -14,6 +15,15 @@ import { temiAttivi, eventiDelTema } from '../lib/temi';
 
 // Solo le regioni con eventi, dalla più ricca.
 const regioniOrdinate = regioniConEventi().sort((a, b) => prossimi(eventiDellaRegione(b)).length - prossimi(eventiDellaRegione(a)).length);
+// Città con la pagina proposta a Google: dalla home ci si arriva con un tocco (e i motori di ricerca capiscono quali pagine contano).
+const conta = (n: { percorso: string; conteggio: number; nome: string }[]) => n.sort((a, b) => b.conteggio - a.conteggio);
+const cittaHub = comuni.filter((c) => HUB.has(percorsoComune(c)));
+const golfo = conta([
+  ...cittaHub.filter((c) => ['Minturno', 'Formia', 'Gaeta', 'Itri', 'Castelforte', 'Santi Cosma e Damiano', 'Fondi', 'Sperlonga'].includes(c.nome)).map((c) => ({ nome: c.nome, percorso: percorsoComune(c), conteggio: prossimi(eventiDelComune(c)).length })),
+  ...comuni.flatMap((c) => c.frazioni.filter((f) => FRAZIONI_PILOTA.includes(f.slug)).map((f) => ({ nome: f.nome, percorso: percorsoFrazione(c, f), conteggio: prossimi(eventiDellaFrazione(c, f)).length }))),
+]);
+const nelGolfo = new Set(golfo.map((g) => g.percorso));
+const citta = conta(cittaHub.map((c) => ({ nome: c.nome, percorso: percorsoComune(c), conteggio: prossimi(eventiDelComune(c)).length })).filter((c) => !nelGolfo.has(c.percorso))).slice(0, 24);
 // Ultime schede complete inserite: dalla home Google e chi visita arrivano subito alle novità migliori (una sola per comune).
 const comuniVisti = new Set<string>();
 const novita = eventi.filter((e) => e.indicizzabile).sort((a, b) => b.inserito.localeCompare(a.inserito) || a.inizioIstante.getTime() - b.inizioIstante.getTime())
@@ -58,12 +68,26 @@ const novita = eventi.filter((e) => e.indicizzabile).sort((a, b) => b.inserito.l
   </section>
 
 
+  <section aria-labelledby="titolo-citta">
+    <h2 id="titolo-citta">Eventi città per città</h2>
+    <h3 class="titoletto">Nel Golfo di Gaeta</h3>
+    <ul class="pastiglie" aria-label="Paesi del Golfo di Gaeta">{golfo.map((g) => <Pastiglia {...g} />)}</ul>
+    <h3 class="titoletto">Nelle altre città</h3>
+    <ul class="pastiglie" aria-label="Città con più eventi">{citta.map((g) => <Pastiglia {...g} />)}</ul>
+  </section>
+
   {novita.length > 0 && (
     <section aria-labelledby="titolo-novita">
       <h2 id="titolo-novita">Ultimi eventi aggiunti</h2>
       <ul class="elenco">{novita.map((e) => <SchedaEvento evento={e} />)}</ul>
     </section>
   )}
+
+  <section aria-labelledby="titolo-cose">
+    <h2 id="titolo-cose">Che cos'è LiveLocal</h2>
+    <p>LiveLocal è il calendario gratuito degli eventi in Italia: concerti, sagre, mostre, mercatini e feste, comuni grandi e piccoli insieme. È nato a Scauri, nel Golfo di Gaeta, perché gli eventi dei paesi spesso restano su una locandina e nessuno li trova.</p>
+    <p>Raccogliamo le date dai siti di Comuni, Pro Loco, teatri, musei e organizzatori, e in ogni scheda c'è il collegamento alla fonte. <a href={href('/chi-siamo/')}>Come funziona LiveLocal</a> · <a href={href('/organizzatori/')}>Per chi organizza</a></p>
+  </section>
 
   <details class="sfoglia">
     <summary>Sfoglia per regione e provincia</summary>

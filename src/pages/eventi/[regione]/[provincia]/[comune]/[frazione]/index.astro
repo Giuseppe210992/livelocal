@@ -9,6 +9,8 @@ import type { Comune, Frazione } from '../../../../../../lib/luoghi';
 import { eventiDellaFrazione, prossimi } from '../../../../../../lib/eventi';
 import { jsonLdBriciole } from '../../../../../../lib/jsonld';
 import { SITO, href } from '../../../../../../lib/sito';
+import { introZona, elencoLd } from '../../../../../../lib/zone';
+import VicinoAlPaese from '../../../../../../components/VicinoAlPaese.astro';
 
 export function getStaticPaths() {
   return comuni.flatMap((c) => {
@@ -24,23 +26,26 @@ const { c, f } = Astro.props as { c: Comune; f: Frazione };
 const p = provincia(c.provincia);
 const voci = briciole(c, f);
 const altre = c.frazioni.filter((x) => x.slug !== f.slug);
+const propri = eventiDellaFrazione(c, f);
+const elenco = elencoLd(f.nome, propri);
 ---
 <Base
-  titolo={`Eventi a ${f.nome}, ${c.nome} (${p.sigla}) | ${SITO.nome}`}
-  descrizione={`Cosa fare a ${f.nome} (${c.nome}): eventi, sagre, concerti, mostre e feste in programma. Calendario gratuito aggiornato più volte al giorno.`}
+  titolo={`Eventi a ${f.nome} oggi e nel weekend: cosa fare | ${SITO.nome}`}
+  descrizione={`Cosa fare a ${f.nome} (${c.nome}, ${p.sigla}) oggi, domani e nel weekend: concerti, feste, sagre e mostre, anche nei dintorni. Aggiornato più volte al giorno.`}
   percorso={percorsoFrazione(c, f)}
-  jsonLd={[jsonLdBriciole(voci)]}
+  jsonLd={[jsonLdBriciole(voci), ...(elenco ? [elenco] : [])]}
 >
   <Briciole voci={voci} />
   <section class="apertura">
     <p class="apertura__sopra">Frazione di {c.nome} ({p.sigla})</p>
     <h1>Eventi a {f.nome}</h1>
     <p class="apertura__testo">
-      Qui trovi solo gli eventi di {f.nome}. Per tutto il comune vai a <a href={href(percorsoComune(c))}>eventi a {c.nome}</a>.
+      {introZona(f.nome, propri)} Per tutto il comune vai a <a href={href(percorsoComune(c))}>eventi a {c.nome}</a>.
     </p>
-    {prossimi(eventiDellaFrazione(c, f)).length > 0 && <Condividi testo={`Eventi a ${f.nome}: ${prossimi(eventiDellaFrazione(c, f)).length} in programma`} percorso={percorsoFrazione(c, f)} />}
+    {prossimi(propri).length > 0 && <Condividi testo={`Eventi a ${f.nome}: ${prossimi(propri).length} in programma`} percorso={percorsoFrazione(c, f)} />}
   </section>
-  <ElencoEventi lista={eventiDellaFrazione(c, f)} nomeLuogo={`a ${f.nome}`} mostraLocalita={false} />
+  <ElencoEventi lista={propri} nomeLuogo={`a ${f.nome}`} mostraLocalita={false} />
+  <VicinoAlPaese nome={f.nome} lat={f.lat} lon={f.lon} propri={propri} />
   <h2>Le altre frazioni di {c.nome}</h2>
   <ul class="pastiglie">
     {altre.map((x) => <Pastiglia nome={x.nome} percorso={percorsoFrazione(c, x)} conteggio={prossimi(eventiDellaFrazione(c, x)).length} />)}

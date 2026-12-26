@@ -9,6 +9,8 @@ interface Props { evento: Evento; mostraLocalita?: boolean }
 const { evento: e, mostraLocalita = true } = Astro.props;
 const d = riquadroData(e.inizio);
 const classeStato = e.etichettaStato?.toLowerCase().replace(/\s+/g, '-');
+// Se il nome del posto contiene già la frazione («Chiesa di Santa Maria Infante») non la si ripete.
+const senzaFrazione = !!e.frazioneDati && e.luogo.toLowerCase().endsWith(e.frazioneDati.nome.toLowerCase());
 ---
 <li class:list={['scheda', { 'scheda--conclusa': e.concluso }]} data-cat={e.categoria}>
   <div class="data" aria-hidden="true">
@@ -21,7 +23,7 @@ const classeStato = e.etichettaStato?.toLowerCase().replace(/\s+/g, '-');
     {e.etichettaStato && <span class={`stato stato--${classeStato}`}>{e.etichettaStato}</span>}
     <h3 class="scheda__titolo"><a href={href(e.percorso)}>{e.titolo}</a></h3>
     <p class="scheda__info">
-      {quandoBreve(e.inizio, e.fine)} · {e.luogo}{mostraLocalita && <>, {localita(e)}</>}
+      {quandoBreve(e.inizio, e.fine)} · {e.luogo}{mostraLocalita && <>, {senzaFrazione ? `${e.comuneDati.nome} (${e.provinciaDati.sigla})` : localita(e)}</>}
     </p>
   </div>
   {!e.concluso && (

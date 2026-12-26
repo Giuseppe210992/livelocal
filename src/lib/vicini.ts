@@ -18,7 +18,10 @@ function costruisci(): Map<string, Evento[]> {
 }
 
 /** Fino a `n` prossimi eventi entro `raggioKm`, i più vicini per primi, escluso l'evento stesso e quelli già mostrati. */
-export function eventiVicini(e: Evento, escludi: Set<string>, n = 4, raggioKm = 20): { evento: Evento; km: number }[] {
+export const eventiVicini = (e: Evento, escludi: Set<string>, n = 4, raggioKm = 20) => eventiIntorno(e, new Set([...escludi, e.slug]), n, raggioKm);
+
+/** Come sopra, ma intorno a un punto qualsiasi (un paese, una frazione). */
+export function eventiIntorno(e: { lat: number; lon: number }, escludi: Set<string>, n: number, raggioKm: number): { evento: Evento; km: number }[] {
   griglia ??= costruisci();
   const ci = Math.floor(e.lat / CELLA), cj = Math.floor(e.lon / CELLA);
   const trovati: { evento: Evento; km: number }[] = [];
@@ -26,7 +29,7 @@ export function eventiVicini(e: Evento, escludi: Set<string>, n = 4, raggioKm = 
   for (let i = ci - 1; i <= ci + 1; i++) {
     for (let j = cj - 1; j <= cj + 1; j++) {
       for (const x of griglia.get(`${i}:${j}`) ?? []) {
-        if (x.slug === e.slug || escludi.has(x.slug)) continue;
+        if (escludi.has(x.slug)) continue;
         const km = distanzaKm(e.lat, e.lon, x.lat, x.lon);
         if (km <= raggioKm) trovati.push({ evento: x, km });
       }

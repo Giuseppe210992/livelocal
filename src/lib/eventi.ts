@@ -93,15 +93,32 @@ function controlla(e: EventoGrezzo): void {
     errore(e, 'la descrizione o l\'organizzatore sembrano contenere un\'email o un telefono: i contatti non si pubblicano');
 }
 
+/**
+ * Frazione scritta nel luogo, nell'indirizzo o nel titolo («Piazza Rotelli, Scauri»). Chi importa gli eventi indica solo il comune:
+ * senza questo passaggio la pagina di Scauri restava vuota anche con eventi a Scauri (26/12/2026).
+ */
+function frazioneDaTesto(e: EventoGrezzo): Frazione | null {
+  const frazioni = trovaComune(e.comune)?.frazioni ?? [];
+  if (frazioni.length === 0) return null;
+  for (const testo of [e.luogo, e.indirizzo, e.titolo]) {
+    const t = ` ${(testo ?? '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ')} `;
+    const trovata = frazioni.map((f) => ({ f, i: t.indexOf(` ${f.slug.replace(/-/g, ' ')} `) })).filter((x) => x.i >= 0).sort((a, b) => a.i - b.i)[0];
+    if (trovata) return trovata.f;
+  }
+  return null;
+}
+
 function arricchisci(e0: EventoGrezzo): Evento {
   // Se la posizione era solo il centro del paese, si cerca il luogo vero in OpenStreetMap (stesso comune, nome molto simile).
   let e = e0;
+  const daTesto = e0.frazione ? null : frazioneDaTesto(e0);
+  if (daTesto) e = { ...e0, frazione: daTesto.slug, ...(e0.coordinateApprossimate ? { lat: daTesto.lat, lon: daTesto.lon } : {}) };
   if (e0.coordinateApprossimate) {
     const o = cercaCoordinateEvento(e0.luogo, e0.comune);
-    if (o) e = { ...e0, lat: o.lat, lon: o.lon, coordinateApprossimate: false };
+    if (o) e = { ...e, lat: o.lat, lon: o.lon, coordinateApprossimate: false };
     else {
       const g = cercaGeocodificata(e0.luogo, e0.indirizzo, e0.comune);
-      if (g) e = { ...e0, lat: g.lat, lon: g.lon, coordinateApprossimate: false };
+      if (g) e = { ...e, lat: g.lat, lon: g.lon, coordinateApprossimate: false };
     }
   }
   const comuneDati = trovaComune(e.comune)!;

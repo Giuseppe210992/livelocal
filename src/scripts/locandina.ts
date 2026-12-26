@@ -42,16 +42,12 @@ export function disegna(tela: HTMLCanvasElement, paese: string, indirizzo: strin
   for (let r = 0; r < n; r++) for (let k = 0; k < n; k++) if (qr.isDark(r, k)) c.fillRect(x0 + (k + 4) * lato, y0 + (r + 4) * lato, lato, lato);
   centrato(c, 'Inquadra il codice con la fotocamera', 2330, 100, 700, COLORI.testo);
 
-  // Finta casella di ricerca: è la frase che le persone devono ricordare.
-  centrato(c, 'oppure cerca su Google', 2510, 84, 500, COLORI.tenue);
+  // Casella con l'indirizzo. Non scrivere «cerca su Google»: il 26/12/2026 «livelocal eventi scauri» non portava ancora al sito.
+  centrato(c, 'oppure scrivi questo indirizzo', 2510, 84, 500, COLORI.tenue);
   const yb = 2570, hb = 230, xb = 220, lb = L - 440;
   c.fillStyle = COLORI.bianco; rettangolo(c, xb, yb, lb, hb, hb / 2); c.fill();
   c.strokeStyle = COLORI.mare; c.lineWidth = 10; c.stroke();
-  const frase = `livelocal eventi ${paese.toLowerCase()}`;
-  c.lineWidth = 16; c.lineCap = 'round'; c.beginPath(); c.arc(xb + 140, yb + 102, 42, 0, Math.PI * 2); c.moveTo(xb + 172, yb + 134); c.lineTo(xb + 204, yb + 166); c.stroke();
-  let g = 116; c.textAlign = 'left'; c.fillStyle = COLORI.testo;
-  do { c.font = `700 ${g}px ${FONT}`; g -= 4; } while (c.measureText(frase).width > lb - 360 && g > 40);
-  c.fillText(frase, xb + 260, yb + hb / 2 + g * 0.36);
+  centrato(c, dominio, yb + 155, 116, 700, COLORI.testo);
 
   if (firma) centrato(c, `Te lo segnala: ${firma}`, 3010, 90, 700, COLORI.mare);
 
@@ -59,7 +55,7 @@ export function disegna(tela: HTMLCanvasElement, paese: string, indirizzo: strin
   c.textAlign = 'left'; c.font = `800 150px ${FONT}`; c.fillStyle = COLORI.bianco; c.fillText('Live', 180, H - 185);
   const l1 = c.measureText('Live').width; c.fillStyle = '#ffd2b3'; c.fillText('Local', 180 + l1, H - 185);
   c.fillStyle = COLORI.bianco; c.font = `500 66px ${FONT}`; c.fillText('Gratis, senza registrazione', 180, H - 90);
-  c.textAlign = 'right'; c.font = `600 66px ${FONT}`; c.fillText(dominio, L - 180, H - 90);
+  c.textAlign = 'right'; c.font = `600 66px ${FONT}`; c.fillText('@livelocal21 su Instagram e TikTok', L - 180, H - 90);
 }
 
 const modulo = document.querySelector<HTMLFormElement>('[data-locandina]');

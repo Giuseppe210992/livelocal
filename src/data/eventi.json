@@ -266088,16 +266088,16 @@
     "slug": "premiazione-9-concorso-l-olio-delle-colline-a-minturno-minturno",
     "titolo": "Premiazione 9° Concorso L'Olio delle Colline a Minturno",
     "categoria": "cerimonia",
-    "inizio": "2027-01-10",
+    "inizio": "2027-01-10T10:30",
     "fine": null,
     "luogo": "Sala Consiliare",
     "indirizzo": "Minturno",
     "cap": null,
     "comune": "059014",
     "frazione": null,
-    "lat": 41.26652,
-    "lon": 13.7439,
-    "coordinateApprossimate": true,
+    "lat": 41.2627669,
+    "lon": 13.7458114,
+    "coordinateApprossimate": false,
     "descrizione": "Consegna premi del nono concorso dedicato all'olio extravergine di qualità prodotto nel comune di Minturno, riservato ai produttori singoli o associati. I vincitori ricevono il riconoscimento nell'aula consiliare comunale.",
     "prezzo": {
       "tipo": "gratuito"
@@ -266110,6 +266110,12 @@
         "tipo": "ufficiale",
         "url": "https://t.me/comunediminturnocomunicazioni/1847",
         "consultata": "2026-11-20"
+      },
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -375532,7 +375538,7 @@
     "lat": 41.26652,
     "lon": 13.7439,
     "coordinateApprossimate": true,
-    "descrizione": "Calendario natalizio di Minturno dal 5 dicembre al 10 gennaio, tra musica, spettacoli, tradizioni, mercatini, enogastronomia e animazione per bambini e famiglie, con il borgo storico e il Castello protagonisti. Il programma completo dei singoli appuntamenti sarà annunciato dal Comune.",
+    "descrizione": "Il calendario di Natale di Minturno e Scauri, dal 5 dicembre al 10 gennaio: concerti, teatro e laboratori al Castello, musica sul lungomare di Scauri, Capodanno in piazza Rotelli, presepe vivente a Santa Maria Infante e feste della Befana. I singoli appuntamenti hanno la loro scheda su LiveLocal.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -375544,6 +375550,12 @@
         "tipo": "ufficiale",
         "url": "https://www.facebook.com/MinturnoComune/posts/-la-magia-del-natale-la-gioia-di-stare-insieme-dal-5-dicembre-2026-al-10-gennaio/1565019902317129/",
         "consultata": "2026-11-27"
+      },
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/eventi_vms/la-magia-del-natale-la-gioia-di-stare-insieme/",
+        "consultata": "2026-12-26"
       }
     ],
     "inserito": "2026-11-27",
@@ -691776,21 +691788,21 @@
   },
   {
     "slug": "un-borgo-una-comunita-un-natale-da-vivere-insieme-minturno",
-    "titolo": "Un borgo, una comunità, un Natale da vivere insieme",
+    "titolo": "Presepe vivente di Santa Maria Infante: «Un borgo, una comunità, un Natale da vivere insieme»",
     "categoria": "festa-religiosa",
-    "inizio": "2027-01-02",
-    "fine": null,
+    "inizio": "2027-01-02T15:30",
+    "fine": "2027-01-02T20:30",
     "luogo": "Santa Maria Infante",
     "indirizzo": "Minturno",
     "cap": null,
     "comune": "059014",
-    "frazione": null,
-    "lat": 41.26652,
-    "lon": 13.7439,
+    "frazione": "santa-maria-infante",
+    "lat": 41.2901053,
+    "lon": 13.7407683,
     "coordinateApprossimate": true,
-    "descrizione": "Manifestazione natalizia rimandata dalla data originaria a causa del maltempo. L'evento, che includeva il Presepe vivente, si terrà ora a gennaio, rappresentando una delle tradizioni locali più significative.",
+    "descrizione": "Santa Maria Infante, frazione di Minturno, si trasforma per il presepe vivente: botteghe artigiane tra le vie del borgo, laboratorio creativo per bambini, tombolata e area ristoro. Navetta gratuita da piazza Kennedy. Era previsto il 19 dicembre ed è stato rimandato per il maltempo.",
     "prezzo": {
-      "tipo": "non-indicato"
+      "tipo": "gratuito"
     },
     "prenotazione": null,
     "organizzatore": "Comune di Minturno",
@@ -691800,6 +691812,18 @@
         "tipo": "ufficiale",
         "url": "https://t.me/comunediminturnocomunicazioni/1854",
         "consultata": "2026-12-18"
+      },
+      {
+        "nome": "@viviminturnoscauri",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhCyICKgxm9",
+        "consultata": "2026-12-22"
+      },
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/eventi_vms/la-magia-del-natale-la-gioia-di-stare-insieme/",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -725781,12 +725805,12 @@
     "inizio": "2027-01-03T12:00",
     "fine": "2027-01-03T17:00",
     "luogo": "Campetto dell’oratorio della Parrocchia San Biagio V.M.",
-    "indirizzo": "Minturno",
+    "indirizzo": "Marina di Minturno",
     "cap": null,
     "comune": "059014",
-    "frazione": null,
-    "lat": 41.26652,
-    "lon": 13.7439,
+    "frazione": "marina-di-minturno",
+    "lat": 41.245318,
+    "lon": 13.7302278,
     "coordinateApprossimate": true,
     "descrizione": "Il 3 gennaio 2027, dalle 12:00 alle 17:00, il campetto dell’oratorio della Parrocchia San Biagio a Marina di Minturno diventa il villaggio di Babbo Natale. Sono previste animazioni per bambini, esibizioni di artisti di strada, visita alla camera di Babbo Natale, mercatini natalizi e stand gastronomici.",
     "prezzo": {
@@ -725832,39 +725856,6 @@
         "nome": "@viviminturnoscauri",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/Dgw5RMzAHS4",
-        "consultata": "2026-12-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-22",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "appuntamento-natalizio-a-santa-maria-infante-minturno",
-    "titolo": "Appuntamento natalizio a Santa Maria Infante",
-    "categoria": "bambini",
-    "inizio": "2027-01-02T15:30",
-    "fine": "2027-01-02T20:30",
-    "luogo": "Santa Maria Infante",
-    "indirizzo": "Minturno",
-    "cap": null,
-    "comune": "059014",
-    "frazione": null,
-    "lat": 41.26652,
-    "lon": 13.7439,
-    "coordinateApprossimate": true,
-    "descrizione": "Sabato 2 gennaio 2027, dalle 15:30 alle 20:30, Santa Maria Infante, frazione di Minturno, ospita un pomeriggio natalizio con laboratorio creativo per bambini, presepe vivente e tombolata. L’evento si svolge tra le vie del borgo, con botteghe artigianali e area food, e prevede navetta gratuita da Piazza Kennedy. L’ingresso è gratuito.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "@viviminturnoscauri",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhCyICKgxm9",
         "consultata": "2026-12-22"
       }
     ],
@@ -779163,6 +779154,723 @@
         "nome": "Comune di Minerbio",
         "tipo": "ufficiale",
         "url": "https://www.comune.minerbio.bo.it/it-it/vivere-il-comune/eventi",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ragazzi-fortunati-christmas-edition-coro-evergreen-minturno",
+    "titolo": "Ragazzi fortunati – Christmas Edition, coro Evergreen",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T11:00",
+    "fine": null,
+    "luogo": "Terrazza sul Mare",
+    "indirizzo": "Lungomare di Scauri",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Musica dal vivo in riva al mare con le voci del coro Evergreen: una mattina di canzoni sulla terrazza del lungomare di Scauri. L'orario è quello dell'ultimo annuncio dell'organizzatore (il calendario stampato riportava le 11:30).",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Coro Evergreen",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri su Instagram",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DhC55jmgXsv/",
+        "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_2-.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canzoni-sotto-le-stelle-30-edizione-minturno",
+    "titolo": "Canzoni sotto le stelle – 30ª edizione",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T17:30",
+    "fine": null,
+    "luogo": "Castello di Minturno, Sala Baronale",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "Il festival canoro per ragazzi nato nel 1996 festeggia trent'anni con un pomeriggio di giovani voci nella Sala Baronale del Castello. L'orario è quello dell'ultimo annuncio dell'organizzatore (il calendario stampato riportava le 18:00).",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri su Instagram",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DhC4d41ARNX/",
+        "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_2-.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-con-alessandro-parente-e-maurizio-stammati-minturno",
+    "titolo": "Concerto di Natale con Alessandro Parente e Maurizio Stammati",
+    "categoria": "concerto",
+    "inizio": "2026-12-27T19:00",
+    "fine": null,
+    "luogo": "Chiesa di Maria Santissima Immacolata",
+    "indirizzo": "Piazza dell'Immacolata, Scauri",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Alessandro Parente e Maurizio Stammati in concerto per i 95 anni della parrocchia dell'Immacolata di Scauri: una serata di musica natalizia in chiesa, aperta a tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Parrocchia Maria Santissima Immacolata di Scauri",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri su Facebook",
+        "tipo": "ufficiale",
+        "url": "https://www.facebook.com/viviminturnoscauri/posts/concerto-di-natale-con-alessandro-parente-e-maurizio-stammati-un-anniversario-im/1649549340539970/",
+        "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_2-.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-magica-stanza-della-befana-minturno",
+    "titolo": "La magica stanza della Befana",
+    "categoria": "bambini",
+    "inizio": "2026-12-27T16:30",
+    "fine": null,
+    "luogo": "Castello di Minturno, La magica stanza",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "Laboratorio della Befana per bambini e famiglie nella «magica stanza» allestita al Castello di Minturno. Primo appuntamento domenica 27 dicembre alle 16:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_2-.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-natale-in-cattedrale-30-edizione-minturno",
+    "titolo": "Concerto di Natale in Cattedrale – 30ª edizione",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T18:30",
+    "fine": null,
+    "luogo": "Cattedrale di San Pietro Apostolo",
+    "indirizzo": "Centro storico, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26335,
+    "lon": 13.747286,
+    "coordinateApprossimate": false,
+    "descrizione": "Trentesima edizione del concerto natalizio nella Cattedrale di San Pietro Apostolo, nel centro storico di Minturno, a cura della parrocchia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Parrocchia di San Pietro",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-scauri-scauri-2027-capodanno-che-canta-minturno",
+    "titolo": "Capodanno a Scauri: «Scauri 2027, Capodanno che canta»",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:30",
+    "fine": "2027-01-01T03:00",
+    "luogo": "Piazza Rotelli",
+    "indirizzo": "Piazza Angelo Rotelli, Scauri",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Capodanno in piazza a Scauri con la Feel Good Band e Bucalone One Man Show, le voci di Mario Tribuzio e Rosa D'Auria; presenta Monica Carofano. Dalle 23:30 alle 3:00. Per ordinanza, dalle 22:00 alle 5:00 nella zona della piazza sono vietati vetro e lattine.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "Comune di Minturno",
+        "tipo": "ufficiale",
+        "url": "https://comune.minturno.lt.it/novita/capodanno-a-scauri-divieto-di-vendita-per-asporto-somministrazione-e-consumo-di-bevande-in-contenitori-di-vetro-e-lattine-nellarea-di-piazza-angelo-rotelli/",
+        "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-la-befana-minturno",
+    "titolo": "Aspettando la Befana",
+    "categoria": "bambini",
+    "inizio": "2027-01-02T10:00",
+    "fine": null,
+    "luogo": "Santa Maria Infante",
+    "indirizzo": "Santa Maria Infante, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Mattinata in attesa della Befana nella frazione di Santa Maria Infante, dove nel pomeriggio dello stesso giorno si tiene anche il presepe vivente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-magica-stanza-della-befana-minturno-02-01",
+    "titolo": "La magica stanza della Befana",
+    "categoria": "bambini",
+    "inizio": "2027-01-02T16:30",
+    "fine": "2027-01-02T18:30",
+    "luogo": "Castello di Minturno, La magica stanza",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "Laboratorio della Befana per bambini e famiglie nella «magica stanza» allestita al Castello di Minturno. Sabato 2 gennaio dalle 16:30 alle 18:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "storie-di-castello-letture-animate-per-bambini-minturno",
+    "titolo": "Storie di castello: letture animate per bambini",
+    "categoria": "bambini",
+    "inizio": "2027-01-02T16:30",
+    "fine": "2027-01-02T18:30",
+    "luogo": "Castello di Minturno, Aula Lab",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "Letture animate per bambini dai 5 ai 10 anni, a cura di Culturatela, nelle sale del Castello di Minturno. Si prenota online sul sito di Culturatela.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": "https://culturatela.com",
+    "organizzatore": "Culturatela",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-rivolta-dei-giocattoli-della-befana-minturno",
+    "titolo": "La rivolta dei giocattoli della Befana",
+    "categoria": "teatro",
+    "inizio": "2027-01-02T18:00",
+    "fine": null,
+    "luogo": "Castello di Minturno, Sala Baronale",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "Spettacolo del Teatro Bertolt Brecht nella Sala Baronale del Castello di Minturno, nel pomeriggio di sabato 2 gennaio, dentro il programma natalizio della città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Bertolt Brecht",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-silvia-nardelli-minturno",
+    "titolo": "Concerto di Silvia Nardelli",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T19:00",
+    "fine": null,
+    "luogo": "Chiesa di Santa Maria Infante",
+    "indirizzo": "Santa Maria Infante, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Silvia Nardelli nella chiesa della frazione di Santa Maria Infante, nello stesso giorno del presepe vivente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "calorie-in-fuga-biciclettata-di-inizio-anno-minturno",
+    "titolo": "Calorie in fuga: biciclettata di inizio anno",
+    "categoria": "sport",
+    "inizio": "2027-01-03T11:00",
+    "fine": null,
+    "luogo": "Terrazza sul Mare",
+    "indirizzo": "Lungomare di Scauri",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Biciclettata di inizio anno a cura di Co.S.Mo.S., con ritrovo sulla terrazza del lungomare di Scauri, nel programma natalizio di Minturno e Scauri.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Co.S.Mo.S.",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-magica-stanza-della-befana-minturno-03-01",
+    "titolo": "La magica stanza della Befana",
+    "categoria": "bambini",
+    "inizio": "2027-01-03T16:30",
+    "fine": "2027-01-03T18:30",
+    "luogo": "Castello di Minturno, La magica stanza",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "Laboratorio della Befana per bambini e famiglie nella «magica stanza» allestita al Castello di Minturno. Domenica 3 gennaio dalle 16:30 alle 18:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "crea-la-tua-calza-della-befana-minturno",
+    "titolo": "Crea la tua calza della Befana",
+    "categoria": "bambini",
+    "inizio": "2027-01-03T16:30",
+    "fine": "2027-01-03T18:30",
+    "luogo": "Castello di Minturno, Aula Lab",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "Laboratorio per bambini dai 6 ai 10 anni, a cura di Culturatela: si costruisce la propria calza per la notte del 5 gennaio. Si prenota online sul sito di Culturatela.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": "https://culturatela.com",
+    "organizzatore": "Culturatela",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "in-dolci-jubilo-concerto-d-organo-minturno",
+    "titolo": "In dolci Jubilo: concerto d'organo",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T19:00",
+    "fine": null,
+    "luogo": "Cattedrale di San Pietro Apostolo",
+    "indirizzo": "Centro storico, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26335,
+    "lon": 13.747286,
+    "coordinateApprossimate": false,
+    "descrizione": "Concerto d'organo nella Cattedrale di San Pietro Apostolo, nel centro storico di Minturno, a cura della parrocchia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Parrocchia di San Pietro",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-dono-della-condivisione-minturno",
+    "titolo": "Il dono della condivisione",
+    "categoria": "conferenza",
+    "inizio": "2027-01-04T19:00",
+    "fine": null,
+    "luogo": "Sede AVIS Comunale",
+    "indirizzo": "Via Rinchiusa, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro dedicato alla condivisione, a cura dell'associazione Il Canto di Penelope, nella sede dell'AVIS comunale di Minturno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Il Canto di Penelope APS",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-la-befana-telethon-minturno",
+    "titolo": "Aspettando la Befana… Telethon",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T18:00",
+    "fine": null,
+    "luogo": "Castello di Minturno, Sala Baronale",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "La vigilia dell'Epifania al Castello con l'associazione folklorica I Giullari, in un appuntamento legato a Telethon.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Folklorica I Giullari",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-della-befana-in-piazza-portanova-minturno",
+    "titolo": "Festa della Befana in piazza Portanova",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T10:00",
+    "fine": "2027-01-06T13:00",
+    "luogo": "Piazza Portanova",
+    "indirizzo": "Piazza Portanova, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Animazione e spettacoli per bambini la mattina dell'Epifania in piazza Portanova, nel centro storico di Minturno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-magica-stanza-della-befana-minturno-06-01",
+    "titolo": "La magica stanza della Befana",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T10:00",
+    "fine": "2027-01-06T13:00",
+    "luogo": "Castello di Minturno, La magica stanza",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "Laboratorio della Befana per bambini e famiglie nella «magica stanza» allestita al Castello di Minturno. Ultimo appuntamento la mattina dell'Epifania, dalle 10:00 alle 13:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Minturno",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-dell-orchestra-tartini-minturno",
+    "titolo": "Concerto di Capodanno dell'Orchestra Tartini",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T18:00",
+    "fine": null,
+    "luogo": "Chiesa di Sant'Albina",
+    "indirizzo": "Piazza Rotelli, Scauri",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "L'Orchestra Tartini chiude le feste a Scauri con il concerto di Capodanno nella chiesa di Sant'Albina, il pomeriggio dell'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Orchestra Tartini",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
+        "consultata": "2026-12-26"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-26",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "premiazione-del-giro-delle-regioni-le-ciclostoriche-2026-minturno",
+    "titolo": "Premiazione del Giro delle Regioni – Le Ciclostoriche 2026",
+    "categoria": "sport",
+    "inizio": "2027-01-09T11:00",
+    "fine": null,
+    "luogo": "Castello di Minturno, Sala Baronale",
+    "indirizzo": "Piazza Roma, Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.263117,
+    "lon": 13.746691,
+    "coordinateApprossimate": false,
+    "descrizione": "Cerimonia di premiazione del Giro delle Regioni delle Ciclostoriche 2026, a cura di Co.S.Mo.S., nella Sala Baronale del Castello di Minturno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Co.S.Mo.S.",
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri, calendario «La magia del Natale»",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/wp-content/uploads/2016/04/VMS_Natale_2026_CalendarioSettimanale_Social_30-10_5.pdf",
         "consultata": "2026-12-26"
       }
     ],
