@@ -36,6 +36,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Strumento per leggere i programmi in PDF
+        run: which pdftotext || (sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils)
       - name: Trova le agende dei giornali (Wikidata; solo i siti ancora da controllare)
         continue-on-error: true
         env:

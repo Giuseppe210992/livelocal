@@ -1,5 +1,5 @@
 {
- "_nota": "Pagine che l'automazione (scripts/estrai-eventi-ia.mjs) riapre ogni giorno. Una riga per pagina: url, nome, tipo (ufficiale = Comune/ente/teatro/museo/portale turistico; organizzatore = sito di chi organizza), dettagli (true = segue anche i link alle schede dei singoli eventi). Per aggiungerne basta una riga qui. Solo pagine pubbliche che non vietano i robot.",
+ "_nota": "Pagine che l'automazione (scripts/estrai-eventi-ia.mjs) riapre ogni giorno. Una riga per pagina: url, nome, tipo (ufficiale = Comune/ente/teatro/museo/portale turistico; organizzatore = sito di chi organizza), dettagli (true = segue anche i link alle schede dei singoli eventi). pdf (true = legge anche i programmi in PDF collegati alla pagina). Per aggiungerne basta una riga qui. Solo pagine pubbliche che non vietano i robot.",
  "fonti": [
   {
    "url": "https://www.comune.peschieraborromeo.mi.it/it/eventi",
@@ -1320,6 +1320,22 @@
    "nome": "Visit Tuscany (portale turistico della Toscana)",
    "tipo": "ufficiale",
    "dettagli": true
+  },
+  {
+   "url": "https://www.viviminturnoscauri.it/eventi_vms/la-magia-del-natale-la-gioia-di-stare-insieme/",
+   "nome": "Vivi Minturno Scauri, calendario di Natale",
+   "tipo": "ufficiale",
+   "dettagli": false,
+   "pdf": true,
+   "hint": "Il programma è nei PDF: titoli di giorno («Domenica 3 gennaio») seguiti dagli appuntamenti. Comune: Minturno (LT). Se il luogo è a Scauri, Marina di Minturno o Santa Maria Infante scrivilo nell'indirizzo."
+  },
+  {
+   "url": "https://www.viviminturnoscauri.it/eventi/",
+   "nome": "Vivi Minturno Scauri (portale turistico)",
+   "tipo": "ufficiale",
+   "dettagli": true,
+   "pdf": true,
+   "hint": "Se il programma è in un PDF: titoli di giorno seguiti dagli appuntamenti. Comune: Minturno (LT). Se il luogo è a Scauri, Marina di Minturno o Santa Maria Infante scrivilo nell'indirizzo."
   },
   {
    "url": "https://t.me/s/comunediminturnocomunicazioni",
