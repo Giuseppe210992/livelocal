@@ -3,8 +3,8 @@
   "scadenze": [
     {
       "nome": "Token di Meta (segreto META_TOKEN) per leggere Instagram",
-      "data": "2027-01-02",
-      "come": "Si rinnova da solo (Action «Rinnova il token di Meta», ogni lunedì) se sono impostati i segreti di docs/rinnovo-token-meta.md; altrimenti a mano come in docs/collegamento-facebook-instagram.md."
+      "data": "2099-12-31",
+      "come": "Dal 26/12/2026 è un token di utente di sistema senza scadenza («livelocal-lettura», portfolio livelocal21): non va rinnovato. La data 2099 serve solo a non far partire avvisi. Se smette di funzionare (errore 190) se ne genera uno nuovo: vedi docs/rinnovo-token-meta.md."
     },
     {
       "nome": "Token GitHub del Worker per avviare le ricerche dalla chat di giot.ai",

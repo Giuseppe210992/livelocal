@@ -31,7 +31,7 @@ Il rapporto arriva come commento sull'avviso GitHub «Rapporto giornaliero LiveL
 
 ## Cosa resta a Giuseppe (pochi minuti, dal telefono)
 
-- **Rinnovare il token di Meta** entro il **2 gennaio 2027**. 14 giorni prima si apre un avviso con la guida.
+- **Token di Meta**: dal 26 dicembre 2026 non scade più, niente da rinnovare (vedi `docs/rinnovo-token-meta.md`).
 - **Rinnovare il token del Worker** entro il **7 febbraio 2027**. Anche per questo arriva l'avviso.
 - Aggiornare la data in `ricerca/scadenze.json` dopo ogni rinnovo.
 - Guardare il rapporto serale: se compare una «Action fallita» per più giorni di fila, aprirla su GitHub.

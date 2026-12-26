@@ -79,6 +79,8 @@ Fonte: «Get started with Instagram API with Facebook Login» (Meta, aggiornata 
 
 ### Token lungo e controllo giornaliero (fatto il 3 novembre 2026)
 
+> **Superato il 26 dicembre 2026:** `META_TOKEN` ora è un token di utente di sistema senza scadenza. Vale `docs/rinnovo-token-meta.md`; le righe qui sotto su scadenza e rinnovo sono storiche.
+
 - Token utente lungo ottenuto dal debugger di Meta (`developers.facebook.com/tools/debug/accesstoken/` → «Extend Access Token»), **scade il 2 gennaio 2027**. Salvato **solo** nel segreto `META_TOKEN` del repository GitHub, mai in chat né nei file.
 - Il controllo è `scripts/controlla-instagram.mjs`, lanciato da `.github/workflows/controlla-instagram.yml` due volte al giorno. Salva in `ricerca/instagram-nuovi.json` solo i link ai post che sembrano eventi.
 - **Rinnovo (entro il 2 gennaio, meglio da metà dicembre):** nell'Explorer scegli la Pagina «livelocal» e l'account `livelocal21`, premi «Generate Access Token» (o apri il debugger con un token nuovo), poi «Extend Access Token», copia il token e sostituisci il valore del segreto `META_TOKEN` (Settings → Secrets and variables → Actions → META_TOKEN → Update). Poi aggiorna la data in `TOKEN_SCADE` nello script. Per non doverlo ripetere ogni 60 giorni, in futuro si può passare a un token «di utente di sistema» del portfolio business (richiede il portfolio verificato).
