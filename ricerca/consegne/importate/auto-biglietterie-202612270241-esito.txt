@@ -1,0 +1,8 @@
+Consegna auto-biglietterie-202612270241.txt: 7 eventi letti, 5 validi, 2 scartati.
+  ok   2027-02-28 aggre Cremona - Workshop Fotografia Ritratto
+  ok   2027-03-26 aggre Luce & Legno Fest a Cremona | Teatro Monteverdi
+  ok   2027-01-15 aggre Percorso di Filosofia Attiva
+  ok   2027-01-02 aggre Ammazzacantautore / Carlo Corallo live al Colorificio letter
+  ok   2026-12-27 aggre Complesso Rupestre Madonna delle Virtù e San Nicola dei Grec
+  KO   Concerto di Capodanno 2027 → doppione di un evento già presente (stesso titolo e data)
+  KO   Cremona - Workshop Fotografia Ritratto → doppione di «Cremona - Workshop Fotografia Ritratto» (stesso comune, giorno e luogo, titolo molto simile); doppione dentro lo stesso file
