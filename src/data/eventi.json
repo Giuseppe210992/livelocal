@@ -822901,5 +822901,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-swear-e-piu-forte-di-me-cuneo",
+    "titolo": "I SWEAR – E’ piu’ Forte di Me",
+    "categoria": "concerto",
+    "inizio": "2026-12-10",
+    "fine": "2026-12-28",
+    "luogo": "Cinema Monviso",
+    "indirizzo": "Cuneo",
+    "cap": null,
+    "comune": "004078",
+    "frazione": null,
+    "lat": 44.41638,
+    "lon": 7.55293,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezioni del film 'I SWEAR – E’ PIU’ FORTE DI ME' al Cinema Monviso, con diverse date e orari dal 10 al 28 dicembre 2026.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Cuneo Cultura",
+        "tipo": "ufficiale",
+        "url": "https://www.cuneocultura.it/evento/i-swear-e-piu-forte-di-me",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-secolo-del-barocco-fuori-mostra-gennaio-cuneo",
+    "titolo": "“il secolo del barocco” fuori mostra – gennaio",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-09",
+    "fine": null,
+    "luogo": "Complesso monumentale di San Francesco e Museo Civico",
+    "indirizzo": "via Santa Maria 10",
+    "cap": null,
+    "comune": "004078",
+    "frazione": null,
+    "lat": 44.41638,
+    "lon": 7.55293,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla mostra 'Il secolo del Barocco' il 9 gennaio 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Cuneo Cultura",
+        "tipo": "ufficiale",
+        "url": "https://www.cuneocultura.it/eventi",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
   }
 ]
