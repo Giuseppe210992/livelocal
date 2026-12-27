@@ -1,0 +1,24 @@
+Consegna auto-2026-12-27-0047.txt: 23 eventi letti, 18 validi, 5 scartati.
+  ok   2026-12-27 uffic Chitarra Natale e Rock'n roll
+  ok   2026-12-27 uffic A casa d'Este
+  ok   2027-01-05 uffic Concerto dell'Epifania 2027
+  ok   2027-01-06 uffic La Befana tutte le feste porta via...
+  ok   2026-12-29 uffic Mercato agricolo di San Michele
+  ok   2026-11-30 uffic La pista di pattinaggio in piazza della Libertà
+  ok   2026-12-27 uffic I Classici di Natale
+  ok   2026-12-27 uffic La Croce Rossa Italiana sceglie Ciampino
+  ok   2026-12-28 uffic Officine invernali a Ciampino: al via Menti in Gioco
+  ok   2026-12-29 uffic Officine invernali a Ciampino: al via Menti in Gioco
+  ok   2026-12-30 uffic Officine invernali a Ciampino: al via Menti in Gioco
+  ok   2026-12-31 uffic Officine invernali a Ciampino: al via Menti in Gioco
+  ok   2027-01-02 uffic Il Villaggio degli Elfi
+  ok   2027-01-03 uffic Mercatino delle calze della Befana
+  ok   2027-01-04 uffic Officine invernali a Ciampino: al via Menti in Gioco
+  ok   2026-09-26 uffic Cineteatro Verdi Stagione 2026-2027
+  ok   2026-11-29 uffic Luci di Natale – Programma feste 2026/2027
+  ok   2026-12-05 uffic Christmas Village – Natale nel cuore della Valconca
+  KO   Presepi al duomo → inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Convocazione del Consiglio comunale → non è un evento a cui andare (elenco, atto del Comune, abbonamento…); doppione di un evento già presente (stesso titolo e data)
+  KO   Melodie di luce → inizio e fine: o tutti e due con l'ora o tutti e due senza
+  KO   Arriva la Befana! → doppione di un evento già presente (stesso titolo e data)
+  KO   Giornata nazionale degli alberi → già finito; doppione di un evento già presente (stesso titolo e data); doppione di «Giornata nazionale degli alberi» (stesso comune, giorno e luogo, titolo molto simile)
