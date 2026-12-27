@@ -824123,5 +824123,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "queenmania-european-tour-crema",
+    "titolo": "Queenmania European Tour",
+    "categoria": "concerto",
+    "inizio": "2027-03-18T21:00",
+    "fine": "2027-03-18T23:00",
+    "luogo": "Teatro San Domenico",
+    "indirizzo": "Piazza Istria e Dalmazia",
+    "cap": null,
+    "comune": "019035",
+    "frazione": null,
+    "lat": 45.36608,
+    "lon": 9.68304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto che celebra i successi immortali dei Queen con la voce di Sonny Ensabella. Le canzoni che hanno fatto la storia del rock, l'energia di una grande band e una voce protagonista per un viaggio musicale ricco di emozioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "KE Spettakolo Eventi & Comunicazione",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Crema",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-queenmania-european-tour-crema-cr",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-dello-sport-con-lalo-magic-castelfranco-emilia",
+    "titolo": "La Befana dello Sport con Lalo Magic",
+    "categoria": "sport",
+    "inizio": "2027-01-06T17:00",
+    "fine": "2027-01-06T19:00",
+    "luogo": "Cavazzona",
+    "indirizzo": "Via Emilia, 141",
+    "cap": null,
+    "comune": "036006",
+    "frazione": null,
+    "lat": 44.59818,
+    "lon": 11.07294,
+    "coordinateApprossimate": true,
+    "descrizione": "Un evento per celebrare l'Epifania con attività multisportiva, esibizioni di ginnastica artistica e uno spettacolo di magia. La Befana consegnerà dolci calze ai bambini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Lalo Magic",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Castelfranco Emilia",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-la-befana-dello-sport-con-lalo-magic-castelfranco-emilia-mo",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
   }
 ]
