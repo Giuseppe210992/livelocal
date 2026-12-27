@@ -45,7 +45,7 @@ const elenco = elencoLd(f.nome, propri);
     {prossimi(propri).length > 0 && <Condividi testo={`Eventi a ${f.nome}: ${prossimi(propri).length} in programma`} percorso={percorsoFrazione(c, f)} />}
   </section>
   <ElencoEventi lista={propri} nomeLuogo={`a ${f.nome}`} mostraLocalita={false} />
-  <VicinoAlPaese nome={f.nome} lat={f.lat} lon={f.lon} propri={propri} />
+  <VicinoAlPaese comune={c.codiceIstat} nome={f.nome} lat={f.lat} lon={f.lon} propri={propri} />
   <h2>Le altre frazioni di {c.nome}</h2>
   <ul class="pastiglie">
     {altre.map((x) => <Pastiglia nome={x.nome} percorso={percorsoFrazione(c, x)} conteggio={prossimi(eventiDellaFrazione(c, x)).length} />)}

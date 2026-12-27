@@ -5273,39 +5273,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "mercatino-di-natale-trento-2026",
-    "titolo": "Mercatino di Natale di Trento",
-    "categoria": "mercatino",
-    "inizio": "2026-11-20",
-    "fine": "2027-01-06",
-    "luogo": "Piazza Fiera e Piazza Mostra",
-    "indirizzo": "Piazza Fiera, Trento",
-    "cap": null,
-    "comune": "022205",
-    "frazione": null,
-    "lat": 46.06136,
-    "lon": 11.11077,
-    "coordinateApprossimate": true,
-    "descrizione": "Il mercatino di Natale nel centro di Trento, con le casette in piazza Fiera e piazza Mostra: oggetti di artigianato, dolci, vin brûlé e un'area gastronomica. Aperto di solito tutti i giorni dalle 10 alle 20.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Trento Città del Natale",
-        "tipo": "ufficiale",
-        "url": "https://natale.visittrento.it/mercatino",
-        "consultata": "2026-11-03"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-03",
-    "inseritoDa": "ia"
-  },
-  {
     "slug": "max-pechstein-espressionismo-dell-anima-padova",
     "titolo": "Max Pechstein. Espressionismo dell'anima",
     "categoria": "mostra",
@@ -78410,6 +78377,12 @@
         "tipo": "ufficiale",
         "url": "https://www.instagram.com/p/DfU9MTYM9LP/",
         "consultata": "2026-11-06"
+      },
+      {
+        "nome": "Visit Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitbrescia.it/eventi/eventi-natale-desenzano",
+        "consultata": "2026-11-22"
       }
     ]
   },
@@ -306271,39 +306244,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "mercatino-di-natale-2026-desenzano-del-garda",
-    "titolo": "Mercatino di Natale 2026",
-    "categoria": "mercatino",
-    "inizio": "2026-11-14",
-    "fine": "2027-01-06",
-    "luogo": "Piazza Cappelletti",
-    "indirizzo": "Desenzano del Garda",
-    "cap": null,
-    "comune": "017067",
-    "frazione": null,
-    "lat": 45.45394,
-    "lon": 10.56427,
-    "coordinateApprossimate": true,
-    "descrizione": "Prima edizione del mercatino natalizio di Desenzano del Garda. Il villaggio natalizio in Piazza Cappelletti ospita 37 casette in legno per artigianato e prodotti tipici. Il programma include spettacoli per famiglie, giochi di luce e proiezioni Gobo Mapping sulle facciate degli edifici storici.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Visit Brescia",
-        "tipo": "ufficiale",
-        "url": "https://www.visitbrescia.it/eventi/eventi-natale-desenzano",
-        "consultata": "2026-11-22"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-22",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "una-notte-un-museo-2026-brescia",
     "titolo": "Una Notte un Museo 2026",
     "categoria": "apertura-straordinaria",
@@ -340992,8 +340932,15 @@
         "tipo": "stampa",
         "url": "https://www.info-turismo.it/mercatini-natale-trento-2026-date-piazze/",
         "consultata": "2026-11-25"
+      },
+      {
+        "nome": "Trento Città del Natale",
+        "tipo": "ufficiale",
+        "url": "https://natale.visittrento.it/mercatino",
+        "consultata": "2026-11-03"
       }
-    ]
+    ],
+    "indirizzo": "Piazza Fiera, Trento"
   },
   {
     "stato": "pubblicato",
@@ -430425,39 +430372,6 @@
         "nome": "Vivaticket - Teatro San Carlo",
         "tipo": "ufficiale",
         "url": "https://teatrosancarlo.vivaticket.it/en/location/teatro-san-carlo/16565",
-        "consultata": "2026-11-30"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-11-30",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "mercatino-di-natale-di-piazza-navona-roma-2026",
-    "titolo": "Mercatino di Natale di Piazza Navona",
-    "categoria": "mercatino",
-    "inizio": "2026-12-01",
-    "fine": "2027-01-06",
-    "luogo": "Piazza Navona",
-    "indirizzo": "Piazza Navona, Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.8992,
-    "lon": 12.4731,
-    "coordinateApprossimate": true,
-    "descrizione": "Il mercatino natalizio più celebre di Roma, con bancarelle di dolci, giocattoli e decorazioni, fino alla Befana del 6 gennaio.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Roma Capitale",
-    "fonti": [
-      {
-        "nome": "Sky TG24",
-        "tipo": "stampa",
-        "url": "https://tg24.sky.it/lifestyle/2026/11/08/mercatini-natale-roma-2026",
         "consultata": "2026-11-30"
       }
     ],
@@ -628781,39 +628695,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "itri-square-jam-itri-2026-12-28",
-    "titolo": "Itri Square Jam, seconda edizione",
-    "categoria": "sport",
-    "inizio": "2026-12-28",
-    "fine": "2026-12-29",
-    "luogo": "Piazzale Padre Pio",
-    "indirizzo": "Piazzale Padre Pio, Itri",
-    "cap": null,
-    "comune": "059010",
-    "frazione": null,
-    "lat": 41.30489,
-    "lon": 13.52773,
-    "coordinateApprossimate": true,
-    "descrizione": "Due giorni di sport in piazzale Padre Pio, dalle 10 alle 13 e dalle 15 alle 18, a cura di ASD Oasi Verde.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "ASD Oasi Verde",
-    "fonti": [
-      {
-        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
-        "tipo": "stampa",
-        "url": "https://rottadiulisse.it/itri-d-inverno/",
-        "consultata": "2026-12-12"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-12",
-    "inseritoDa": "ia"
-  },
-  {
     "slug": "tombolata-centro-anziani-itri-2026-12-28",
     "titolo": "Tombolata a Itri",
     "categoria": "cerimonia",
@@ -643284,39 +643165,6 @@
     },
     "prenotazione": null,
     "organizzatore": "Comune di Pistoia",
-    "fonti": [
-      {
-        "nome": "Comune di Pistoia",
-        "tipo": "ufficiale",
-        "url": "https://comune.pistoia.it/it/news/pistoia-citta-del-natale-2026-le-iniziative-da-lunedi-7-a-domenica-13-dicembre",
-        "consultata": "2026-12-12"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-12",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "pigotte-che-passione-mostra-e-iniziative-unicef-pistoia-12-12",
-    "titolo": "Pigotte che passione! Mostra e iniziative UNICEF",
-    "categoria": "mostra",
-    "inizio": "2026-12-12",
-    "fine": "2027-01-06",
-    "luogo": "Sale Affrescate del Palazzo comunale",
-    "indirizzo": "Palazzo comunale",
-    "cap": null,
-    "comune": "047014",
-    "frazione": null,
-    "lat": 43.97694,
-    "lon": 10.91555,
-    "coordinateApprossimate": true,
-    "descrizione": "Esposizione delle storiche bambole di pezza simbolo dell'UNICEF, con laboratori, incontri e presentazioni di libri; dal 10 dicembre. Ingresso gratuito.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Pistoia e UNICEF Pistoia",
     "fonti": [
       {
         "nome": "Comune di Pistoia",
@@ -790841,6 +790689,12 @@
         "tipo": "ufficiale",
         "url": "https://www.turismoroma.it/it/romalive",
         "consultata": "2026-12-27"
+      },
+      {
+        "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://turismoroma.it/it/romalive?page=1",
+        "consultata": "2026-12-27"
       }
     ],
     "stato": "pubblicato",
@@ -791383,39 +791237,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "dittico-circense-la-vertigine-del-desiderio-e-time-to-loop-roma",
-    "titolo": "“Dittico Circense” – “La Vertigine del Desiderio” e “Time to Loop”",
-    "categoria": "teatro",
-    "inizio": "2026-12-26",
-    "fine": "2026-12-28",
-    "luogo": "Auditorium Parco della Musica Ennio Morricone",
-    "indirizzo": "VIALE PIETRO DE COUBERTIN, 30",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Dal 26 al 28 dicembre 2026, l’Auditorium Parco della Musica ospita \"Dittico Circense\" con gli spettacoli \"La Vertigine del Desiderio\" e \"Time to Loop\".",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Turismo Roma – Romalive",
-        "tipo": "ufficiale",
-        "url": "https://www.turismoroma.it/it/romalive",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "cosa-succede-in-citta-roma",
     "titolo": "Cosa succede in città",
     "categoria": "bambini",
@@ -791641,7 +791462,7 @@
         "consultata": "2026-12-27"
       }
     ],
-    "stato": "pubblicato",
+    "stato": "in-revisione",
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
@@ -792067,39 +791888,6 @@
         "nome": "Musei in Comune Roma – mostre",
         "tipo": "ufficiale",
         "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/mostre",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "speciale-capodanno-assassinio-sull-orient-express-roma",
-    "titolo": "Speciale Capodanno: Assassinio sull'Orient Express",
-    "categoria": "teatro",
-    "inizio": "2026-12-31",
-    "fine": null,
-    "luogo": "Teatro Brancaccio",
-    "indirizzo": "Via Merulana, 244",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Rappresentazione di prosa interpretata da Claudio Greg Gregori, versione speciale per la notte di Capodanno del titolo Assassinio sull'Orient Express. In cartellone nella stagione 2026-2027 del Teatro Brancaccio.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Teatro Brancaccio",
-        "tipo": "organizzatore",
-        "url": "https://www.teatrobrancaccio.it/",
         "consultata": "2026-12-27"
       }
     ],
@@ -792781,39 +792569,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "festa-di-piazza-navona-roma",
-    "titolo": "Festa di piazza Navona",
-    "categoria": "mercatino",
-    "inizio": "2026-12-08",
-    "fine": "2027-01-06",
-    "luogo": "Piazza Navona",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacoli e intrattenimento per adulti e bambini in piazza Navona, in programma dal 8 dicembre al 6 gennaio. L'evento accompagna le festività natalizie e l'Epifania con attività ricreative aperte al pubblico nel cuore del centro storico romano.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Oggi Roma",
-        "tipo": "aggregatore",
-        "url": "https://www.oggiroma.it/eventi/rassegne",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "mercatino-di-beneficenza-alla-galleria-moderni-roma",
     "titolo": "Mercatino di Beneficenza alla Galleria Moderni",
     "categoria": "mercatino",
@@ -793103,39 +792858,6 @@
         "nome": "Ricerca «concerti Roma dicembre 2026 gennaio 2027 date»",
         "tipo": "aggregatore",
         "url": "https://www.veraroma.com/musica/opera-roma.html",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "festivita-natalizia-al-bioparco-di-roma-roma",
-    "titolo": "Festività Natalizia al Bioparco di Roma",
-    "categoria": "bambini",
-    "inizio": "2026-12-26",
-    "fine": "2027-01-06",
-    "luogo": "Bioparco di Roma",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Il Bioparco di Roma propone un fitto programma di eventi dedicati alle famiglie durante le festività natalizie.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Oggi Roma",
-        "tipo": "aggregatore",
-        "url": "https://www.oggiroma.it/eventi/bambini",
         "consultata": "2026-12-27"
       }
     ],
@@ -806270,6 +805992,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.pistoia.it/it/eventi/pigotte-che-passione",
         "consultata": "2026-12-27"
+      },
+      {
+        "nome": "Comune di Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://comune.pistoia.it/it/news/pistoia-citta-del-natale-2026-le-iniziative-da-lunedi-7-a-domenica-13-dicembre",
+        "consultata": "2026-12-12"
       }
     ],
     "stato": "pubblicato",
@@ -808725,40 +808453,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "dittico-circense-la-vertigine-del-desiderio-e-time-to-loop-roma-28-12",
-    "titolo": "“Dittico Circense” – “La Vertigine del Desiderio” e “Time to Loop”",
-    "categoria": "teatro",
-    "inizio": "2026-12-28T20:00",
-    "fine": null,
-    "luogo": "Teatro Studio Borgna",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Il spettacolo \"Dittico Circense\" presenta due proposte artistiche: Giacomo Costantini con \"La vertigine del desiderio\" e Duo Kaos con \"Time to Loop\". La performance, di circa 65 minuti, si svolge al Teatro Studio Borgna il 28 dicembre 2026 alle 20:00. È un evento di circo contemporaneo con elementi di illusionismo e acrobazie.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 18
-    },
-    "prenotazione": null,
-    "organizzatore": "SIC / Stabile di Innovazione Circense",
-    "fonti": [
-      {
-        "nome": "Auditorium Parco della Musica",
-        "tipo": "ufficiale",
-        "url": "https://www.auditorium.com/it/event/dittico-circense-la-vertigine-del-desiderio-e-time-to-loop-3",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "max-gazze-l-ornamento-delle-cose-secondarie-roma-28-12",
     "titolo": "Max Gazzè – “L’ornamento delle cose secondarie”",
     "categoria": "concerto",
@@ -809187,40 +808881,6 @@
         "nome": "Teatro Brancaccio",
         "tipo": "organizzatore",
         "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/in-buona-fede",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "arthur-gremillion-friends-community-choir-roma-27-12",
-    "titolo": "Arthur Gremillion & Friends Community Choir",
-    "categoria": "concerto",
-    "inizio": "2026-12-27T18:00",
-    "fine": null,
-    "luogo": "Sala Sinopoli",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Il coro Arthur Gremillion & Friends Community Choir si esibisce al Roma Gospel Festival 2026. Il concerto, in sala Sinopoli, si svolge il 27 dicembre 2026 alle 18:00. Il gruppo porta un repertorio gospel contemporaneo con 20 membri. L'evento è organizzato dal festival.",
-    "prezzo": {
-      "tipo": "euro",
-      "importo": 25
-    },
-    "prenotazione": null,
-    "organizzatore": "Roma Gospel Festival 2026",
-    "fonti": [
-      {
-        "nome": "Auditorium Parco della Musica",
-        "tipo": "ufficiale",
-        "url": "https://www.auditorium.com/it/event/arthur-gremillion-friends-community-choir-3",
         "consultata": "2026-12-27"
       }
     ],
@@ -812423,39 +812083,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "visita-guidata-gratuita-frontiere-il-villaggio-olimpico-di-roma-roma",
-    "titolo": "Visita guidata gratuita FRONTIERE + Il Villaggio Olimpico di Roma",
-    "categoria": "visita-guidata",
-    "inizio": "2026-12-29T11:30",
-    "fine": null,
-    "luogo": "MAXXI",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Visita guidata alla mostra FRONTIERE e alla sezione dedicata al Villaggio Olimpico di Roma, che esplora il rapporto tra architettura e geopolitica. L’evento è gratuito e adatto a chi è interessato a storia e cultura urbana.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "MAXXI",
-    "fonti": [
-      {
-        "nome": "MAXXI",
-        "tipo": "ufficiale",
-        "url": "https://www.maxxi.art/events/gordon-matta-clark-visita-guidata-6gennaio",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "soggettiva-brueghel-la-rassegna-cinematografica-di-cineteca-milano",
     "titolo": "Soggettiva Brueghel: la rassegna cinematografica di Cineteca",
     "categoria": "mostra",
@@ -812592,6 +812219,12 @@
         "tipo": "ufficiale",
         "url": "https://www.turismoroma.it/it/romalive",
         "consultata": "2026-12-27"
+      },
+      {
+        "nome": "RomaToday",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi/natale-roma.html",
+        "consultata": "2026-12-27"
       }
     ],
     "stato": "pubblicato",
@@ -812663,39 +812296,6 @@
         "nome": "Città di Torino – mostre",
         "tipo": "ufficiale",
         "url": "https://eventi.comune.torino.it/mostre-in-corso/?pno=3",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "visite-guidate-gratuite-frontiere-il-villaggio-olimpico-di-roma-roma",
-    "titolo": "Visite guidate gratuite FRONTIERE + Il Villaggio Olimpico di Roma",
-    "categoria": "visita-guidata",
-    "inizio": "2026-12-29T11:30",
-    "fine": null,
-    "luogo": "MAXXI",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Visita guidata gratuita alle mostre 'FRONTIERE La Geopolitica dell’Architettura' e 'Il Villaggio Olimpico di Roma'. Un'occasione per scoprire l'architettura e la storia del villaggio olimpico.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "MAXXI",
-        "tipo": "ufficiale",
-        "url": "https://www.maxxi.art/events/frontiere-il-villaggio-olimpico-di-roma-visita-guidata-31dicembre",
         "consultata": "2026-12-27"
       }
     ],
@@ -813248,12 +812848,24 @@
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Roma Capitale",
     "fonti": [
       {
         "nome": "Turismo Roma – Romalive",
         "tipo": "ufficiale",
         "url": "https://www.turismoroma.it/it/romalive",
+        "consultata": "2026-12-27"
+      },
+      {
+        "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.turismoroma.it/it/node/180308",
+        "consultata": "2026-12-27"
+      },
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/rassegne",
         "consultata": "2026-12-27"
       }
     ],
@@ -814977,39 +814589,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "natale-all-auditorium-parco-della-musica-ennio-morricone-roma",
-    "titolo": "Natale all’Auditorium Parco della Musica Ennio Morricone",
-    "categoria": "concerto",
-    "inizio": "2026-12-05",
-    "fine": "2027-01-06",
-    "luogo": "Auditorium Parco della Musica Ennio Morricone",
-    "indirizzo": "Via Pietro de Coubertin, 30",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Un mese di appuntamenti che attraversa la musica italiana e internazionale, il teatro, il circo contemporaneo, il gospel, la magia e gli spettacoli per tutta la famiglia. Musica con artisti come Joss Stone, Macy Gray, Patti Smith, Tosca, Herbie Hancock, Paolo Fresu, Sergio Cammariere, Chuck Ragan, Stefano Bollani, Enrico Rava, Noemi, Chiara Galiazzo, Max Gazzè e Giovanni Allevi.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "RomaToday",
-        "tipo": "stampa",
-        "url": "https://www.romatoday.it/eventi/natale-roma.html",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "raffaella-carra-the-show-must-go-on-roma",
     "titolo": "Raffaella Carrà - The Show Must Go On",
     "categoria": "concerto",
@@ -815698,6 +815277,12 @@
         "tipo": "aggregatore",
         "url": "https://www.turismoroma.it/it/page/attivit%C3%A0-bambini",
         "consultata": "2026-12-27"
+      },
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/bambini",
+        "consultata": "2026-12-27"
       }
     ],
     "stato": "pubblicato",
@@ -816038,39 +815623,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "festa-di-piazza-navona-mercatino-dell-epifania-roma",
-    "titolo": "Festa di Piazza Navona - Mercatino dell'Epifania",
-    "categoria": "mercatino",
-    "inizio": "2026-12-05",
-    "fine": "2027-01-06",
-    "luogo": "Piazza Navona",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Mercatino dell'Epifania a Piazza Navona con bancarelle di dolci, calze, spettacoli di marionette e animazione per famiglie. Tradizione natalizia che si conclude con la sfilata in costume lungo Via della Conciliazione.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Roma Capitale",
-    "fonti": [
-      {
-        "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
-        "tipo": "aggregatore",
-        "url": "https://www.turismoroma.it/it/node/180308",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "l-esorcismo-di-don-tonino-gaeta",
     "titolo": "L'esorcismo di Don Tonino",
     "categoria": "teatro",
@@ -816295,39 +815847,6 @@
         "nome": "Ricerca «teatro spettacoli Torino gennaio 2027 in scen»",
         "tipo": "aggregatore",
         "url": "https://www.guidatorino.com/eventi/torino/teatro",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "christmas-world-a-villa-borghese-roma",
-    "titolo": "Christmas World a Villa Borghese",
-    "categoria": "mercatino",
-    "inizio": "2026-11-27",
-    "fine": "2027-01-10",
-    "luogo": "Villa Borghese",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Villaggio natalizio con stand, casette di legno colorate, lucine scintillanti, prodotti artigianali, giochi e delizie gourmet. Evento amato da romani e turisti per l'atmosfera magica del Natale.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
-        "tipo": "aggregatore",
-        "url": "https://turismoroma.it/it/romalive?page=1",
         "consultata": "2026-12-27"
       }
     ],
@@ -816800,39 +816319,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "concerto-in-piazza-con-dado-e-riccardo-fogli-roma",
-    "titolo": "Concerto in Piazza con Dado e Riccardo Fogli",
-    "categoria": "concerto",
-    "inizio": "2026-12-27",
-    "fine": null,
-    "luogo": "Area del Mercato Rionale Casal de’ Pazzi",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto gratuito in piazza con i cantanti Dado e Riccardo Fogli nell'area del Mercato Rionale Casal de’ Pazzi. L'evento si svolge in occasione delle festività natalizie.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca «concerti Roma dicembre 2026 gennaio 2027 date»",
-        "tipo": "aggregatore",
-        "url": "https://www.romapop.it/eventi-a-roma-del-weekend-25-26-27-dicembre-2026-la-nostra-raccolta-completa",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "giu-ngo-lab-mederi-la-conserva-cura-torino",
     "titolo": "Giu.ngo LAB – Medērī. La conserva cura",
     "categoria": "mostra",
@@ -816998,39 +816484,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "notre-dame-de-paris-roma",
-    "titolo": "Notre Dame de Paris",
-    "categoria": "teatro",
-    "inizio": "2026-12-27T17:00",
-    "fine": "2026-12-27T21:00",
-    "luogo": "Palazzo dello Sport",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo teatrale e musicale di *Notre Dame de Paris* replicato al Palazzo dello Sport di Roma. Lo spettacolo si svolge in due turni durante il giorno di Natale.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca «concerti Roma dicembre 2026 gennaio 2027 date»",
-        "tipo": "aggregatore",
-        "url": "https://www.agendaonline.it/concerti-palazzo-dello-sport-roma-le-date-dei-tour",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "il-treno-storico-torino-pessinetto-ceres-torino",
     "titolo": "Il Treno Storico Torino-Pessinetto-Ceres",
     "categoria": "visita-guidata",
@@ -817163,39 +816616,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "notre-dame-de-paris-roma-28-12",
-    "titolo": "Notre Dame de Paris",
-    "categoria": "teatro",
-    "inizio": "2026-12-28T21:00",
-    "fine": null,
-    "luogo": "Palazzo dello Sport",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Ultima replica di *Notre Dame de Paris* al Palazzo dello Sport di Roma durante le festività natalizie. Lo spettacolo si svolge in un unico turno serale.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca «concerti Roma dicembre 2026 gennaio 2027 date»",
-        "tipo": "aggregatore",
-        "url": "https://www.agendaonline.it/concerti-palazzo-dello-sport-roma-le-date-dei-tour",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "luci-d-artista-torino",
     "titolo": "Luci d'Artista",
     "categoria": "apertura-straordinaria",
@@ -817319,39 +816739,6 @@
         "nome": "Ricerca «eventi per bambini e famiglie Roma domenica 2»",
         "tipo": "aggregatore",
         "url": "https://www.turismoroma.it/it/page/attivit%C3%A0-bambini",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "notre-dame-de-paris-roma-29-12",
-    "titolo": "Notre Dame de Paris",
-    "categoria": "teatro",
-    "inizio": "2026-12-29T21:00",
-    "fine": null,
-    "luogo": "Palazzo dello Sport",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Ultima replica di *Notre Dame de Paris* al Palazzo dello Sport di Roma prima della fine dell'anno. Lo spettacolo si svolge in un unico turno serale.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca «concerti Roma dicembre 2026 gennaio 2027 date»",
-        "tipo": "aggregatore",
-        "url": "https://www.agendaonline.it/concerti-palazzo-dello-sport-roma-le-date-dei-tour",
         "consultata": "2026-12-27"
       }
     ],
@@ -818346,7 +817733,7 @@
         "consultata": "2026-12-27"
       }
     ],
-    "stato": "pubblicato",
+    "stato": "in-revisione",
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
@@ -818376,39 +817763,6 @@
         "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
         "tipo": "aggregatore",
         "url": "https://www.guidaroma.com/cosa-fare/banalita-del-male-teatro-belli-roma",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "heroes-torino",
-    "titolo": "Heroes",
-    "categoria": "teatro",
-    "inizio": "2026-12-26",
-    "fine": "2026-12-31",
-    "luogo": "Teatro Astra",
-    "indirizzo": "Via Rosolino Pilo, 6",
-    "cap": null,
-    "comune": "001272",
-    "frazione": null,
-    "lat": 45.07184,
-    "lon": 7.67802,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo tra danza, teatro e arti circensi ispirato a Fernando Pessoa.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Guida Torino",
-        "tipo": "aggregatore",
-        "url": "https://www.guidatorino.com/eventi-torino-domani",
         "consultata": "2026-12-27"
       }
     ],
@@ -818481,39 +817835,6 @@
         "nome": "Guida Torino",
         "tipo": "aggregatore",
         "url": "https://www.guidatorino.com/eventi-torino",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "the-soul-of-christmas-roma-27-12",
-    "titolo": "The Soul of Christmas",
-    "categoria": "concerto",
-    "inizio": "2026-12-27",
-    "fine": null,
-    "luogo": "teatro S",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Mario Donatone in 'The Soul of Christmas' in concerto al teatro S.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Oggi Roma",
-        "tipo": "aggregatore",
-        "url": "https://www.oggiroma.it/eventi/1",
         "consultata": "2026-12-27"
       }
     ],
@@ -818778,39 +818099,6 @@
         "nome": "Ricerca «cosa fare a Roma oggi domani eventi domenica »",
         "tipo": "aggregatore",
         "url": "https://www.romatoday.it/eventi/weekend/26-27-dicembre-2026-roma-cosa-fare.html",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "vassily-kandinsky-roma",
-    "titolo": "Vassily Kandinsky",
-    "categoria": "visita-guidata",
-    "inizio": "2026-12-26",
-    "fine": "2026-12-27",
-    "luogo": "Palazzo Bonaparte",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Visita guidata alla mostra di Palazzo Bonaparte. Palazzo Bonaparte, Roma: dal 26 dicembre 2026 al 27 dicembre 2026.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Oggi Roma",
-        "tipo": "aggregatore",
-        "url": "https://www.oggiroma.it/eventi/3",
         "consultata": "2026-12-27"
       }
     ],
@@ -821725,5 +821013,44 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "palle-di-natale-giornata-di-sport-minturno",
+    "titolo": "Palle di Natale: giornata di sport e pallavolo",
+    "categoria": "sport",
+    "inizio": "2026-12-28T09:00",
+    "fine": "2026-12-28T14:00",
+    "luogo": "Scuola Secondaria De Santis",
+    "indirizzo": "Marina di Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": "marina-di-minturno",
+    "lat": 41.245318,
+    "lon": 13.7302278,
+    "coordinateApprossimate": true,
+    "descrizione": "Mattinata di pallavolo e gioco di squadra alla scuola De Santis di Marina di Minturno, dalle 9:00 alle 14:00. È la prima edizione e la organizza l'ASD Star Volley Minturno. Il primo annuncio indicava sabato 19 dicembre, mentre il calendario di Scopri Minturno, aggiornato il 26, riporta lunedì 28: prima di andare conviene chiedere conferma agli organizzatori.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "ASD Star Volley Minturno",
+    "fonti": [
+      {
+        "nome": "Scopri Minturno",
+        "tipo": "stampa",
+        "url": "https://scopriminturno.it/evento/palle-di-natale-a-minturno-giornata-di-sport-28-dicembre/",
+        "consultata": "2026-12-27"
+      },
+      {
+        "nome": "Vivi Minturno Scauri (primo annuncio, 19 dicembre)",
+        "tipo": "ufficiale",
+        "url": "https://www.instagram.com/p/DhDX3DTAdI-/",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "ia"
   }
 ]

@@ -58,6 +58,7 @@ function avvia(radice: HTMLElement) {
   const html = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
   function quandoBreve(i: string, f: string) {
     const gi = i.slice(0, 10), gf = (f || i).slice(0, 10), ora = i.length > 10 ? i.slice(11, 16) : '';
+    if (gf !== gi && gi < oggiRoma() && gf >= oggiRoma()) return 'in corso, fino al ' + fmt(gf, { day: 'numeric', month: 'short' }); // di un evento già cominciato conta quando finisce
     if (gf !== gi) return fmt(gi, { day: 'numeric', month: 'short' }) + ' – ' + fmt(gf, { day: 'numeric', month: 'short' });
     return fmt(gi, { weekday: 'short', day: 'numeric', month: 'short' }) + (ora ? `, ${ora}` : '');
   }
@@ -79,8 +80,8 @@ function avvia(radice: HTMLElement) {
     return out.sort((x, y) => x.ordine.localeCompare(y.ordine) || (x.d ?? 0) - (y.d ?? 0));
   }
   function scheda(x: { r: Riga; d: number | null }) {
-    const r = x.r, g = (r[3]).slice(0, 10), oggi = oggiRoma(), inizio = g < oggi ? oggi : g;
-    const sett = fmt(inizio, { weekday: 'short' }).replace('.', ''), mese = fmt(inizio, { month: 'short' }).replace('.', '');
+    const r = x.r, g = (r[3]).slice(0, 10), oggi = oggiRoma(), inCorso = g < oggi && !!r[4], inizio = inCorso ? r[4].slice(0, 10) : g;
+    const sett = inCorso ? 'fino al' : fmt(inizio, { weekday: 'short' }).replace('.', ''), mese = fmt(inizio, { month: 'short' }).replace('.', '');
     const dist = x.d !== null ? ` · a ${x.d < 10 ? x.d.toFixed(1).replace('.', ',') : Math.round(x.d)} km` : '';
     return `<li class="scheda" data-cat="${r[2]}"><div class="data" aria-hidden="true"><span class="data__settimana">${sett}</span><span class="data__giorno">${Number(inizio.slice(8))}</span><span class="data__mese">${mese}</span></div>
 <div><span class="scheda__categoria">${html(dati!.cat[r[2]] ?? r[2])}</span>${r[11] ? ` <span class="stato stato--${r[11].toLowerCase().replace(/\s+/g, '-')}">${html(r[11])}</span>` : ''}

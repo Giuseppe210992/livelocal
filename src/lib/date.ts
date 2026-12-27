@@ -116,21 +116,27 @@ export function quandoEsteso(inizio: string, fine: string | null): string {
 export const maiuscola = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** Parti brevi per il riquadro della data nelle schede: { giorno: "6", mese: "nov", settimana: "ven" } */
-export function riquadroData(valore: string) {
-  const p = leggi(valore);
+/** true se l'evento di più giorni è già cominciato e non è ancora finito (oggi = AAAA-MM-GG). */
+const inCorsoIl = (inizio: string, fine: string | null | undefined, oggi?: string) => !!oggi && !!fine && inizio.slice(0, 10) < oggi && fine.slice(0, 10) >= oggi;
+
+/** Con fine e oggi: di un evento già in corso si mostra quando finisce («fino al 10 gen»), non quando è cominciato: a dicembre «7 nov» sembrava un evento vecchio. */
+export function riquadroData(valore: string, fine?: string | null, oggi?: string) {
+  const finisce = inCorsoIl(valore, fine, oggi);
+  const p = leggi(finisce ? fine! : valore);
   return {
     giorno: String(p.giorno),
     mese: MESI[p.mese - 1].slice(0, 3),
-    settimana: giornoSettimana(p).slice(0, 3),
+    settimana: finisce ? 'fino al' : giornoSettimana(p).slice(0, 3),
     anno: String(p.anno),
   };
 }
 
 /** Riga corta per le schede: "ven 6 nov, 19:00" oppure "7–8 nov". */
-export function quandoBreve(inizio: string, fine: string | null): string {
+export function quandoBreve(inizio: string, fine: string | null, oggi?: string): string {
   const a = leggi(inizio);
   const b = fine ? leggi(fine) : null;
   const corto = (p: Parti) => `${p.giorno} ${MESI[p.mese - 1].slice(0, 3)}`;
+  if (b && inCorsoIl(inizio, fine, oggi)) return `${fine!.slice(0, 10) === oggi ? `ultimo giorno ${corto(b)}` : `in corso, fino ${conArticolo('al', b.giorno)} ${MESI[b.mese - 1].slice(0, 3)}`}${b.anno > Number(oggi!.slice(0, 4)) + 1 || (b.anno > Number(oggi!.slice(0, 4)) && b.mese > 6) ? ` ${b.anno}` : ''}`;
   if (b && !(a.anno === b.anno && a.mese === b.mese && a.giorno === b.giorno)) {
     if (a.anno === b.anno && a.mese === b.mese) return `${a.giorno}–${corto(b)}`;
     // Eventi che durano quasi un anno o più: senza l'anno «15 gen – 4 gen» non si capirebbe.
@@ -139,7 +145,7 @@ export function quandoBreve(inizio: string, fine: string | null): string {
   }
   const base = `${giornoSettimana(a).slice(0, 3)} ${corto(a)}`;
   if (a.ora === null) return base;
-  return b && b.ora !== null ? `${base}, ${orario(a)}–${orario(b)}` : `${base}, ore ${orario(a)}`;
+  return b && b.ora !== null && orario(a) !== orario(b) ? `${base}, ${orario(a)}–${orario(b)}` : `${base}, ore ${orario(a)}`;
 }
 
 /** "2 novembre 2026" da "2026-11-02" */

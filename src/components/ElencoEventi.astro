@@ -1,12 +1,12 @@
 ---
 // Elenco delle pagine di zona (regione, provincia, comune, frazione). Sono le pagine «sempre valide»: l'indirizzo non cambia e gli eventi si
-// aggiornano a ogni costruzione, quindi l'ordine conta: questo weekend, prossimi, già in corso. Gli eventi passati sono solo un accenno.
+// aggiornano a ogni costruzione, quindi l'ordine conta: oggi, domani, questo weekend, prossimi, già in corso. Gli eventi passati sono solo un accenno.
 import SchedaEvento from './SchedaEvento.astro';
 import InvitoSegnala from './InvitoSegnala.astro';
 import { prossimi, passati } from '../lib/eventi';
 import type { Evento } from '../lib/eventi';
-import { giorniWeekend, oggiData } from '../lib/giorni';
-import { quandoBreve } from '../lib/date';
+import { giorniWeekend, oggiData, domaniData } from '../lib/giorni';
+import { quandoBreve, dataSemplice } from '../lib/date';
 import { href } from '../lib/sito';
 
 interface Props {
@@ -23,15 +23,20 @@ const giorno = (e: Evento) => e.inizio.slice(0, 10);
 const oggi = oggiData();
 const weekend = giorniWeekend();
 const inCorso = futuri.filter((e) => giorno(e) < oggi).sort((a, b) => a.fineIstante.getTime() - b.fineIstante.getTime());
-const nelWeekend = futuri.filter((e) => giorno(e) >= oggi && weekend.includes(giorno(e)));
-const altri = futuri.filter((e) => giorno(e) >= oggi && !weekend.includes(giorno(e)));
+const domani = domaniData();
+const diOggi = futuri.filter((e) => giorno(e) === oggi);
+const diDomani = futuri.filter((e) => giorno(e) === domani);
+const nelWeekend = futuri.filter((e) => giorno(e) > domani && weekend.includes(giorno(e)));
+const altri = futuri.filter((e) => giorno(e) > domani && !weekend.includes(giorno(e)));
 const blocchi = [
+  { id: 'oggi', titolo: `Oggi ${nomeLuogo}, ${dataSemplice(oggi)}`, eventi: diOggi },
+  { id: 'domani', titolo: `Domani ${nomeLuogo}, ${dataSemplice(domani)}`, eventi: diDomani },
   { id: 'weekend', titolo: `Questo weekend ${nomeLuogo}`, eventi: nelWeekend },
   { id: 'prossimi', titolo: `Prossimi eventi ${nomeLuogo}`, eventi: altri },
-  { id: 'in-corso', titolo: 'Già in corso', eventi: inCorso },
+  { id: 'in-corso', titolo: `Già in corso ${nomeLuogo}: mostre e rassegne`, eventi: inCorso },
 ].filter((b) => b.eventi.length > 0);
 // Solo gli eventi che la fonte indica come gratuiti: gli altri possono esserlo, ma non lo sappiamo.
-const gratuiti = [...nelWeekend, ...altri, ...inCorso].filter((e) => e.prezzo.tipo === 'gratuito');
+const gratuiti = [...diOggi, ...diDomani, ...nelWeekend, ...altri, ...inCorso].filter((e) => e.prezzo.tipo === 'gratuito');
 const archivio = passati(lista).slice(0, PASSATI);
 ---
 {futuri.length === 0 && (
@@ -53,7 +58,7 @@ const archivio = passati(lista).slice(0, PASSATI);
   <section aria-labelledby="titolo-gratuiti">
     <h2 id="titolo-gratuiti">Eventi gratuiti {nomeLuogo} <small>({gratuiti.length})</small></h2>
     <ul class="nota" style="padding-left: 32px">
-      {gratuiti.slice(0, GRATUITI).map((e) => <li><a href={href(e.percorso)} rel={e.indicizzabile ? undefined : 'nofollow'}>{e.titolo}</a> · {quandoBreve(e.inizio, e.fine)}{mostraLocalita && `, ${e.comuneDati.nome}`}</li>)}
+      {gratuiti.slice(0, GRATUITI).map((e) => <li><a href={href(e.percorso)} rel={e.indicizzabile ? undefined : 'nofollow'}>{e.titolo}</a> · {quandoBreve(e.inizio, e.fine, oggi)}{mostraLocalita && `, ${e.comuneDati.nome}`}</li>)}
     </ul>
   </section>
 )}

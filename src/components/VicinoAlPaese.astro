@@ -4,12 +4,27 @@
 import SchedaEvento from './SchedaEvento.astro';
 import { eventiIntorno } from '../lib/vicini';
 import type { Evento } from '../lib/eventi';
+import { oggiData } from '../lib/giorni';
 import { href } from '../lib/sito';
 
-interface Props { nome: string; lat: number; lon: number; propri: Evento[]; quanti?: number; raggioKm?: number }
-const { nome, lat, lon, propri, quanti = 12, raggioKm = 15 } = Astro.props;
-const lista = eventiIntorno({ lat, lon }, new Set(propri.map((e) => e.slug)), quanti, raggioKm)
-  .map((v) => v.evento).sort((a, b) => a.inizioIstante.getTime() - b.inizioIstante.getTime());
+interface Props { nome: string; lat: number; lon: number; propri: Evento[]; raggioKm?: number; comune?: string }
+const { nome, lat, lon, propri, raggioKm = 20, comune } = Astro.props;
+// Si sceglie per data, non per distanza: con i 12 più vicini restavano fuori il concerto in Cattedrale del 30 dicembre e tutti gli eventi di Formia e Gaeta (27/12/2026).
+const oggi = oggiData();
+const intorno = eventiIntorno({ lat, lon }, new Set(propri.map((e) => e.slug)), 1000, raggioKm).map((v) => v.evento); // dal più vicino
+// Dello stesso comune si mostra tutto; dei paesi intorno al massimo 4 eventi al giorno (i più vicini) per 7 giorni: così nessun giorno resta scoperto perché quello prima è pieno.
+const perGiorno = new Map<string, number>();
+const limite = Date.parse(oggi) + 7 * 86400000;
+const daOggi = intorno.filter((e) => {
+  const g = e.inizio.slice(0, 10);
+  if (g < oggi) return false;
+  if (comune && e.comune === comune) return true;
+  const n = (perGiorno.get(g) ?? 0) + 1;
+  perGiorno.set(g, n);
+  return n <= 4 && Date.parse(g) < limite;
+}).sort((a, b) => a.inizioIstante.getTime() - b.inizioIstante.getTime()).slice(0, 40);
+const inCorso = intorno.filter((e) => e.inizio.slice(0, 10) < oggi).sort((a, b) => a.fineIstante.getTime() - b.fineIstante.getTime()).slice(0, 6);
+const lista = [...daOggi, ...inCorso];
 const mappa = `${href('/')}?lat=${lat.toFixed(3)}&lon=${lon.toFixed(3)}&dove=${encodeURIComponent(nome)}`;
 ---
 {lista.length > 0 && (

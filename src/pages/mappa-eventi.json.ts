@@ -4,6 +4,7 @@
 import type { APIRoute } from 'astro';
 import { eventi, localita } from '../lib/eventi';
 import { quandoBreve, riquadroData } from '../lib/date';
+import { oggiData } from '../lib/giorni';
 import { href } from '../lib/sito';
 
 export const GET: APIRoute = () => {
@@ -16,7 +17,7 @@ export const GET: APIRoute = () => {
     giornoInizio: e.inizio.slice(0, 10),
     giornoFine: (e.fine ?? e.inizio).slice(0, 10),
     fineMs: e.fineIstante.getTime(),
-    quando: quandoBreve(e.inizio, e.fine),
+    quando: quandoBreve(e.inizio, e.fine, oggiData()),
     luogo: e.luogo,
     localita: localita(e),
     lat: e.lat,
@@ -24,7 +25,7 @@ export const GET: APIRoute = () => {
     approssimata: e.coordinateApprossimate,
     stato: e.stato,
     nuoveDate: Boolean(e.inizioPrecedente),
-    data: riquadroData(e.inizio),
+    data: riquadroData(e.inizio, e.fine, oggiData()),
   }));
   return new Response(JSON.stringify({ eventi: lista }), { headers: { 'Content-Type': 'application/json; charset=utf-8' } });
 };

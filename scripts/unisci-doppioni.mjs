@@ -5,7 +5,7 @@
 // Di ogni gruppo resta la scheda più completa; le fonti delle altre si aggiungono a quella che resta.
 // Gli indirizzi delle schede tolte NON si perdono: il sito li reindirizza a quella che resta (reindirizzamenti.json).
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
-import { stessoEvento, luogoGenerico } from './doppioni.mjs';
+import { stessoEvento, stessoPeriodo, luogoGenerico } from './doppioni.mjs';
 
 const APPLICA = process.argv.includes('--applica');
 const OGGI = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
@@ -20,6 +20,10 @@ eventi.forEach((e, i) => { if (SOLO_ATTIVI && (e.fine ?? e.inizio).slice(0, 10) 
 const padre = eventi.map((_, i) => i);
 const radice = (i) => (padre[i] === i ? i : (padre[i] = radice(padre[i])));
 for (const idx of perGiorno.values()) for (let a = 0; a < idx.length; a++) for (let b = a + 1; b < idx.length; b++) if (stessoEvento(eventi[idx[a]], eventi[idx[b]])) padre[radice(idx[a])] = radice(idx[b]);
+// Mostre, mercatini e rassegne di più giorni lette con date di inizio diverse: si confrontano tra tutti quelli dello stesso comune.
+const lunghi = new Map();
+eventi.forEach((e, i) => { if (e.stato !== 'in-revisione' && e.fine && e.fine.slice(0, 10) >= OGGI && e.fine.slice(0, 10) !== e.inizio.slice(0, 10)) lunghi.set(e.comune, [...(lunghi.get(e.comune) ?? []), i]); });
+for (const idx of lunghi.values()) for (let a = 0; a < idx.length; a++) for (let b = a + 1; b < idx.length; b++) if (stessoPeriodo(eventi[idx[a]], eventi[idx[b]])) padre[radice(idx[a])] = radice(idx[b]);
 const gruppi = new Map();
 eventi.forEach((_, i) => { const r = radice(i); (gruppi.get(r) ?? gruppi.set(r, []).get(r)).push(i); });
 const doppi = [...gruppi.values()].filter((g) => g.length > 1);

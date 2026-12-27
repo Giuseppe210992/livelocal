@@ -52,9 +52,16 @@ function titoliUguali(t1, t2) {
   for (const p of a) if (b.has(p)) comuni++;
   return pulisci(t1) === pulisci(t2) || (Math.min(a.size, b.size) >= 2 && comuni / Math.max(a.size, b.size) >= 0.8);
 }
+/** Due periodi lunghi nello stesso identico posto e un titolo tutto dentro l'altro (almeno 2 parole): «Festa di Piazza Navona» e «Festa di Piazza Navona - Mercatino dell'Epifania». */
+function rassegnaUguale(x, y) {
+  if (giorni(x.inizio, x.fine) < 7 || giorni(y.inizio, y.fine) < 7 || Math.abs(giorni(x.inizio, y.inizio)) > 10 || luogoGenerico(x.luogo, x.comune) || pulisci(x.luogo) !== pulisci(y.luogo)) return false;
+  const radici = (t) => new Set([...parole(t)].filter((p) => !/^\d+$/.test(p)).map((p) => p.slice(0, 7))); // senza l'anno; «natalizia» = «natalizie»
+  const a = radici(x.titolo), b = radici(y.titolo);
+  return Math.min(a.size, b.size) >= 2 && [...a].filter((p) => b.has(p)).length === Math.min(a.size, b.size);
+}
 /** Stesso titolo, stesso comune, periodi di più giorni che si accavallano (almeno metà del più corto): è lo stesso evento letto con un'altra data. */
 export function stessoPeriodo(x, y) {
-  if (x.comune !== y.comune || !inPiuGiorni(x) || !inPiuGiorni(y) || !titoliUguali(x.titolo, y.titolo)) return false;
+  if (x.comune !== y.comune || !inPiuGiorni(x) || !inPiuGiorni(y) || !(titoliUguali(x.titolo, y.titolo) || rassegnaUguale(x, y))) return false;
   const da = giorno(x.inizio) > giorno(y.inizio) ? x.inizio : y.inizio;
   const a = giorno(x.fine) < giorno(y.fine) ? x.fine : y.fine;
   return giorni(da, a) >= Math.min(giorni(x.inizio, x.fine), giorni(y.inizio, y.fine)) / 2 && luoghiCompatibili(x.luogo, y.luogo, x.comune);
