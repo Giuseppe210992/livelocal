@@ -1,0 +1,77 @@
+{
+  "_nota": "Le città su cui LiveLocal punta adesso (decisione di Giuseppe del 27/12/2026). Per ogni voce: (1) la ricerca «Città scelte» (estrai-citta.yml, con FreeLLMAPI) le controlla ogni giorno; (2) solo le loro pagine e le loro schede evento, più le pagine principali, si propongono a Google. Per rafforzare il sito si aggiunge qui un comune alla volta: codice ISTAT, nome, provincia e le pagine da rileggere. «{giorno}» in un indirizzo diventa la data di oggi e dei giorni seguenti (quanti: campo giorni). tipo: ufficiale = Comune, ente, museo, teatro pubblico; organizzatore = sito di chi organizza; stampa; aggregatore.",
+  "citta": [
+    {
+      "codice": "058091", "nome": "Roma", "provincia": "RM",
+      "fonti": [
+        { "url": "https://www.comune.roma.it/web/it/eventi.page", "nome": "Roma Capitale", "tipo": "ufficiale" },
+        { "url": "https://culture.roma.it/", "nome": "Culture Roma", "tipo": "ufficiale" },
+        { "url": "https://www.turismoroma.it/it/romalive", "nome": "Turismo Roma – Romalive", "tipo": "ufficiale" },
+        { "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/mostre", "nome": "Musei in Comune Roma – mostre", "tipo": "ufficiale" },
+        { "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/eventi", "nome": "Musei in Comune Roma – eventi", "tipo": "ufficiale" },
+        { "url": "https://www.palazzoesposizioniroma.it/", "nome": "Palazzo Esposizioni Roma", "tipo": "ufficiale" },
+        { "url": "https://www.maxxi.art/events/categories/mostre/", "nome": "MAXXI", "tipo": "ufficiale" },
+        { "url": "https://www.auditorium.com/it/eventi/", "nome": "Auditorium Parco della Musica", "tipo": "ufficiale" },
+        { "url": "https://www.operaroma.it/calendario/", "nome": "Teatro dell'Opera di Roma", "tipo": "ufficiale" },
+        { "url": "https://www.teatrobrancaccio.it/", "nome": "Teatro Brancaccio", "tipo": "organizzatore" },
+        { "url": "https://www.bibliotechediroma.it/", "nome": "Biblioteche di Roma", "tipo": "ufficiale" },
+        { "url": "https://www.romatoday.it/eventi/", "nome": "RomaToday", "tipo": "stampa" },
+        { "url": "https://www.oggiroma.it/eventi/", "nome": "Oggi Roma", "tipo": "aggregatore" }
+      ]
+    },
+    {
+      "codice": "015146", "nome": "Milano", "provincia": "MI",
+      "fonti": [
+        { "url": "https://www.yesmilano.it/eventi/tutti-gli-eventi", "nome": "YesMilano", "tipo": "ufficiale" },
+        { "url": "https://www.yesmilano.it/eventi/tutti-gli-eventi/weekend-milano", "nome": "YesMilano – weekend", "tipo": "ufficiale" },
+        { "url": "https://www.yesmilano.it/mostre-milano", "nome": "YesMilano – mostre", "tipo": "ufficiale" },
+        { "url": "https://www.palazzorealemilano.it/mostre/mostre-in-corso", "nome": "Palazzo Reale Milano", "tipo": "ufficiale" },
+        { "url": "https://www.mudec.it/mostre-in-corso-2/", "nome": "MUDEC", "tipo": "ufficiale" },
+        { "url": "https://triennale.org/program/calendar", "nome": "Triennale Milano", "tipo": "ufficiale" },
+        { "url": "https://gallerieditalia.com/it/milano/mostre-e-iniziative/", "nome": "Gallerie d'Italia Milano", "tipo": "organizzatore" },
+        { "url": "https://www.teatroarcimboldi.it/all/", "nome": "Teatro Arcimboldi", "tipo": "organizzatore" },
+        { "url": "https://www.teatromanzoni.it/programma/", "nome": "Teatro Manzoni Milano", "tipo": "organizzatore" },
+        { "url": "https://www.elfo.org/calendario.htm", "nome": "Teatro Elfo Puccini", "tipo": "organizzatore" },
+        { "url": "https://www.teatrocarcano.com/", "nome": "Teatro Carcano", "tipo": "organizzatore" },
+        { "url": "https://teatronazionale.it/stagione-2026-2027/", "nome": "Teatro Nazionale Milano", "tipo": "organizzatore" },
+        { "url": "https://www.milanotoday.it/eventi/", "nome": "MilanoToday", "tipo": "stampa" }
+      ]
+    },
+    {
+      "codice": "001272", "nome": "Torino", "provincia": "TO",
+      "fonti": [
+        { "url": "https://eventi.comune.torino.it/calendario/{giorno}/", "giorni": 14, "nome": "Città di Torino – eventi", "tipo": "ufficiale" },
+        { "url": "https://eventi.comune.torino.it/oggi-a-torino/", "nome": "Città di Torino – oggi", "tipo": "ufficiale" },
+        { "url": "https://eventi.comune.torino.it/mostre-in-corso/", "nome": "Città di Torino – mostre", "tipo": "ufficiale" },
+        { "url": "https://turismotorino.org/it/visita/eventi/agenda", "nome": "Turismo Torino e Provincia", "tipo": "ufficiale" },
+        { "url": "https://www.teatroregio.torino.it/", "nome": "Teatro Regio Torino", "tipo": "ufficiale" },
+        { "url": "https://www.teatrostabiletorino.it/stagione-2026-2027/", "nome": "Teatro Stabile Torino", "tipo": "ufficiale" },
+        { "url": "https://www.teatroalfieritorino.it/", "nome": "Teatro Alfieri Torino", "tipo": "organizzatore" },
+        { "url": "https://www.torinospettacoli.com/", "nome": "Torino Spettacoli", "tipo": "organizzatore" },
+        { "url": "https://www.gamtorino.it/it/mostre-eventi/", "nome": "GAM Torino", "tipo": "ufficiale" },
+        { "url": "https://www.palazzomadamatorino.it/it/", "nome": "Palazzo Madama Torino", "tipo": "ufficiale" },
+        { "url": "https://museireali.cultura.gov.it/", "nome": "Musei Reali Torino", "tipo": "ufficiale" },
+        { "url": "https://www.torinotoday.it/eventi/", "nome": "TorinoToday", "tipo": "stampa" },
+        { "url": "https://www.guidatorino.com/eventi-torino-oggi/", "nome": "Guida Torino", "tipo": "aggregatore" }
+      ]
+    },
+    {
+      "codice": "059014", "nome": "Minturno", "provincia": "LT", "cerca": "Minturno Scauri",
+      "fonti": [
+        { "url": "https://www.viviminturnoscauri.it/eventi/", "nome": "Vivi Minturno Scauri", "tipo": "ufficiale" },
+        { "url": "https://comune.minturno.lt.it/vivere-il-comune/eventi", "nome": "Comune di Minturno", "tipo": "ufficiale" }
+      ]
+    },
+    {
+      "codice": "059008", "nome": "Formia", "provincia": "LT",
+      "fonti": [ { "url": "https://www.comune.formia.lt.it/home/vivere/eventi.html", "nome": "Comune di Formia", "tipo": "ufficiale" } ]
+    },
+    {
+      "codice": "059009", "nome": "Gaeta", "provincia": "LT",
+      "fonti": [
+        { "url": "https://www.comune.gaeta.lt.it/it/events", "nome": "Comune di Gaeta", "tipo": "ufficiale" },
+        { "url": "https://www.luminariegaeta.it/eventi/", "nome": "Favole di Luce Gaeta", "tipo": "ufficiale" }
+      ]
+    }
+  ]
+}

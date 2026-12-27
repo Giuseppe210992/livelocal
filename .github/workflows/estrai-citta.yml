@@ -1,0 +1,96 @@
+# Ogni giorno cerca a fondo SOLO le città su cui LiveLocal punta (src/data/citta-scelte.json) con FreeLLMAPI (giot.ai), senza passare da Claude:
+# pagine ufficiali di Comune, musei e teatri con le schede dei singoli eventi, portale cheventi.it e dieci ricerche web per città.
+# Per aggiungere una città basta una voce in quel file. A mano: Actions → «Città scelte» → Run workflow.
+# Quando parte: lo decide la Regia (regia.yml + scripts/regia.mjs), una volta al giorno e con la precedenza (ORE_CITTA, predefinito 20).
+name: Città scelte (ricerca giornaliera con FreeLLMAPI)
+
+on:
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: 'Solo prova: mostra cosa troverebbe, senza salvare'
+        type: boolean
+        default: true
+      solo:
+        description: 'Solo queste città (codici ISTAT separati da virgola); vuoto = tutte quelle scelte'
+        default: ''
+
+permissions:
+  contents: write
+  actions: write   # per richiamare la Regia
+
+concurrency:
+  group: estrai-eventi
+  queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
+
+jobs:
+  citta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Cerca ed estrai
+        env:
+          FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
+          FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
+          FREELLMAPI_MODEL: ${{ vars.FREELLMAPI_MODEL }}
+          BUDGET_MINUTI: '130'
+          CONCORRENZA: '3'
+          SOLO_COMUNI: ${{ inputs.solo }}
+          PROVA: ${{ inputs.prova && '1' || '' }}
+          TZ: Europe/Rome
+        run: |
+          set -o pipefail
+          SOLO=""
+          if [ -n "$SOLO_COMUNI" ]; then SOLO="--solo $SOLO_COMUNI"; fi
+          if [ -n "$PROVA" ]; then
+            node scripts/estrai-eventi-ia.mjs --citta $SOLO --prova | tee giro.txt
+          else
+            node scripts/estrai-eventi-ia.mjs --citta $SOLO | tee giro.txt
+          fi
+      - name: Controlla che il sito si costruisca
+        if: ${{ !inputs.prova }}
+        run: npm run build
+        env:
+          TZ: Europe/Rome
+          SENZA_IMMAGINI: '1'   # qui il sito si costruisce solo per controllarlo
+      - name: Salva
+        if: ${{ !inputs.prova }}
+        run: |
+          git config user.name "livelocal-bot"
+          git config user.email "livelocal-bot@users.noreply.github.com"
+          git add src/data/eventi.json ricerca
+          if git diff --cached --quiet; then echo "Niente da salvare."; exit 0; fi
+          git commit -m "Città scelte, ricerca del giorno (FreeLLMAPI): $(date +%F-%H%M)"
+          for i in 1 2 3 4; do
+            if ! git pull --rebase origin main; then
+              if node scripts/risolvi-conflitto-eventi.mjs; then
+                git add src/data/eventi.json ricerca
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort; sleep $((i * 5)); continue; }
+              else
+                git rebase --abort; sleep $((i * 5)); continue
+              fi
+            fi
+            git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo '::error::Salvataggio non riuscito dopo 4 tentativi: gli eventi di questo giro si rileggono al prossimo.'; exit 1
+      - name: Riepilogo
+        if: ${{ always() }}
+        run: |
+          echo '### Città scelte: ricerca del giorno' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          tail -200 giro.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      # GitHub non sveglia da sola la Regia quando finisce un giro avviato da lei: la si richiama qui, anche se il giro è fallito.
+      - name: Richiama la Regia
+        if: ${{ always() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run regia.yml --repo "$GITHUB_REPOSITORY" --ref main -f da="$GITHUB_RUN_ID"

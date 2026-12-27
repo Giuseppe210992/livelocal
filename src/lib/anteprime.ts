@@ -1,7 +1,7 @@
 // Testi delle immagini di anteprima (WhatsApp, Instagram, Google) delle pagine di elenco: giorni, temi, regioni, province e comuni.
 // Ogni pagina ha la sua immagine con il nome della zona e il numero di eventi, invece di quella uguale per tutto il sito.
 // Le immagini si disegnano durante la costruzione (src/pages/anteprima/[...pagina].png.ts).
-import { HUB } from './hub';
+import { ZONE_CURATE as HUB } from './hub';
 import { TEMI, eventiDelTema } from './temi';
 import { dataEstesa, eventiDei, giorniWeekend, oggiData, domaniData } from './giorni';
 import { regioni, province, comuni, inRegione, inProvincia, percorsoRegione, percorsoProvincia, percorsoComune } from './luoghi';

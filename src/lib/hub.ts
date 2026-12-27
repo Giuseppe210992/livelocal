@@ -2,11 +2,12 @@
 // Perché: una scheda evento vive pochi giorni, mentre Google visita il sito poche volte al giorno e spesso arriva quando
 // l'evento è già finito. Le pagine di regione, provincia e comune hanno un indirizzo che non cambia, si aggiornano più volte al giorno
 // e rispondono alle ricerche più comuni («eventi a Piacenza», «cosa fare in provincia di Latina»).
-import { FASE, paginaIndicizzabile } from './indicizzazione';
+import { FASE, SOLO_CITTA_SCELTE, paginaIndicizzabile } from './indicizzazione';
 import { comuni, province, percorsoRegione, percorsoProvincia, percorsoComune, percorsoFrazione } from './luoghi';
 import { eventiDellaProvincia, regioniConEventi } from './eventi';
 import { TEMI, temiAttivi } from './temi';
 import stabili from '../data/pagine-stabili.json';
+import scelte from '../data/citta-scelte.json';
 
 // Elenco FISSO dal 26/12/2026. Prima contava gli eventi dei 30 giorni a ogni costruzione: con quelle soglie i comuni proposti
 // passavano da circa 230 (inizio dicembre) a 60 (26/12) e, con gli eventi noti oggi, a una quindicina il 10/1, con pagine che diventano «noindex» prima ancora che Google le legga.
@@ -25,13 +26,22 @@ const FISSE = [
   ...pilota.flatMap((c) => c.frazioni.filter((f) => FRAZIONI_PILOTA.includes(f.slug)).map((f) => percorsoFrazione(c, f))),
 ];
 
-/** Indirizzi delle pagine stabili indicizzabili (vuoto in fase 1). */
-export const HUB: Set<string> = new Set(FASE < 2 ? [] : [
+/** Pagine di zona «curate» (elenco completo): anteprime per WhatsApp e collegamenti dalla home. Non tutte si propongono a Google: vedi HUB. */
+export const ZONE_CURATE: Set<string> = new Set(FASE < 2 ? [] : [
   ...regioniConEventi().map(percorsoRegione),
   ...province.filter((p) => provinceFisse.has(p.codiceIstat) && eventiDellaProvincia(p).length > 0).map(percorsoProvincia),
   ...comuni.filter((c) => comuniFissi.has(c.codiceIstat)).map(percorsoComune),
   ...FISSE,
 ]);
+
+// Dal 27/12/2026 (decisione di Giuseppe) si propongono a Google solo le città su cui si punta, elencate in src/data/citta-scelte.json,
+// più le frazioni del Golfo: poche pagine ma complete. Per rafforzare il sito si aggiunge una città alla volta in quel file.
+// Per tornare all'elenco largo basta "soloCittaScelte": false in src/data/indicizzazione.json.
+const codiciScelti = new Set(scelte.citta.map((c) => c.codice));
+/** Indirizzi delle pagine di zona indicizzabili (vuoto in fase 1). */
+export const HUB: Set<string> = SOLO_CITTA_SCELTE && FASE === 2
+  ? new Set([...comuni.filter((c) => codiciScelti.has(c.codiceIstat)).map(percorsoComune), ...FISSE])
+  : ZONE_CURATE;
 
 const temi = new Set(TEMI.map((t) => t.percorso));
 const accesi = new Set(temiAttivi().map((t) => t.percorso));

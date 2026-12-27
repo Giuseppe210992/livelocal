@@ -259,6 +259,52 @@ async function chiediAlModello(prompt, limite = 6000, accetta = () => true) {
   throw new Error('modello non raggiungibile o troppo occupato');
 }
 
+// Pagine lunghe: si dividono in più domande. Serve in due casi: le città scelte (pezzi piccoli = meno eventi dimenticati) e gli errori «HTTP 413»
+// (testo troppo lungo per il modello), che fino al 27/12/2026 facevano perdere del tutto pagine come RomaToday, MilanoToday e TorinoToday.
+function dividiPagine(pagine, limite) {
+  const pezzi = pagine.flatMap((p) => {
+    if (p.testo.length <= limite) return [p];
+    const out = [];
+    for (let i = 0; i < p.testo.length;) {
+      let f = Math.min(p.testo.length, i + limite);
+      const acapo = f < p.testo.length ? p.testo.lastIndexOf('\n', f) : -1;
+      if (acapo > i + limite / 2) f = acapo;
+      out.push({ url: p.url, testo: p.testo.slice(i, f) });
+      if (f >= p.testo.length) break;
+      i = Math.max(f - 300, i + 1); // un po' di sovrapposizione: un evento a cavallo del taglio non si perde
+    }
+    return out;
+  });
+  const lotti = [];
+  let corrente = [], peso = 0;
+  for (const p of pezzi) {
+    if (corrente.length && peso + p.testo.length > limite) { lotti.push(corrente); corrente = []; peso = 0; }
+    corrente.push(p); peso += p.testo.length;
+  }
+  if (corrente.length) lotti.push(corrente);
+  return lotti;
+}
+async function chiediALotti(pagine, hint, limite, nonLette = new Set()) {
+  const eventi = [];
+  const lotti = Number.isFinite(limite) ? dividiPagine(pagine, limite) : [pagine];
+  let ultimoErrore = null, riusciti = 0;
+  for (const lotto of lotti) {
+    try {
+      const r = await chiediAlModello(costruisciPrompt(lotto, hint));
+      if (Array.isArray(r.eventi)) eventi.push(...r.eventi);
+      riusciti++;
+    } catch (e) {
+      const peso = lotto.reduce((n, p) => n + p.testo.length, 0);
+      if (/HTTP 413/.test(e.message) && peso > 5000) { eventi.push(...await chiediALotti(lotto, hint, Math.ceil(peso / 2.5), nonLette)); riusciti++; }
+      else if (lotti.length === 1) throw e;
+      else { ultimoErrore = e; lotto.forEach((p) => nonLette.add(p.url)); }
+    }
+  }
+  if (!riusciti && ultimoErrore) throw ultimoErrore;
+  const visti = new Set(); // la sovrapposizione tra i pezzi può dare due volte lo stesso evento
+  return eventi.filter((e) => { const k = `${norm(String(e?.titolo ?? ''))}|${e?.inizio}|${normUrl(String(e?.fonte_url ?? ''))}`; if (visti.has(k)) return false; visti.add(k); return true; });
+}
+
 // ---------- 3) Controllo anti-invenzione ----------
 function dataCoerente(iso, citazione) {
   const m = iso.match(/^(\d{4})-(\d{2})-(\d{2})/);
@@ -359,6 +405,9 @@ const fileStatoPortali = 'ricerca/portali-stato.json'; // per ogni comune: ultim
 const statoPortali = existsSync(fileStatoPortali) ? JSON.parse(readFileSync(fileStatoPortali, 'utf8')) : {};
 const modalitaBiglietti = args.includes('--biglietti'); // come --ricerca, ma le domande puntano ai siti di biglietti e ai teatri/locali; la ricerca la fa FreeLLMAPI, non noi (nessuna lettura diretta dei siti)
 const modalitaRicerca = args.includes('--ricerca') || modalitaBiglietti;
+const modalitaCitta = args.includes('--citta'); // solo le città di src/data/citta-scelte.json, ogni giorno e più a fondo
+const fileStatoCitta = 'ricerca/citta-stato.json'; // per ogni pagina: ultima lettura, esito e impronta; più le schede già lette negli ultimi 10 giorni
+const statoCitta = existsSync(fileStatoCitta) ? JSON.parse(readFileSync(fileStatoCitta, 'utf8')) : { fonti: {}, letti: {}, citta: {} };
 const modalitaFacebook = args.includes('--facebook'); // post pubblici di pagine Facebook letti da scripts/leggi-facebook-apify.mjs (file temporaneo)
 const fileStatoRicerca = modalitaBiglietti ? 'ricerca/biglietti-stato.json' : 'ricerca/ricerca-stato.json'; // per ogni comune: ultima ricerca web e quanti eventi ha dato
 const statoRicerca = existsSync(fileStatoRicerca) ? JSON.parse(readFileSync(fileStatoRicerca, 'utf8')) : {};
@@ -732,6 +781,61 @@ async function preparaPortali(quanti) {
   return out;
 }
 
+// ---- Modalità --citta: le poche città su cui si punta (src/data/citta-scelte.json), ogni giorno e a fondo ----
+// Per ognuna: le sue pagine ufficiali (con molte più schede di dettaglio), il portale cheventi.it e una serie di ricerche web per argomento.
+const DETTAGLI_CITTA = Number(process.env.DETTAGLI_CITTA || 24);
+const GIORNI_RILETTURA = 10; // una scheda già letta che non ha dato un evento si riapre dopo 10 giorni
+async function preparaCitta() {
+  const { citta } = JSON.parse(readFileSync('src/data/citta-scelte.json', 'utf8'));
+  const solo = opz('--solo') ? new Set(opz('--solo').split(',')) : null;
+  const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
+  const gg = (d) => (Date.now() - new Date(d || '2000-01-01').getTime()) / 86400000;
+  for (const [u, d] of Object.entries(statoCitta.letti)) if (gg(d) >= GIORNI_RILETTURA) delete statoCitta.letti[u];
+  const anno = OGGI.slice(0, 4), m = Number(OGGI.slice(5, 7)) - 1;
+  const mese = `${MESI[m]} ${anno}`, meseDopo = `${MESI[(m + 1) % 12]} ${m === 11 ? Number(anno) + 1 : anno}`;
+  const fine = giorniProssimi();
+  const weekend = fine.length ? `${fine.map((x) => `${GIORNI_IT[x.w]} ${x.g}`).join(' ')} ${MESI[fine[0].m - 1]} ${fine[0].a}` : mese;
+  const out = [];
+  for (const c of citta) {
+    if (solo && !solo.has(c.codice)) continue;
+    const base = { codiceCitta: c.codice, comuneNome: c.nome, siglaProv: c.provincia };
+    const hint = `Le pagine qui sotto parlano di eventi a ${c.nome} (${c.provincia}). Scrivi SOLO gli eventi che si svolgono a ${c.nome} (comune: ${c.nome}, provincia: ${c.provincia}); se il luogo è in un altro comune, salta l'evento. Uno spettacolo in più repliche consecutive nello stesso teatro è UN solo evento, con inizio e fine. Ignora corsi, abbonamenti, bandi, avvisi, orari di apertura, eventi già finiti e pagine che elencano solo consigli senza date.`;
+    for (const f of c.fonti ?? []) {
+      const indirizzi = f.url.includes('{giorno}') ? Array.from({ length: f.giorni ?? 7 }, (_, i) => f.url.replace('{giorno}', new Date(Date.now() + i * 86400000).toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' }))) : [f.url];
+      for (const url of indirizzi) {
+        const s = statoCitta.fonti[url];
+        if (!solo && s && (s.falliti ?? 0) >= 3 && gg(s.ultima) < 7) continue; // pagina che non si legge da 3 giri: si riprova dopo una settimana
+        out.push({ ...base, url, nome: f.nome, tipo: f.tipo, dettagli: f.dettagli !== false, hint, hash: s?.hash });
+      }
+    }
+    const dati = territorio.comuni.find((x) => x.codiceIstat === c.codice);
+    const p = territorio.province.find((x) => x.codiceIstat === dati?.provincia), reg = territorio.regioni.find((x) => x.codiceIstat === p?.regione);
+    if (dati && p && reg) for (const portale of PORTALI) { const url = portale.url(reg, p, dati); out.push({ ...base, portale: true, url, nome: `${portale.nome}: ${c.nome}`, tipo: 'aggregatore', dettagli: true, hint, hash: statoCitta.fonti[url]?.hash }); }
+    const q = c.cerca ?? c.nome;
+    const domande = [
+      `cosa fare a ${q} oggi domani eventi ${weekend}`, `eventi ${q} weekend ${weekend}`, `concerti ${q} ${mese} ${meseDopo} date luogo`, `mostre in corso ${q} ${meseDopo} museo fino al`,
+      `teatro spettacoli ${q} ${meseDopo} in scena dal al`, `mercatini fiere sagre ${q} ${meseDopo}`, `eventi per bambini e famiglie ${q} ${weekend}`, `eventi gratuiti ${q} ${weekend} ingresso libero`,
+      `festival feste ${q} ${meseDopo} programma`, `eventi ${q} ${meseDopo} facebook instagram serata musica dal vivo`,
+    ];
+    for (const d of domande) out.push({ ...base, url: `ricerca:${c.codice}:${d}`, domanda: d, nome: `Ricerca «${d.slice(0, 45)}»`, tipo: 'aggregatore', dettagli: false, hint: `${hint} Sono risultati di una ricerca web: usa solo gli appuntamenti con una data e un luogo scritti nel testo. Se un post è di una persona privata, lascia "organizzatore" vuoto e non copiare nomi, telefoni, email né commenti.` });
+  }
+  console.log(`Città scelte: ${out.length} letture da fare per ${solo ? solo.size : citta.length} città.`);
+  return out;
+}
+// Risultati di una ricerca web trasformati in pagine: solo quelli che nominano la città e non sono già tra le fonti degli eventi online.
+async function pagineDaDomanda(fonte) {
+  const r = await cercaWeb(fonte.domanda);
+  if (r.errore) throw new Error('ricerca web: ' + r.errore);
+  const pagine = new Map();
+  for (const x of r.risultati) {
+    const url = normUrl(x.url);
+    const testo = `${x.titolo}\n${x.testo}`.trim();
+    if (pagine.has(url) || urlNote.has(url) || testo.length < 60 || !norm(testo).includes(norm(fonte.comuneNome))) continue;
+    pagine.set(url, { url, testo: testo.slice(0, 2500) });
+  }
+  return [...pagine.values()];
+}
+
 function preparaFacebook() {
   const file = process.env.FB_USCITA || `${tmpdir()}/facebook-post.json`;
   if (!existsSync(file)) { console.log('Facebook: nessun file di post da leggere.'); return []; }
@@ -746,6 +850,7 @@ function preparaFacebook() {
 
 let elenco;
 if (modalitaFacebook) elenco = preparaFacebook();
+else if (modalitaCitta) elenco = await preparaCitta();
 else if (modalitaPortali) elenco = await preparaPortali(/^\d+$/.test(opz('--portali') ?? '') ? Number(opz('--portali')) : Number(process.env.COMUNI_PORTALI_PER_GIRO || 60));
 else if (modalitaRicerca) elenco = await preparaRicerca(/^\d+$/.test(opz(modalitaBiglietti ? '--biglietti' : '--ricerca') ?? '') ? Number(opz(modalitaBiglietti ? '--biglietti' : '--ricerca')) : Number(process.env.COMUNI_RICERCA_PER_GIRO || 25));
 else if (modalitaLocali) elenco = await preparaLocali(Number(process.env.LOCALI_PER_GIRO || 80));
@@ -766,8 +871,8 @@ else {
 }
 const ROTTA_DA_GIORNI = 14;
 const giorniFa = (d) => (Date.now() - new Date(d || '2000-01-01').getTime()) / 86400000;
-if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook) elenco = elenco.filter((f) => { const s = stato.fonti[f.url]; return !(s && (s.falliti ?? 0) >= 3 && giorniFa(s.ultima) < ROTTA_DA_GIORNI); }); // pagine che falliscono da 3 giri: si riprova dopo 14 giorni
-if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook) elenco = [...elenco].sort((a, b) => (stato.fonti[a.url]?.ultima ?? '').localeCompare(stato.fonti[b.url]?.ultima ?? '')).slice(0, MAX_FONTI);
+if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook && !modalitaCitta) elenco = elenco.filter((f) => { const s = stato.fonti[f.url]; return !(s && (s.falliti ?? 0) >= 3 && giorniFa(s.ultima) < ROTTA_DA_GIORNI); }); // pagine che falliscono da 3 giri: si riprova dopo 14 giorni
+if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook && !modalitaCitta) elenco = [...elenco].sort((a, b) => (stato.fonti[a.url]?.ultima ?? '').localeCompare(stato.fonti[b.url]?.ultima ?? '')).slice(0, MAX_FONTI);
 
 // Prima di cominciare: il modello risponde? Se no, ci si ferma subito con un messaggio chiaro.
 if (!simula && !args.includes('--prompt')) {
@@ -787,6 +892,7 @@ const resoconto = [`Giro del ${OGGI}: ${elenco.length} fonti, modello ${simula ?
 let fermato = false; // diventa true se la chiave o l'indirizzo non funzionano: inutile continuare
 
 // Lavora UNA fonte e restituisce le righe del resoconto e i blocchi trovati (così le fonti in parallelo non si mescolano).
+const apertiOra = new Set(); // schede già prese da un'altra pagina in questo stesso giro (città scelte)
 async function lavora(fonteOriginale) {
   // "pdf": "prova" = i PDF si leggono solo nei giri di prova, che non salvano nulla.
   const fonte = { ...fonteOriginale, pdf: fonteOriginale.pdf === true || (prova && Boolean(fonteOriginale.pdf)) };
@@ -794,7 +900,8 @@ async function lavora(fonteOriginale) {
   const nuovi = [];
   const precedente = stato.fonti[fonte.url]?.falliti ?? 0;
   const riga = { ultima: OGGI, eventi: 0, esito: '', falliti: precedente + 1 }; // si azzera solo se la pagina dà un risultato
-  let hashNuovo = null;
+  let hashNuovo = null, schedeNuove = 0;
+  const lettiOra = [];
   const chiudi = () => {
     if (fonte.codiceLocale) {
       const prec = statoLocali[fonte.codiceLocale] ?? {};
@@ -806,7 +913,12 @@ async function lavora(fonteOriginale) {
         : { ultima: OGGI, esito: riga.esito.startsWith('ok') ? (nuovi.length ? 'eventi' : 'nessun-evento') : /HTTP 404|HTTP 410/.test(riga.esito) ? 'assente' : 'illeggibile', eventi: nuovi.length, hash: hashNuovo ?? prec.hash };
     }
     if (fonte.codiceRicerca) statoRicerca[fonte.codiceRicerca] = { ultima: OGGI, pagine: fonte.pagineDirette?.length ?? 0, eventi: nuovi.length };
-    if (!fonte.codiceComune && !fonte.codiceLocale && !fonte.codiceRicerca && !fonte.codicePortale) stato.fonti[fonte.url] = riga;
+    if (fonte.codiceCitta) {
+      const prec = statoCitta.citta[fonte.codiceCitta]?.data === OGGI ? statoCitta.citta[fonte.codiceCitta] : { data: OGGI, letture: 0, eventi: 0 };
+      statoCitta.citta[fonte.codiceCitta] = { data: OGGI, letture: prec.letture + 1, eventi: prec.eventi + nuovi.length };
+      if (!fonte.domanda) statoCitta.fonti[fonte.url] = riga.esito.startsWith('ok') || riga.esito === 'invariata' ? { ...riga, falliti: 0, hash: hashNuovo ?? fonte.hash } : { ...riga, falliti: (statoCitta.fonti[fonte.url]?.falliti ?? 0) + 1 };
+    }
+    if (!fonte.codiceComune && !fonte.codiceLocale && !fonte.codiceRicerca && !fonte.codicePortale && !fonte.codiceCitta) stato.fonti[fonte.url] = riga;
     if (fonte.codiceComune) {
       const letto = riga.esito.startsWith('ok');
       if (riga.esito === 'invariata') progresso.fatti[fonte.codiceComune] = { ...(progresso.fatti[fonte.codiceComune] ?? { esito: 'nessun-evento', eventi: 0 }), data: OGGI };
@@ -816,6 +928,10 @@ async function lavora(fonteOriginale) {
   };
   try {
     let html, urlFinale = fonte.url;
+    if (fonte.domanda) {
+      fonte.pagineDirette = await pagineDaDomanda(fonte);
+      if (!fonte.pagineDirette.length) { riga.esito = 'ok: nessun risultato nuovo'; riga.falliti = 0; righe.push(`  =    ${fonte.nome}: nessun risultato nuovo`); return chiudi(); }
+    }
     if (fonte.pagineDirette) html = undefined; // post già letti (Instagram): niente da scaricare
     else if (htmlLocale) html = readFileSync(htmlLocale, 'utf8');
     else {
@@ -826,15 +942,21 @@ async function lavora(fonteOriginale) {
     const telegram = !fonte.pagineDirette && eTelegram(fonte.url) ? paginePubblicheTelegram(html) : null;
     if (telegram && !telegram.length) { riga.esito = 'ok: nessun messaggio nuovo'; riga.falliti = 0; righe.push(`  =    ${fonte.nome}: nessun messaggio nuovo negli ultimi 30 giorni`); return chiudi(); }
     const pagine = fonte.pagineDirette ?? telegram ?? [{ url: normUrl(fonte.url), testo: htmlInTesto(html).slice(0, MAX_TESTO) }];
-    if (fonte.codicePortale) {
+    if (fonte.codicePortale || fonte.portale) {
       pagine[0].testo = tagliaPortale(pagine[0].testo);
       if (/non risultano eventi|nessun evento in programma/i.test(pagine[0].testo) || pagine[0].testo.length < 80) { riga.esito = 'ok: nessun evento futuro'; riga.falliti = 0; hashNuovo = createHash('sha1').update(pagine[0].testo).digest('hex').slice(0, 16); righe.push(`  =    ${fonte.nome}: nessun evento in programma (nessuna richiesta al modello)`); return chiudi(); }
     }
     const pdf = new Set();
     if (fonte.dettagli && !htmlLocale && html) {
-      for (const link of linkDettaglio(html, urlFinale).slice(0, fonte.codicePortale ? 6 : MAX_DETTAGLI)) {
+      // Città scelte: molte più schede per pagina, saltando quelle già aperte negli ultimi giorni (così ogni giorno si va avanti nell'elenco).
+      const link = linkDettaglio(html, urlFinale);
+      const daAprire = fonte.codiceCitta ? link.filter((u) => !statoCitta.letti[u] && !apertiOra.has(u)).slice(0, DETTAGLI_CITTA) : link.slice(0, fonte.codicePortale ? 6 : MAX_DETTAGLI);
+      for (const u of fonte.codiceCitta ? daAprire : []) apertiOra.add(u);
+      schedeNuove = daAprire.length;
+      for (const link of daAprire) {
         await pausa(1200);
         const d = await scarica(link);
+        if (fonte.codiceCitta) lettiOra.push(link);
         if (!d.errore) pagine.push({ url: link, testo: htmlInTesto(d.html).slice(0, MAX_TESTO_DETTAGLIO) });
         if (!d.errore && fonte.pdf) linkPdf(d.html, d.urlFinale).forEach((u) => pdf.add(u));
       }
@@ -850,6 +972,10 @@ async function lavora(fonteOriginale) {
     }
     if (!fonte.pagineDirette && !telegram && pagine[0].testo.length < 200) { riga.esito = 'pagina vuota (probabile contenuto caricato con JavaScript)'; righe.push(`  --  ${fonte.nome}: ${riga.esito}`); return chiudi(); }
     // Ricontrollo giornaliero: se la pagina (e l'elenco delle sue schede) non è cambiata dall'ultima volta, non serve chiedere niente al modello.
+    if (fonte.codiceCitta && !fonte.domanda) {
+      hashNuovo = createHash('sha1').update(pagine[0].testo).digest('hex').slice(0, 16);
+      if (hashNuovo === fonte.hash && !schedeNuove) { riga.esito = 'invariata'; righe.push(`  =    ${fonte.nome}: invariata e senza schede nuove`); return chiudi(); }
+    }
     if (fonte.codiceComune || fonte.codiceLocale || fonte.codicePortale) {
       const schede = fonte.dettagli && !htmlLocale && html ? linkDettaglio(html, urlFinale).slice(0, MAX_DETTAGLI) : [];
       hashNuovo = createHash('sha1').update(fonte.pagineDirette ? pagine.map((p) => p.testo).join('\n') : pagine[0].testo + '\n' + schede.join('\n')).digest('hex').slice(0, 16);
@@ -868,7 +994,10 @@ async function lavora(fonteOriginale) {
     const lista = (r) => (Array.isArray(r.eventi) ? r.eventi : []);
     const ePdf = (x) => /\.pdf$/i.test(x.url);
     const web = pagine.filter((x) => !fonte.pdf || !ePdf(x));
-    const trovati = lista(await chiediAlModello(costruisciPrompt(web, fonte.hint ?? '')));
+    const nonLette = new Set(); // schede per cui il modello non ha risposto: si riaprono al prossimo giro
+    const trovati = await chiediALotti(web, fonte.hint ?? '', fonte.codiceCitta ? 14000 : Infinity, nonLette);
+    for (const u of lettiOra) if (!nonLette.has(u)) statoCitta.letti[u] = OGGI;
+    if (nonLette.has(pagine[0].url)) hashNuovo = null;
     for (const x of fonte.pdf ? pagine.filter(ePdf) : []) {
       const date = dateFuture(x.testo);
       if (!date) { righe.push(`       ${x.url.split('/').pop()}: nessuna data futura, saltato`); continue; }
@@ -908,8 +1037,8 @@ async function lavora(fonteOriginale) {
       // «Gratuito» nella descrizione solo se il post lo scrive (audit del 17/12/2026: «Evento gratuito» inventato).
       if (/gratuit|gratis/i.test(String(e.descrizione ?? '')) && !/gratuit|gratis|ingresso libero|entrata libera|free entry/i.test(String(mappa.get(normUrl(e.fonte_url)) ?? ''))) e.descrizione = String(e.descrizione).replace(/[^.!?]*\b(gratuit\w*|gratis)\b[^.!?]*[.!?]?\s*/gi, '').trim();
       // Il comune è quello in cui l'evento SI SVOLGE (lo scrive il modello dalla scheda): gite e partenze da questo comune verso altre città non valgono.
-      if ((fonte.codiceRicerca || fonte.codicePortale) && norm(String(e.comune ?? '')) !== norm(fonte.comuneNome)) motivi.push(`il comune non è ${fonte.comuneNome}`);
-      if ((fonte.codiceRicerca || fonte.codicePortale) && String(e.fine || e.inizio).slice(0, 10) < OGGI) motivi.push('evento già concluso'); // le pagine della ricerca possono essere vecchie: si tengono solo eventi da oggi in poi
+      if ((fonte.codiceRicerca || fonte.codicePortale || fonte.codiceCitta) && norm(String(e.comune ?? '')) !== norm(fonte.comuneNome)) motivi.push(`il comune non è ${fonte.comuneNome}`);
+      if ((fonte.codiceRicerca || fonte.codicePortale || fonte.codiceCitta) && String(e.fine || e.inizio).slice(0, 10) < OGGI) motivi.push('evento già concluso'); // le pagine della ricerca possono essere vecchie: si tengono solo eventi da oggi in poi
       if (motivi.length) { righe.push(`  KO   ${String(e.titolo ?? '?').slice(0, 55)} → ${motivi.join('; ')}`); continue; }
       const campo = (v) => String(v ?? '').replace(/\s+/g, ' ').trim();
       nuovi.push([
@@ -960,6 +1089,7 @@ if (prova) {
 console.log('=== ESITO PER FONTE ===\n' + resoconto.join('\n'));
 writeFileSync(fileStato, JSON.stringify(stato, null, 1) + '\n');
 if (modalitaLocali) writeFileSync(fileStatoLocali, JSON.stringify(statoLocali) + '\n');
+if (modalitaCitta) writeFileSync(fileStatoCitta, JSON.stringify(statoCitta) + '\n');
 if (modalitaPortali) writeFileSync(fileStatoPortali, JSON.stringify(statoPortali) + '\n');
 if (modalitaRicerca) writeFileSync(fileStatoRicerca, JSON.stringify(statoRicerca) + '\n');
 if (modalitaComuni) {

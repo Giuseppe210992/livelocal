@@ -104,7 +104,8 @@ for (const p of pagine) {
 const indice = readFileSync(join(DIST, 'sitemap.xml'), 'utf8');
 if (!indice.includes('<sitemapindex')) errori.push('sitemap.xml non è un indice di mappe');
 // In fase 1 l'indice cita solo le mappe che hanno pagine (src/data/indicizzazione.json): ogni mappa citata deve esistere.
-const FASE = JSON.parse(readFileSync('src/data/indicizzazione.json', 'utf8')).fase;
+const INDICE = JSON.parse(readFileSync('src/data/indicizzazione.json', 'utf8'));
+const FASE = INDICE.fase;
 const citate = [...indice.matchAll(/sitemap-([a-z]+)\.xml</g)].map((m) => m[1]);
 if (!citate.includes('principali')) errori.push("sitemap: l'indice non cita sitemap-principali.xml");
 const sitemap = citate.map((n) => readFileSync(join(DIST, `sitemap-${n}.xml`), 'utf8')).join('\n');
@@ -120,9 +121,10 @@ for (const u of inMappa) {
   else if (/<meta name="robots" content="noindex/.test(readFileSync(f, 'utf8'))) errori.push(`sitemap: /${percorso} è in mappa ma ha noindex`);
 }
 
-// Pagine di zona proposte a Google: l'elenco è fisso (src/data/pagine-stabili.json) e non deve svuotarsi da solo.
+// Pagine di zona proposte a Google: l'elenco è fisso (src/data/citta-scelte.json, oppure pagine-stabili.json) e non deve svuotarsi da solo.
+const zoneAttese = FASE === 2 && INDICE.soloCittaScelte ? JSON.parse(readFileSync('src/data/citta-scelte.json', 'utf8')).citta.length : 100;
 const zone = [...sitemap.matchAll(/<loc>[^<]*\/eventi\/[^<]*<\/loc>/g)].length;
-if (FASE >= 2 && zone < 100) errori.push(`sitemap: solo ${zone} pagine di zona in mappa (attese almeno 100)`);
+if (FASE >= 2 && zone < zoneAttese) errori.push(`sitemap: solo ${zone} pagine di zona in mappa (attese almeno ${zoneAttese})`);
 // Il feed fa scoprire indirizzi a Google: deve citare solo schede da indicizzare.
 for (const [, u] of readFileSync(join(DIST, 'feed.xml'), 'utf8').matchAll(/<link>([^<]*\/evento\/[^<]*)<\/link>/g)) {
   const f = join(DIST, new URL(u).pathname.slice(BASE.length), 'index.html');

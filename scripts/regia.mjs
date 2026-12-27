@@ -6,7 +6,7 @@
 // Si sveglia (vedi .github/workflows/regia.yml) ogni 10 minuti quando GitHub lo concede, e ogni volta che un altro flusso finisce.
 //
 // Impostazioni (variabili del repository, modificabili dalla chat): ATTIVO, ORE_LOCALI, ORE_COMUNI, ORE_FONTI, ORE_PORTALI, ORE_BIGLIETTI,
-// ORE_BIGLIETTERIE, ORE_LUOGHI, ORE_FACEBOOK, più «quanti per giro». ATTIVO=false ferma le ricerche ma non la pubblicazione del sito.
+// ORE_BIGLIETTERIE, ORE_LUOGHI, ORE_FACEBOOK, ORE_CITTA, più «quanti per giro». ATTIVO=false ferma le ricerche ma non la pubblicazione del sito.
 // Prova senza avviare niente:  REGIA_PROVA=1 GITHUB_TOKEN=… GITHUB_REPOSITORY=Giuseppe210992/livelocal node scripts/regia.mjs
 
 const REPO = process.env.GITHUB_REPOSITORY || 'Giuseppe210992/livelocal';
@@ -17,6 +17,8 @@ const v = (nome, base) => (VARS[nome] ?? '') !== '' ? VARS[nome] : base;
 
 // Ore predefinite in base a quanto rende ogni giro (eventi nuovi per giro, 16-26/12): locali 28, siti di biglietti 35, portali 15, comuni 15, fonti 5, Facebook 3.
 const GIRI = [
+  // Le città su cui si punta (src/data/citta-scelte.json): una volta al giorno e con la precedenza su tutti gli altri giri. 20 ore e non 24, così l'orario non scivola in avanti.
+  { nome: 'città scelte', file: 'estrai-citta.yml', ore: v('ORE_CITTA', 20), prima: true, inputs: { prova: 'false' } },
   { nome: 'locali', file: 'estrai-locali.yml', ore: v('ORE_LOCALI', 3), inputs: { prova: 'false', quanti: v('LOCALI_PER_GIRO', '100') } },
   { nome: 'comuni', file: 'estrai-comuni.yml', ore: v('ORE_COMUNI', 4), inputs: { prova: 'false', quanti: v('COMUNI_PER_GIRO', '240') } },
   { nome: 'portali', file: 'estrai-ricerca.yml', ore: v('ORE_PORTALI', 6), inputs: { prova: 'false', modo: 'portali', comuni: v('COMUNI_PORTALI_PER_GIRO', '40') } },
@@ -79,7 +81,7 @@ async function ricerche() {
   if (String(VARS.ATTIVO).toLowerCase() === 'false') { console.log('Ricerche sospese (ATTIVO=false).'); return; }
   const stato = await Promise.all(GIRI.map(async (g) => ({ g, lista: await corse(g.file) })));
   let occupati = stato.reduce((n, s) => n + s.lista.filter(attiva).length, 0);
-  const righe = stato.map((s) => ({ ...s, ...ritardo(s.g, s.lista), attivo: s.lista.some(attiva) })).sort((a, b) => b.rapporto - a.rapporto);
+  const righe = stato.map((s) => ({ ...s, ...ritardo(s.g, s.lista), attivo: s.lista.some(attiva) })).sort((a, b) => Number(!!b.g.prima && b.rapporto >= 0.95) - Number(!!a.g.prima && a.rapporto >= 0.95) || b.rapporto - a.rapporto);
   for (const r of righe) console.log(`${r.g.nome.padEnd(13)} ultimo ${scritto(r.ore).padEnd(12)} ogni ${r.g.ore} ore${r.attivo ? ' · in corso o in coda' : r.rapporto >= 1 ? ' · tocca a lui' : ''}`);
   for (const r of righe) {
     if (occupati >= IN_CODA) break;

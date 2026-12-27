@@ -5,7 +5,8 @@
 import { cercaCoordinateEvento } from './osmGrezzi';
 import { cercaGeocodificata } from './geocodifica';
 import grezzi from '../data/eventi.json';
-import { GIORNI_INDICE } from './indicizzazione';
+import { GIORNI_INDICE, FASE, SOLO_CITTA_SCELTE } from './indicizzazione';
+import scelte from '../data/citta-scelte.json';
 import categorieDati from '../data/categorie.json';
 import reindirizzamenti from '../data/reindirizzamenti.json';
 import { comune as trovaComune, provincia, regione, regioni, provinceDi, percorsoComune, percorsoFrazione } from './luoghi';
@@ -182,8 +183,12 @@ const normalizza = (t: string) => t.toLowerCase().normalize('NFD').replace(/[\u0
 // Titoli di programmi, stagioni e articoli-elenco: non sono un singolo evento con una data e un luogo.
 const ELENCO = /guida completa|\b(calendario|programma|programmazione|cartellone|agenda|rassegna|stagion[ei]|cors[oi])\b/;
 
+// Dal 27/12/2026 si propongono solo le schede delle città su cui si punta (src/data/citta-scelte.json).
+const codiciScelti = new Set(scelte.citta.map((c) => c.codice));
+
 /** Scheda abbastanza completa e affidabile da proporre a Google. Non dipende dal giorno: una scheda non entra ed esce di continuo. */
 function schedaDiQualita(e: Evento): boolean {
+  if (SOLO_CITTA_SCELTE && FASE === 2 && !codiciScelti.has(e.comune)) return false;
   if (e.descrizione.trim().length < DESCRIZIONE_MINIMA_INDICE) return false;
   if (!e.organizzatore) return false;
   if (!e.fonti.some((f) => f.tipo === 'ufficiale' || f.tipo === 'organizzatore')) return false;
