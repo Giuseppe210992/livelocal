@@ -796080,5 +796080,764 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "non-dipende-da-me-cassino",
+    "titolo": "Non dipende da me",
+    "categoria": "teatro",
+    "inizio": "2027-01-04T21:00",
+    "fine": null,
+    "luogo": "Cinema Teatro Manzoni",
+    "indirizzo": "Cassino",
+    "cap": null,
+    "comune": "060019",
+    "frazione": null,
+    "lat": 41.47893,
+    "lon": 13.83544,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia satirica scritta da Maurizio Casagrande con Francesco Velonà, in scena al Teatro Manzoni di Cassino. Un sindaco arrogante spaccia la distruzione ambientale per sviluppo, affiancato da una segretaria che traduce gli abusi in linguaggio politico. Un angelo e un diavolo, visibili solo al protagonista e al pubblico, trasformano la coscienza in un continuo gioco di alibi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "ATCL",
+    "fonti": [
+      {
+        "nome": "@atcl_lazio",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSeGuiJZ_f",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-donna-del-mare-frascati-27-12",
+    "titolo": "La donna del mare",
+    "categoria": "teatro",
+    "inizio": "2026-12-27T18:00",
+    "fine": null,
+    "luogo": "Spazio Teatro Faber",
+    "indirizzo": "Frascati",
+    "cap": null,
+    "comune": "058039",
+    "frazione": null,
+    "lat": 41.82471,
+    "lon": 12.66992,
+    "coordinateApprossimate": true,
+    "descrizione": "La Donna del Mare di Henrik Ibsen, diretta da Nicasio Anzelmo, con Alessandra Fallucchi nel ruolo di Ellida. Prigioniera tra i fiordi norvegesi e una vita borghese protetta, la protagonista affronta il bivio tra sicurezza e libertà dopo il ritorno del timoniere Friman. Sul palco anche Mauro Santopietro, Giovanni Carta, Marco Imparato, Niccolò Felici, Chiara Onofri e Sofia Petrone.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "ATCL",
+    "fonti": [
+      {
+        "nome": "@atcl_lazio",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhP5U0qI-6U",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "baloss-milan-junior-film-festival-2027-milano",
+    "titolo": "Balòss Milan Junior Film Festival 2027",
+    "categoria": "bambini",
+    "inizio": "2027-05-06",
+    "fine": "2027-05-09",
+    "luogo": "MIC - Museo Interattivo del Cinema e Teatro Bruno Munari",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival di cinema per giovani dai 8 ai 20 anni, con il tema Cultures Open Minds. L'evento si svolge tra il MIC e il Teatro Bruno Munari a Milano. La call internazionale per la selezione dei cortometraggi è aperta fino al 22 gennaio 2027, con i film ammessi comunicati entro il 12 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Balòss Milan Junior Film Festival",
+    "fonti": [
+      {
+        "nome": "@baloss_milan_film_fest",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgzkkHWnOTa",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "magico-natale-chivasso",
+    "titolo": "Magico Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-28T16:00",
+    "fine": null,
+    "luogo": "Teatrino Civico",
+    "indirizzo": "Chivasso",
+    "cap": null,
+    "comune": "001082",
+    "frazione": null,
+    "lat": 45.20589,
+    "lon": 7.89588,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di magia a cura della compagnia Serenomagic, pensato per bambini a partire da 3 anni. Si tiene nel Teatrino Civico di Chivasso nell'ambito delle iniziative natalizie per famiglie. L'ingresso è gratuito con iscrizione obbligatoria; i posti sono esauriti ed è possibile mettersi in lista d'attesa.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Seronomagic",
+    "fonti": [
+      {
+        "nome": "@bibliotecachivasso",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNGyQ0hqJ4",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "astrolibro-in-biblioteca-siena",
+    "titolo": "Astrolibro in Biblioteca",
+    "categoria": "bambini",
+    "inizio": "2026-12-29T16:00",
+    "fine": "2026-12-29T18:00",
+    "luogo": "Sala storica",
+    "indirizzo": "Siena",
+    "cap": null,
+    "comune": "052032",
+    "frazione": null,
+    "lat": 43.31043,
+    "lon": 11.33358,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura e racconti per bambini e famiglie a cura di topidalmata, nel nuovo ciclo della serie Astrolibro in Biblioteca. Il tema è un viaggio alla scoperta di ciò che il nuovo anno riserva. L'attività si svolge nella Sala storica della Biblioteca comunale degli Intronati con ingresso libero dalle 16 alle 18.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "topidalmata",
+    "fonti": [
+      {
+        "nome": "@bibliotecasiena",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNx6P2B8-k",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-di-una-vita-la-normalita-che-diventa-mito-siena",
+    "titolo": "Presentazione di Una vita... la normalità che diventa mito",
+    "categoria": "conferenza",
+    "inizio": "2027-01-13T17:30",
+    "fine": null,
+    "luogo": "Biblioteca comunale degli Intronati",
+    "indirizzo": "Siena",
+    "cap": null,
+    "comune": "052032",
+    "frazione": null,
+    "lat": 43.31043,
+    "lon": 11.33358,
+    "coordinateApprossimate": true,
+    "descrizione": "Primo appuntamento del nuovo ciclo di Incontri in Biblioteca con la presentazione del libro di Mario Savelli (Edizioni Extempora). Introduce Andrea Mastrangelo e l'autore sarà presente all'incontro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca comunale degli Intronati",
+    "fonti": [
+      {
+        "nome": "@bibliotecasiena",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNuS-pBYTH",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-gesti-della-cura-castorano",
+    "titolo": "I gesti della cura",
+    "categoria": "mostra",
+    "inizio": "2026-12-18",
+    "fine": "2027-01-10",
+    "luogo": "Palazzo della Pievania",
+    "indirizzo": "centro storico, Castorano",
+    "cap": null,
+    "comune": "044013",
+    "frazione": null,
+    "lat": 42.89517,
+    "lon": 13.73416,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra fotografica a cura di Concetta Ferrara e del Sistema Museale Piceno, con scatti di Lucia Paciaroni e Luca Marcantonelli, dedicata alla messa in sicurezza del patrimonio culturale delle Marche ferite dal sisma del 2016. Visitabile nei giorni 20 e 27 dicembre 2026 e 3 e 10 gennaio 2027, dalle 16:00 alle 18:00. L'ingresso è libero. Alla cerimonia di inaugurazione ha partecipato anche l'assessore alla Cultura del Comune di Colli del Tronto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Castorano",
+    "fonti": [
+      {
+        "nome": "@castorano.comune",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhH5yHNCPa_",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "flauto-magico-arpa-d-or-la-musica-da-camera-incontra-agora-castel-maggiore",
+    "titolo": "Flauto magico, arpa d'or: la musica da camera incontra Agorà",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T21:00",
+    "fine": null,
+    "luogo": "Teatro Biagi D'Antona",
+    "indirizzo": "via G. La Pira 54",
+    "cap": null,
+    "comune": "037019",
+    "frazione": null,
+    "lat": 44.57173,
+    "lon": 11.3534,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica da camera nell'ambito della Stagione teatrale Agorà e del Premio Giuseppe Alberghini, dedicato alla valorizzazione dei giovani talenti musicali. Protagoniste Claudia Piga al flauto e Morgana Rudan all'arpa, in un itinerario tra le composizioni di Bax, Ibert, Piazzolla, Rossini, Rota e Saint-Saëns. La serata è presentata da Cristiano Cremonini, direttore artistico del Premio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@castel_maggiore_cultura",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSeQiyDae9",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "arte-e-giustizia-volti-corpi-simboli-roma",
+    "titolo": "Arte e Giustizia. Volti, Corpi, Simboli",
+    "categoria": "mostra",
+    "inizio": "2026-12-02",
+    "fine": "2027-04-04",
+    "luogo": "Castel Sant'Angelo",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che attraversa oltre duemila anni di storia dell'arte per tracciare la trasformazione dell'idea di giustizia. Il percorso va dai miti dell'antichità al diritto romano, dalle allegorie della Giustizia alla Giuditta di Artemisia Gentileschi e dalle Carceri di Piranesi fino alle opere contemporanee di Ruffo, Rainaldi, Tibaldi e l'installazione site-specific di Tosatti nelle antiche prigioni del castello. Sono inclusi lavori di nuove generazioni selezionati per il percorso espositivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Consiglio Superiore della Magistratura",
+    "fonti": [
+      {
+        "nome": "@castelsantangelo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgexMKdjGgP",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bentornati-al-sud-castelleone-di-suasa",
+    "titolo": "Bentornati al Sud",
+    "categoria": "teatro",
+    "inizio": "2026-12-29T21:00",
+    "fine": null,
+    "luogo": "Cinema Suasa",
+    "indirizzo": "Viale della Repubblica 3",
+    "cap": null,
+    "comune": "042011",
+    "frazione": null,
+    "lat": 43.60871,
+    "lon": 12.98947,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film Bentornati al Sud in sala al Cinema Suasa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cinema Suasa",
+    "fonti": [
+      {
+        "nome": "@cinemasuasa",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNfqleNfw0",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bentornati-al-sud-castelleone-di-suasa-01-01",
+    "titolo": "Bentornati al Sud",
+    "categoria": "teatro",
+    "inizio": "2027-01-01T21:00",
+    "fine": null,
+    "luogo": "Cinema Suasa",
+    "indirizzo": "Viale della Repubblica 3",
+    "cap": null,
+    "comune": "042011",
+    "frazione": null,
+    "lat": 43.60871,
+    "lon": 12.98947,
+    "coordinateApprossimate": true,
+    "descrizione": "Cinema Suasa, Castelleone di Suasa, 01/01. Proiezione del film Bentornati al Sud in sala al Cinema Suasa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cinema Suasa",
+    "fonti": [
+      {
+        "nome": "@cinemasuasa",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNfqleNfw0",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "salute-cesena",
+    "titolo": "Salute!",
+    "categoria": "teatro",
+    "inizio": "2026-12-25",
+    "fine": "2026-12-30",
+    "luogo": "Cinema Eliseo",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia ambientata in un piccolo ospedale del Molise, il Sant'Onofrio Martire, popolato da personaggi stravaganti e situazioni surreali. Storie di medici, infermieri e pazienti si intrecciano in uno specchio di un'Italia fragile ma capace di solidarietà. In programmazione dal 25 al 30 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cinemaeliseo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhQm-Cqifxi",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "armonie-natalizie-camisano-vicentino",
+    "titolo": "Armonie Natalizie",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T09:30",
+    "fine": null,
+    "luogo": "Piazza Umberto I",
+    "indirizzo": "Camisano Vicentino",
+    "cap": null,
+    "comune": "024021",
+    "frazione": null,
+    "lat": 45.52555,
+    "lon": 11.71188,
+    "coordinateApprossimate": true,
+    "descrizione": "Il duo Luca e Salvo si esibirà in Piazza Umberto I con il concerto «Armonie Natalizie», uno spettacolo musicale in atmosfera natalizia. L'appuntamento, inizialmente previsto per il 20 dicembre, è stato spostato a causa del maltempo. Il concerto si svolge nel cuore del centro di Camisano Vicentino, tra il Villaggio di Natale, la Casa di Babbo Natale e il presepio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Camisano Vicentino",
+    "fonti": [
+      {
+        "nome": "@cittadicamisanovicentino",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhDfhYfxPMS",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canto-di-compieta-erba",
+    "titolo": "Canto di Compieta",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-16T20:15",
+    "fine": null,
+    "luogo": "Chiesa di S. Marta",
+    "indirizzo": "Erba",
+    "cap": null,
+    "comune": "013095",
+    "frazione": null,
+    "lat": 45.81196,
+    "lon": 9.21814,
+    "coordinateApprossimate": true,
+    "descrizione": "Preghiera della Compieta cantata in chiesa, parte del programma serale della Fiera di Sant'Antonio. Evento aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Erba",
+    "fonti": [
+      {
+        "nome": "@citta_di_erba",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNX-7Tm-UY",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tradizionale-falo-del-purcel-erba",
+    "titolo": "Tradizionale Falo del Purcel",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-16T20:30",
+    "fine": null,
+    "luogo": "Chiesa di S. Marta",
+    "indirizzo": "Erba",
+    "cap": null,
+    "comune": "013095",
+    "frazione": null,
+    "lat": 45.81196,
+    "lon": 9.21814,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione del tradizionale Falo del Purcel, momento culminante della serata della Fiera di Sant'Antonio. Evento aperto alla cittadinanza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Erba",
+    "fonti": [
+      {
+        "nome": "@citta_di_erba",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNX-7Tm-UY",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bancarelle-e-parco-divertimenti-erba",
+    "titolo": "Bancarelle e Parco Divertimenti",
+    "categoria": "mercatino",
+    "inizio": "2027-01-17T09:00",
+    "fine": null,
+    "luogo": "Chiesa di S. Marta",
+    "indirizzo": "Erba",
+    "cap": null,
+    "comune": "013095",
+    "frazione": null,
+    "lat": 45.81196,
+    "lon": 9.21814,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura delle bancarelle e del parco divertimenti nella giornata della Fiera di Sant'Antonio. Ingresso all'area della festa nel territorio di Erba, con esposizione e intrattenimento per il pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Erba",
+    "fonti": [
+      {
+        "nome": "@citta_di_erba",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNX-7Tm-UY",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "levata-processionale-con-le-confraternite-erba",
+    "titolo": "Levata Processionale con le Confraternite",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-17T09:30",
+    "fine": null,
+    "luogo": "Chiesa di S. Marta",
+    "indirizzo": "Erba",
+    "cap": null,
+    "comune": "013095",
+    "frazione": null,
+    "lat": 45.81196,
+    "lon": 9.21814,
+    "coordinateApprossimate": true,
+    "descrizione": "Processione delle confraternite che parte dalla Chiesa di S. Marta, momento centrale della Fiera di Sant'Antonio. Evento aperto alla cittadinanza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Erba",
+    "fonti": [
+      {
+        "nome": "@citta_di_erba",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNX-7Tm-UY",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-chiesa-e-pane-e-sale-benedetti-erba",
+    "titolo": "Apertura Chiesa e Pane e Sale Benedetti",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-24T10:00",
+    "fine": null,
+    "luogo": "Chiesa di S. Marta",
+    "indirizzo": "Erba",
+    "cap": null,
+    "comune": "013095",
+    "frazione": null,
+    "lat": 45.81196,
+    "lon": 9.21814,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura della chiesa con distribuzione del pane e del sale benedetti, nell'ambito della giornata conclusiva della Fiera di Sant'Antonio. Evento aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Erba",
+    "fonti": [
+      {
+        "nome": "@citta_di_erba",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNX-7Tm-UY",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "benedizione-dei-bambini-e-delle-famiglie-erba",
+    "titolo": "Benedizione dei Bambini e delle Famiglie",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-24T14:30",
+    "fine": null,
+    "luogo": "Chiesa di S. Marta",
+    "indirizzo": "Erba",
+    "cap": null,
+    "comune": "013095",
+    "frazione": null,
+    "lat": 45.81196,
+    "lon": 9.21814,
+    "coordinateApprossimate": true,
+    "descrizione": "Benedizione dei bambini e delle famiglie con distribuzione del dolce «I Campanelli di Sant'Antonio», intrattenimento divertente e devozioni alla reliquia. Evento rivolto a famiglie e bambini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Erba",
+    "fonti": [
+      {
+        "nome": "@citta_di_erba",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNX-7Tm-UY",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-mogliano-veneto-mercatini-musica-e-animazioni-mogliano-veneto",
+    "titolo": "Natale a Mogliano Veneto: mercatini, musica e animazioni",
+    "categoria": "mercatino",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-06",
+    "luogo": "Centro",
+    "indirizzo": "Mogliano Veneto",
+    "cap": null,
+    "comune": "026043",
+    "frazione": null,
+    "lat": 45.56799,
+    "lon": 12.25251,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario di iniziative natalizie con mercatini, animazioni, appuntamenti dedicati ai bambini, musica e spettacoli. Le attività si svolgono nel centro, nella piazza e in altri luoghi della città. Un'occasione per grandi e piccini di vivere insieme la magia delle festività e incontrarsi in questo periodo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cittadimoglianoveneto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgMyxzalRl0",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-vivente-di-ciavolo-marsala",
+    "titolo": "Presepe vivente di Ciavolo",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-26",
+    "fine": "2027-01-06",
+    "luogo": "Ciavolo",
+    "indirizzo": "Marsala",
+    "cap": null,
+    "comune": "081011",
+    "frazione": null,
+    "lat": 37.81472,
+    "lon": 12.53995,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione della Natività a cielo aperto nella contrada di Ciavolo. L'accesso è garantito da navette gratuite con partenza dalla zona della Cantina Casale, con corse dalle 16:00 alle 20:00. Il presepe è visitabile il 26 e 27 dicembre e poi il 2, 3, 5 e 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cittadimarsala",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhSiFGOMyHQ",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aperitivo-in-musica-con-i-granelli-di-sabbia-codroipo",
+    "titolo": "Aperitivo in musica con i Granelli di Sabbia",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T18:30",
+    "fine": null,
+    "luogo": "Speck and Wine, Piazza Garibaldi",
+    "indirizzo": "Codroipo",
+    "cap": null,
+    "comune": "030027",
+    "frazione": null,
+    "lat": 45.95889,
+    "lon": 12.98566,
+    "coordinateApprossimate": true,
+    "descrizione": "Aperitivo con musica dal vivo a cura del gruppo Granelli di Sabbia, parte della rassegna Bianco e Rosso Natale a Codroipo. L'appuntamento, inizialmente previsto per domenica 20 dicembre, è stato spostato a causa del maltempo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Codroipo",
+    "fonti": [
+      {
+        "nome": "@comune_codroipo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhIUMedhhKF",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-tradizionale-rassegna-stelle-di-natale-botticino",
+    "titolo": "Presepe tradizionale – Rassegna Stelle di Natale",
+    "categoria": "mostra",
+    "inizio": "2026-12-25",
+    "fine": "2027-01-17",
+    "luogo": "Oratorio di San Gallo",
+    "indirizzo": "via S. Gallo, 118",
+    "cap": null,
+    "comune": "017023",
+    "frazione": null,
+    "lat": 45.55004,
+    "lon": 10.31401,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra della 42ª edizione del Presepe tradizionale allestito nell'Oratorio di San Gallo a Botticino. Aperto al pubblico nei festivi dalle 10:30 alle 12:00 e dalle 14:30 alle 19:00, e nei giorni feriali fino al 5 gennaio dalle 14:30 alle 17:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comune_di_botticino",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPrlK8lmkh",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
   }
 ]
