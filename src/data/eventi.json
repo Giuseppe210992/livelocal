@@ -821382,5 +821382,368 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-villaggio-di-natale-la-magia-del-natale-peschiera-borromeo",
+    "titolo": "Il Villaggio di Natale - La magia del Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-24",
+    "fine": "2027-01-06",
+    "luogo": "Il Villaggio di Natale",
+    "indirizzo": "Peschiera Borromeo",
+    "cap": null,
+    "comune": "015171",
+    "frazione": null,
+    "lat": 45.4423,
+    "lon": 9.30349,
+    "coordinateApprossimate": true,
+    "descrizione": "La magia del Natale. Evento organizzato dal Comune di Peschiera Borromeo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Peschiera Borromeo",
+    "fonti": [
+      {
+        "nome": "Città di Peschiera Borromeo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.peschieraborromeo.mi.it/it/vecchi-eventi",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-villaggio-di-natale-i-bambini-del-burundi-festeggiano-il-natale-peschiera-borromeo",
+    "titolo": "Il Villaggio di Natale - I bambini del Burundi festeggiano il Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-22",
+    "fine": "2027-01-06",
+    "luogo": "Il Villaggio di Natale",
+    "indirizzo": "Peschiera Borromeo",
+    "cap": null,
+    "comune": "015171",
+    "frazione": null,
+    "lat": 45.4423,
+    "lon": 9.30349,
+    "coordinateApprossimate": true,
+    "descrizione": "I bambini del Burundi festeggiano il Natale. Evento organizzato dal Comune di Peschiera Borromeo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Peschiera Borromeo",
+    "fonti": [
+      {
+        "nome": "Città di Peschiera Borromeo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.peschieraborromeo.mi.it/it/vecchi-eventi",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "manzoni-da-favola-roma-23-12",
+    "titolo": "Manzoni da favola",
+    "categoria": "teatro",
+    "inizio": "2026-12-23",
+    "fine": "2027-01-01",
+    "luogo": "Teatro Manzoni Roma",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Il programma \"Manzoni da favola\" è una proposta di prosa al Teatro Manzoni Roma. Lo spettacolo si svolge dal 23 dicembre 2026 al 1 gennaio 2027. L'evento è parte della stagione teatrale del teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "orario-botteghino-roma",
+    "titolo": "Orario botteghino",
+    "categoria": "teatro",
+    "inizio": "2026-12-29",
+    "fine": "2027-01-17",
+    "luogo": "Teatro Manzoni Roma",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "\"ORARIO BOTTEGHINO\" è una proposta di prosa al Teatro Manzoni Roma. Lo spettacolo è in programma dal 29 dicembre 2026 al 17 gennaio 2027.È parte dell'offerta culturale del teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "e-tornato-carosello-roma-13-01",
+    "titolo": "È tornato Carosello!",
+    "categoria": "teatro",
+    "inizio": "2027-01-13",
+    "fine": null,
+    "luogo": "Teatro Manzoni Roma",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo \"È TORNATO CAROSELLO!\" è una rappresentazione di prosa al Teatro Manzoni Roma. È previsto per il 13 gennaio 2027. L'evento è aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dolori-bianchi-dolori-neri-roma-21-01",
+    "titolo": "Dolori Bianchi Dolori Neri",
+    "categoria": "teatro",
+    "inizio": "2027-01-21",
+    "fine": "2027-02-07",
+    "luogo": "Teatro Manzoni Roma",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "\"DOLORI BIANCHI DOLORI NERI\" è una proposta di prosa al Teatro Manzoni Roma. Lo spettacolo si svolge dal 21 gennaio 2027 al 7 febbraio 2027. È rivolto al pubblico generale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiore-di-cactus-roma-11-02",
+    "titolo": "Fiore di Cactus",
+    "categoria": "teatro",
+    "inizio": "2027-02-11",
+    "fine": "2027-02-28",
+    "luogo": "Teatro Manzoni Roma",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Il programma \"FIORE DI CACTUS\" è una proposta di prosa al Teatro Manzoni Roma. È in scena dall'11 al 28 febbraio 2027. L'evento è aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sogno-di-una-notte-di-mezza-estate-in-lingua-inglese-roma-04-03",
+    "titolo": "SOGNO DI UNA NOTTE DI MEZZA ESTATE (in lingua inglese)",
+    "categoria": "teatro",
+    "inizio": "2027-03-04",
+    "fine": "2027-03-21",
+    "luogo": "Teatro Manzoni Roma",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Questa versione in lingua inglese di \"SOGNO DI UNA NOTTE DI MEZZA ESTATE\" è in scena al Teatro Manzoni Roma dal 4 al 21 marzo 2027. L'evento è rivolto a un pubblico internazionale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-invisibile-che-c-e-roma-08-04",
+    "titolo": "L’invisibile che c’è",
+    "categoria": "teatro",
+    "inizio": "2027-04-08",
+    "fine": "2027-04-25",
+    "luogo": "Teatro Manzoni Roma",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "\"L’INVISIBILE CHE C’È\" è una proposta di prosa al Teatro Manzoni Roma. Lo spettacolo si svolge dall'8 al 25 aprile 2027. È aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sugo-finto-roma-06-05",
+    "titolo": "Sugo Finto",
+    "categoria": "teatro",
+    "inizio": "2027-05-06",
+    "fine": "2027-05-23",
+    "luogo": "Teatro Manzoni Roma",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Il programma \"SUGO FINTO\" è una proposta di prosa al Teatro Manzoni Roma. È in scena dal 6 al 23 maggio 2027. L'evento è aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-paese-2026-adro",
+    "titolo": "Natale in Paese 2026",
+    "categoria": "mercatino",
+    "inizio": "2026-12-08",
+    "fine": "2026-12-27",
+    "luogo": "Centro storico di Adro",
+    "indirizzo": "Adro",
+    "cap": null,
+    "comune": "017002",
+    "frazione": null,
+    "lat": 45.62003,
+    "lon": 9.96562,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatini di Natale che tornano nel centro storico di Adro. L'iniziativa offre un'atmosfera festiva con prodotti tipici, artigianato e decorazioni natalizie. L'accesso è gratuito e aperto a tutta la comunità.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Adro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.adro.bs.it/vivere-il-comune/eventi",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
   }
 ]
