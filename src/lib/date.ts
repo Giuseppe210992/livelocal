@@ -132,7 +132,10 @@ export function quandoBreve(inizio: string, fine: string | null): string {
   const b = fine ? leggi(fine) : null;
   const corto = (p: Parti) => `${p.giorno} ${MESI[p.mese - 1].slice(0, 3)}`;
   if (b && !(a.anno === b.anno && a.mese === b.mese && a.giorno === b.giorno)) {
-    return a.mese === b.mese ? `${a.giorno}–${corto(b)}` : `${corto(a)} – ${corto(b)}`;
+    if (a.anno === b.anno && a.mese === b.mese) return `${a.giorno}–${corto(b)}`;
+    // Eventi che durano quasi un anno o più: senza l'anno «15 gen – 4 gen» non si capirebbe.
+    const conAnno = (b.anno - a.anno) * 12 + b.mese - a.mese >= 11 && a.anno !== b.anno;
+    return conAnno ? `${corto(a)} ${a.anno} – ${corto(b)} ${b.anno}` : `${corto(a)} – ${corto(b)}`;
   }
   const base = `${giornoSettimana(a).slice(0, 3)} ${corto(a)}`;
   if (a.ora === null) return base;

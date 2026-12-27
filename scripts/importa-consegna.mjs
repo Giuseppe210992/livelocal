@@ -10,7 +10,7 @@
 // Il testo degli eventi resta quello del file: i dati vanno prima verificati sulla pagina della fonte.
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync } from 'node:fs';
-import { NON_EVENTO, sistemaOrari, pulisciDescrizione } from './non-eventi.mjs';
+import { NON_EVENTO, NON_EVENTO_BIS, perAdulti, sistemaTitolo, vocabolario, sistemaOrari, pulisciDescrizione } from './non-eventi.mjs';
 import { basename } from 'node:path';
 
 const args = process.argv.slice(2);
@@ -102,9 +102,11 @@ const articoloVecchio = (u, inizio) => {
   return !!m && +m[2] >= 1 && +m[2] <= 12 && (Date.parse(inizio.slice(0, 10)) - Date.parse(`${m[1]}-${m[2]}-01`)) / 864e5 > 305;
 };
 
+const comuneNeiTesti = vocabolario(eventi);
 lettura: for (const c of lette) {
   const err = [];
   const nome = c.titolo;
+  if (c.titolo) c.titolo = sistemaTitolo(c.titolo, comuneNeiTesti, c.descrizione, c.luogo, c.organizzatore);
   if (c.descrizione) c.descrizione = pulisciDescrizione(c.descrizione);
   for (const k of ['titolo', 'categoria', 'comune', 'luogo', 'inizio', 'descrizione', 'fonte_url']) if (vuoto(c[k])) err.push('manca ' + k);
   if (err.length) { scarti.push({ nome, err }); continue; }
@@ -134,7 +136,8 @@ lettura: for (const c of lette) {
     const g = (d) => new Date(d.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
     c.descrizione = `${c.descrizione.replace(/[.\s]+$/, '')}. ${c.luogo.trim()}, ${c.comune.trim()}: ${fine && fine.slice(0, 10) !== inizio.slice(0, 10) ? `dal ${g(inizio)} al ${g(fine)}` : g(inizio)}.`;
   }
-  if (NON_EVENTO.test(c.titolo)) err.push('non è un evento a cui andare (elenco, atto del Comune, abbonamento…)');
+  if (perAdulti(c, c.fonte_url)) err.push('locale per adulti: fuori dal calendario');
+  if (NON_EVENTO.test(c.titolo) || NON_EVENTO_BIS.test(c.titolo)) err.push('non è un evento a cui andare (elenco, atto del Comune, abbonamento…)');
   if (!inizio) err.push('inizio non valido (serve AAAA-MM-GG oppure AAAA-MM-GG HH:MM): ' + c.inizio);
   if (!vuoto(c.fine) && !fine) err.push('fine non valida: ' + c.fine);
   if (norm(c.titolo) === norm(c.luogo)) err.push('il titolo è solo il nome del luogo');

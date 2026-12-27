@@ -2,6 +2,7 @@
 import Base from '../../../../../layouts/Base.astro';
 import Briciole from '../../../../../components/Briciole.astro';
 import Condividi from '../../../../../components/Condividi.astro';
+import InEvidenza from '../../../../../components/InEvidenza.astro';
 import ElencoEventi from '../../../../../components/ElencoEventi.astro';
 import Pastiglia from '../../../../../components/Pastiglia.astro';
 import SchedaLuogo from '../../../../../components/SchedaLuogo.astro';
@@ -63,6 +64,7 @@ const conFrazioni = nomiFrazioni.length > 1
     )}
     {prossimi(eventiDelComune(c)).length > 0 && <Condividi testo={`Eventi a ${c.nome}: ${prossimi(eventiDelComune(c)).length} in programma`} percorso={percorsoComune(c)} />}
   </section>
+  <InEvidenza lista={tutti} nome={c.nome} />
   <ElencoEventi lista={tutti} nomeLuogo={`a ${c.nome}`} />
   {zonaPilota && <VicinoAlPaese nome={c.nome} lat={c.lat} lon={c.lon} propri={tutti} />}
 

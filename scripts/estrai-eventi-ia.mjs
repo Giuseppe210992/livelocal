@@ -347,6 +347,10 @@ function controlla(e, mappaTesti, locale = false) {
   if (paroleLuogo.length && !paroleLuogo.some((p) => t.includes(p))) motivi.push('il luogo non compare nella pagina');
   const paroleTitolo = norm(e.titolo).split(/[^a-z0-9]+/).filter((p) => p.length >= 4);
   if (paroleTitolo.length && paroleTitolo.filter((p) => t.includes(p)).length < Math.ceil(paroleTitolo.length * 0.6)) motivi.push('il titolo non compare nella pagina');
+  // 27/12/2026: da «FLORENCE ROAD» il modello aveva scritto «Florence + the Machine». Ogni nome proprio del titolo deve essere scritto nella pagina.
+  const GENERICHE = /^(mostra|concerto|spettacolo|festa|evento|teatro|visita|visite|guidata|guidate|laboratorio|laboratori|edizione|natale|capodanno|befana|musical|tour|live|show|festival|rassegna|presentazione|incontro|proiezione|serata|mercatino|mercatini|apertura|straordinaria|bambini|famiglie|incontri)$/;
+  const inventato = [...String(e.titolo).matchAll(/\p{Lu}\p{Ll}[\p{L}]{2,}/gu)].map((m) => norm(m[0])).find((x) => !t.includes(x) && !GENERICHE.test(x) && !norm(`${e.luogo} ${e.comune}`).includes(x));
+  if (inventato) motivi.push(`nel titolo c'è «${inventato}», che la pagina non scrive`);
   return motivi;
 }
 

@@ -17,6 +17,12 @@ export function introZona(nome: string, lista: Evento[]): string {
   if (futuri.length === 0) return `Per ora non ci sono eventi in programma a ${nome}.`;
   const slug = new Set(futuri.map((e) => e.slug));
   const oggi = eventiOggi().filter((e) => slug.has(e.slug)).length;
+  if (futuri.length >= 25) { // città grandi: conta che cosa si trova, non quale evento viene per primo in ordine di ora
+    const conta = (cat: string) => futuri.filter((e) => e.categoria === cat).length;
+    const parti = ([['mostra', 'mostre'], ['concerto', 'concerti'], ['teatro', 'spettacoli a teatro'], ['bambini', 'appuntamenti per bambini'], ['mercatino', 'mercatini']] as const).map(([c, n]) => ({ n, q: conta(c) })).filter((x) => x.q >= 2).map((x) => `${x.q} ${x.n}`);
+    const gratis = futuri.filter((e) => e.prezzo.tipo === 'gratuito').length;
+    return `Sono in programma ${futuri.length} eventi a ${nome}${oggi > 0 ? `, ${oggi} anche oggi` : ''}: ${parti.length > 1 ? `${parti.slice(0, -1).join(', ')} e ${parti.at(-1)}` : parti[0] ?? 'di ogni tipo'}.${gratis > 2 ? ` ${gratis} sono gratuiti.` : ''} Ogni scheda ha date, luogo e la fonte da cui viene.`;
+  }
   const luoghi = [...new Set(futuri.map((e) => e.luogo).filter((l) => l && !/^centro storico$/i.test(l)))].slice(0, 3);
   const quanti = futuri.length === 1 ? 'È in programma 1 evento' : `Sono in programma ${futuri.length} eventi`;
   const primo = futuri[0].inizio.slice(0, 10) >= oggiData() ? `Il prossimo è «${futuri[0].titolo}» (${dataSemplice(futuri[0].inizio)}).` : `È già in corso «${futuri[0].titolo}».`;

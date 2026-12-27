@@ -1,0 +1,51 @@
+---
+// Pagine delle città con molti eventi: prima dell'elenco giorno per giorno si mostrano gli eventi principali e gli elenchi per tipo
+// («Mostre a Roma», «Concerti a Roma»…), che sono le ricerche più comuni. Tutto si costruisce dai dati veri: se mancano, il blocco non c'è.
+import SchedaEvento from './SchedaEvento.astro';
+import { prossimi, categorie } from '../lib/eventi';
+import type { Evento } from '../lib/eventi';
+import { quandoBreve } from '../lib/date';
+import { href } from '../lib/sito';
+
+interface Props { lista: Evento[]; nome: string }
+const { lista, nome } = Astro.props;
+const MINIMO = 25;       // sotto questa soglia basta l'elenco normale
+const IN_EVIDENZA = 9;
+const PER_TIPO = 15;
+const futuri = prossimi(lista);
+const attiva = futuri.length >= MINIMO;
+const GIORNO = 86400000, adesso = Date.now();
+// In evidenza: schede complete con fonte ufficiale, in corso o che iniziano entro 45 giorni, al massimo tre per tipo; prima quelle di più giorni, da quella che finisce prima.
+const perTipo = new Map<string, number>();
+const titoli = new Set<string>(); // lo stesso spettacolo in due orari compare una volta
+const durata = (e: Evento) => (e.fineIstante.getTime() - e.inizioIstante.getTime()) / GIORNO;
+const evidenza = !attiva ? [] : futuri
+  .filter((e) => e.indicizzabile && e.inizioIstante.getTime() < adesso + 45 * GIORNO)
+  .sort((a, b) => Number(durata(b) >= 5) - Number(durata(a) >= 5) || a.fineIstante.getTime() - b.fineIstante.getTime())
+  .filter((e) => { const k = e.titolo.toLowerCase().slice(0, 18); if (titoli.has(k)) return false; titoli.add(k); return true; })
+  .filter((e) => { const n = (perTipo.get(e.categoria) ?? 0) + 1; perTipo.set(e.categoria, n); return n <= (e.categoria === 'mostra' ? 5 : 3); })
+  .slice(0, IN_EVIDENZA);
+const tipi = !attiva ? [] : ['mostra', 'concerto', 'teatro', 'bambini', 'mercatino', 'visita-guidata']
+  .map((slug) => ({ cat: categorie.find((c) => c.slug === slug)!, eventi: futuri.filter((e) => e.categoria === slug) }))
+  .filter((t) => t.cat && t.eventi.length >= 4);
+const ordine = (a: Evento, b: Evento) => Number(b.indicizzabile) - Number(a.indicizzabile) || a.inizioIstante.getTime() - b.inizioIstante.getTime();
+---
+{evidenza.length >= 3 && (
+  <section aria-labelledby="titolo-evidenza">
+    <h2 id="titolo-evidenza">Da non perdere a {nome}</h2>
+    <ul class="elenco">{evidenza.map((e) => <SchedaEvento evento={e} mostraLocalita={false} />)}</ul>
+  </section>
+)}
+{tipi.length > 0 && (
+  <section aria-labelledby="titolo-tipi">
+    <h2 id="titolo-tipi">Che cosa cerchi a {nome}?</h2>
+    {tipi.map((t) => (
+      <details open={t === tipi[0]}>
+        <summary><h3 style="display: inline; font-size: 1.05rem">{t.cat.plurale} a {nome}</h3> <small>({t.eventi.length})</small></summary>
+        <ul class="nota" style="padding-left: 32px">
+          {[...t.eventi].sort(ordine).slice(0, PER_TIPO).map((e) => <li><a href={href(e.percorso)} rel={e.indicizzabile ? undefined : 'nofollow'}>{e.titolo}</a> · {quandoBreve(e.inizio, e.fine)}, {e.luogo}</li>)}
+        </ul>
+      </details>
+    ))}
+  </section>
+)}
