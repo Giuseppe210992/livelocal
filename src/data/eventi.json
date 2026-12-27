@@ -823033,5 +823033,138 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "modi-di-dire-donna-monza",
+    "titolo": "Modi di dire Donna",
+    "categoria": "mostra",
+    "inizio": "2026-12-27T10:00",
+    "fine": "2027-03-14T18:00",
+    "luogo": "Musei Civici",
+    "indirizzo": "Via Teodolinda Regina, 4, 20900 Monza MB, Italia",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che esplora il femminile attraverso otto parole che classificano le donne. Eventi collaterali con visite guidate.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/eventi/modi-di-dire-donna",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-secolo-del-barocco-visite-guidate-a-gennaio-cuneo",
+    "titolo": "\"il secolo del barocco\" visite guidate a gennaio",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03",
+    "fine": "2027-01-22",
+    "luogo": "Complesso monumentale di San Francesco e Museo Civico",
+    "indirizzo": "Cuneo",
+    "cap": null,
+    "comune": "004078",
+    "frazione": null,
+    "lat": 44.41638,
+    "lon": 7.55293,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite guidate alla mostra \"Il secolo del Barocco\", dal 3 al 22 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Cuneo Cultura",
+        "tipo": "ufficiale",
+        "url": "https://www.cuneocultura.it/eventi",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "noi-credevo-fosse-amore-latina",
+    "titolo": "Noi, Credevo Fosse amore",
+    "categoria": "teatro",
+    "inizio": "2027-04-21",
+    "fine": null,
+    "luogo": "Teatro D'Annunzio",
+    "indirizzo": "Viale Umberto I, 41/43",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per scuole. Teatro D'Annunzio, Latina: 21 aprile 2027.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 9
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-del-mare-minturno",
+    "titolo": "Festa del Mare",
+    "categoria": "sagra",
+    "inizio": "2027-08-22",
+    "fine": "2027-08-24",
+    "luogo": "Scauri",
+    "indirizzo": "Marina di Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale festa che celebra il mare con cultura, natura e spettacolo. La 62ª edizione si svolge su tre giorni, coinvolgendo il territorio di Scauri con eventi dedicati alla comunità e ai turisti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Vivi Minturno Scauri (portale turistico)",
+        "tipo": "ufficiale",
+        "url": "https://www.viviminturnoscauri.it/eventi/?3683-page=2",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
   }
 ]
