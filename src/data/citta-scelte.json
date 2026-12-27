@@ -4,7 +4,6 @@
     {
       "codice": "058091", "nome": "Roma", "provincia": "RM",
       "fonti": [
-        { "url": "https://www.comune.roma.it/web/it/eventi.page", "nome": "Roma Capitale", "tipo": "ufficiale" },
         { "url": "https://culture.roma.it/", "nome": "Culture Roma", "tipo": "ufficiale" },
         { "url": "https://www.turismoroma.it/it/romalive", "nome": "Turismo Roma – Romalive", "tipo": "ufficiale" },
         { "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/mostre", "nome": "Musei in Comune Roma – mostre", "tipo": "ufficiale" },
@@ -14,7 +13,6 @@
         { "url": "https://www.auditorium.com/it/eventi/", "nome": "Auditorium Parco della Musica", "tipo": "ufficiale" },
         { "url": "https://www.operaroma.it/calendario/", "nome": "Teatro dell'Opera di Roma", "tipo": "ufficiale" },
         { "url": "https://www.teatrobrancaccio.it/", "nome": "Teatro Brancaccio", "tipo": "organizzatore" },
-        { "url": "https://www.bibliotechediroma.it/", "nome": "Biblioteche di Roma", "tipo": "ufficiale" },
         { "url": "https://www.romatoday.it/eventi/", "nome": "RomaToday", "tipo": "stampa" },
         { "url": "https://www.oggiroma.it/eventi/", "nome": "Oggi Roma", "tipo": "aggregatore" }
       ]

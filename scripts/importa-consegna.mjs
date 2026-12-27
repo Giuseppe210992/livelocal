@@ -126,6 +126,7 @@ lettura: for (const c of lette) {
   if (!comune) err.push(vuoto(c.provincia) ? 'comune ambiguo o sconosciuto (scrivi anche la sigla di provincia)' : 'comune non trovato: ' + c.comune + ' (' + c.provincia + ')');
 
   let { inizio, fine } = sistemaOrari(convertiData(c.inizio), vuoto(c.fine) ? null : convertiData(c.fine)); // «00:00» = ora non indicata
+  if (inizio && fine === inizio) { fine = null; c.fine = ''; } // «11:30–11:30»: la fine non era scritta
   // Ora solo in uno dei due: stesso giorno → si tiene l'inizio; più giorni → si tengono le date senza ora.
   if (inizio && fine && (inizio.length === 10) !== (fine.length === 10)) {
     if (inizio.slice(0, 10) === fine.slice(0, 10)) { if (inizio.length === 10) inizio = fine; fine = null; c.fine = ''; }
@@ -141,6 +142,9 @@ lettura: for (const c of lette) {
   if (!inizio) err.push('inizio non valido (serve AAAA-MM-GG oppure AAAA-MM-GG HH:MM): ' + c.inizio);
   if (!vuoto(c.fine) && !fine) err.push('fine non valida: ' + c.fine);
   if (norm(c.titolo) === norm(c.luogo)) err.push('il titolo è solo il nome del luogo');
+  // «Visite guidate Sophie Calle…» quando la mostra è già nel calendario: non è un evento a parte (al MAXXI ne entravano quattordici, 27/12/2026).
+  const mostraVisitata = norm(c.titolo).match(/^visit[ae]-guidat[ae]-(?:gratuit[ae]-)?(?:all[ae]-)?(?:mostra-)?(.{8,})/)?.[1];
+  if (mostraVisitata && eventi.some((e) => e.comune === comune?.codiceIstat && e.fine && e.categoria === 'mostra' && norm(e.titolo).slice(0, 12) === mostraVisitata.slice(0, 12))) err.push('visita guidata a una mostra già presente');
   if (inizio) {
     const fineGiorno = (fine ?? inizio).slice(0, 10);
     if (fineGiorno < OGGI) err.push('già finito');

@@ -804,7 +804,7 @@ async function preparaCitta() {
   for (const c of citta) {
     if (solo && !solo.has(c.codice)) continue;
     const base = { codiceCitta: c.codice, comuneNome: c.nome, siglaProv: c.provincia };
-    const hint = `Le pagine qui sotto parlano di eventi a ${c.nome} (${c.provincia}). Scrivi SOLO gli eventi che si svolgono a ${c.nome} (comune: ${c.nome}, provincia: ${c.provincia}); se il luogo è in un altro comune, salta l'evento. Uno spettacolo in più repliche consecutive nello stesso teatro è UN solo evento, con inizio e fine. Ignora corsi, abbonamenti, bandi, avvisi, orari di apertura, eventi già finiti e pagine che elencano solo consigli senza date.`;
+    const hint = `Le pagine qui sotto parlano di eventi a ${c.nome} (${c.provincia}). Scrivi SOLO gli eventi che si svolgono a ${c.nome} (comune: ${c.nome}, provincia: ${c.provincia}); se il luogo è in un altro comune, salta l'evento. Uno spettacolo in più repliche nello stesso teatro è UN solo evento, con inizio e fine; le visite guidate ripetute alla stessa mostra non sono eventi a parte. Ignora corsi, abbonamenti, bandi, avvisi, orari di apertura, eventi già finiti e pagine che elencano solo consigli senza date.`;
     for (const f of c.fonti ?? []) {
       const indirizzi = f.url.includes('{giorno}') ? Array.from({ length: f.giorni ?? 7 }, (_, i) => f.url.replace('{giorno}', new Date(Date.now() + i * 86400000).toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' }))) : [f.url];
       for (const url of indirizzi) {
@@ -824,6 +824,10 @@ async function preparaCitta() {
     ];
     for (const d of domande) out.push({ ...base, url: `ricerca:${c.codice}:${d}`, domanda: d, nome: `Ricerca «${d.slice(0, 45)}»`, tipo: 'aggregatore', dettagli: false, hint: `${hint} Sono risultati di una ricerca web: usa solo gli appuntamenti con una data e un luogo scritti nel testo. Se un post è di una persona privata, lascia "organizzatore" vuoto e non copiare nomi, telefoni, email né commenti.` });
   }
+  // Una pagina per città a turno: se il tempo finisce, nessuna città resta senza letture.
+  const file = citta.map((c) => out.filter((f) => f.codiceCitta === c.codice));
+  out.length = 0;
+  for (let i = 0; file.some((f) => f.length > i); i++) for (const f of file) if (f[i]) out.push(f[i]);
   console.log(`Città scelte: ${out.length} letture da fare per ${solo ? solo.size : citta.length} città.`);
   return out;
 }
@@ -852,6 +856,16 @@ function preparaFacebook() {
     return { nome: `Facebook: ${pg.pagina}`, url: `facebook:${pg.pagina}`, tipo: pg.origine === 'comune' ? 'ufficiale' : 'organizzatore', dettagli: false, hint, pagineDirette: pg.posts.map((p) => ({ url: normUrl(p.url), testo: `[Post pubblicato il ${p.data}]\n${p.testo}` })) };
   });
 }
+
+// Quanto l'indirizzo della pagina parla proprio di quell'evento: parte delle parole del titolo (di 4 lettere o più) presenti nell'indirizzo.
+const paroleTitolo = (t) => [...new Set(norm(String(t ?? '')).split(/[^a-z0-9]+/).filter((p) => p.length >= 4))];
+function affinita(titolo, url) {
+  const p = paroleTitolo(titolo);
+  let u = ''; try { u = norm(decodeURIComponent(new URL(url).pathname)).replace(/[^a-z0-9]+/g, ' '); } catch { return 0; }
+  return p.length ? p.filter((x) => u.includes(x)).length / p.length : 0;
+}
+const pesoBlocco = new Map();
+const pesoScheda = (e, tipo) => (affinita(e.titolo, e.fonte_url) >= 0.6 ? 100 : 0) + ({ ufficiale: 30, organizzatore: 25, stampa: 10 }[tipo] ?? 0) + Math.min(20, String(e.descrizione ?? '').length / 25);
 
 // ---- Modalità --arricchisci: descrizioni più complete per le città scelte ----
 // Molti eventi si leggono da un elenco, che dice solo titolo, date e luogo. Qui si apre la scheda dell'evento (o la si cerca tra i collegamenti dell'elenco)
@@ -996,18 +1010,10 @@ if (!simula && !args.includes('--prompt')) {
 
 const blocchi = [];
 const resoconto = [`Giro del ${OGGI}: ${elenco.length} fonti, modello ${simula ? 'simulato' : MODELLO}, ${CONCORRENZA} in parallelo.`];
+let occupatiDiSeguito = 0; // torna a zero appena il modello risponde
 let fermato = false; // diventa true se la chiave o l'indirizzo non funzionano: inutile continuare
 
 // Lavora UNA fonte e restituisce le righe del resoconto e i blocchi trovati (così le fonti in parallelo non si mescolano).
-// Quanto l'indirizzo della pagina parla proprio di quell'evento: parte delle parole del titolo (di 4 lettere o più) presenti nell'indirizzo.
-const paroleTitolo = (t) => [...new Set(norm(String(t ?? '')).split(/[^a-z0-9]+/).filter((p) => p.length >= 4))];
-function affinita(titolo, url) {
-  const p = paroleTitolo(titolo);
-  let u = ''; try { u = norm(decodeURIComponent(new URL(url).pathname)).replace(/[^a-z0-9]+/g, ' '); } catch { return 0; }
-  return p.length ? p.filter((x) => u.includes(x)).length / p.length : 0;
-}
-const pesoBlocco = new Map();
-const pesoScheda = (e, tipo) => (affinita(e.titolo, e.fonte_url) >= 0.6 ? 100 : 0) + ({ ufficiale: 30, organizzatore: 25, stampa: 10 }[tipo] ?? 0) + Math.min(20, String(e.descrizione ?? '').length / 25);
 const apertiOra = new Set(); // schede già prese da un'altra pagina in questo stesso giro (città scelte)
 async function lavora(fonteOriginale) {
   // "pdf": "prova" = i PDF si leggono solo nei giri di prova, che non salvano nulla.
@@ -1112,6 +1118,7 @@ async function lavora(fonteOriginale) {
     const web = pagine.filter((x) => !fonte.pdf || !ePdf(x));
     const nonLette = new Set(); // schede per cui il modello non ha risposto: si riaprono al prossimo giro
     const trovati = await chiediALotti(web, fonte.hint ?? '', fonte.codiceCitta ? 14000 : Infinity, nonLette);
+    occupatiDiSeguito = 0;
     for (const u of lettiOra) if (!nonLette.has(u)) statoCitta.letti[u] = OGGI;
     if (nonLette.has(pagine[0].url)) hashNuovo = null;
     for (const x of fonte.pdf ? pagine.filter(ePdf) : []) {
@@ -1176,7 +1183,10 @@ async function lavora(fonteOriginale) {
   } catch (err) {
     riga.esito = 'errore: ' + String(err.message ?? err).slice(0, 100);
     righe.push(`  !!   ${fonte.nome}: ${riga.esito}`);
-    if (/FREELLMAPI_KEY|raggiungibile|HTTP 401|HTTP 403/.test(riga.esito)) fermato = true;
+    if (/raggiungibile/.test(riga.esito)) {
+      // Modelli gratuiti tutti occupati: è quasi sempre una cosa di pochi minuti. Fino al 27/12/2026 bastava una volta per chiudere l'intero giro (Milano e Torino mai lette).
+      if (++occupatiDiSeguito >= 5) fermato = true; else await pausa(45000 * occupatiDiSeguito);
+    } else if (/FREELLMAPI_KEY|HTTP 401|HTTP 403/.test(riga.esito)) fermato = true;
   }
   return chiudi();
 }
