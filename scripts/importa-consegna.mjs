@@ -103,9 +103,16 @@ const articoloVecchio = (u, inizio) => {
 };
 
 const comuneNeiTesti = vocabolario(eventi);
+// Luoghi con un nome lungo e sempre nella stessa città (almeno 5 eventi): se una pagina li mette altrove ha sbagliato città (due concerti dell'Auditorium di Roma finiti a Milano, 27/12/2026).
+const sedi = new Map();
+for (const e of eventi) { const k = norm(e.luogo); if (k.length >= 18) sedi.set(k, (sedi.get(k) ?? new Map()).set(e.comune, (sedi.get(k)?.get(e.comune) ?? 0) + 1)); }
+const sediCerte = [...sedi].filter(([, m]) => m.size === 1 && [...m.values()][0] >= 5).map(([k, m]) => [k, [...m.keys()][0]]);
 lettura: for (const c of lette) {
   const err = [];
   const nome = c.titolo;
+  // Lettere «decorate» dei post («𝗖𝗔𝗣𝗢𝗗𝗔𝗡𝗡𝗢») riportate a lettere normali: il 27/12/2026 un solo titolo così ha fatto perdere un intero giro dei locali.
+  for (const k of Object.keys(c)) if (typeof c[k] === 'string' && /[\u{1D400}-\u{1D7FF}\u{1F130}-\u{1F189}\uFF21-\uFF5A]/u.test(c[k])) c[k] = c[k].normalize('NFKC');
+  if (c.titolo && !norm(c.titolo)) err.push('titolo senza lettere leggibili');
   if (c.titolo) c.titolo = sistemaTitolo(c.titolo, comuneNeiTesti, c.descrizione, c.luogo, c.organizzatore);
   if (c.descrizione) c.descrizione = pulisciDescrizione(c.descrizione);
   for (const k of ['titolo', 'categoria', 'comune', 'luogo', 'inizio', 'descrizione', 'fonte_url']) if (vuoto(c[k])) err.push('manca ' + k);
@@ -142,6 +149,8 @@ lettura: for (const c of lette) {
   if (!inizio) err.push('inizio non valido (serve AAAA-MM-GG oppure AAAA-MM-GG HH:MM): ' + c.inizio);
   if (!vuoto(c.fine) && !fine) err.push('fine non valida: ' + c.fine);
   if (norm(c.titolo) === norm(c.luogo)) err.push('il titolo è solo il nome del luogo');
+  const sede = comune && sediCerte.find(([k, cod]) => cod !== comune.codiceIstat && norm(c.luogo).includes(k));
+  if (sede) err.push('il luogo è in un altro comune');
   // «Visite guidate Sophie Calle…» quando la mostra è già nel calendario: non è un evento a parte (al MAXXI ne entravano quattordici, 27/12/2026).
   const mostraVisitata = norm(c.titolo).match(/^visit[ae]-guidat[ae]-(?:gratuit[ae]-)?(?:all[ae]-)?(?:mostra-)?(.{8,})/)?.[1];
   if (mostraVisitata && eventi.some((e) => e.comune === comune?.codiceIstat && e.fine && e.categoria === 'mostra' && norm(e.titolo).slice(0, 12) === mostraVisitata.slice(0, 12))) err.push('visita guidata a una mostra già presente');

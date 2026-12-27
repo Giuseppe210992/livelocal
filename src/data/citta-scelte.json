@@ -20,11 +20,7 @@
     {
       "codice": "015146", "nome": "Milano", "provincia": "MI",
       "fonti": [
-        { "url": "https://www.yesmilano.it/eventi/tutti-gli-eventi", "nome": "YesMilano", "tipo": "ufficiale" },
-        { "url": "https://www.yesmilano.it/eventi/tutti-gli-eventi/weekend-milano", "nome": "YesMilano – weekend", "tipo": "ufficiale" },
-        { "url": "https://www.yesmilano.it/mostre-milano", "nome": "YesMilano – mostre", "tipo": "ufficiale" },
         { "url": "https://www.palazzorealemilano.it/mostre/mostre-in-corso", "nome": "Palazzo Reale Milano", "tipo": "ufficiale" },
-        { "url": "https://www.mudec.it/mostre-in-corso-2/", "nome": "MUDEC", "tipo": "ufficiale" },
         { "url": "https://triennale.org/program/calendar", "nome": "Triennale Milano", "tipo": "ufficiale" },
         { "url": "https://gallerieditalia.com/it/milano/mostre-e-iniziative/", "nome": "Gallerie d'Italia Milano", "tipo": "organizzatore" },
         { "url": "https://www.teatroarcimboldi.it/all/", "nome": "Teatro Arcimboldi", "tipo": "organizzatore" },
@@ -38,7 +34,7 @@
     {
       "codice": "001272", "nome": "Torino", "provincia": "TO",
       "fonti": [
-        { "url": "https://eventi.comune.torino.it/calendario/{giorno}/", "giorni": 14, "nome": "Città di Torino – eventi", "tipo": "ufficiale" },
+        { "url": "https://eventi.comune.torino.it/calendario/{giorno}/", "giorni": 4, "nome": "Città di Torino – eventi", "tipo": "ufficiale" },
         { "url": "https://eventi.comune.torino.it/oggi-a-torino/", "nome": "Città di Torino – oggi", "tipo": "ufficiale" },
         { "url": "https://eventi.comune.torino.it/mostre-in-corso/", "nome": "Città di Torino – mostre", "tipo": "ufficiale" },
         { "url": "https://turismotorino.org/it/visita/eventi/agenda", "nome": "Turismo Torino e Provincia", "tipo": "ufficiale" },
@@ -62,7 +58,7 @@
     },
     {
       "codice": "059008", "nome": "Formia", "provincia": "LT",
-      "fonti": [ { "url": "https://www.comune.formia.lt.it/home/vivere/eventi.html", "nome": "Comune di Formia", "tipo": "ufficiale" } ]
+      "fonti": []
     },
     {
       "codice": "059009", "nome": "Gaeta", "provincia": "LT",
