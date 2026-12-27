@@ -801743,5 +801743,535 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-villaggio-di-natale-princess-party-show-peschiera-borromeo",
+    "titolo": "Il Villaggio di Natale - Princess Party Show",
+    "categoria": "teatro",
+    "inizio": "2027-01-03T16:00",
+    "fine": "2027-01-03T18:00",
+    "luogo": "Parco Borromeo",
+    "indirizzo": "Via Matteotti",
+    "cap": null,
+    "comune": "015171",
+    "frazione": null,
+    "lat": 45.4423,
+    "lon": 9.30349,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musical a tema Principesse Disney, parte della rassegna del Villaggio di Natale. Ingresso gratuito, aperto a tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Città di Peschiera Borromeo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.peschieraborromeo.mi.it/it/eventi/il-villaggio-di-natale-736424-736427-736428-736430-736468-736758-736760-736762-737614-737616-737618-737620-737622-737625-737626-737627-737630-737633",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-natale-dei-mercanti-di-qualita-piacenza-27-12",
+    "titolo": "Il Natale dei Mercanti di Qualità",
+    "categoria": "mercatino",
+    "inizio": "2026-12-27T08:00",
+    "fine": "2026-12-27T19:30",
+    "luogo": "Viale Pubblico Passeggio",
+    "indirizzo": "Viale Pubblico Passeggio, Piacenza PC, Italia",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato di Natale realizzato dall'Associazione Mercanti di Qualità di Piacenza e Provincia in collaborazione con il Comune di Piacenza. Durante lo svolgimento della manifestazione sono previsti provvedimenti temporanei in ordine alla circolazione stradale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Mercanti di Qualità di Piacenza e Provincia",
+    "fonti": [
+      {
+        "nome": "Comune di Piacenza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.piacenza.it/it/eventi/il-natale-dei-mercanti-di-qualita",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-cenerentola-prova-aperta-alle-scuole-piacenza",
+    "titolo": "La Cenerentola | prova aperta alle scuole",
+    "categoria": "teatro",
+    "inizio": "2027-02-10T15:30",
+    "fine": "2027-02-10T17:30",
+    "luogo": "Teatro Municipale",
+    "indirizzo": "Via Verdi 41",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "Prova aperta La Cenerentola al Teatro Municipale di Piacenza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatri di Piacenza",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatri Piacenza",
+        "tipo": "ufficiale",
+        "url": "https://teatripiacenza.it/calendario",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-clemenza-di-tito-prova-aperta-alle-scuole-piacenza",
+    "titolo": "La clemenza di Tito | prova aperta alle scuole",
+    "categoria": "teatro",
+    "inizio": "2027-03-03T15:30",
+    "fine": "2027-03-03T18:00",
+    "luogo": "Teatro Municipale",
+    "indirizzo": "Via Verdi 41",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "Prova aperta La clemenza di Tito al Teatro Municipale di Piacenza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatri di Piacenza",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatri Piacenza",
+        "tipo": "ufficiale",
+        "url": "https://teatripiacenza.it/calendario",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-clemenza-di-tito-piacenza-07-03",
+    "titolo": "La clemenza di Tito",
+    "categoria": "concerto",
+    "inizio": "2027-03-07T15:30",
+    "fine": "2027-03-07T18:00",
+    "luogo": "Teatro Municipale",
+    "indirizzo": "Via Verdi 41",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "Opera La clemenza di Tito al Teatro Municipale di Piacenza. Teatro Municipale, Piacenza: 7 marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatri di Piacenza",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatri Piacenza",
+        "tipo": "ufficiale",
+        "url": "https://teatripiacenza.it/calendario",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "undici-non-dimenticare-napoli",
+    "titolo": "Undici. Non dimenticare",
+    "categoria": "teatro",
+    "inizio": "2027-02-07",
+    "fine": null,
+    "luogo": "Teatro Trianon Viviani",
+    "indirizzo": "Piazza Vincenzo Calenda, 9",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura di Andrej Longo, in programma il 7 febbraio. Spettacolo a carattere memoriale, parte della stagione 2026/2027 del Trianon Viviani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Trianon Viviani",
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-dei-99-posse-napoli",
+    "titolo": "Concerto dei 99 POSSE",
+    "categoria": "concerto",
+    "inizio": "2027-02-12",
+    "fine": "2027-02-14",
+    "luogo": "Teatro Trianon Viviani",
+    "indirizzo": "Piazza Vincenzo Calenda, 9",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale dei 99 Posse, inserito nella Rassegna della Musica Campana, in programma dal 12 al 14 febbraio al Trianon Viviani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Trianon Viviani",
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mala-mente-napoli",
+    "titolo": "Mala-Mente",
+    "categoria": "teatro",
+    "inizio": "2027-02-27",
+    "fine": "2027-02-28",
+    "luogo": "Teatro Trianon Viviani",
+    "indirizzo": "Piazza Vincenzo Calenda, 9",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Peppe Lanzetta in prima nazionale, in programma dal 27 al 28 febbraio. Opera comica a tema popolare, parte della stagione 2026/2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Trianon Viviani",
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mala-mente-napoli-04-03",
+    "titolo": "Mala-Mente",
+    "categoria": "teatro",
+    "inizio": "2027-03-04",
+    "fine": "2027-03-07",
+    "luogo": "Teatro Trianon Viviani",
+    "indirizzo": "Piazza Vincenzo Calenda, 9",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Tournée dello spettacolo di Peppe Lanzetta in prima nazionale, in programma dal 4 al 7 marzo al Teatro Trianon Viviani di Napoli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Trianon Viviani",
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pasolini-il-corpo-originario-napoli",
+    "titolo": "Pasolini. Il corpo originario",
+    "categoria": "teatro",
+    "inizio": "2027-03-09",
+    "fine": "2027-03-26",
+    "luogo": "Teatro Trianon Viviani",
+    "indirizzo": "Piazza Vincenzo Calenda, 9",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza di Enzo Cosimi dedicato a Pasolini, con date dal 9 al 26 marzo (9, 10, 11, 12, 15, 16, 18, 23, 24, 25, 26). Opera che intreccia danza e riflessione sul corpo, parte della stagione TrianonDanza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Trianon Viviani",
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "napoli-canta-de-andre-napoli",
+    "titolo": "Napoli canta DE ANDRÉ",
+    "categoria": "concerto",
+    "inizio": "2027-03-13",
+    "fine": null,
+    "luogo": "Teatro Trianon Viviani",
+    "indirizzo": "Piazza Vincenzo Calenda, 9",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione di teatro musicale in omaggio a Fabrizio De André, in programma il 13 marzo nella stagione 2026/2027 del Trianon Viviani. Omaggio musicale con canzoni dell'autore cantate in chiave napoletana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Trianon Viviani",
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dardust-i-pomeriggi-musicali-di-milano-alberto-cipolla-direttore-brescia",
+    "titolo": "Dardust & I Pomeriggi Musicali di Milano Alberto Cipolla Direttore",
+    "categoria": "concerto",
+    "inizio": "2027-04-09T20:00",
+    "fine": null,
+    "luogo": "Teatro Grande",
+    "indirizzo": "Brescia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Dardust, tra gli autori e produttori più influenti del pop italiano, porta in sala il suo neoclassicismo di confine dove il tocco pianistico incontra l'elettronica. Alberto Cipolla dirige l'Orchestra I Pomeriggi Musicali di Milano in un programma che sfida le frontiere della musica sinfonica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Grande di Brescia",
+    "fonti": [
+      {
+        "nome": "Teatro Grande di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://teatrogrande.it/it/calendario",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mustang-cuneo",
+    "titolo": "MUSTANG",
+    "categoria": "concerto",
+    "inizio": "2026-12-03",
+    "fine": "2026-12-27",
+    "luogo": "Cinema Monviso",
+    "indirizzo": "Cuneo",
+    "cap": null,
+    "comune": "004078",
+    "frazione": null,
+    "lat": 44.41638,
+    "lon": 7.55293,
+    "coordinateApprossimate": true,
+    "descrizione": "Il film Mustang è proiettato in diverse date durante il periodo natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Cuneo Cultura",
+        "tipo": "ufficiale",
+        "url": "https://www.cuneocultura.it/evento/mustang",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stivalaccio-teatro-in-la-mandragola-montecchio-maggiore",
+    "titolo": "Stivalaccio Teatro in La Mandragola",
+    "categoria": "teatro",
+    "inizio": "2027-01-16T21:00",
+    "fine": "2027-01-16T23:00",
+    "luogo": "Teatro Sant'Antonio",
+    "indirizzo": "Via Pieve, 36075 Montecchio Maggiore-Alte Ceccato VI, Italia",
+    "cap": null,
+    "comune": "024061",
+    "frazione": null,
+    "lat": 45.51305,
+    "lon": 11.40765,
+    "coordinateApprossimate": true,
+    "descrizione": "Liberamente ispirato a La Mandragola di Niccolò Machiavelli, lo spettacolo porta in scena una delle commedie più celebri del Rinascimento, costruita attorno all'ossessione di Messer Nicia per avere un erede. Da questo desiderio prende forma una brillante trama di inganni, equivoci e beffe, in cui l'avidità e la presunzione dei personaggi finiscono per ritorcersi contro di loro. L'allestimento si ispira alla tradizione della Commedia dell'Arte, valorizzando il lavoro degli attori attraverso maschere, dialetti, musiche e gioco scenico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Montecchio Maggiore",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/stivalaccio-teatro-in-la-mandragola",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lo-schiaccianoci-montecchio-maggiore",
+    "titolo": "Lo schiaccianoci",
+    "categoria": "teatro",
+    "inizio": "2027-01-17T16:00",
+    "fine": "2027-01-17T18:00",
+    "luogo": "Teatro Sant'Antonio",
+    "indirizzo": "Via Pieve, 36075 Montecchio Maggiore-Alte Ceccato VI, Italia",
+    "cap": null,
+    "comune": "024061",
+    "frazione": null,
+    "lat": 45.51305,
+    "lon": 11.40765,
+    "coordinateApprossimate": true,
+    "descrizione": "Clara torna nella vecchia bottega di famiglia per chiuderne definitivamente le porte, ma allo scoccare della mezzanotte tutto prende vita. Ritrovato il suo antico Schiaccianoci, si ritrova catapultata in un'avventura straordinaria popolata da giocattoli parlanti, topi dispettosi e personaggi sorprendenti, come una Barbie dalle mille identità e un T-Rex alla ricerca della propria coda e, insieme allo Schiaccianoci, dovrà scontrarsi contro il terribile Re dei Topi. Clara scoprirà che anche ciò che è dimenticato o malconcio può custodire qualcosa di prezioso e meritare una nuova storia.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 6
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Montecchio Maggiore",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/domeniche-a-teatro-2026",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-esorcismo-di-don-tonino-latina",
+    "titolo": "L'esorcismo di Don Tonino",
+    "categoria": "teatro",
+    "inizio": "2027-02-10T21:00",
+    "fine": null,
+    "luogo": "Teatro D'Annunzio",
+    "indirizzo": "Viale Umberto I, 41/43, 04100 Latina",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Carlo Buccirosso nel ciclo Palco comico e musica, in programma per il pubblico adulto nella stagione 2026/27.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 34.5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
   }
 ]
