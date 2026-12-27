@@ -26,7 +26,7 @@ concurrency:
 jobs:
   citta:
     runs-on: ubuntu-latest
-    timeout-minutes: 170
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -53,6 +53,18 @@ jobs:
           else
             node scripts/estrai-eventi-ia.mjs --citta $SOLO | tee giro.txt
           fi
+      - name: Completa le descrizioni povere
+        continue-on-error: true
+        env:
+          FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
+          FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
+          FREELLMAPI_MODEL: ${{ vars.FREELLMAPI_MODEL }}
+          BUDGET_MINUTI: '30'
+          CONCORRENZA: '3'
+          TZ: Europe/Rome
+        run: |
+          set -o pipefail
+          node scripts/estrai-eventi-ia.mjs --arricchisci 90 ${{ inputs.prova && '--prova' || '' }} | tee descrizioni.txt
       - name: Controlla che il sito si costruisca
         if: ${{ !inputs.prova }}
         run: npm run build
@@ -86,6 +98,7 @@ jobs:
           echo '### Città scelte: ricerca del giorno' >> "$GITHUB_STEP_SUMMARY"
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           tail -200 giro.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
+          tail -100 descrizioni.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
           echo '```' >> "$GITHUB_STEP_SUMMARY"
       # GitHub non sveglia da sola la Regia quando finisce un giro avviato da lei: la si richiama qui, anche se il giro è fallito.
       - name: Richiama la Regia

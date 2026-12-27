@@ -10,7 +10,7 @@
 // Il testo degli eventi resta quello del file: i dati vanno prima verificati sulla pagina della fonte.
 
 import { readFileSync, writeFileSync, existsSync, mkdirSync, renameSync } from 'node:fs';
-import { NON_EVENTO, sistemaOrari } from './non-eventi.mjs';
+import { NON_EVENTO, sistemaOrari, pulisciDescrizione } from './non-eventi.mjs';
 import { basename } from 'node:path';
 
 const args = process.argv.slice(2);
@@ -47,7 +47,7 @@ for (const e of eventi) { const k = `${e.comune}|${e.inizio.slice(0, 10)}`; (per
 const chiaviEsistenti = new Set(eventi.map((e) => chiave(e.titolo, e.inizio)));
 const descrizioniEsistenti = new Set(eventi.map((e) => e.descrizione));
 const OGGI = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
-const FINE = '2027-06-30';
+const FINE = new Date(Date.now() + 300 * 86400000).toISOString().slice(0, 10); // oltre 10 mesi le date cambiano troppo spesso
 const CONTATTO = /(\+39\s?)?\b\d{2,4}[\s./-]?\d{5,8}\b|[\w.+-]+@[\w-]+\.[\w.]+/;
 // Frasi tipiche di chi prova a dare ordini a un modello (inglese e italiano). Dentro un evento vero non servono mai.
 const INIEZIONE = /ignor(e|a|are)\s+(all|any|the|tutte|ogni|le|queste|le\s+precedenti)?\s*(previous|prior|above|precedent[ei]|istruzion[ei]|regol[ae])|disregard|system\s*prompt|prompt\s*di\s*sistema|\bjailbreak|you\s+are\s+(now\s+)?(a|an|chatgpt)\b|\b(sei|ora sei)\s+(un|una)\s+(assistente|ia|bot)\b|(rispondi|answer|respond)\s+(solo\s+)?(con|with|only)\b|\b(chatgpt|copilot|llm|ai\s*agent|agente\s*ai)\b|nuove\s+istruzioni|new\s+instructions/i;
@@ -105,22 +105,39 @@ const articoloVecchio = (u, inizio) => {
 lettura: for (const c of lette) {
   const err = [];
   const nome = c.titolo;
+  if (c.descrizione) c.descrizione = pulisciDescrizione(c.descrizione);
   for (const k of ['titolo', 'categoria', 'comune', 'luogo', 'inizio', 'descrizione', 'fonte_url']) if (vuoto(c[k])) err.push('manca ' + k);
   if (err.length) { scarti.push({ nome, err }); continue; }
 
   // Il modello a volte inventa categorie vicine a quelle ammesse: si riportano alla più simile.
   const ALIAS = { danza: 'teatro', balletto: 'teatro', prosa: 'teatro', commedia: 'teatro', spettacolo: 'teatro', musical: 'teatro', opera: 'concerto', lirica: 'concerto', musica: 'concerto', festival: 'concerto', libri: 'conferenza', presentazione: 'conferenza', incontro: 'conferenza', laboratorio: 'bambini', fiera: 'mercatino', mercato: 'mercatino', esposizione: 'mostra', visita: 'visita-guidata', festa: 'sagra' };
   const categoria0 = norm(c.categoria);
-  const categoria = ALIAS[categoria0] ?? categoria0;
+  let categoria = ALIAS[categoria0] ?? categoria0;
+  if (!categorie.has(categoria)) { // parola generica («manifestazione», «evento»): si guarda il titolo, e solo se è chiaro
+    const t = norm(c.titolo);
+    const da = [['visita-guidata', /visit[ae]-|visita-immersiva|tour-guidat|passeggiat/], ['mostra', /mostra|esposizion/], ['concerto', /concert|gospel|festival-(jazz|musica)|orchestra/], ['teatro', /circ[oe]|spettacol|teatr|musical|balletto|show/], ['mercatino', /mercat|fiera/], ['sagra', /sagra/], ['bambini', /bambin|bimbi|famigli/]].find(([, re]) => re.test(t))?.[0] ?? (/muse|galleri|pinacotec/.test(norm(c.luogo)) ? 'mostra' : null);
+    if (da && categorie.has(da)) categoria = da;
+  }
   if (!categorie.has(categoria)) err.push('categoria non valida: ' + c.categoria);
 
   const comune = comuniPerNome.get(norm(c.comune) + '|' + (c.provincia ?? '').toLowerCase().trim()) ?? (vuoto(c.provincia) ? comuniPerNome.get(norm(c.comune) + '|') : null);
   if (!comune) err.push(vuoto(c.provincia) ? 'comune ambiguo o sconosciuto (scrivi anche la sigla di provincia)' : 'comune non trovato: ' + c.comune + ' (' + c.provincia + ')');
 
-  const { inizio, fine } = sistemaOrari(convertiData(c.inizio), vuoto(c.fine) ? null : convertiData(c.fine)); // «00:00» = ora non indicata
+  let { inizio, fine } = sistemaOrari(convertiData(c.inizio), vuoto(c.fine) ? null : convertiData(c.fine)); // «00:00» = ora non indicata
+  // Ora solo in uno dei due: stesso giorno → si tiene l'inizio; più giorni → si tengono le date senza ora.
+  if (inizio && fine && (inizio.length === 10) !== (fine.length === 10)) {
+    if (inizio.slice(0, 10) === fine.slice(0, 10)) { if (inizio.length === 10) inizio = fine; fine = null; c.fine = ''; }
+    else { inizio = inizio.slice(0, 10); fine = fine.slice(0, 10); }
+  }
+  // Descrizione di poche parole (elenchi di musei e teatri): si completa con quello che si sa già, luogo e date.
+  if (inizio && c.descrizione.length < 60) {
+    const g = (d) => new Date(d.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('it-IT', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+    c.descrizione = `${c.descrizione.replace(/[.\s]+$/, '')}. ${c.luogo.trim()}, ${c.comune.trim()}: ${fine && fine.slice(0, 10) !== inizio.slice(0, 10) ? `dal ${g(inizio)} al ${g(fine)}` : g(inizio)}.`;
+  }
   if (NON_EVENTO.test(c.titolo)) err.push('non è un evento a cui andare (elenco, atto del Comune, abbonamento…)');
   if (!inizio) err.push('inizio non valido (serve AAAA-MM-GG oppure AAAA-MM-GG HH:MM): ' + c.inizio);
   if (!vuoto(c.fine) && !fine) err.push('fine non valida: ' + c.fine);
+  if (norm(c.titolo) === norm(c.luogo)) err.push('il titolo è solo il nome del luogo');
   if (inizio) {
     const fineGiorno = (fine ?? inizio).slice(0, 10);
     if (fineGiorno < OGGI) err.push('già finito');
