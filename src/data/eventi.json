@@ -824189,5 +824189,208 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-venere-elettrica-prima-visione-cuneo",
+    "titolo": "La Venere elettrica (prima visione)",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T21:00",
+    "fine": null,
+    "luogo": "Cinema Monviso",
+    "indirizzo": "Cuneo",
+    "cap": null,
+    "comune": "004078",
+    "frazione": null,
+    "lat": 44.41638,
+    "lon": 7.55293,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento dedicato alla prima visione di un film di autore contemporaneo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cuneo",
+    "fonti": [
+      {
+        "nome": "Cuneo Cultura",
+        "tipo": "ufficiale",
+        "url": "https://www.cuneocultura.it/evento/la-venere-elettrica-prima-visione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alla-scoperta-di-morricone-vol-3-latina",
+    "titolo": "Alla scoperta di Morricone Vol.3",
+    "categoria": "concerto",
+    "inizio": "2027-04-01T21:00",
+    "fine": null,
+    "luogo": "Teatro D'Annunzio",
+    "indirizzo": "Viale Umberto I, 41/43",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dedicato alla musica di Ennio Morricone, con artisti e musicisti di talento.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 35
+    },
+    "prenotazione": null,
+    "organizzatore": "Ensemble Symphony Orchestra",
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cielo-latina",
+    "titolo": "CIELO",
+    "categoria": "bambini",
+    "inizio": "2027-03-03",
+    "fine": null,
+    "luogo": "Teatro D'Annunzio",
+    "indirizzo": "Viale Umberto I, 41/43",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per scuole, che esplora il tema del cielo e delle stelle.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 9
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Koreja e Babilonia Teatri",
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mozart-il-requiem-dell-eternita-latina",
+    "titolo": "Mozart il Requiem dell’Eternità",
+    "categoria": "concerto",
+    "inizio": "2027-05-23T18:00",
+    "fine": null,
+    "luogo": "Teatro D'Annunzio",
+    "indirizzo": "Viale Umberto I, 41/43",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dedicato alle opere di Mozart, con un focus sul Requiem.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-anima-del-pianoforte-latina",
+    "titolo": "L’anima del pianoforte",
+    "categoria": "concerto",
+    "inizio": "2027-04-11T18:00",
+    "fine": null,
+    "luogo": "Teatro D'Annunzio",
+    "indirizzo": "Viale Umberto I, 41/43",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dedicato alla musica per pianoforte, con artisti di talento.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "secondo-capitolo-gli-anni-70-le-emozioni-che-abbiamo-vissuto-latina",
+    "titolo": "Secondo capitolo: Gli anni ‘70 le emozioni che abbiamo vissuto",
+    "categoria": "conferenza",
+    "inizio": "2027-03-05T21:00",
+    "fine": null,
+    "luogo": "Teatro D'Annunzio",
+    "indirizzo": "Viale Umberto I, 41/43",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Conferenza che esplora le emozioni e i ricordi legati agli anni '70.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 30
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2026-12-27"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-27",
+    "inseritoDa": "consegna"
   }
 ]
