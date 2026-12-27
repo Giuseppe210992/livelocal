@@ -824557,5 +824557,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-27",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cantata-dei-pastori-di-peppe-barra-napoli",
+    "titolo": "Cantata dei Pastori di Peppe Barra",
+    "categoria": "teatro",
+    "inizio": "2026-12-29",
+    "fine": "2026-12-30",
+    "luogo": "Teatro Trianon Viviani",
+    "indirizzo": "Piazza Vincenzo Calenda, 9",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di teatro musicale di Peppe Barra che va in scena al Teatro Trianon Viviani. La rappresentazione costituisce un classico appuntamento della tradizione teatrale napoletana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-secolo-del-barocco-eventi-in-mostra-a-gennaio-cuneo",
+    "titolo": "\"il secolo del barocco\" eventi in mostra a gennaio",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-15",
+    "fine": "2027-01-31",
+    "luogo": "Complesso monumentale di San Francesco e Museo Civico",
+    "indirizzo": "via Santa Maria 10",
+    "cap": null,
+    "comune": "004078",
+    "frazione": null,
+    "lat": 44.41638,
+    "lon": 7.55293,
+    "coordinateApprossimate": true,
+    "descrizione": "Eventi e visite guidate alla mostra 'Il secolo del Barocco' durante il mese di gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Cuneo Cultura",
+        "tipo": "ufficiale",
+        "url": "https://www.cuneocultura.it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
   }
 ]
