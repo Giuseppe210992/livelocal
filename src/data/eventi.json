@@ -828194,5 +828194,105 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-28",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serata-con-nto-minturno",
+    "titolo": "Serata con NTÒ",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T18:00",
+    "fine": null,
+    "luogo": "Menoventi 2.0",
+    "indirizzo": "Marina di Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": false,
+    "descrizione": "Appuntamento musicale con il rapper napoletano NTÒ e la line-up di Ciacciarella, Soxo e Franciacortapapi. L'evento si svolge per la chiusura dell'anno con set live e dj set.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Menoventi 2.0",
+    "fonti": [
+      {
+        "nome": "Menoventi 2.0",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhXzm3uIQNY",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-menoventi-minturno",
+    "titolo": "Capodanno a Menoventi",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Menoventi 2.0",
+    "indirizzo": "Marina di Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": false,
+    "descrizione": "Celebrazione di fine anno con musica e degustazioni. Il locale offre friggitori e taglieri durante la serata per il brindisi di Capodanno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Menoventi 2.0",
+    "fonti": [
+      {
+        "nome": "Menoventi 2.0",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/Dhau1lbByka",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-2027-the-night-party-ravenna",
+    "titolo": "Capodanno 2027 · The Night Party",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T00:30",
+    "fine": null,
+    "luogo": "Bronson Club",
+    "indirizzo": "Via Cella 50",
+    "cap": null,
+    "comune": "039014",
+    "frazione": null,
+    "lat": 44.382013,
+    "lon": 12.200818,
+    "coordinateApprossimate": false,
+    "descrizione": "Festa di Capodanno con selezioni di Party Marty e Runfo. Ingresso solo su prevendita con drink incluso. Le porte aprono alle 00:30.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Bronson Club",
+    "fonti": [
+      {
+        "nome": "Bronson Club",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhapRKKCDbj",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
   }
 ]
