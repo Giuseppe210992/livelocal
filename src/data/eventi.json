@@ -836911,5 +836911,137 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-28",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "calisthenics-kids-monza",
+    "titolo": "Calisthenics kids",
+    "categoria": "bambini",
+    "inizio": "2027-01-07",
+    "fine": "2027-06-30",
+    "luogo": "San Rocco al Centro (SUS)",
+    "indirizzo": "Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Dedicato a bambini e bambine da 8 a 12 anni. San Rocco al Centro (SUS), Monza: dal 7 gennaio 2027 al 30 giugno 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/categorie-eventi/334458",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "misdirection-roma",
+    "titolo": "Misdirection",
+    "categoria": "teatro",
+    "inizio": "2027-01-08T17:30",
+    "fine": "2027-01-10T17:30",
+    "luogo": "Sala Fabrizi",
+    "indirizzo": "Via Rubattino 5",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "MISDIRECTION racconta la surreale terapia di coppia tra Giulia e Marco, due coniugi agli antipodi, e il loro eccentrico terapeuta, il Dottor Bruni. Tra litigi, nevrosi e situazioni esilaranti, la terapia prenderà una piega inaspettata, trasformando una normale seduta in un sottile gioco di prestigio psicologico, dove ogni verità può essere un trucco o un’illusione e nulla potrebbe essere esattamente come sembra.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Teatro Petrolini",
+    "fonti": [
+      {
+        "nome": "Teatro Petrolini",
+        "tipo": "ufficiale",
+        "url": "https://www.teatropetrolini.it/spettacoli",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "come-sulla-spiaggia-quel-soffio-del-vento-recital-di-gianluca-ruggeri-roma",
+    "titolo": "come sulla spiaggia quel soffio del vento (recital di Gianluca Ruggeri)",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T20:30",
+    "fine": "2027-01-10T17:30",
+    "luogo": "Sala Petrolini",
+    "indirizzo": "Via Rubattino 5",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Recital di Gianluca Ruggeri. Sala Petrolini, Roma: dal 9 gennaio 2027 al 10 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Teatro Petrolini",
+    "fonti": [
+      {
+        "nome": "Teatro Petrolini",
+        "tipo": "ufficiale",
+        "url": "https://www.teatropetrolini.it/spettacoli",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "archivio-1923-anatomia-di-un-delitto-grand-guignol-de-milan-roma",
+    "titolo": "ARCHIVIO 1923 – Anatomia di un Delitto (Grand Guignol De Milan)",
+    "categoria": "teatro",
+    "inizio": "2027-01-15T21:00",
+    "fine": "2027-01-17T19:00",
+    "luogo": "Sala Petrolini",
+    "indirizzo": "Via Rubattino 5",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Un thriller teatrale tra cronaca nera, commedia grottesca e orrore, nel quale testimonianze, interrogatori e ricostruzioni condurranno il pubblico alla ricerca di una verità tutt’altro che scontata.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Teatro Petrolini",
+    "fonti": [
+      {
+        "nome": "Teatro Petrolini",
+        "tipo": "ufficiale",
+        "url": "https://www.teatropetrolini.it/spettacoli",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
   }
 ]
