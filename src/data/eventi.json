@@ -830216,5 +830216,206 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-28",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "salute-luino",
+    "titolo": "Salute!",
+    "categoria": "teatro",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-03",
+    "luogo": "Cinema Teatro Sociale",
+    "indirizzo": "Teatro Sociale Fo Rame",
+    "cap": null,
+    "comune": "012092",
+    "frazione": null,
+    "lat": 46.00361,
+    "lon": 8.75237,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film \"Salute!\" durante un weekend al cinema. Il film segue la storia di Renzo Capovilla, chirurgo estetico coinvolto in un incidente, che incontra la dott.ssa Gelsomina in un policlinico. I biglietti sono acquistabili in cassa o online.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Luino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.luino.va.it/eventi/3708566/sabato-22-novembre-ore-17-00-biblioteca-civica",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "avengers-doomsday-luino",
+    "titolo": "Avengers: Doomsday",
+    "categoria": "teatro",
+    "inizio": "2027-01-05",
+    "fine": "2027-01-09",
+    "luogo": "Cinema Teatro Sociale",
+    "indirizzo": "Teatro Sociale Fo Rame",
+    "cap": null,
+    "comune": "012092",
+    "frazione": null,
+    "lat": 46.00361,
+    "lon": 8.75237,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film \"Avengers: Doomsday\", 39mo film del Marvel Cinematic Universe e sequel di Endgame. Diretto da Anthony e Joe Russo, vede la partecipazione di un cast corale. L'evento si svolge nei giorni indicati con biglietti a pagamento.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Luino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.luino.va.it/eventi/3708567/sabato-22-novembre-ore-17-00-biblioteca-civica",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bentornati-al-sud-luino",
+    "titolo": "Bentornati al sud",
+    "categoria": "teatro",
+    "inizio": "2027-01-08",
+    "fine": "2027-01-17",
+    "luogo": "Cinema Teatro Sociale",
+    "indirizzo": "Teatro Sociale Fo Rame",
+    "cap": null,
+    "comune": "012092",
+    "frazione": null,
+    "lat": 46.00361,
+    "lon": 8.75237,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film \"Bentornati al Sud\", terzo capitolo della saga comica di Luca Miniero. La trama racconta di Alberto Colombo che torna al Sud per aiutare l'amico Mattia a trasformare un edificio in un B&B. Biglietti acquistabili online o in loco.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Luino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.luino.va.it/eventi/3708570/sabato-22-novembre-ore-17-00-biblioteca-civica",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-libro-il-filo-invisibile-e-mostra-fotografica-luino",
+    "titolo": "Presentazione del libro \"Il filo invisibile\" e mostra fotografica",
+    "categoria": "mostra",
+    "inizio": "2027-01-16T17:00",
+    "fine": "2027-01-16T19:00",
+    "luogo": "Biblioteca Civica",
+    "indirizzo": "Villa Hüß, Piazza Risorgimento 2",
+    "cap": null,
+    "comune": "012092",
+    "frazione": null,
+    "lat": 46.00361,
+    "lon": 8.75237,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro \"Il filo invisibile\" di Gabriella Corti Arsuffi accompagnata da una mostra fotografica. L'evento esplora il dialogo tra scrittura e immagine, memoria e invenzione visiva, restituendo nomi a volti sconosciuti. L'iniziativa si tiene presso la sede civica di Villa Hüß.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Luino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.luino.va.it/eventi/3708568/sabato-24-gennaio-2026-biblioteca-civica-letture",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "marestate-anche-a-natale-trebisacce",
+    "titolo": "Marestate anche a Natale",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-02",
+    "fine": "2027-01-06",
+    "luogo": "Trebisacce",
+    "indirizzo": "Trebisacce",
+    "cap": null,
+    "comune": "078150",
+    "frazione": null,
+    "lat": 39.88013,
+    "lon": 16.52169,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario di appuntamenti che trasforma la città in un itinerario diffuso di atmosfere natalizie, con occasioni di incontro ed esperienze da condividere fino al 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Trebisacce",
+    "fonti": [
+      {
+        "nome": "Comune di Trebisacce",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.trebisacce.cs.it/Eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dittico-d-arte-tra-musica-e-ricomposizione-trebisacce",
+    "titolo": "DITTICO d'Arte tra musica e ricomposizione",
+    "categoria": "mostra",
+    "inizio": "2026-12-19",
+    "fine": "2027-01-06",
+    "luogo": "Trebisacce",
+    "indirizzo": "Trebisacce",
+    "cap": null,
+    "comune": "078150",
+    "frazione": null,
+    "lat": 39.88013,
+    "lon": 16.52169,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra inaugurata il 19 dicembre alle ore 18:00. All'inaugurazione intervengono il curatore Francesco S. Mangone e il Sindaco di Trebisacce Franco Mundo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Trebisacce",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.trebisacce.cs.it/Eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
   }
 ]
