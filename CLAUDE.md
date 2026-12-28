@@ -52,12 +52,10 @@ Video: 1080x1920, apertura con paese ed evento già al primo fotogramma, musica 
 
 ## Aperto
 1. Chiedere cinque consigli su Scauri (per una guida) e se ci sono serate nei locali il 28–30/12.
-2. Confermare la data di «Palle di Natale» (28/12 secondo Scopri Minturno, 19/12 secondo un post social).
-3. Screenshot di TikTok «Controllo account».
-4. Chiave API di Bing condivisa in passato in chat: da rigenerare, se non già fatto.
-5. `GSC_CHIAVE` per avere i dati di Google nel rapporto serale, se manca ancora (`docs/search-console.md`).
-6. Privacy policy non rivista da un professionista.
-7. Il promemoria del 30/12 «bilancio 6 giorni social» (`trig_011XbcLdVCBv5RMDHebj23W5`) è superato dalla decisione del 28/12: si può ignorare o eliminare a mano.
+2. Screenshot di TikTok «Controllo account».
+3. Chiave API di Bing condivisa in passato in chat: da rigenerare, se non già fatto.
+4. `GSC_CHIAVE` per avere i dati di Google nel rapporto serale, se manca ancora (`docs/search-console.md`).
+5. Privacy policy non rivista da un professionista.
 
 ## Lavorare sul codice
 - `git pull --rebase --autostash` prima di ogni push: i bot scrivono di continuo su `main`.

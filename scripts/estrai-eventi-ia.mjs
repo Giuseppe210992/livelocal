@@ -26,6 +26,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, unlinkSync } from '
 import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
+import { soloFattiDellaPagina } from './fatti-della-pagina.mjs';
 
 const args = process.argv.slice(2);
 const opz = (nome) => { const i = args.indexOf(nome); return i >= 0 ? args[i + 1] : null; };
@@ -969,6 +970,52 @@ if (args.includes('--arricchisci')) {
   process.exit(0);
 }
 
+// ---- Modalità --verifica: ripassa le descrizioni già online (prima le città scelte), senza chiedere niente al modello ----
+// Riapre la pagina della fonte e toglie le frasi con nomi o numeri che lì non ci sono. Se la pagina non parla più dell'evento non si tocca nulla.
+const fileVerificati = 'ricerca/descrizioni-verificate.json';
+async function verificaDescrizioni(quanti) {
+  const fatti = existsSync(fileVerificati) ? JSON.parse(readFileSync(fileVerificati, 'utf8')) : {};
+  const scelte = new Set(JSON.parse(readFileSync('src/data/citta-scelte.json', 'utf8')).citta.map((c) => c.codice));
+  const attivi = new Set(eventiEsistenti.filter((e) => String(e.fine || e.inizio).slice(0, 10) >= OGGI).map((e) => e.slug));
+  for (const k of Object.keys(fatti)) if (!attivi.has(k)) delete fatti[k];
+  const nomiComuni = new Map(JSON.parse(readFileSync('src/data/territorio.json', 'utf8')).comuni.map((c) => [c.codiceIstat, c.nome]));
+  const coda = eventiEsistenti.filter((e) => e.stato === 'pubblicato' && attivi.has(e.slug) && !fatti[e.slug] && !/instagram\.com|facebook\.com|t\.me|\.pdf$/i.test(e.fonti[0].url))
+    .sort((a, b) => scelte.has(b.comune) - scelte.has(a.comune) || a.inizio.localeCompare(b.inizio)).slice(0, quanti);
+  const cache = new Map();
+  const prendi = (u) => { if (!cache.has(u)) cache.set(u, pausa(500).then(() => scarica(u))); return cache.get(u); };
+  const conta = { ok: 0, corrette: 0, 'pagina non letta': 0, 'pagina senza l\'evento': 0 };
+  let i = 0;
+  await Promise.all(Array.from({ length: Math.max(CONCORRENZA, 6) }, async () => {
+    while (i < coda.length && Date.now() - INIZIO < BUDGET_MS) {
+      const e = coda[i++];
+      const s = await prendi(e.fonti[0].url).catch((err) => ({ errore: String(err.message ?? err) }));
+      if (s.errore) { conta['pagina non letta']++; fatti[e.slug] = 'non letta'; continue; }
+      const testo = htmlInTesto(s.html), tn = norm(testo), pt = paroleTitolo(e.titolo);
+      if (!pt.length || pt.filter((p) => tn.includes(p)).length / pt.length < 0.7) { conta['pagina senza l\'evento']++; fatti[e.slug] = 'assente'; continue; }
+      const v = soloFattiDellaPagina(e.descrizione, testo, { ...e, comune: nomiComuni.get(e.comune) }, affinita(e.titolo, e.fonti[0].url) < 0.6 && testo.length > 6000);
+      fatti[e.slug] = v.tolte.length ? 'corretta' : 'ok';
+      if (!v.tolte.length) { conta.ok++; continue; }
+      conta.corrette++;
+      console.log(`### ${e.titolo.slice(0, 80)} | ${nomiComuni.get(e.comune)} | ${e.fonti[0].url}`);
+      for (const x of v.tolte) console.log(`   via: ${x.frase.slice(0, 220)}\n        non nella pagina: ${x.motivo}`);
+      const d = (x) => `${x.slice(8, 10)}/${x.slice(5, 7)}/${x.slice(0, 4)}`;
+      let nuova = v.testo;
+      if (nuova.length < 60) nuova = `${nuova ? nuova + ' ' : ''}${e.luogo}, ${nomiComuni.get(e.comune)}, ${d(e.inizio)}: il programma completo è sulla pagina della fonte.`;
+      if (!eventiEsistenti.some((x) => x !== e && x.descrizione === nuova)) e.descrizione = nuova; else e.descrizione = `${nuova} ${e.titolo}.`;
+    }
+  }));
+  console.log(`Descrizioni ricontrollate: ${JSON.stringify(conta)} su ${coda.length}.`);
+  if (prova) return;
+  const originale = readFileSync('src/data/eventi.json', 'utf8');
+  if (conta.corrette) writeFileSync('src/data/eventi.json', JSON.stringify(eventiEsistenti, null, originale.startsWith('[\n  {\n') ? 2 : undefined) + (originale.endsWith('\n') ? '\n' : ''));
+  writeFileSync(fileVerificati, JSON.stringify(fatti, null, 0) + '\n');
+}
+if (args.includes('--verifica')) {
+  await verificaDescrizioni(Number(/^\d+$/.test(opz('--verifica') ?? '') ? opz('--verifica') : 600));
+  await new Promise((r) => process.stdout.write('', r));
+  process.exit(0);
+}
+
 let elenco;
 if (modalitaFacebook) elenco = preparaFacebook();
 else if (modalitaCitta) elenco = await preparaCitta();
@@ -1163,6 +1210,13 @@ async function lavora(fonteOriginale) {
       if ((fonte.codiceRicerca || fonte.codicePortale || fonte.codiceCitta) && norm(String(e.comune ?? '')) !== norm(fonte.comuneNome)) motivi.push(`il comune non è ${fonte.comuneNome}`);
       if ((fonte.codiceRicerca || fonte.codicePortale || fonte.codiceCitta) && String(e.fine || e.inizio).slice(0, 10) < OGGI) motivi.push('evento già concluso'); // le pagine della ricerca possono essere vecchie: si tengono solo eventi da oggi in poi
       if (motivi.length) { righe.push(`  KO   ${String(e.titolo ?? '?').slice(0, 55)} → ${motivi.join('; ')}`); continue; }
+      // Descrizione: via le frasi con nomi o numeri che la pagina non scrive (28/12/2026, scaletta inventata per il concerto al Circo Massimo).
+      {
+        const daQui = trovati.filter((x) => x && normUrl(String(x.fonte_url ?? '')) === normUrl(e.fonte_url)).length;
+        const v = soloFattiDellaPagina(String(e.descrizione), mappa.get(normUrl(e.fonte_url)) ?? '', e, daQui >= 3);
+        for (const x of v.tolte) righe.push(`  taglio ${String(e.titolo).slice(0, 45)}: «${x.frase.slice(0, 90)}» (non nella pagina: ${x.motivo.slice(0, 80)})`);
+        if (v.tolte.length) e.descrizione = v.testo || `Appuntamento a ${String(e.comune).trim()}, ${String(e.luogo).trim()}: il programma completo è sulla pagina della fonte.`;
+      }
       const campo = (v) => String(v ?? '').replace(/\s+/g, ' ').trim();
       const blocco = [
         `titolo: ${campo(e.titolo)}`, `categoria: ${campo(e.categoria)}`, `comune: ${campo(e.comune)}`, `provincia: ${campo(e.provincia)}`,

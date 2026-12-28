@@ -14,6 +14,13 @@ on:
       solo:
         description: 'Solo queste città (codici ISTAT separati da virgola); vuoto = tutte quelle scelte'
         default: ''
+      soloVerifica:
+        description: 'Salta la ricerca: ricontrolla solo le descrizioni già online'
+        type: boolean
+        default: false
+      verifica:
+        description: 'Quante descrizioni ricontrollare'
+        default: '1500'
 
 permissions:
   contents: write
@@ -35,6 +42,7 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Cerca ed estrai
+        if: ${{ !inputs.soloVerifica }}
         env:
           FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
           FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
@@ -54,6 +62,7 @@ jobs:
             node scripts/estrai-eventi-ia.mjs --citta $SOLO | tee giro.txt
           fi
       - name: Completa le descrizioni povere
+        if: ${{ !inputs.soloVerifica }}
         continue-on-error: true
         env:
           FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
@@ -65,6 +74,14 @@ jobs:
         run: |
           set -o pipefail
           node scripts/estrai-eventi-ia.mjs --arricchisci 90 ${{ inputs.prova && '--prova' || '' }} | tee descrizioni.txt
+      - name: Ricontrolla le descrizioni già online (nomi e numeri che la fonte non scrive)
+        continue-on-error: true
+        env:
+          BUDGET_MINUTI: '15'
+          TZ: Europe/Rome
+        run: |
+          set -o pipefail
+          node scripts/estrai-eventi-ia.mjs --verifica ${{ inputs.verifica || '1500' }} ${{ inputs.prova && '--prova' || '' }} | tee verifica.txt
       - name: Controlla che il sito si costruisca
         if: ${{ !inputs.prova }}
         run: npm run build
@@ -99,6 +116,7 @@ jobs:
           echo '```' >> "$GITHUB_STEP_SUMMARY"
           tail -200 giro.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
           tail -100 descrizioni.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
+          tail -60 verifica.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || true
           echo '```' >> "$GITHUB_STEP_SUMMARY"
       # GitHub non sveglia da sola la Regia quando finisce un giro avviato da lei: la si richiama qui, anche se il giro è fallito.
       - name: Richiama la Regia

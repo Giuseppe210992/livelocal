@@ -497039,7 +497039,7 @@
   },
   {
     "slug": "voglio-tornare-negli-anni-90-r-capodanno-fondi-lt-fondi",
-    "titolo": "Voglio Tornare Negli Anni 90 r – Capodanno – Fondi (LT)",
+    "titolo": "Capodanno in piazza a Fondi con «Voglio tornare negli anni 90»",
     "categoria": "concerto",
     "inizio": "2026-12-31T23:00",
     "fine": "2027-01-01T01:00",
@@ -497051,7 +497051,7 @@
     "lat": 41.33594,
     "lon": 13.40963,
     "coordinateApprossimate": true,
-    "descrizione": "Spettacolo musicale a tema anni '90 con live show, effetti speciali e animazione. L'evento fa parte del tour 'Voglio Tornare Negli Anni 90 r', considerato il più amato in Italia. Ingresso gratuito per tutti i presenti.",
+    "descrizione": "A Fondi la notte di San Silvestro si balla in Piazza Matteotti con lo spettacolo «Voglio tornare negli anni 90»: canzoni e balli di quel decennio, coriandoli, effetti scenici e animazione, dalle 23. L’ingresso è gratuito.",
     "prezzo": {
       "tipo": "gratuito"
     },
@@ -497065,10 +497065,16 @@
         "consultata": "2026-12-04"
       },
       {
-        "nome": "Ricerca web: Fondi",
-        "tipo": "aggregatore",
-        "url": "https://www.cheventi.it/regioni/lazio/latina/fondi",
-        "consultata": "2026-12-22"
+        "nome": "La Rotta di Ulisse",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/capodanno-fondi/",
+        "consultata": "2026-12-28"
+      },
+      {
+        "nome": "Telegolfo",
+        "tipo": "stampa",
+        "url": "https://telegolfo.com/fondi-capodanno-31-dicembre-2026-voglio-tornare-negli-anni-90",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -498552,40 +498558,6 @@
         "nome": "Senigallia Notizie",
         "tipo": "stampa",
         "url": "https://www.senigallianotizie.it/1327676671/gli-eventi-culturali-delle-festivita-a-senigallia",
-        "consultata": "2026-12-04"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-04",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "vento-di-passione-concerto-di-capodanno-napoli-2026-12-31",
-    "titolo": "Vento di Passione: concerto di Capodanno in piazza del Plebiscito",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T21:00",
-    "fine": "2027-01-01T02:00",
-    "luogo": "Piazza del Plebiscito",
-    "indirizzo": "Piazza del Plebiscito, Napoli",
-    "cap": null,
-    "comune": "063049",
-    "frazione": null,
-    "lat": 40.8359,
-    "lon": 14.2487,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto gratuito di San Silvestro con Angelina Mango prima della mezzanotte e Marco Mengoni dopo. Con loro Sayf, Ok Giorgio e il DJ Gigi Soriani; conducono Peppe Iodice e Francesco Mastandrea. Si va avanti fino alle 2.",
-    "prezzo": {
-      "tipo": "gratuito",
-      "importo": null
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Napoli",
-    "fonti": [
-      {
-        "nome": "LaPresse",
-        "tipo": "stampa",
-        "url": "https://www.lapresse.it/cultura/2026/12/03/capodanno-2026-a-napoli/",
         "consultata": "2026-12-04"
       }
     ],
@@ -516538,40 +516510,6 @@
     "lon": 12.7081,
     "coordinateApprossimate": true,
     "descrizione": "Concerto organizzato dal Comune e dall'ASL per raccogliere fondi destinati all'acquisto di strumenti oncologici.",
-    "prezzo": {
-      "tipo": "non-indicato",
-      "importo": null
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Spoleto",
-    "fonti": [
-      {
-        "nome": "Umbria Domani",
-        "tipo": "stampa",
-        "url": "https://www.umbriadomani.it/cultura/accade-a-natale-a-spoleto-2026-2027-351708/",
-        "consultata": "2026-12-05"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-05",
-    "inseritoDa": "ia"
-  },
-  {
-    "slug": "capodanno-in-piazza-duomo-bluesy-tunes-spoleto-2026-12-31",
-    "titolo": "Capodanno in piazza Duomo con i Bluesy Tunes",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T23:00",
-    "fine": null,
-    "luogo": "Piazza Duomo",
-    "indirizzo": "Piazza Duomo, Spoleto",
-    "cap": null,
-    "comune": "054051",
-    "frazione": null,
-    "lat": 42.7374,
-    "lon": 12.7081,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto dal vivo dei Bluesy Tunes, band di 9 elementi, seguito da dj set e animazione di Radio Pinky.",
     "prezzo": {
       "tipo": "non-indicato",
       "importo": null
@@ -599577,39 +599515,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "capodanno-in-piazza-africa-unite-pinerolo",
-    "titolo": "Capodanno in piazza con gli Africa Unite",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T23:00",
-    "fine": null,
-    "luogo": "Piazza Vittorio Veneto",
-    "indirizzo": "Piazza Vittorio Veneto, Pinerolo",
-    "cap": null,
-    "comune": "001191",
-    "frazione": null,
-    "lat": 44.89137,
-    "lon": 7.34752,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto degli Africa Unite, brindisi di mezzanotte e distribuzione di panettone, spumante e bevande.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Pinerolo",
-    "fonti": [
-      {
-        "nome": "Comune di Pinerolo",
-        "tipo": "ufficiale",
-        "url": "https://www.comune.pinerolo.to.it/novita/comunicati/natale-2026-tutti-eventi-pinerolo",
-        "consultata": "2026-12-09"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-09",
-    "inseritoDa": "ia"
-  },
-  {
     "slug": "arriva-la-befana-pinerolo-pinerolo",
     "titolo": "Arriva la Befana! L'ultima magia delle feste",
     "categoria": "bambini",
@@ -628740,39 +628645,6 @@
     "inseritoDa": "ia"
   },
   {
-    "slug": "lo-stato-della-follia-docufilm-itri-2026-12-29",
-    "titolo": "Proiezione del docufilm «Lo Stato della follia» a Itri",
-    "categoria": "conferenza",
-    "inizio": "2026-12-29T18:00",
-    "fine": null,
-    "luogo": "Aula consiliare",
-    "indirizzo": "Aula consiliare, Comune di Itri",
-    "cap": null,
-    "comune": "059010",
-    "frazione": null,
-    "lat": 41.30489,
-    "lon": 13.52773,
-    "coordinateApprossimate": true,
-    "descrizione": "Proiezione del docufilm di Francesco Cordio con il regista, Vito Fiorino e Roberta Ruggieri, a cura dell'associazione Respiriamo Cultura.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Associazione Respiriamo Cultura",
-    "fonti": [
-      {
-        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
-        "tipo": "stampa",
-        "url": "https://rottadiulisse.it/itri-d-inverno/",
-        "consultata": "2026-12-12"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-12",
-    "inseritoDa": "ia"
-  },
-  {
     "slug": "mattinata-da-paniko-itri-2026-12-30",
     "titolo": "Mattinata da Paniko a Itri",
     "categoria": "bambini",
@@ -647570,7 +647442,7 @@
     "lat": 41.26827,
     "lon": 13.43973,
     "coordinateApprossimate": true,
-    "descrizione": "Festa di Capodanno nel centro storico con i DJ set di Massimo Madeddu e PJ.",
+    "descrizione": "Il 2027 si aspetta nella piazzetta del centro storico di Sperlonga: dalle 22:30 musica con i DJ Massimo Madeddu e PJ D’Arpino, la tromba dal vivo di Vittorio Iavarone e gli spettacoli di Artefatti. L’auto si lascia fuori dal borgo, che ha la zona a traffico limitato.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -647582,6 +647454,12 @@
         "tipo": "stampa",
         "url": "https://rottadiulisse.it/capodanno-sperlonga/",
         "consultata": "2026-12-13"
+      },
+      {
+        "nome": "Scopri Sperlonga",
+        "tipo": "stampa",
+        "url": "https://scoprisperlonga.it/natale-a-sperlonga/",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -675368,7 +675246,7 @@
     "titolo": "Concerto di Fine Anno in Piazza",
     "categoria": "concerto",
     "inizio": "2026-12-31T22:00",
-    "fine": null,
+    "fine": "2026-12-31T23:59",
     "luogo": "Piazza davanti alla Biblioteca Civica",
     "indirizzo": "Via della Conoscenza 11, Calenzano",
     "cap": null,
@@ -675389,6 +675267,12 @@
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/Dg1-9TthlWc",
         "consultata": "2026-12-15"
+      },
+      {
+        "nome": "Comune di Calenzano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calenzano.fi.it/it/eventi/luci-d-inverno-2026-737515",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -704330,7 +704214,7 @@
     "slug": "capodanno-a-napoli-2027-vento-di-passione-napoli",
     "titolo": "Capodanno a Napoli 2027 - Vento di Passione",
     "categoria": "concerto",
-    "inizio": "2026-12-31T20:30",
+    "inizio": "2026-12-31T21:00",
     "fine": "2027-01-01T02:00",
     "luogo": "Piazza del Plebiscito",
     "indirizzo": "Napoli",
@@ -704348,10 +704232,22 @@
     "organizzatore": "Comune di Napoli",
     "fonti": [
       {
+        "nome": "Comune di Napoli – Speciale Natale 2026",
+        "tipo": "ufficiale",
+        "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/02/CittaComune-Speciale-Natale-2026.pdf",
+        "consultata": "2026-12-28"
+      },
+      {
         "nome": "@comunedinapoli",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhAddIpl2gh",
         "consultata": "2026-12-19"
+      },
+      {
+        "nome": "LaPresse",
+        "tipo": "stampa",
+        "url": "https://www.lapresse.it/cultura/2026/12/03/capodanno-2026-a-napoli/",
+        "consultata": "2026-12-04"
       }
     ],
     "stato": "pubblicato",
@@ -715674,39 +715570,6 @@
         "nome": "@sestrilevante_comune",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhFs_zCqhJB",
-        "consultata": "2026-12-21"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-21",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "capodanno-in-piazza-matteotti-sestri-levante",
-    "titolo": "Capodanno in Piazza Matteotti",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T21:30",
-    "fine": "2027-01-01T00:00",
-    "luogo": "Piazza Matteotti",
-    "indirizzo": "Sestri Levante",
-    "cap": null,
-    "comune": "010059",
-    "frazione": null,
-    "lat": 44.28673,
-    "lon": 9.42877,
-    "coordinateApprossimate": true,
-    "descrizione": "Festa di Capodanno con musica balcanica dei Gatto Nero Gatto Bianco, spettacolo comico di Enzo Paci e DJ set. Il brindisi di mezzanotte include panettone e spumante offerti dalla Pubblica Assistenza Croce Verde. La serata è organizzata dal Comune in collaborazione con Dionisio Produzioni.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Sestri Levante",
-    "fonti": [
-      {
-        "nome": "@sestrilevante_comune",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhFVRSxo9-F",
         "consultata": "2026-12-21"
       }
     ],
@@ -759249,16 +759112,22 @@
     "coordinateApprossimate": true,
     "descrizione": "Festa di Capodanno a cielo aperto con musica, animazione e conto alla rovescia per l'arrivo del 2027. Sul palco Max Guadalaxara, Annibale Grasso, Fabula e Fabrizio Fontana, insieme a Pepos, Le Ballerine, Roberto Pensiero e Andrea Fico & Valex. Trasmissione in diretta su Radio Spazio Blu.",
     "prezzo": {
-      "tipo": "non-indicato"
+      "tipo": "gratuito"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Città di Formia",
     "fonti": [
       {
         "nome": "Facebook: cittadiformia",
         "tipo": "ufficiale",
         "url": "https://www.facebook.com/cittadiformia/posts/pfbid0iFGT5aVUWEA7AzWCzTXs4kqLKxbE2J3iNGg9hFytH5mr2q7ubgbD1C1AAHsAcHrNl",
         "consultata": "2026-12-24"
+      },
+      {
+        "nome": "Scopri Formia",
+        "tipo": "stampa",
+        "url": "https://scopriformia.it/evento/formia-si-accende-natale-2026-programma-eventi/",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -775870,39 +775739,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "villaggio-di-babbo-natale-paderno-dugnano",
-    "titolo": "Villaggio di Babbo Natale",
-    "categoria": "bambini",
-    "inizio": "2026-12-29T11:00",
-    "fine": "2026-12-29T18:00",
-    "luogo": "Piazza Lampugnani",
-    "indirizzo": "Paderno Dugnano",
-    "cap": null,
-    "comune": "015166",
-    "frazione": null,
-    "lat": 45.57202,
-    "lon": 9.16644,
-    "coordinateApprossimate": true,
-    "descrizione": "Evento natalizio per bambini con Babbo Natale, sculture di palloncini, zucchero filato e laboratori. L'appuntamento è stato rinviato per maltempo e si terrà nella nuova data indicata. Fa parte della rassegna Luci di Festa 2026.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Comune di Paderno Dugnano",
-    "fonti": [
-      {
-        "nome": "@comunepadernodugnano",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhN0hhtoUuj",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "pulizia-ambientale-roccastrada",
     "titolo": "Pulizia ambientale",
     "categoria": "conferenza",
@@ -778608,6 +778444,12 @@
         "nome": "Comune di Paderno Dugnano",
         "tipo": "ufficiale",
         "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Il-paese-di-Babbo-Natale-00003",
+        "consultata": "2026-12-26"
+      },
+      {
+        "nome": "@comunepadernodugnano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhN0hhtoUuj",
         "consultata": "2026-12-26"
       }
     ],
@@ -783686,6 +783528,12 @@
         "tipo": "stampa",
         "url": "https://scoprigaeta.it/evento/ibiza-live-time-capodanno-gaeta-31-dicembre-2026/",
         "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -783752,6 +783600,12 @@
         "tipo": "stampa",
         "url": "https://scoprigaeta.it/capodanno-a-gaeta/",
         "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Ricerca «eventi gratuiti Gaeta venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://scoprigaeta.it/evento/tuffo-nel-nuovo-anno-serapo-gaeta-1-gennaio-2027",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -783781,10 +783635,22 @@
     "organizzatore": "Città di Gaeta – Favole di Luce",
     "fonti": [
       {
+        "nome": "Luminarie di Gaeta – Favole di Luce",
+        "tipo": "ufficiale",
+        "url": "https://www.luminariegaeta.it/eventi/",
+        "consultata": "2026-12-28"
+      },
+      {
         "nome": "Scopri Gaeta",
         "tipo": "stampa",
         "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
         "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Ricerca «eventi gratuiti Gaeta venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://scoprigaeta.it/evento/gospel-choir-capodanno-gaeta-1-gennaio-2027",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -783983,6 +783849,12 @@
         "tipo": "stampa",
         "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
         "consultata": "2026-12-26"
+      },
+      {
+        "nome": "Ricerca «eventi Gaeta weekend venerdì 1 sabato 2 domen»",
+        "tipo": "aggregatore",
+        "url": "https://fuoriporta.app/feste/presepe-vivente-a-gaeta-2027",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -784005,39 +783877,6 @@
     "lon": 13.5724,
     "coordinateApprossimate": true,
     "descrizione": "La Manhattan Swing Band recupera a Gaeta il concerto rinviato a novembre: una serata di swing all'aperto, in Piazza XIX Maggio, tra le luminarie delle Favole di Luce. L'ingresso è gratuito.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Città di Gaeta – Favole di Luce",
-    "fonti": [
-      {
-        "nome": "Scopri Gaeta",
-        "tipo": "stampa",
-        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
-        "consultata": "2026-12-26"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-26",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "silver-gold-tributo-agli-u2-gaeta",
-    "titolo": "Silver Gold: tributo agli U2",
-    "categoria": "concerto",
-    "inizio": "2027-01-05T19:15",
-    "fine": "2027-01-05T21:15",
-    "luogo": "Area spettacoli di Piazza XIX Maggio",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.2146,
-    "lon": 13.5724,
-    "coordinateApprossimate": true,
-    "descrizione": "Alla vigilia della Befana la band Silver Gold suona le canzoni degli U2 in Piazza XIX Maggio, a Gaeta. Il concerto fa parte dell'Arena delle Favole di Luce ed è gratuito.",
     "prezzo": {
       "tipo": "gratuito"
     },
@@ -784845,6 +784684,12 @@
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhYDubHIIzP",
         "consultata": "2026-12-26"
+      },
+      {
+        "nome": "RomaToday",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/attualita/capodanno-roma-2027-trasporti-orari.html",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -787537,7 +787382,7 @@
     "titolo": "Capodanno a Sestri Levante",
     "categoria": "concerto",
     "inizio": "2026-12-31T21:30",
-    "fine": null,
+    "fine": "2027-01-01T00:00",
     "luogo": "Piazza Matteotti",
     "indirizzo": "Piazza Matteotti",
     "cap": null,
@@ -792755,39 +792600,6 @@
         "nome": "Oggi Roma",
         "tipo": "aggregatore",
         "url": "https://www.oggiroma.it/eventi",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "concerto-di-capodanno-della-banda-musicale-del-corpo-di-polizia-locale-roma",
-    "titolo": "Concerto di Capodanno della Banda musicale del Corpo di Polizia Locale di Roma Capitale",
-    "categoria": "concerto",
-    "inizio": "2027-01-01T12:00",
-    "fine": "2027-01-01T14:00",
-    "luogo": "Piazza di Spagna",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Il tradizionale Concerto di Capodanno della Banda musicale del Corpo di Polizia Locale di Roma Capitale, atteso insieme a ottanta musiciste e musicisti.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": "Roma Capitale",
-    "fonti": [
-      {
-        "nome": "Ricerca «eventi Roma weekend domenica 27 venerdì 1 sab»",
-        "tipo": "aggregatore",
-        "url": "https://www.romapop.it/eventi-roma/roma-capodarte-2027",
         "consultata": "2026-12-27"
       }
     ],
@@ -801521,13 +801333,19 @@
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Associazione Respiriamo Cultura",
     "fonti": [
       {
         "nome": "@comune_itri",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhaMjNXlVRI",
         "consultata": "2026-12-27"
+      },
+      {
+        "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
+        "tipo": "stampa",
+        "url": "https://rottadiulisse.it/itri-d-inverno/",
+        "consultata": "2026-12-12"
       }
     ],
     "stato": "pubblicato",
@@ -801758,72 +801576,6 @@
         "nome": "@comune.castelgoffredo",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhbDaqkI3w-",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "ceppo-di-natale-di-trivio-formia",
-    "titolo": "Ceppo di Natale di Trivio",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-12-29T18:00",
-    "fine": null,
-    "luogo": "Piazza Sant’Andrea",
-    "indirizzo": "Formia",
-    "cap": null,
-    "comune": "059008",
-    "frazione": null,
-    "lat": 41.28458,
-    "lon": 13.6279,
-    "coordinateApprossimate": true,
-    "descrizione": "«Lo Sciuscio Formiano», musica per inaugurare una buona fine d’anno e un buon inizio del nuovo anno.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "@comune.formia.lt.it",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhNFJZbIWAd",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "ceppo-di-natale-di-trivio-formia-05-01",
-    "titolo": "Ceppo di Natale di Trivio",
-    "categoria": "bambini",
-    "inizio": "2027-01-05T16:00",
-    "fine": null,
-    "luogo": "Piazza Sant’Andrea",
-    "indirizzo": "Formia",
-    "cap": null,
-    "comune": "059008",
-    "frazione": null,
-    "lat": 41.28458,
-    "lon": 13.6279,
-    "coordinateApprossimate": true,
-    "descrizione": "Grande Festa dei Bambini «Arriva la Befana», con spettacolo di magia e giochi.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "@comune.formia.lt.it",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhNFJZbIWAd",
         "consultata": "2026-12-27"
       }
     ],
@@ -806912,13 +806664,19 @@
       "tipo": "gratuito"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Comune di Pinerolo",
     "fonti": [
       {
         "nome": "@cittadipinerolo",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhDfmIhBnFl",
         "consultata": "2026-12-27"
+      },
+      {
+        "nome": "Comune di Pinerolo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pinerolo.to.it/novita/comunicati/natale-2026-tutti-eventi-pinerolo",
+        "consultata": "2026-12-09"
       }
     ],
     "stato": "pubblicato",
@@ -810390,10 +810148,10 @@
   },
   {
     "slug": "silver-gold-u2-tribute-band-favole-di-luce-gaeta",
-    "titolo": "Silver & Gold – U2 Tribute Band Favole di Luce",
+    "titolo": "Silver Gold: tributo agli U2 a Gaeta",
     "categoria": "concerto",
-    "inizio": "2027-01-05T19:00",
-    "fine": "2027-01-05T20:30",
+    "inizio": "2027-01-05T19:15",
+    "fine": "2027-01-05T21:15",
     "luogo": "Piazza XIX Maggio",
     "indirizzo": "Piazza XIX Maggio, 04024 Gaeta (LT)",
     "cap": null,
@@ -810402,18 +810160,30 @@
     "lat": 41.23488,
     "lon": 13.54033,
     "coordinateApprossimate": true,
-    "descrizione": "Concerto live della tribute band Silver & Gold dedicata alla musica degli U2, inserito nella rassegna Favole di Luce a Gaeta. La serata propone le grandi canzoni della band irlandese in una cornice illuminata dalle installazioni luminose del festival. L'evento è aperto a tutti, con invito rivolto ai residenti di Gaeta e dintorni.",
+    "descrizione": "Alla vigilia della Befana la band Silver Gold suona le canzoni degli U2 in Piazza XIX Maggio, a Gaeta. Il concerto fa parte dell’Arena delle Favole di Luce ed è gratuito.",
     "prezzo": {
       "tipo": "gratuito"
     },
     "prenotazione": null,
-    "organizzatore": "Silver & Gold - U2 Tribute band",
+    "organizzatore": "Città di Gaeta – Favole di Luce",
     "fonti": [
+      {
+        "nome": "Luminarie di Gaeta – Favole di Luce",
+        "tipo": "ufficiale",
+        "url": "https://www.luminariegaeta.it/eventi/",
+        "consultata": "2026-12-28"
+      },
       {
         "nome": "cheventi.it: Gaeta",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-silver-gold-u2-tribute-band-favole-di-luce-gaeta-lt",
         "consultata": "2026-12-27"
+      },
+      {
+        "nome": "Scopri Gaeta",
+        "tipo": "stampa",
+        "url": "https://scoprigaeta.it/eventi-natale-gaeta-2026/",
+        "consultata": "2026-12-26"
       }
     ],
     "stato": "pubblicato",
@@ -810677,6 +810447,12 @@
         "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
         "tipo": "aggregatore",
         "url": "https://www.vivereroma.org/2026/12/24/roma-capodarte-2027-programma-del-1-gennaio-concerti-e-musei-gratis/238425",
+        "consultata": "2026-12-27"
+      },
+      {
+        "nome": "Ricerca «eventi Roma weekend domenica 27 venerdì 1 sab»",
+        "tipo": "aggregatore",
+        "url": "https://www.romapop.it/eventi-roma/roma-capodarte-2027",
         "consultata": "2026-12-27"
       }
     ],
@@ -820133,39 +819909,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "capodanno-in-piazza-bra-verona",
-    "titolo": "Capodanno in Piazza Bra",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T21:30",
-    "fine": "2027-01-01T00:00",
-    "luogo": "Piazza Bra",
-    "indirizzo": "Piazza Bra",
-    "cap": null,
-    "comune": "023091",
-    "frazione": null,
-    "lat": 45.44863,
-    "lon": 11.00207,
-    "coordinateApprossimate": true,
-    "descrizione": "Serata di musica e spettacolo con The Foolz, BigMama, Vinicio Caposela e dj set. Brindisi di mezzanotte per salutare il nuovo anno.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Capodanno di Verona",
-    "fonti": [
-      {
-        "nome": "@comune_di_verona",
-        "tipo": "organizzatore",
-        "url": "https://www.instagram.com/p/DhQTmVOBTaS",
-        "consultata": "2026-12-27"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-27",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "letture-animate-con-cataldo-nalli-veroli",
     "titolo": "Letture animate con Cataldo Nalli",
     "categoria": "bambini",
@@ -825726,72 +825469,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "tuffo-di-capodanno-a-serapo-gaeta",
-    "titolo": "Tuffo di Capodanno a Serapo",
-    "categoria": "festa-religiosa",
-    "inizio": "2027-01-01T12:00",
-    "fine": null,
-    "luogo": "Stabilimento balneare Nave di Serapo, spiaggia di Serapo",
-    "indirizzo": "Spiaggia di Serapo, Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Tradizionale immersione nelle acque del golfo per salutare il nuovo anno. La partecipazione è libera e non richiede iscrizione, con le modalità di svolgimento comunicate dagli organizzatori. La 19ª edizione dell'evento si svolge nello stabilimento balneare Nave.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca «eventi gratuiti Gaeta venerdì 1 sabato 2 dome»",
-        "tipo": "aggregatore",
-        "url": "https://scoprigaeta.it/evento/tuffo-nel-nuovo-anno-serapo-gaeta-1-gennaio-2027",
-        "consultata": "2026-12-28"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-28",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "gospel-choir-a-gaeta-gaeta",
-    "titolo": "Gospel Choir a Gaeta",
-    "categoria": "concerto",
-    "inizio": "2027-01-01T19:15",
-    "fine": "2027-01-01T21:15",
-    "luogo": "Piazza XIX Maggio, area spettacoli Arena delle Favole di Luce",
-    "indirizzo": "Piazza XIX Maggio, Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo musicale del The Sweet Sound Gospel Choir per dare il benvenuto all'anno nuovo. L'evento si tiene nell'area spettacoli dedicata alle Favole di Luce. L'ingresso è gratuito con posti a sedere fino al raggiungimento della capienza.",
-    "prezzo": {
-      "tipo": "gratuito"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca «eventi gratuiti Gaeta venerdì 1 sabato 2 dome»",
-        "tipo": "aggregatore",
-        "url": "https://scoprigaeta.it/evento/gospel-choir-capodanno-gaeta-1-gennaio-2027",
-        "consultata": "2026-12-28"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-28",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "formia-kids-winter-formia",
     "titolo": "Formia Kids Winter",
     "categoria": "bambini",
@@ -825816,39 +825493,6 @@
         "nome": "Ricerca «cosa fare a Formia oggi domani eventi venerdì»",
         "tipo": "aggregatore",
         "url": "https://www.latinaquotidiano.it/formia-kids-winter-2026-2027-calendario-eventi",
-        "consultata": "2026-12-28"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-28",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "presepe-vivente-a-gaeta-gaeta",
-    "titolo": "Presepe Vivente a Gaeta",
-    "categoria": "festa-religiosa",
-    "inizio": "2027-01-03T16:30",
-    "fine": null,
-    "luogo": "Rione Piaja, San Carlo",
-    "indirizzo": "Gaeta",
-    "cap": null,
-    "comune": "059009",
-    "frazione": null,
-    "lat": 41.23488,
-    "lon": 13.54033,
-    "coordinateApprossimate": true,
-    "descrizione": "Rappresentazione sacra tradizionale che si svolge nel Rione Piaja - San Carlo. L'evento è previsto per la domenica successiva all'Epifania. È una festa di paese che coinvolge la comunità locale in una scena del presepe vivente.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca «eventi Gaeta weekend venerdì 1 sabato 2 domen»",
-        "tipo": "aggregatore",
-        "url": "https://fuoriporta.app/feste/presepe-vivente-a-gaeta-2027",
         "consultata": "2026-12-28"
       }
     ],
@@ -826769,39 +826413,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "mannoia-noemi-mannarino-e-d-agostino-un-capodanno-da-non-perdere-al-ci-roma",
-    "titolo": "Mannoia, Noemi, Mannarino e D'Agostino: un Capodanno da non perdere al Circo Massimo",
-    "categoria": "concerto",
-    "inizio": "2026-12-31",
-    "fine": null,
-    "luogo": "Circo Massimo",
-    "indirizzo": "Roma",
-    "cap": null,
-    "comune": "058091",
-    "frazione": null,
-    "lat": 41.88539,
-    "lon": 12.46072,
-    "coordinateApprossimate": true,
-    "descrizione": "Concerto di Capodanno con le performance di Loredana Bertè, Noemi, Rocco Hunt e Dario Baldinobi. L'evento si svolge all'aperto nel celebre anfiteatro romano. Ingresso gratuito.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "RomaToday",
-        "tipo": "stampa",
-        "url": "https://www.romatoday.it/eventi",
-        "consultata": "2026-12-28"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-28",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "mamma-ho-perso-l-aereo-in-concerto-all-auditorium-parco-della-musica-roma",
     "titolo": "“Mamma ho perso l’aereo!” in concerto all'Auditorium Parco della Musica",
     "categoria": "concerto",
@@ -827478,39 +827089,6 @@
         "nome": "Ricerca «cosa fare a Formia oggi domani eventi venerdì»",
         "tipo": "aggregatore",
         "url": "https://www.latinaoggi.eu/news/eventi/324993/natale-a-formia-francesco-cicchella-in-piazza-a-capodanno-tutti-gli-eventi-fino-al-10-gennaio.html",
-        "consultata": "2026-12-28"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-28",
-    "inseritoDa": "consegna"
-  },
-  {
-    "slug": "presepe-vivente-di-formia-formia",
-    "titolo": "Presepe Vivente di Formia",
-    "categoria": "festa-religiosa",
-    "inizio": "2026-12-26",
-    "fine": "2027-01-06",
-    "luogo": "Formia (LT)",
-    "indirizzo": "Formia",
-    "cap": null,
-    "comune": "059008",
-    "frazione": null,
-    "lat": 41.28458,
-    "lon": 13.6279,
-    "coordinateApprossimate": true,
-    "descrizione": "Sagra dedicata al Presepe Vivente. Un evento che dura diverse settimane e che si svolge a Formia.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": null,
-    "fonti": [
-      {
-        "nome": "Ricerca «eventi Formia gennaio 2027 facebook instagram»",
-        "tipo": "aggregatore",
-        "url": "https://experience-app.com/eventi/lazio/latina/formia",
         "consultata": "2026-12-28"
       }
     ],
@@ -831114,39 +830692,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "concerto-di-fine-anno-con-la-combriccola-del-blasco-calenzano",
-    "titolo": "Concerto di fine anno con LA COMBRICCOLA DEL BLASCO",
-    "categoria": "concerto",
-    "inizio": "2026-12-31T22:00",
-    "fine": "2026-12-31T23:59",
-    "luogo": "Piazzale Biblioteca CiviCa Calenzano",
-    "indirizzo": "Via della Conoscenza, 11, 50041 Calenzano FI, Italia",
-    "cap": null,
-    "comune": "048005",
-    "frazione": null,
-    "lat": 43.90118,
-    "lon": 11.19418,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo musicale dal vivo aperto a tutti, organizzato in collaborazione con la Scuola di Musica di Calenzano e VAB Calenzano. L'evento si svolge all'aperto e saranno presenti operatori di street food per permettere di cenare durante l'esibizione. L'accesso è libero.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Scuola di Musica di Calenzano e VAB Calenzano",
-    "fonti": [
-      {
-        "nome": "Comune di Calenzano",
-        "tipo": "ufficiale",
-        "url": "https://www.comune.calenzano.fi.it/it/eventi/luci-d-inverno-2026-737515",
-        "consultata": "2026-12-28"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-28",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "american-standards-concerto-di-capodanno-calenzano",
     "titolo": "“American standards” -Concerto di Capodanno",
     "categoria": "concerto",
@@ -833914,6 +833459,12 @@
         "tipo": "ufficiale",
         "url": "https://www.comune.spoleto.pg.it/it/eventi/capodanno-a-spoleto",
         "consultata": "2026-12-28"
+      },
+      {
+        "nome": "Umbria Domani",
+        "tipo": "stampa",
+        "url": "https://www.umbriadomani.it/cultura/accade-a-natale-a-spoleto-2026-2027-351708/",
+        "consultata": "2026-12-05"
       }
     ],
     "stato": "pubblicato",

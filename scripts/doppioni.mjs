@@ -75,13 +75,35 @@ function stessoMinutoEPosto(x, y) {
   const a = parole(x.titolo), b = parole(y.titolo);
   let comuni = 0;
   for (const p of a) if (b.has(p)) comuni++;
+  // senza il nome del comune: «Presepe vivente a Gaeta» sta tutto in «Presepe vivente del rione Piaja»
+  const senza = (t) => new Set([...t].filter((p) => !nomeComune(x.comune).has(p)));
+  const a2 = senza(a), b2 = senza(b);
+  if (Math.min(a2.size, b2.size) >= 2 && contenimento(a2, b2) === 1) return true;
   const stessaPagina = (x.fonti ?? []).some((f) => (y.fonti ?? []).some((g) => g.url === f.url));
   return (comuni > 0 && comuni === Math.min(a.size, b.size)) || (stessaPagina && comuni >= 2);
 }
 
+/** All'aperto una piazza ospita una cosa alla volta (28/12/2026): stessa piazza, spiaggia o molo, inizio entro 30 minuti e almeno 2 parole uguali
+ *  nel titolo oltre a quelle del luogo e del comune («Silver Gold: tributo agli U2» e «Silver & Gold – U2 Tribute Band»).
+ *  La notte del 31 dicembre basta «Capodanno» in tutti e due («Capodanno di Verona» e «Capodanno in Piazza Bra»). Le visite guidate restano fuori: ne partono tante dallo stesso punto. */
+const APERTO = /\b(piazza|piazzetta|piazzale|largo|lungomare|spiaggia|molo)\b/;
+const TIPO_LUOGO = new Set(['piazza', 'piazzetta', 'piazzale', 'largo', 'lungomare', 'spiaggia', 'molo', 'area', 'spettacoli', 'via', 'centro', 'storico']);
+const POCO_UTILI = new Set(['concerto', 'concerti', 'spettacolo', 'musica', 'live', 'show', 'festa', 'evento', 'edizione', 'gran', 'grande', 'natale', 'mercatino', 'mercatini', 'visita', 'laboratorio']);
+function stessaPiazza(x, y) {
+  if (String(x.inizio).length < 16 || String(y.inizio).length < 16 || x.categoria === 'visita-guidata' || y.categoria === 'visita-guidata') return false;
+  const minuti = Math.abs(Date.parse(String(x.inizio).slice(0, 16)) - Date.parse(String(y.inizio).slice(0, 16))) / 6e4;
+  if (minuti > 30 || !APERTO.test(pulisci(x.luogo)) || !APERTO.test(pulisci(y.luogo))) return false;
+  const nome = (l) => new Set([...parole(l)].filter((p) => !TIPO_LUOGO.has(p) && !nomeComune(x.comune).has(p)));
+  const a = nome(x.luogo), b = nome(y.luogo);
+  if (contenimento(a, b) < 0.5) return false;
+  const uguali = [...parole(x.titolo)].filter((p) => parole(y.titolo).has(p) && !a.has(p) && !b.has(p) && !TIPO_LUOGO.has(p) && !nomeComune(x.comune).has(p) && !/^(\d+|..|dell|dall|nell|sull|all)$/.test(p));
+  if (giorno(x.inizio).endsWith('-12-31') && uguali.includes('capodanno')) return true;
+  return uguali.length >= 2 && uguali.some((p) => !POCO_UTILI.has(p));
+}
+
 /** true se i due eventi (oggetti con titolo, comune, inizio, luogo) sono lo stesso evento. */
 export function stessoEvento(x, y) {
-  if (x.comune === y.comune && stessoMinutoEPosto(x, y)) return true;
+  if (x.comune === y.comune && (stessoMinutoEPosto(x, y) || (giorno(x.inizio) === giorno(y.inizio) && stessaPiazza(x, y)))) return true;
   if (x.comune !== y.comune || giorno(x.inizio) !== giorno(y.inizio) || !titoliSimili(x.titolo, y.titolo) || orariDiversi(x, y)) return false;
   if (luoghiCompatibili(x.luogo, y.luogo, x.comune)) return true;
   // Luoghi scritti in modo diverso (una via e un teatro) ma stesso minuto e almeno 3 parole uguali nel titolo: è lo stesso evento.
