@@ -836631,5 +836631,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-28",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "piccolini-in-biblioteca-rinviato-al-9-gennaio-2027-albino",
+    "titolo": "Piccolini in biblioteca - RINVIATO AL 9 gennaio 2027",
+    "categoria": "bambini",
+    "inizio": "2027-01-09",
+    "fine": null,
+    "luogo": "Biblioteca",
+    "indirizzo": "Albino",
+    "cap": null,
+    "comune": "016004",
+    "frazione": null,
+    "lat": 45.75835,
+    "lon": 9.82223,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività di ascolto e di gioco con libri e altri materiali creativi per bambini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Albino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.albino.bg.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-dello-sportivo-15-gennaio-2027-albino",
+    "titolo": "Festa dello sportivo 15 gennaio 2027",
+    "categoria": "concerto",
+    "inizio": "2027-01-15T20:30",
+    "fine": "2027-01-15T23:59",
+    "luogo": "Auditorium Benvenuto e Mario Cuminetti",
+    "indirizzo": "Viale Aldo Moro, 2/4, 24021 Albino BG, Italia",
+    "cap": null,
+    "comune": "016004",
+    "frazione": null,
+    "lat": 45.75835,
+    "lon": 9.82223,
+    "coordinateApprossimate": true,
+    "descrizione": "Galà sportivo con la partecipazione di tutta la cittadinanza.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Albino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.albino.bg.it/it/eventi/festa-dello-sportivo-15-gennaio-2027",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
   }
 ]
