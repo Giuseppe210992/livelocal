@@ -836284,5 +836284,632 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-28",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-biglietto-per-natale-monza",
+    "titolo": "Un biglietto per Natale",
+    "categoria": "bambini",
+    "inizio": "2026-12-30T17:30",
+    "fine": null,
+    "luogo": "Biblioteca Triante «Aldo Juretic»",
+    "indirizzo": "Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura di una storia natalizia e dei messaggi lasciati dai bambini nella cassetta postale dedicata. Evento per famiglie, con ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/eventi/insieme-a-natale-2026-i-luoghi-2520507",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "centro-invernale-montecchio-maggiore",
+    "titolo": "Centro invernale",
+    "categoria": "bambini",
+    "inizio": "2026-12-28T08:00",
+    "fine": "2026-12-31T12:30",
+    "luogo": "Museo civico G. Zannato",
+    "indirizzo": "Piazza Marconi Guglielmo, 17",
+    "cap": null,
+    "comune": "024061",
+    "frazione": null,
+    "lat": 45.51305,
+    "lon": 11.40765,
+    "coordinateApprossimate": true,
+    "descrizione": "Centro invernale per bambini dai 6 agli 11 anni. Scopri le collezioni del Museo Zannato e il territorio circostante.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Montecchio Maggiore",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/centro-invernale",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-triangolo-quadrato-roma",
+    "titolo": "Un triangolo quadrato",
+    "categoria": "teatro",
+    "inizio": "2027-01-27T21:00",
+    "fine": "2027-01-28T21:00",
+    "luogo": "Teatro Petrolini",
+    "indirizzo": "Via Rubattino, 5 (zona Testaccio)",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia che narra di una coppia in crisi, un suocero petulante e una cena tra amici che si trasforma in una serie di situazioni comiche. Con la partecipazione di Anita Pusceddu, Laura Antonini, Clelia Liguori e altri. Regia di Cesare Cesarini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Teatro Petrolini",
+    "fonti": [
+      {
+        "nome": "Teatro Petrolini",
+        "tipo": "ufficiale",
+        "url": "https://www.teatropetrolini.it/event/un-triangolo-quadrato",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "una-coppia-e-scoppiata-roma",
+    "titolo": "Una coppia è scoppiata",
+    "categoria": "teatro",
+    "inizio": "2027-01-29T21:00",
+    "fine": "2027-01-31T18:00",
+    "luogo": "Teatro Petrolini",
+    "indirizzo": "Via Rubattino, 5 (zona Testaccio)",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale che affronta il tema di una coppia in crisi, con una trama che si sviluppa in più serate. L'evento è organizzato dall'Associazione Culturale Teatro Petrolini e richiede la tessera associativa per l'accesso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Teatro Petrolini",
+    "fonti": [
+      {
+        "nome": "Teatro Petrolini",
+        "tipo": "ufficiale",
+        "url": "https://www.teatropetrolini.it/event/una-coppia-e-scoppiata",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-auditorium-2026-2027-roma-28-12",
+    "titolo": "Natale Auditorium 2026/2027",
+    "categoria": "concerto",
+    "inizio": "2026-12-28T20:00",
+    "fine": null,
+    "luogo": "Sala Petrassi",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Max Gazzè presenta \"L’ornamento delle cose secondarie\", un concerto di pop/rock.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "roma-gospel-festival-2026-roma-28-12",
+    "titolo": "Roma Gospel Festival 2026",
+    "categoria": "concerto",
+    "inizio": "2026-12-28T20:00",
+    "fine": null,
+    "luogo": "Sala Sinopoli",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Arthur Gremillion & Friends Community Choir si esibisce con venti elementi, tra cui diciassette cantanti e tre musicisti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/event/arthur-gremillion-friends-community-choir-3",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ops-rassegna-di-circo-contemporaneo-2026-2027-roma-28-12",
+    "titolo": "OPS! Rassegna di Circo contemporaneo 2026/2027",
+    "categoria": "mostra",
+    "inizio": "2026-12-28T20:00",
+    "fine": null,
+    "luogo": "Teatro Studio Borgna",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Giacomo Costantini presenta \"La vertigine del desiderio\" e segue \"Time to loop\" della compagnia internazionale di acrobati Duo Kaos.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/event/dittico-circense-la-vertigine-del-desiderio-e-time-to-loop-3",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-auditorium-2026-2027-roma-29-12",
+    "titolo": "Natale Auditorium 2026/2027",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T20:00",
+    "fine": null,
+    "luogo": "Sala Petrassi",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Sala Petrassi, Roma, 29/12. Max Gazzè presenta \"L’ornamento delle cose secondarie\", un concerto di pop/rock.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "roma-gospel-festival-2026-roma-29-12",
+    "titolo": "Roma Gospel Festival 2026",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T20:00",
+    "fine": null,
+    "luogo": "Sala Sinopoli",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Vincent Bohanan & The Victorious Army si esibiscono con ventisei elementi: ventitré voci, pianoforte, basso e batteria.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/event/vincent-bohanan-the-victorious-army",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ops-rassegna-di-circo-contemporaneo-2026-2027-roma-29-12",
+    "titolo": "OPS! Rassegna di Circo contemporaneo 2026/2027",
+    "categoria": "mostra",
+    "inizio": "2026-12-29T20:00",
+    "fine": null,
+    "luogo": "Teatro Studio Borgna",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Luca Terranova e Giacomo Costantini presentano \"Ricordati\", uno spettacolo di magia contemporanea.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/event/ricordati",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "christmas-express-a-cervia-e-milano-marittima-cervia",
+    "titolo": "Christmas Express a Cervia e Milano Marittima",
+    "categoria": "sport",
+    "inizio": "2026-12-05T09:00",
+    "fine": "2027-01-06T18:00",
+    "luogo": "Cervia",
+    "indirizzo": "Cervia",
+    "cap": null,
+    "comune": "039007",
+    "frazione": null,
+    "lat": 44.25125,
+    "lon": 12.315,
+    "coordinateApprossimate": true,
+    "descrizione": "Servizio di navetta fra il centro di Cervia (stazione Polo Sud) e quello di Milano Marittima (stazione Polo Nord).",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Turismo Cervia",
+        "tipo": "ufficiale",
+        "url": "https://www.turismo.comunecervia.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "eventi-di-natale-al-musa-cervia",
+    "titolo": "Eventi di Natale al Musa",
+    "categoria": "mostra",
+    "inizio": "2026-12-13T10:00",
+    "fine": "2027-01-06T18:00",
+    "luogo": "Cervia",
+    "indirizzo": "Cervia",
+    "cap": null,
+    "comune": "039007",
+    "frazione": null,
+    "lat": 44.25125,
+    "lon": 12.315,
+    "coordinateApprossimate": true,
+    "descrizione": "Un programma intenso di appuntamenti al Musa: laboratori, letture, visite guidate, incontri.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Turismo Cervia",
+        "tipo": "ufficiale",
+        "url": "https://www.turismo.comunecervia.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-di-danza-ancona",
+    "titolo": "Spettacolo di danza",
+    "categoria": "teatro",
+    "inizio": "2026-12-29T20:30",
+    "fine": "2026-12-29T22:30",
+    "luogo": "Teatro delle Muse",
+    "indirizzo": "Ancona",
+    "cap": null,
+    "comune": "042002",
+    "frazione": null,
+    "lat": 43.57276,
+    "lon": 13.49201,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza del programma Marche Teatro 2026/2027. Teatro delle Muse, Ancona: 29 dicembre 2026.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ancona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ancona.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "melzo-e-natale-2026-la-regina-dei-ghiacci-il-musical-melzo",
+    "titolo": "Melzo è Natale 2026 - La Regina dei Ghiacci Il Musical",
+    "categoria": "concerto",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-06",
+    "luogo": "Melzo",
+    "indirizzo": "P.zza Vittorio Emanuele II n. 1, 20066, Melzo (MI)",
+    "cap": null,
+    "comune": "015142",
+    "frazione": null,
+    "lat": 45.4983,
+    "lon": 9.42537,
+    "coordinateApprossimate": true,
+    "descrizione": "Un programma di eventi, cultura e solidarietà per vivere la magia delle feste in città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Melzo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.melzo.mi.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "perche-il-goldoni-e-goldoni-under-livorno",
+    "titolo": "Perché il Goldoni è Goldoni UNDER...",
+    "categoria": "teatro",
+    "inizio": "2027-02-05",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Perché il Goldoni è Goldoni UNDER. Teatro Goldoni, Livorno: 5 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli/?ts=eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "take-it-voices-albino",
+    "titolo": "Take It Voices",
+    "categoria": "concerto",
+    "inizio": "2027-01-04T20:30",
+    "fine": "2027-01-04T23:00",
+    "luogo": "Auditorium Comunale \"Benvenuto e Mario Cuminetti\"",
+    "indirizzo": "Viale Aldo Moro, 2/4, 24021 Albino",
+    "cap": null,
+    "comune": "016004",
+    "frazione": null,
+    "lat": 45.75835,
+    "lon": 9.82223,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica soul e black music a cura dell'associazione Federica Albergoni ONLUS, nell'ambito della rassegna musicale natalizia del Comune di Albino. L'appuntamento è rivolto a tutta la cittadinanza, con ingresso gratuito fino ad esaurimento dei 300 posti disponibili presso l'Auditorium comunale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Federica Albergoni ONLUS",
+    "fonti": [
+      {
+        "nome": "Comune di Albino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.albino.bg.it/it/eventi/take-it-voices",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ensemble-strumentale-i-fiati-di-milano-albino",
+    "titolo": "Ensemble Strumentale \"I Fiati di Milano\"",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T16:30",
+    "fine": "2027-01-09T18:30",
+    "luogo": "Chiesa San Bartolomeo",
+    "indirizzo": "Via Vittorio Veneto, 34, 24021 Albino",
+    "cap": null,
+    "comune": "016004",
+    "frazione": null,
+    "lat": 45.75835,
+    "lon": 9.82223,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell'Ensemble Strumentale 'I Fiati di Milano' nell'ambito della Rassegna Musicale e Organistica Natalizia. Il Comune di Albino, insieme al M.O. Donato Giupponi, invita la cittadinanza al concerto nella Chiesa di San Bartolomeo, con ingresso libero fino ad esaurimento posti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Albino - M.O. Donato Giupponi",
+    "fonti": [
+      {
+        "nome": "Comune di Albino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.albino.bg.it/it/eventi/ensemble-strumentale-i-fiati-di-milano",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luci-d-inverno-2026-calenzano",
+    "titolo": "Luci d'Inverno 2026",
+    "categoria": "concerto",
+    "inizio": "2026-12-28",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Vittorio Veneto",
+    "indirizzo": "Piazza Vittorio Veneto 12",
+    "cap": null,
+    "comune": "048005",
+    "frazione": null,
+    "lat": 43.90118,
+    "lon": 11.19418,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival di Natale con vari eventi, spettacoli e concerti. La magia delle feste arriva a CiviCa! Vieni a viverla insieme a tante storie e canzoni!",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Calenzano",
+    "fonti": [
+      {
+        "nome": "Comune di Calenzano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calenzano.fi.it/it/events",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "asola-oktoberfest-street-food-asola",
+    "titolo": "Asola Oktoberfest Street Food",
+    "categoria": "sagra",
+    "inizio": "2027-10-16",
+    "fine": null,
+    "luogo": "Palazzo Municipale",
+    "indirizzo": "Asola",
+    "cap": null,
+    "comune": "020002",
+    "frazione": null,
+    "lat": 45.21937,
+    "lon": 10.43,
+    "coordinateApprossimate": true,
+    "descrizione": "Musica, chiacchiere e momenti di svago accompagneranno l’intero weekend, creando un ambiente accogliente e coinvolgente dove trascorrere piacevoli giornate all’insegna del divertimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Asola",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.asola.mn.it/vivere-il-comune/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
   }
 ]
