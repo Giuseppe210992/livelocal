@@ -9022,13 +9022,13 @@
     "categoria": "mostra",
     "inizio": "2026-10-09",
     "luogo": "Palazzo Esposizioni Roma",
-    "indirizzo": "Via Nazionale",
+    "indirizzo": "Via Nazionale 194",
     "comune": "058091",
     "frazione": null,
     "lat": 41.899526,
     "lon": 12.490193,
     "coordinateApprossimate": false,
-    "descrizione": "La serie completa di 110 ritratti con cui il fotografo Richard Avedon raccontò tra il 1979 e il 1984 persone non celebri dell'Ovest americano, dai braccianti ai minatori ai giostrai. L'ingresso alla mostra è da via Milano 9a. Visite guidate il sabato alle 16, la domenica e nei festivi alle 11. Aperto da martedì a domenica dalle 10 alle 20 (ingresso fino a un'ora prima), lunedì chiuso.",
+    "descrizione": "La serie completa di 110 ritratti con cui il fotografo Richard Avedon raccontò tra il 1979 e il 1984 persone non celebri dell'Ovest americano, dai braccianti ai minatori ai giostrai. Si entra da via Nazionale 194. Visite guidate il sabato alle 16, la domenica e nei festivi alle 11. Aperto da martedì a domenica dalle 10 alle 20 (ingresso fino a un'ora prima), lunedì chiuso.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -9040,8 +9040,14 @@
       {
         "nome": "Palazzo Esposizioni Roma",
         "tipo": "organizzatore",
-        "url": "https://www.palazzoesposizioniroma.it/",
-        "consultata": "2026-11-03"
+        "url": "https://www.palazzoesposizioniroma.it/mostra/richard-avedon-in-the-american-west-1979-1984",
+        "consultata": "2026-12-28"
+      },
+      {
+        "nome": "FotoNerd",
+        "tipo": "stampa",
+        "url": "https://fotonerd.it/mostra-richard-avedon-roma-2026-2027",
+        "consultata": "2026-12-28"
       }
     ],
     "inserito": "2026-11-03",
@@ -84777,7 +84783,7 @@
   },
   {
     "slug": "mostra-i-treni-della-felicita-roma-2026-12-09",
-    "titolo": "Mostra fotografica «I treni della felicità» a Carpi",
+    "titolo": "«I treni della felicità a Carpi», mostra fotografica",
     "categoria": "mostra",
     "inizio": "2026-12-09",
     "fine": "2027-01-15",
@@ -84789,7 +84795,7 @@
     "lat": 41.88539,
     "lon": 12.46072,
     "coordinateApprossimate": true,
-    "descrizione": "Mostra fotografica sui treni della felicità che portarono bambini in Emilia, a cura di ANPI. Inaugurazione alle 16 del 9 dicembre, visitabile dal lunedì al venerdì con ingresso gratuito.",
+    "descrizione": "Mostra fotografica di Tiziana Mazelli e Anna Righi Bellotti, a cura di ANPI, sui treni della felicità che nel dopoguerra portarono bambini a Carpi, in Emilia. Visitabile dal lunedì al venerdì dalle 9.30 alle 19.30, con ingresso gratuito.",
     "prezzo": {
       "tipo": "gratuito"
     },
@@ -84800,7 +84806,7 @@
         "nome": "Biblioteche di Roma - Eventi a Casa della Memoria e della Storia",
         "tipo": "ufficiale",
         "url": "https://www.bibliotechediroma.it/opac/news/eventi-a-casa-della-memoria-e-della-storia/30410",
-        "consultata": "2026-11-06"
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -792220,7 +792226,7 @@
     "lat": 41.88539,
     "lon": 12.46072,
     "coordinateApprossimate": true,
-    "descrizione": "Opera musical con Federica De Ruggi, Andrea Ortis e Floriana Monici, regia di Andrea Ortis. In repliche dal 17 al 21 marzo 2027 al Teatro Brancaccio.",
+    "descrizione": "Opera musical con Federica De Riggi, Andrea Ortis e Floriana Monici, regia di Andrea Ortis. In repliche dal 17 al 21 marzo 2027 al Teatro Brancaccio.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -792231,7 +792237,7 @@
         "nome": "Teatro Brancaccio",
         "tipo": "organizzatore",
         "url": "https://www.teatrobrancaccio.it/",
-        "consultata": "2026-12-27"
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -813240,7 +813246,7 @@
     "lat": 45.46841,
     "lon": 9.17304,
     "coordinateApprossimate": true,
-    "descrizione": "Lo spettacolo teatrale Il Piccolo Principe è basato sul celebre romanzo di Antoine de Saint-Exupéry. Lo spettacolo include repliche speciali per il Natale.",
+    "descrizione": "Lo spettacolo dal romanzo di Antoine de Saint-Exupéry, con la regia di Chiara Noschese e Cristian Ruiz protagonista. Non va in scena tutti i giorni: le prossime repliche sono il 30 dicembre alle 15.30 e poi alle 11 il 2, 3, 6, 9, 10 e 16 gennaio.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -813248,10 +813254,16 @@
     "organizzatore": "Teatro Nazionale",
     "fonti": [
       {
+        "nome": "Teatro Nazionale – scheda dello spettacolo",
+        "tipo": "organizzatore",
+        "url": "https://teatronazionale.it/produzione/il-piccolo-principe",
+        "consultata": "2026-12-28"
+      },
+      {
         "nome": "Teatro Nazionale Milano",
         "tipo": "organizzatore",
         "url": "https://teatronazionale.it/stagione-2026-2027",
-        "consultata": "2026-12-27"
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -813478,7 +813490,7 @@
     "lat": 45.46841,
     "lon": 9.17304,
     "coordinateApprossimate": true,
-    "descrizione": "Amélie – Il Musical è un adattamento teatrale del film di Jean-Pierre Jeunet, con musiche e liriche di Daniel Messé.",
+    "descrizione": "Amélie – Il Musical è un adattamento teatrale del film di Jean-Pierre Jeunet, con musiche di Daniel Messé e liriche di Messé e Nathan Tysen.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -813489,7 +813501,7 @@
         "nome": "Teatro Nazionale Milano",
         "tipo": "organizzatore",
         "url": "https://teatronazionale.it/stagione-2026-2027",
-        "consultata": "2026-12-27"
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -815397,7 +815409,7 @@
     "titolo": "Son io cosa vostra?",
     "categoria": "teatro",
     "inizio": "2027-01-23T20:00",
-    "fine": "2027-01-23T23:59",
+    "fine": null,
     "luogo": "Piccolo Teatro Iqbal Masih",
     "indirizzo": "via Vitruvio 342",
     "cap": null,
@@ -815417,7 +815429,7 @@
         "nome": "Ricerca «teatro spettacoli Formia gennaio 2027 in scen»",
         "tipo": "aggregatore",
         "url": "https://eventi-italiani.it/eventi/teatro/stagione-teatrale-piccolo-teatro-iqbal-masih-formia",
-        "consultata": "2026-12-27"
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -815439,18 +815451,30 @@
     "lat": 45.07184,
     "lon": 7.67802,
     "coordinateApprossimate": true,
-    "descrizione": "Serata gratuita di musica dal vivo all'Inalpi Arena con Ditonellapiaga, Emma e Ema Stokholma. Il concerto include un dj set e un conto alla rovescia per festeggiare Capodanno. L'accesso è gratuito ma richiede prenotazione.",
+    "descrizione": "«La Prima Notte del '27»: concerto di Ditonellapiaga ed Emma e dj set di Ema Stokholma, con Serena Bongiovanni a condurre. Porte dalle 19.30, si comincia alle 21.30 e si va avanti fino all'1.30. L'ingresso è gratuito ma serve il biglietto prenotato online, con 5 euro di cauzione restituiti a chi partecipa; l'ultima tornata di posti è stata aperta il 23 dicembre.",
     "prezzo": {
       "tipo": "gratuito"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Città di Torino",
     "fonti": [
+      {
+        "nome": "TorinoClick (Città di Torino)",
+        "tipo": "ufficiale",
+        "url": "https://torinoclick.it/cultura/capodanno-della-citta-di-torino-dalla-grande-festa-allinalpi-arena-alla-musica-classica-del-teatro-regio",
+        "consultata": "2026-12-28"
+      },
       {
         "nome": "Ricerca «concerti Torino dicembre 2026 gennaio 2027 da»",
         "tipo": "aggregatore",
         "url": "https://www.guidatorino.com/eventi/torino/concerti",
-        "consultata": "2026-12-27"
+        "consultata": "2026-12-28"
+      },
+      {
+        "nome": "All Music Italia",
+        "tipo": "stampa",
+        "url": "https://allmusicitalia.it/news/capodanno-torino-2027-inalpi-arena-prenotazione.html",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -815671,19 +815695,31 @@
     "lat": 45.07184,
     "lon": 7.67802,
     "coordinateApprossimate": true,
-    "descrizione": "Il tradizionale concerto di Capodanno al Teatro Regio di Torino, intitolato 'Pechino, Parigi, Torino, 120 anni di storia, velocità e innovazione'. L'evento propone un programma sinfonico con ingresso a 5 euro.",
+    "descrizione": "Biglietti esauriti (annuncio dell'organizzatore del 23 dicembre): il concerto si può seguire in diretta su Sky Classica (canale 121) e su +Classica. Si intitola «Pechino – Parigi – Torino, 120 anni di storia, velocità e innovazione»: l'Orchestra del Teatro Regio diretta da Vanessa Benelli Mosell, con il soprano Lidia Fridman e il tenore Leonardo Cortellazzi, esegue pagine da Gershwin a Puccini, Verdi, Rota, Beethoven e Lehár.",
     "prezzo": {
       "tipo": "euro",
       "importo": 5
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Fondazione per la Cultura Torino",
     "fonti": [
+      {
+        "nome": "Fondazione per la Cultura Torino",
+        "tipo": "organizzatore",
+        "url": "https://fpct.it/pechino-parigi-torino-il-1-gennaio-il-concerto-di-capodanno-al-teatro-regio",
+        "consultata": "2026-12-28"
+      },
       {
         "nome": "Ricerca «concerti Torino dicembre 2026 gennaio 2027 da»",
         "tipo": "aggregatore",
         "url": "https://www.guidatorino.com/eventi/torino/concerti",
-        "consultata": "2026-12-27"
+        "consultata": "2026-12-28"
+      },
+      {
+        "nome": "All Music Italia",
+        "tipo": "stampa",
+        "url": "https://allmusicitalia.it/news/capodanno-torino-2027-inalpi-arena-prenotazione.html",
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
@@ -816570,7 +816606,7 @@
     "lat": 45.07184,
     "lon": 7.67802,
     "coordinateApprossimate": true,
-    "descrizione": "Una rappresentazione del classico di Charles Dickens, con regia di Claudia Martore e Claudio Dughera, che porta in scena la storia di Ebenezer Scrooge.",
+    "descrizione": "Il classico di Charles Dickens con la storia di Ebenezer Scrooge, regia di Claudia Martore e Claudio Dughera, dai 5 anni. Repliche alle 17.30 in Sala piccola dal 27 al 31 dicembre e il 2 e 3 gennaio; il 1° gennaio non è in calendario.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -816581,7 +816617,7 @@
         "nome": "Ricerca «eventi gratuiti Torino domenica 27 venerdì 1 »",
         "tipo": "aggregatore",
         "url": "https://portaleventi.it/evento/oltre-i-venti-a-torino",
-        "consultata": "2026-12-27"
+        "consultata": "2026-12-28"
       }
     ],
     "stato": "pubblicato",
