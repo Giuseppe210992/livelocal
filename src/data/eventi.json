@@ -833953,5 +833953,799 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-28",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-natale-invincibile-peschiera-borromeo",
+    "titolo": "Villaggio di Natale – Invincibile",
+    "categoria": "teatro",
+    "inizio": "2026-12-29",
+    "fine": null,
+    "luogo": "Villaggio di Natale",
+    "indirizzo": "Peschiera Borromeo",
+    "cap": null,
+    "comune": "015171",
+    "frazione": null,
+    "lat": 45.4423,
+    "lon": 9.30349,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento \"Invincibile\" all'interno del Villaggio di Natale di Peschiera Borromeo, parte delle proposte festive natalizie del Comune.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Peschiera Borromeo",
+    "fonti": [
+      {
+        "nome": "Città di Peschiera Borromeo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.peschieraborromeo.mi.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-natale-princess-party-show-peschiera-borromeo",
+    "titolo": "Villaggio di Natale – Princess Party Show",
+    "categoria": "bambini",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Villaggio di Natale",
+    "indirizzo": "Peschiera Borromeo",
+    "cap": null,
+    "comune": "015171",
+    "frazione": null,
+    "lat": 45.4423,
+    "lon": 9.30349,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo \"Princess Party Show\" nel Villaggio di Natale di Peschiera Borromeo, parte delle proposte festive natalizie del Comune.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Peschiera Borromeo",
+    "fonti": [
+      {
+        "nome": "Città di Peschiera Borromeo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.peschieraborromeo.mi.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-natale-cantiamo-il-natale-con-i-bambini-peschiera-borromeo",
+    "titolo": "Villaggio di Natale – Cantiamo il Natale con i bambini",
+    "categoria": "bambini",
+    "inizio": "2027-01-04",
+    "fine": null,
+    "luogo": "Villaggio di Natale",
+    "indirizzo": "Peschiera Borromeo",
+    "cap": null,
+    "comune": "015171",
+    "frazione": null,
+    "lat": 45.4423,
+    "lon": 9.30349,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività corale e musicale \"Cantiamo il Natale\" rivolta ai bambini, organizzata nel Villaggio di Natale di Peschiera Borromeo nell'ambito delle proposte festive natalizie del Comune.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Peschiera Borromeo",
+    "fonti": [
+      {
+        "nome": "Città di Peschiera Borromeo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.peschieraborromeo.mi.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-natale-aspettando-la-befana-peschiera-borromeo",
+    "titolo": "Villaggio di Natale – Aspettando la Befana",
+    "categoria": "bambini",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Villaggio di Natale",
+    "indirizzo": "Peschiera Borromeo",
+    "cap": null,
+    "comune": "015171",
+    "frazione": null,
+    "lat": 45.4423,
+    "lon": 9.30349,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento \"Aspettando la Befana\" nel Villaggio di Natale di Peschiera Borromeo, parte delle proposte festive natalizie del Comune in attesa dell'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Peschiera Borromeo",
+    "fonti": [
+      {
+        "nome": "Città di Peschiera Borromeo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.peschieraborromeo.mi.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-natale-festeggiamo-la-befana-peschiera-borromeo",
+    "titolo": "Villaggio di Natale – Festeggiamo la Befana",
+    "categoria": "bambini",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Villaggio di Natale",
+    "indirizzo": "Peschiera Borromeo",
+    "cap": null,
+    "comune": "015171",
+    "frazione": null,
+    "lat": 45.4423,
+    "lon": 9.30349,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione della Befana nel Villaggio di Natale di Peschiera Borromeo, ultimo appuntamento della serie di proposte festive natalizie del Comune.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Peschiera Borromeo",
+    "fonti": [
+      {
+        "nome": "Città di Peschiera Borromeo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.peschieraborromeo.mi.it/it/eventi",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bo-yz-n-the-hood-bologna",
+    "titolo": "(BO)yz N The Hood",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-02-27",
+    "luogo": "Biblioteca Salaborsa, Sala della Musica",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra fotografica alla Biblioteca Salaborsa, nella Sala della Musica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cantata-dei-pastori-napoli-30-12",
+    "titolo": "Cantata dei Pastori",
+    "categoria": "concerto",
+    "inizio": "2026-12-30",
+    "fine": null,
+    "luogo": "Teatro Trianon Viviani, Napoli",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "La Cantata dei Pastori, opera musicale di Peppe Barra, sarà eseguita al Teatro Trianon Viviani. L'evento, inserito nella programmazione invernale, prevede l'esecuzione di brani corali e strumentali dedicati alla tradizione natalizia. Il pubblico potrà assistere a una performance di alta qualità in un contesto storico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cantata-dei-pastori-napoli-03-01",
+    "titolo": "Cantata dei Pastori",
+    "categoria": "concerto",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Teatro Trianon Viviani, Napoli",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Trianon Viviani, Napoli, Napoli, 03/01. La Cantata dei Pastori, opera musicale di Peppe Barra, sarà eseguita al Teatro Trianon Viviani. L'evento, inserito nella programmazione invernale, prevede l'esecuzione di brani corali e strumentali dedicati alla tradizione natalizia. Il pubblico potrà assistere a una performance di alta qualità in un contesto storico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "simon-boccanegra-aperiopera-piacenza",
+    "titolo": "Simon Boccanegra | #AperiOpera",
+    "categoria": "conferenza",
+    "inizio": "2027-03-31T18:00",
+    "fine": "2027-03-31T19:30",
+    "luogo": "Foyer del Teatro Municipale",
+    "indirizzo": "Piacenza",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione dell'opera Simon Boccanegra a cura degli studenti del Liceo Respighi. L'incontro fa parte della rassegna #AperiOpera 26/27 ed è aperto al pubblico con ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatri Piacenza",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatri Piacenza",
+        "tipo": "ufficiale",
+        "url": "https://teatripiacenza.it/calendario",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "prima-di-andare-in-scena-simon-boccanegra-piacenza",
+    "titolo": "Prima di andare in scena | Simon Boccanegra",
+    "categoria": "conferenza",
+    "inizio": "2027-03-21T11:00",
+    "fine": null,
+    "luogo": "Ridotto del Teatro Municipale",
+    "indirizzo": "Piacenza",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro aperto al pubblico dedicato alla presentazione dell'opera Simon Boccanegra. L'evento fa parte della rassegna Prima di andare in scena 26/27 e l'ingresso è libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatri Piacenza",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatri Piacenza",
+        "tipo": "ufficiale",
+        "url": "https://teatripiacenza.it/evento/prima-di-andare-in-scena-la-cenerentola",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aperitivo-in-jazz-brescia",
+    "titolo": "Aperitivo in Jazz",
+    "categoria": "concerto",
+    "inizio": "2027-01-22T18:00",
+    "fine": "2027-01-22T21:00",
+    "luogo": "Caffè del Teatro Grande",
+    "indirizzo": "Brescia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento di musica jazz in formato aperitivo, ospitato nel Caffè del Teatro Grande. La serata combina una performance musicale jazz con la cornice informale del caffè del teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Grande di Brescia",
+    "fonti": [
+      {
+        "nome": "Teatro Grande di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://teatrogrande.it/it/calendario",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "set-2026-roma",
+    "titolo": "Set 2026",
+    "categoria": "teatro",
+    "inizio": "2026-09-01",
+    "fine": "2027-09-30",
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Programma di spettacoli in lingua originale e tradotta, presentato al Teatro Manzoni. La stagione copre l'intero anno, offrendo una varietà di proposte artistiche per tutti i gusti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "manzoni-idee-roma",
+    "titolo": "Manzoni idee",
+    "categoria": "teatro",
+    "inizio": "2026-09-19",
+    "fine": "2027-03-07",
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "via Monte Zebio 14",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Serie di incontri e rappresentazioni ispirate alle opere di Alessandro Manzoni, organizzata dal Teatro Manzoni. Gli eventi si svolgono nella sede centrale e sono rivolti a un pubblico ampio, dagli appassionati di letteratura a chi ama il teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Manzoni",
+        "tipo": "ufficiale",
+        "url": "https://teatromanzoniroma.it/programma",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luca-barbarossa-pepita-live-club-roma-03-01",
+    "titolo": "Luca Barbarossa – “Pepita Live Club”",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T20:00",
+    "fine": null,
+    "luogo": "Teatro Studio Borgna",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione dal vivo dell'album “Pepita e la rivoluzione”, caratterizzato da undici tracce registrate completamente in analogico. Il Teatro Studio Borgna si trasforma in un 'Pepita Live Club' per accogliere il cantautore e gli artisti che hanno collaborato al disco.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 40
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/event/luca-barbarossa-pepita-live-club-2",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "signora-beethoven-livorno",
+    "titolo": "Signora Beethoven",
+    "categoria": "concerto",
+    "inizio": "2027-01-25",
+    "fine": null,
+    "luogo": "La Goldonetta",
+    "indirizzo": "Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro musicale nell'ambito del progetto Classica con Gusto di Carlo Palese in collaborazione con Menicagli Pianoforti, dedicato alla figura femminile nella musica di Beethoven. Si tiene a La Goldonetta a Livorno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Carlo Palese / Menicagli Pianoforti",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "amor-che-move-il-sole-livorno",
+    "titolo": "Amor che move il sole",
+    "categoria": "concerto",
+    "inizio": "2027-02-13",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto sinfonico «Amor che move il sole» in programma nella stagione sinfonica al Teatro Goldoni di Livorno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "filippo-caccamo-livorno",
+    "titolo": "Filippo Caccamo",
+    "categoria": "concerto",
+    "inizio": "2027-02-06",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo con Filippo Caccamo in programma al Teatro Goldoni di Livorno, nell'ambito della sezione eventi della stagione 2026-27.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "roberta-bruzzone-livorno",
+    "titolo": "Roberta Bruzzone",
+    "categoria": "teatro",
+    "inizio": "2027-02-07",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo con Roberta Bruzzone al Teatro Goldoni di Livorno, nella sezione eventi della stagione 2026-27.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "massimo-ranieri-livorno",
+    "titolo": "Massimo Ranieri",
+    "categoria": "teatro",
+    "inizio": "2027-02-09",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo con Massimo Ranieri al Teatro Goldoni di Livorno, nella sezione eventi della stagione 2026-27.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "conversazioni-musicali-il-desiderio-della-liberta-citta-sant-angelo",
+    "titolo": "Conversazioni Musicali: Il desiderio della libertà",
+    "categoria": "concerto",
+    "inizio": "2027-01-10T18:00",
+    "fine": "2027-01-10T20:00",
+    "luogo": "Territorio di Città Sant'Angelo",
+    "indirizzo": "Città Sant'Angelo, Pe, Italia",
+    "cap": null,
+    "comune": "068012",
+    "frazione": null,
+    "lat": 42.51207,
+    "lon": 14.06146,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di conversazioni musicali dedicate all'ascolto e all'approfondimento della musica classica. Il tema della serata è 'Il desiderio della libertà'. L'evento si svolge in varie location del territorio comunale. Costo del biglietto 15 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Città Sant'Angelo",
+        "tipo": "organizzatore",
+        "url": "https://visitcittasantangelo.it/evento",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "citta-sant-angelo-music-festival-l-histoire-de-babar-la-boite-a-joujou-citta-sant-angelo",
+    "titolo": "Città Sant’Angelo Music Festival: L’histoire de Babar / La boîte à joujoux",
+    "categoria": "concerto",
+    "inizio": "2027-01-31T18:00",
+    "fine": "2027-01-31T19:30",
+    "luogo": "Teatro Comunale",
+    "indirizzo": "Piazza IV Novembre, Città Sant'Angelo, PE, Italia",
+    "cap": null,
+    "comune": "068012",
+    "frazione": null,
+    "lat": 42.51207,
+    "lon": 14.06146,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di teatro musicale con musiche di Poulenc e Debussy. Include le opere 'L’histoire de Babar' e 'La boîte à joujoux'. Rappresentazione dedicata a bambini e famiglie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città Sant’Angelo Music Festival",
+    "fonti": [
+      {
+        "nome": "Visit Città Sant'Angelo",
+        "tipo": "organizzatore",
+        "url": "https://visitcittasantangelo.it/evento/citta-santangelo-music-festival-2026-2027-2",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "citta-sant-angelo-music-festival-concerto-sinfonico-citta-sant-angelo",
+    "titolo": "Città Sant’Angelo Music Festival: Concerto sinfonico",
+    "categoria": "concerto",
+    "inizio": "2027-03-14T18:00",
+    "fine": "2027-03-14T19:30",
+    "luogo": "Teatro Comunale",
+    "indirizzo": "Piazza IV Novembre, Città Sant'Angelo, PE, Italia",
+    "cap": null,
+    "comune": "068012",
+    "frazione": null,
+    "lat": 42.51207,
+    "lon": 14.06146,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto sinfonico con la Parsifal Fantasy di Iain Farrington e musica di Richard Wagner. Parte della stagione 2026/2027 del festival cittadino di musica classica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città Sant’Angelo Music Festival",
+    "fonti": [
+      {
+        "nome": "Visit Città Sant'Angelo",
+        "tipo": "organizzatore",
+        "url": "https://visitcittasantangelo.it/evento/citta-santangelo-music-festival-2026-2027-3",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "citta-sant-angelo-music-festival-concerto-da-camera-citta-sant-angelo",
+    "titolo": "Città Sant’Angelo Music Festival: Concerto da camera",
+    "categoria": "concerto",
+    "inizio": "2027-04-18T18:00",
+    "fine": "2027-04-18T19:30",
+    "luogo": "Teatro Comunale",
+    "indirizzo": "Piazza IV Novembre, Città Sant'Angelo, PE, Italia",
+    "cap": null,
+    "comune": "068012",
+    "frazione": null,
+    "lat": 42.51207,
+    "lon": 14.06146,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto per pianoforte solo e duetto con esecuzione della Sinfonia n. 5 di Liszt e della Sonata n. 17 'La tempesta' di Beethoven. Appuntamento nella stagione concertistica cittadina.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città Sant’Angelo Music Festival",
+    "fonti": [
+      {
+        "nome": "Visit Città Sant'Angelo",
+        "tipo": "organizzatore",
+        "url": "https://visitcittasantangelo.it/evento/citta-santangelo-music-festival-2026-2027-4",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "domenicalmuseo-ai-musei-civici-pistoia-03-01",
+    "titolo": "#domenicalmuseo ai Musei Civici",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-03",
+    "fine": "2027-12-05",
+    "luogo": "Musei Civici di Pistoia",
+    "indirizzo": "Pistoia",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa del Ministero della Cultura che prevede l'ingresso gratuito nei musei ogni prima domenica del mese. I Musei Civici, inclusi il Museo Civico d’arte antica, lo Spedale del Ceppo e Palazzo Fabroni, saranno aperti gratuitamente per l'occasione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ministero della Cultura",
+    "fonti": [
+      {
+        "nome": "Visit Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitpistoia.eu/evento/domenicalmuseo-ai-musei-civici-2027",
+        "consultata": "2026-12-28"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-28",
+    "inseritoDa": "consegna"
   }
 ]
