@@ -74,7 +74,7 @@ jobs:
         run: |
           set -o pipefail
           node scripts/estrai-eventi-ia.mjs --arricchisci 90 ${{ inputs.prova && '--prova' || '' }} | tee descrizioni.txt
-      - name: Ricontrolla le descrizioni già online (nomi e numeri che la fonte non scrive)
+      - name: Ricontrolla le descrizioni già online (solo elenco, non modifica nulla)
         continue-on-error: true
         env:
           BUDGET_MINUTI: '15'

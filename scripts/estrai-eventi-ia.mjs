@@ -158,6 +158,9 @@ async function scaricaPdf(url) {
 
 function decodifica(s) {
   return s.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    // lettere accentate e punteggiatura scritte per nome («Adri&aacute;n», «l&rsquo;aereo»): senza, i nomi sembrano assenti dalla pagina
+    .replace(/&([a-z])(grave|acute|uml|tilde|circ|cedil);/gi, (_, l, a) => (l + { grave: '\u0300', acute: '\u0301', uml: '\u0308', tilde: '\u0303', circ: '\u0302', cedil: '\u0327' }[a.toLowerCase()]).normalize('NFC'))
+    .replace(/&(rsquo|lsquo|ldquo|rdquo|laquo|raquo|ndash|mdash|hellip|euro|deg);/g, (_, n) => ({ rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', laquo: '«', raquo: '»', ndash: '–', mdash: '—', hellip: '…', euro: '€', deg: '°' })[n])
     .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n))).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
 }
 function htmlInTesto(html) {
@@ -971,43 +974,50 @@ if (args.includes('--arricchisci')) {
 }
 
 // ---- Modalità --verifica: ripassa le descrizioni già online (prima le città scelte), senza chiedere niente al modello ----
-// Riapre la pagina della fonte e toglie le frasi con nomi o numeri che lì non ci sono. Se la pagina non parla più dell'evento non si tocca nulla.
+// Riapre TUTTE le fonti e segnala le frasi con nomi o numeri che lì non ci sono. Di norma SOLO ELENCA: le modifiche si salvano con --applica,
+// dopo averle lette (alla prima prova, 28/12/2026, tanti falsi allarmi: elenchi generici, locandine in PDF, fatti noti come l'autore di un libro).
+// Se una fonte non si può leggere (social, PDF, pagina che non risponde) non si segnala nulla: i fatti possono venire da lì.
 const fileVerificati = 'ricerca/descrizioni-verificate.json';
+const NON_APRIBILE = /instagram\.com|facebook\.com|t\.me|\.pdf($|\?)/i;
 async function verificaDescrizioni(quanti) {
   const fatti = existsSync(fileVerificati) ? JSON.parse(readFileSync(fileVerificati, 'utf8')) : {};
   const scelte = new Set(JSON.parse(readFileSync('src/data/citta-scelte.json', 'utf8')).citta.map((c) => c.codice));
   const attivi = new Set(eventiEsistenti.filter((e) => String(e.fine || e.inizio).slice(0, 10) >= OGGI).map((e) => e.slug));
   for (const k of Object.keys(fatti)) if (!attivi.has(k)) delete fatti[k];
   const nomiComuni = new Map(JSON.parse(readFileSync('src/data/territorio.json', 'utf8')).comuni.map((c) => [c.codiceIstat, c.nome]));
-  const coda = eventiEsistenti.filter((e) => e.stato === 'pubblicato' && attivi.has(e.slug) && !fatti[e.slug] && !/instagram\.com|facebook\.com|t\.me|\.pdf$/i.test(e.fonti[0].url))
+  const coda = eventiEsistenti.filter((e) => e.stato === 'pubblicato' && attivi.has(e.slug) && !fatti[e.slug] && !e.fonti.some((f) => NON_APRIBILE.test(f.url)))
     .sort((a, b) => scelte.has(b.comune) - scelte.has(a.comune) || a.inizio.localeCompare(b.inizio)).slice(0, quanti);
   const cache = new Map();
   const prendi = (u) => { if (!cache.has(u)) cache.set(u, pausa(500).then(() => scarica(u))); return cache.get(u); };
-  const conta = { ok: 0, corrette: 0, 'pagina non letta': 0, 'pagina senza l\'evento': 0 };
+  const applica = args.includes('--applica');
+  const conta = { ok: 0, 'da controllare': 0, 'pagina non letta': 0, 'pagina senza l\'evento': 0 };
   let i = 0;
   await Promise.all(Array.from({ length: Math.max(CONCORRENZA, 6) }, async () => {
     while (i < coda.length && Date.now() - INIZIO < BUDGET_MS) {
       const e = coda[i++];
-      const s = await prendi(e.fonti[0].url).catch((err) => ({ errore: String(err.message ?? err) }));
-      if (s.errore) { conta['pagina non letta']++; fatti[e.slug] = 'non letta'; continue; }
-      const testo = htmlInTesto(s.html), tn = norm(testo), pt = paroleTitolo(e.titolo);
+      const pagine = [];
+      for (const f of e.fonti) pagine.push(await prendi(f.url).catch((err) => ({ errore: String(err.message ?? err) })));
+      if (pagine.some((s) => s.errore)) { conta['pagina non letta']++; fatti[e.slug] = 'non letta'; continue; }
+      const testi = pagine.map((s) => htmlInTesto(s.html));
+      const testo = testi.join('\n'), tn = norm(testo), pt = paroleTitolo(e.titolo);
       if (!pt.length || pt.filter((p) => tn.includes(p)).length / pt.length < 0.7) { conta['pagina senza l\'evento']++; fatti[e.slug] = 'assente'; continue; }
-      const v = soloFattiDellaPagina(e.descrizione, testo, { ...e, comune: nomiComuni.get(e.comune) }, affinita(e.titolo, e.fonti[0].url) < 0.6 && testo.length > 6000);
+      const v = soloFattiDellaPagina(e.descrizione, testo, { ...e, comune: nomiComuni.get(e.comune) }, e.fonti.every((f) => affinita(e.titolo, f.url) < 0.6) && testo.length > 6000);
       fatti[e.slug] = v.tolte.length ? 'corretta' : 'ok';
       if (!v.tolte.length) { conta.ok++; continue; }
-      conta.corrette++;
+      conta['da controllare']++;
       console.log(`### ${e.titolo.slice(0, 80)} | ${nomiComuni.get(e.comune)} | ${e.fonti[0].url}`);
       for (const x of v.tolte) console.log(`   via: ${x.frase.slice(0, 220)}\n        non nella pagina: ${x.motivo}`);
       const d = (x) => `${x.slice(8, 10)}/${x.slice(5, 7)}/${x.slice(0, 4)}`;
       let nuova = v.testo;
       if (nuova.length < 60) nuova = `${nuova ? nuova + ' ' : ''}${e.luogo}, ${nomiComuni.get(e.comune)}, ${d(e.inizio)}: il programma completo è sulla pagina della fonte.`;
-      if (!eventiEsistenti.some((x) => x !== e && x.descrizione === nuova)) e.descrizione = nuova; else e.descrizione = `${nuova} ${e.titolo}.`;
+      if (!applica) fatti[e.slug] = 'da controllare';
+      else if (!eventiEsistenti.some((x) => x !== e && x.descrizione === nuova)) e.descrizione = nuova; else e.descrizione = `${nuova} ${e.titolo}.`;
     }
   }));
   console.log(`Descrizioni ricontrollate: ${JSON.stringify(conta)} su ${coda.length}.`);
   if (prova) return;
   const originale = readFileSync('src/data/eventi.json', 'utf8');
-  if (conta.corrette) writeFileSync('src/data/eventi.json', JSON.stringify(eventiEsistenti, null, originale.startsWith('[\n  {\n') ? 2 : undefined) + (originale.endsWith('\n') ? '\n' : ''));
+  if (applica && conta['da controllare']) writeFileSync('src/data/eventi.json', JSON.stringify(eventiEsistenti, null, originale.startsWith('[\n  {\n') ? 2 : undefined) + (originale.endsWith('\n') ? '\n' : ''));
   writeFileSync(fileVerificati, JSON.stringify(fatti, null, 0) + '\n');
 }
 if (args.includes('--verifica')) {
