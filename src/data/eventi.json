@@ -838070,5 +838070,269 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-28",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "xyz-carte-alla-citta-bologna",
+    "titolo": "XYZ. Carte alla città",
+    "categoria": "teatro",
+    "inizio": "2026-12-28",
+    "fine": "2026-12-29",
+    "luogo": "Teatri di Vita - Parco Pierangelo Bertoli",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Uno spettacolo teatrale proposto all'interno della programmazione dei Teatri di Vita presso il Parco Pierangelo Bertoli. L'evento offre al pubblico cittadino momenti di riflessione e spettacolo dal vivo attraverso linguaggi scenici contemporanei.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatri di Vita",
+    "fonti": [
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ancona-che-brilla-2026-ancona-03-01",
+    "titolo": "Ancona Che Brilla 2026",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-03T10:00",
+    "fine": null,
+    "luogo": "Ancona",
+    "indirizzo": "Ancona",
+    "cap": null,
+    "comune": "042002",
+    "frazione": null,
+    "lat": 43.57276,
+    "lon": 13.49201,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia di Ancona Che Brilla 2026. Evento di Ancona. Ancona, Ancona: 3 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ancona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ancona.it/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "inaugurazione-mostra-toto-melzo",
+    "titolo": "Inaugurazione Mostra Totò",
+    "categoria": "mostra",
+    "inizio": "2027-01-16T15:30",
+    "fine": "2027-01-16T18:00",
+    "luogo": "Biblioteca Vittorio Sereni Melzo, Via Agnese Pasta 43",
+    "indirizzo": "Via Agnese Pasta 43, 20066 Melzo MI",
+    "cap": null,
+    "comune": "015142",
+    "frazione": null,
+    "lat": 45.4983,
+    "lon": 9.42537,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata alla filosofia comica di Totò con cimeli, libri, spartiti, foto e oggetti personali. Inaugurazione con letture e partecipazione di critici e artisti. Esposizione di rare opere e omaggi speciali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "UTL Università del Tempo Libero di Melzo",
+    "fonti": [
+      {
+        "nome": "Comune di Melzo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.melzo.mi.it/it/eventi/la-filosofia-comica-di-toto-mostra-in-biblioteca",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-toto-dal-16-gennaio-al-27-febbraio-melzo",
+    "titolo": "Mostra Totò: Dal 16 Gennaio al 27 Febbraio",
+    "categoria": "mostra",
+    "inizio": "2027-01-16",
+    "fine": "2027-02-27",
+    "luogo": "Biblioteca Vittorio Sereni Melzo, Via Agnese Pasta 43",
+    "indirizzo": "Via Agnese Pasta 43, 20066 Melzo MI",
+    "cap": null,
+    "comune": "015142",
+    "frazione": null,
+    "lat": 45.4983,
+    "lon": 9.42537,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra permanente sulla filosofia comica di Totò con cimeli, libri, spartiti, foto e oggetti personali. Esposizione di opere rare e documenti storici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "UTL Università del Tempo Libero di Melzo",
+    "fonti": [
+      {
+        "nome": "Comune di Melzo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.melzo.mi.it/it/eventi/la-filosofia-comica-di-toto-mostra-in-biblioteca",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luci-d-inverno-2026-calenzano-04-01",
+    "titolo": "Luci d'Inverno 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-04",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Vittorio Veneto",
+    "indirizzo": "Piazza Vittorio Veneto 12",
+    "cap": null,
+    "comune": "048005",
+    "frazione": null,
+    "lat": 43.90118,
+    "lon": 11.19418,
+    "coordinateApprossimate": true,
+    "descrizione": "Tombola della Befana. Piazza Vittorio Veneto, Calenzano: dal 4 gennaio 2027 al 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Calenzano",
+    "fonti": [
+      {
+        "nome": "Comune di Calenzano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calenzano.fi.it/it/events",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "t-immagini-stagione-teatrale-2026-2027-calenzano",
+    "titolo": "T'IMMAGINI - Stagione teatrale 2026/2027",
+    "categoria": "teatro",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Vittorio Veneto",
+    "indirizzo": "Piazza Vittorio Veneto 12",
+    "cap": null,
+    "comune": "048005",
+    "frazione": null,
+    "lat": 43.90118,
+    "lon": 11.19418,
+    "coordinateApprossimate": true,
+    "descrizione": "FUORI STAGIONE - REVIVAL - GRAND SOIRÉE. Piazza Vittorio Veneto, Calenzano: dal 31 dicembre 2026 al 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Calenzano",
+    "fonti": [
+      {
+        "nome": "Comune di Calenzano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calenzano.fi.it/it/events",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "t-immagini-stagione-teatrale-2026-2027-calenzano-05-01",
+    "titolo": "T'IMMAGINI - Stagione teatrale 2026/2027",
+    "categoria": "teatro",
+    "inizio": "2027-01-05",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Vittorio Veneto",
+    "indirizzo": "Piazza Vittorio Veneto 12",
+    "cap": null,
+    "comune": "048005",
+    "frazione": null,
+    "lat": 43.90118,
+    "lon": 11.19418,
+    "coordinateApprossimate": true,
+    "descrizione": "VOLETE SAPERE PERCHE’ VALE LA PENA VIVERE?. Piazza Vittorio Veneto, Calenzano: dal 5 gennaio 2027 al 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Calenzano",
+    "fonti": [
+      {
+        "nome": "Comune di Calenzano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calenzano.fi.it/it/events",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "t-immagini-stagione-teatrale-2026-2027-calenzano-06-01",
+    "titolo": "T'IMMAGINI - Stagione teatrale 2026/2027",
+    "categoria": "teatro",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Piazza Vittorio Veneto",
+    "indirizzo": "Piazza Vittorio Veneto 12",
+    "cap": null,
+    "comune": "048005",
+    "frazione": null,
+    "lat": 43.90118,
+    "lon": 11.19418,
+    "coordinateApprossimate": true,
+    "descrizione": "VOLETE SAPERE PERCHE’ VALE LA PENA VIVERE?. Piazza Vittorio Veneto, Calenzano: 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Calenzano",
+    "fonti": [
+      {
+        "nome": "Comune di Calenzano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calenzano.fi.it/it/events",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
