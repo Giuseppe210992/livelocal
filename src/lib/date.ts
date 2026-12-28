@@ -84,10 +84,13 @@ const orario = (p: Parti) => `${p.ora}:${due(p.minuti ?? 0)}`;
 const conArticolo = (prep: 'dal' | 'al', giorno: number) =>
   giorno === 8 || giorno === 11 ? `${prep.slice(0, -1)}ll'${giorno}` : `${prep} ${giorno}`;
 
+/** «23:59» come fine è il riempitivo dei calendari per «ora non indicata»: vale il giorno, l'orario non si scrive. */
+export const senzaFineFinta = (fine: string) => (fine.endsWith('T23:59') ? fine.slice(0, 10) : fine);
+
 /** Testo completo, in minuscolo: "venerdì 6 novembre 2026, dalle 19:00 alle 22:00" oppure "dal 7 all'8 novembre 2026". */
 export function quandoEsteso(inizio: string, fine: string | null): string {
   const a = leggi(inizio);
-  const b = fine ? leggi(fine) : null;
+  const b = fine ? leggi(senzaFineFinta(fine)) : null;
   const giornoA = `${giornoSettimana(a)} ${a.giorno} ${MESI[a.mese - 1]} ${a.anno}`;
 
   const stessoGiorno = !b || (a.anno === b.anno && a.mese === b.mese && a.giorno === b.giorno);

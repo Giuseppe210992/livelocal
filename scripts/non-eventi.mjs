@@ -48,6 +48,8 @@ export function pulisciDescrizione(testo) {
 
 /** «00:00» quasi sempre vuol dire «ora non scritta»: si tiene solo la data (anche nella fine, che deve avere lo stesso formato). */
 export function sistemaOrari(inizio, fine) {
+  // «23:59» come fine nello stesso giorno è il riempitivo dei calendari per «fine non indicata».
+  if (fine?.endsWith('T23:59') && fine.slice(0, 10) === inizio?.slice(0, 10)) fine = null;
   if (!inizio?.endsWith('T00:00')) return { inizio, fine };
   return { inizio: inizio.slice(0, 10), fine: fine ? fine.slice(0, 10) : fine };
 }
@@ -68,7 +70,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     const d = pulisciDescrizione(e.descrizione);
     if (d !== e.descrizione && !usate.has(d)) { usate.add(d); e.descrizione = d; testi++; }
     const o = sistemaOrari(e.inizio, e.fine);
-    if (o.inizio !== e.inizio) { console.log(`ora non indicata: ${e.titolo} (${e.inizio})`); e.inizio = o.inizio; if (e.fine) { if (o.fine === o.inizio) e.fine = null; else e.fine = o.fine; } orari++; }
+    if (o.inizio !== e.inizio || (o.fine ?? null) !== (e.fine ?? null)) { console.log(`ora non indicata: ${e.titolo} (${e.inizio})`); e.inizio = o.inizio; if (e.fine) e.fine = o.fine === o.inizio ? null : o.fine; orari++; }
   }
   console.log(`${tolti} non eventi, ${orari} orari finti, ${testi} descrizioni ripulite, ${titoli} titoli in minuscolo.`);
   if (process.argv.includes('--applica') && tolti + orari + testi + titoli > 0) writeFileSync(file, JSON.stringify(eventi, null, testo.startsWith('[\n  {\n') ? 2 : undefined) + (testo.endsWith('\n') ? '\n' : ''));

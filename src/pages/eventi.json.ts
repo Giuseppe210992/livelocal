@@ -1,7 +1,7 @@
 // API aperta: tutti gli eventi pubblicati in formato JSON. Mai contatti privati.
 import type { APIRoute } from 'astro';
 import { eventi, localita } from '../lib/eventi';
-import { isoConFuso } from '../lib/date';
+import { isoConFuso, senzaFineFinta } from '../lib/date';
 import { statoSchema } from '../lib/jsonld';
 import { SITO, urlAssoluto } from '../lib/sito';
 
@@ -18,7 +18,7 @@ export const GET: APIRoute = () => {
       titolo: e.titolo,
       categoria: e.categoriaDati.nome,
       inizio: isoConFuso(e.inizio),
-      fine: e.fine ? isoConFuso(e.fine) : null,
+      fine: e.fine ? isoConFuso(senzaFineFinta(e.fine)) : null,
       stato: e.stato === 'annullato' ? 'annullato' : e.stato === 'rinviato' ? 'rinviato' : e.concluso ? 'concluso' : 'in programma',
       statoSchemaOrg: statoSchema(e),
       dataPrecedente: e.inizioPrecedente ? isoConFuso(e.inizioPrecedente) : null,

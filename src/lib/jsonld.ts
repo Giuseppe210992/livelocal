@@ -3,7 +3,7 @@
 
 import type { Evento } from './eventi';
 import { capEvento } from './eventi';
-import { isoConFuso, haOrario } from './date';
+import { isoConFuso, haOrario, senzaFineFinta } from './date';
 import { SITO, urlAssoluto } from './sito';
 
 const STATO_SCHEMA = {
@@ -38,7 +38,7 @@ export function jsonLdEvento(e: Evento) {
     startDate: isoConFuso(e.inizio),
     // Fine: quella indicata; se l'evento è di un solo giorno senza orario finisce lo stesso giorno.
     // Con un orario di inizio e nessuna fine non si inventa nulla.
-    ...(e.fine ? { endDate: isoConFuso(e.fine) } : !haOrario(e.inizio) ? { endDate: isoConFuso(e.inizio) } : {}),
+    ...(e.fine ? { endDate: isoConFuso(senzaFineFinta(e.fine)) } : !haOrario(e.inizio) ? { endDate: isoConFuso(e.inizio) } : {}),
     eventStatus: statoSchema(e),
     ...(e.inizioPrecedente ? { previousStartDate: isoConFuso(e.inizioPrecedente) } : {}),
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
