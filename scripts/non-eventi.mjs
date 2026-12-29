@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
-export const NON_EVENTO = /guida completa|^comunicato stampa|^conferenza stampa|^parcheggi|consiglio (comunale|provinciale|metropolitano)|^abbonament|^(avviso|bando|ordinanza|allerta|graduatoria|manifestazione di interesse|gift card|buono regalo)\b|chiusura (degli |della |delle )?(uffici|biblioteca|biblioteche|museo|scuole|strade)|^orari[o]? (di |delle |degli |festiv|apertura)|^calendario eventi( \d{4})?$|corso di formazione insegnanti|raccolta differenziata/i;
+export const NON_EVENTO = /guida completa|^comunicato stampa|^conferenza stampa|^parcheggi|consiglio (comunale|provinciale|metropolitano)|^abbonament|^(avviso|bando|ordinanza|allerta|graduatoria|manifestazione di interesse|gift card|buono regalo)\b|chiusura (degli |della |delle )?(uffici|biblioteca|biblioteche|museo|scuole|strade)|^orari[o]? (di |delle |degli |festiv|apertura)|^calendario eventi( \d{4})?$|corso di formazione insegnanti|variazion[ei] (di |dell['’])?orari|da oggi biglietti|biglietti online$|\b\d+ eventi (gratuiti|da non perdere|imperdibili)\b|raccolta differenziata/i;
 
 // Corsi a lezioni, menù, orari di un locale e serate per guardare la partita al pub: non sono eventi a cui andare un giorno preciso (27/12/2026).
 export const NON_EVENTO_BIS = /^men[uù] |^mostr[ae] (presso|di palazzo)\b|^(tutti gli|gli) eventi\b|tutti gli eventi$|^musei aperti\b|^spettacoli musicali e dal vivo$|^corso (di|ci|base|per|d')\b|\baperto dalle\b|^champions night\b|avvio laboratorio|^laboratorio settimanale/i;
@@ -37,7 +37,7 @@ export function sistemaTitolo(titolo, comune, ...testi) {
 }
 
 // Frasi in cui il modello parla della pagina invece che dell'evento («La pagina non riporta altri dettagli», «l'orario non è indicato nella fonte»).
-const META = /\b(la pagina|la fonte|il testo|il post|la locandina|la scheda) (non )?(riporta|specifica|indica|fornisce|menziona|dice|contiene|elenca)\b|\b(non (sono|è|vengono|viene) (stat[oiae] )?(indicat|fornit|specificat|riportat|precisat)[oiae]|non indicat[oiae] nella (fonte|pagina)|dettagli (aggiuntivi|specifici) non)\b|^nota:/i;
+const META = /\b(la pagina|la fonte|il testo|il post|la locandina|la scheda) (non )?(riporta|specifica|indica|fornisce|menziona|dice|contiene|elenca)\b|\b(non (sono|è|vengono|viene) (stat[oiae] )?(indicat|fornit|specificat|riportat|precisat)[oiae]|non indicat[oiae] nella (fonte|pagina)|dettagli (aggiuntivi|specifici) non)\b|^nota:|\boffre (?:ai visitatori |al pubblico )?un['’]esperienza\b|\bun evento (?:musicale |culturale )?unico\b/i;
 /** Toglie quelle frasi; se resterebbe troppo poco si tiene il testo com'è. */
 export function pulisciDescrizione(testo) {
   const t = String(testo ?? '').trim();

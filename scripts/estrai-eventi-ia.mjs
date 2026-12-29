@@ -49,8 +49,6 @@ const MODELLI = (process.env.FREELLMAPI_MODEL || 'gpt-oss-120b,agnes-2.5-flash,q
 const spazio = (modello, limite) => (modello.startsWith('agnes-2.5') ? limite + 6000 : limite);
 // Sulle pagine lunghe ragionava fino a finire lo spazio o i 60 secondi del router (2 volte su 12 nella prova del 26/12): si chiede di ragionare poco.
 const ragiona = (modello) => (modello.startsWith('agnes-2.5') ? { reasoning_effort: 'low' } : {});
-// Dopo un «troppo occupato» si aspetta solo se si riprova lo stesso modello: se si passa a un altro, l'attesa non serve.
-const attesa429 = (tentativo) => (tentativo < MODELLI.length ? 1500 : 15000);
 const MODELLO = MODELLI[0];
 const UA = 'LiveLocalBot/1.0 (+https://livelocal.roomandrelax.it)';
 const MAX_TESTO = 22000;      // caratteri della pagina principale mandati al modello
@@ -239,19 +237,30 @@ ${testo}`;
 
 // accetta: facoltativo. Se la risposta non lo convince (es. nessun evento da un programma pieno di date) si prova il modello successivo;
 // se nessuno fa meglio vale l'ultima risposta ricevuta.
+// Quote gratuite (29/12/2026): quando un modello risponde «troppe richieste» non lo si interroga di nuovo a ogni pagina. Pausa di 2 minuti, che raddoppia
+// fino a 40 se continua; per il resto si passa subito al modello dopo. Prima ogni pagina bussava a tutti gli esauriti: centinaia di richieste a vuoto al giorno.
+const inPausa = new Map(); // modello → { fino, volte }
+const usoModelli = {};     // modello → risposte buone, per il resoconto
+const segnaEsaurito = (m) => { const v = (inPausa.get(m)?.volte ?? 0) + 1; inPausa.set(m, { volte: v, fino: Date.now() + Math.min(40, 2 ** v) * 60000 }); };
+function modelliPronti() {
+  const pronti = MODELLI.filter((m) => m === 'auto' || (inPausa.get(m)?.fino ?? 0) <= Date.now());
+  return pronti.length ? pronti : MODELLI.slice(-1);
+}
 async function chiediAlModello(prompt, limite = 6000, accetta = () => true) {
+  const inOrdine = modelliPronti();
   let riserva = null;
   if (simula) return JSON.parse(readFileSync(simula, 'utf8'));
   if (!CHIAVE) throw new Error('manca FREELLMAPI_KEY');
-  for (let tentativo = 1; tentativo <= MODELLI.length + 1; tentativo++) {
-    const modello = MODELLI[Math.min(tentativo - 1, MODELLI.length - 1)]; // a ogni nuovo tentativo si passa al modello successivo
+  for (let tentativo = 1; tentativo <= inOrdine.length + 1; tentativo++) {
+    const modello = inOrdine[Math.min(tentativo - 1, inOrdine.length - 1)]; // a ogni nuovo tentativo si passa al modello successivo
     const corpo = { model: modello, ...ragiona(modello), temperature: 0, max_tokens: spazio(modello, limite), messages: [{ role: 'system', content: 'Sei un assistente che estrae dati strutturati. Rispondi solo con JSON.' }, { role: 'user', content: prompt }], response_format: { type: 'json_object' } };
-    if (tentativo === MODELLI.length + 1) delete corpo.response_format;
+    if (tentativo === inOrdine.length + 1) delete corpo.response_format;
     let r;
     try { r = await fetch(`${BASE}/chat/completions`, { method: 'POST', headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${CHIAVE}` }, body: JSON.stringify(corpo), signal: AbortSignal.timeout(90000) }); }
     catch { await pausa(5000); continue; }
-    if (r.status === 429 || r.status >= 500 || r.status === 403) { await pausa(r.status === 429 ? attesa429(tentativo) : 3000); continue; }
-    if (!r.ok) { if ((r.status === 400 || r.status === 413) && tentativo <= MODELLI.length) continue; throw new Error(`modello: HTTP ${r.status}`); }
+    if (r.status === 429 && modello !== 'auto') segnaEsaurito(modello);
+    if (r.status === 429 || r.status >= 500 || r.status === 403) { await pausa(r.status === 429 ? (tentativo < inOrdine.length ? 500 : 15000) : 3000); continue; }
+    if (!r.ok) { if ((r.status === 400 || r.status === 413) && tentativo <= inOrdine.length) continue; throw new Error(`modello: HTTP ${r.status}`); }
     const j = await r.json();
     let t = (j.choices?.[0]?.message?.content ?? '').trim().replace(/^```(?:json)?\s*/i, '').replace(/\s*```$/, '');
     const a = t.indexOf('{'), b = t.lastIndexOf('}');
@@ -259,6 +268,9 @@ async function chiediAlModello(prompt, limite = 6000, accetta = () => true) {
     try {
       const risposta = JSON.parse(t.slice(a, b + 1));
       risposta.modello = modello;
+      inPausa.delete(modello);
+      const vero = `${modello}${modello === 'auto' && j.model ? ` (${String(j.model).split('/').pop()})` : ''}`;
+      usoModelli[vero] = (usoModelli[vero] ?? 0) + 1;
       if (accetta(risposta)) return risposta;
       riserva = risposta;
     } catch { continue; }
@@ -739,6 +751,29 @@ async function cercaSocial(query, { giorni = 0, pagina = 0, domini = 'facebook.c
   }
   return { errore: 'ricerca non raggiungibile', risultati: [] };
 }
+/** Data di pubblicazione di un post Instagram: è scritta dentro il codice dell'indirizzo (nessuna richiesta di rete). null se non si ricava. */
+export function dataPostInstagram(url) {
+  const m = String(url).match(/instagram\.com\/(?:[\w.]+\/)?(?:p|reel|tv)\/([\w-]{11})(?:[/?#]|$)/);
+  if (!m) return null;
+  let n = 0n;
+  for (const c of m[1]) n = n * 64n + BigInt('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'.indexOf(c));
+  const d = new Date(Number((n >> 23n) + 1314220021721n));
+  return d.getTime() > Date.parse('2012-01-01') && d.getTime() < Date.now() + 864e5 * 2 ? d.toISOString().slice(0, 10) : null;
+}
+/** Post da non usare: vecchi di oltre 230 giorni (edizione dell'anno prima), pagina iniziale di un gruppo (non è un post), profilo di una persona. */
+function postDaSaltare(url) {
+  const d = dataPostInstagram(url);
+  return (d && (Date.now() - Date.parse(d)) / 864e5 > 230) || /facebook\.com\/groups\/[^/]+\/?(\?.*)?$/i.test(url) || profiloPersonale(url);
+}
+/** Il comune scritto dal modello deve comparire nel post o nel nome della pagina («cittadicorato»): i modelli deboli a volte lo indovinano. */
+function comuneNelPost(comune, testo, url) {
+  const parole = (x) => ` ${norm(x).replace(/[^a-z0-9]+/g, ' ').trim()} `, unite = (x) => norm(x).replace(/[^a-z0-9]/g, '');
+  let u = url; try { u = decodeURIComponent(url); } catch { /* indirizzo com'è */ }
+  const c = String(comune).split('/')[0];
+  if (parole(testo).includes(parole(c)) || parole(u).includes(parole(c))) return true;
+  const unito = unite(c);
+  return new RegExp(`(comune|citta|proloco|biblioteca|teatro|museo|parrocchia|visit|eventi)(di|d|a)?${unito}|#${unito}`).test(norm(`${testo} ${u}`).replace(/[^a-z0-9#]/g, '')) || (unito.length >= 6 && unite(u).includes(unito));
+}
 /** L'indice mostra anche post di anni passati («6 gennaio» del 2025). Si tiene un testo solo se la data è di sicuro dei prossimi mesi:
  *  c'è l'anno scritto e giusto, oppure giorno della settimana e data combaciano con il calendario che viene, oppure il post è di poche settimane fa. */
 export function postAttuale(testo, dataPost = '') {
@@ -788,7 +823,7 @@ async function preparaSocialPerData(maxQuery) {
     if (r.errore) { console.log(`  «${x.q}»: ${r.errore}`); if (r.fermo || r.limite) break; continue; }
     for (const y of r.risultati) {
       const url = normUrl(y.url), k = impronta(url), testo = `${y.titolo}\n${y.testo}`.normalize('NFKC').trim();
-      if (letti[k] || urlNote.has(url) || /\/(login|dialog|sharer|marketplace|watch)\b/.test(url) || profiloPersonale(url)) continue;
+      if (letti[k] || urlNote.has(url) || /\/(login|dialog|sharer|marketplace|watch)\b/.test(url) || postDaSaltare(url)) continue;
       if (testo.length < 60 || !postAttuale(testo, y.data)) { scartati++; continue; }
       letti[k] = OGGI;
       (perGiorno.get(x.iso) ?? perGiorno.set(x.iso, []).get(x.iso)).push({ url, testo: testo.slice(0, 900) });
@@ -819,7 +854,7 @@ async function preparaCorsi(quanti) {
   const MAX = Number(process.env.RICERCA_MAX_QUERY ?? 200);
   const avanti = Number(OGGI.slice(8)) >= 15 ? 1 : 0, m = Number(OGGI.slice(5, 7)) - 1 + avanti; // da metà mese si guarda a quello dopo
   const quando = `${MESI[m % 12]} ${Number(OGGI.slice(0, 4)) + (m > 11 ? 1 : 0)}`;
-  const nuova = (url) => { const k = impronta(url); if (st.letti[k] || note.has(url) || urlNote.has(url) || /\/(login|dialog|sharer|marketplace|watch)\b/.test(url) || profiloPersonale(url)) return false; st.letti[k] = OGGI; return true; };
+  const nuova = (url) => { const k = impronta(url); if (st.letti[k] || note.has(url) || urlNote.has(url) || /\/(login|dialog|sharer|marketplace|watch)\b/.test(url) || postDaSaltare(url)) return false; st.letti[k] = OGGI; return true; };
   const out = []; let fatte = 0, fermo = false;
   const cerca = async (q, o) => {
     if (fermo || fatte >= MAX) return [];
@@ -910,7 +945,7 @@ async function preparaRicerca(quanti) {
         if (r.errore) { console.log(`  ricerca social «${q.slice(0, 50)}…»: ${r.errore}`); if (r.fermo || r.limite) { socialFermo = true; console.log(r.limite ? '  Limite gratuito raggiunto: si riprende al prossimo giro.' : '  Chiave TINYFISH_API_KEY non accettata.'); } continue; }
         for (const x of r.risultati) {
           const url = normUrl(x.url), testo = `${x.titolo}\n${x.testo}`.normalize('NFKC').trim();
-          if (pagine.has(url) || urlNote.has(url) || /\/(login|dialog|marketplace|watch)\b/.test(url) || profiloPersonale(url)) continue;
+          if (pagine.has(url) || urlNote.has(url) || /\/(login|dialog|marketplace|watch)\b/.test(url) || postDaSaltare(url)) continue;
           if (testo.length < 50 || !` ${norm(testo)} `.includes(nomeNorm) || !postAttuale(testo, x.data)) { scartatiSocial++; continue; }
           pagine.set(url, { url, testo: `${testo.slice(0, 900)}${x.data ? `\n[pubblicato: ${x.data}]` : ''}` });
         }
@@ -1264,6 +1299,7 @@ async function lavora(fonteOriginale) {
   let hashNuovo = null, schedeNuove = 0;
   const lettiOra = [];
   const chiudi = () => {
+    if (!riga.esito.startsWith('ok') && riga.esito !== 'invariata') delete riga.hash; // lettura non riuscita: al prossimo giro si rifà
     if (fonte.codiceLocale) {
       const prec = statoLocali[fonte.codiceLocale] ?? {};
       statoLocali[fonte.codiceLocale] = { ultima: OGGI, esito: riga.esito === 'invariata' ? (prec.esito ?? 'nessun-evento') : riga.esito.startsWith('ok') ? (nuovi.length ? 'eventi' : 'nessun-evento') : 'illeggibile', eventi: riga.esito === 'invariata' ? (prec.eventi ?? 0) : nuovi.length, hash: hashNuovo ?? prec.hash };
@@ -1311,7 +1347,8 @@ async function lavora(fonteOriginale) {
     if (fonte.dettagli && !htmlLocale && html) {
       // Città scelte: molte più schede per pagina, saltando quelle già aperte negli ultimi giorni (così ogni giorno si va avanti nell'elenco).
       const link = linkDettaglio(html, urlFinale);
-      const daAprire = fonte.codiceCitta ? link.filter((u) => !statoCitta.letti[u] && !apertiOra.has(u)).slice(0, DETTAGLI_CITTA) : link.slice(0, fonte.codicePortale ? 6 : MAX_DETTAGLI);
+      // Le schede da cui viene già un evento del calendario non si riaprono: l'importazione le scarterebbe come doppioni (29/12/2026: 296 eventi letti, 7 nuovi).
+      const daAprire = fonte.codiceCitta ? link.filter((u) => !statoCitta.letti[u] && !apertiOra.has(u)).slice(0, DETTAGLI_CITTA) : link.filter((u) => !urlNote.has(normUrl(u))).slice(0, fonte.codicePortale ? 6 : MAX_DETTAGLI);
       for (const u of fonte.codiceCitta ? daAprire : []) apertiOra.add(u);
       schedeNuove = daAprire.length;
       for (const link of daAprire) {
@@ -1336,6 +1373,16 @@ async function lavora(fonteOriginale) {
     if (fonte.codiceCitta && !fonte.domanda) {
       hashNuovo = createHash('sha1').update(pagine[0].testo).digest('hex').slice(0, 16);
       if (hashNuovo === fonte.hash && !schedeNuove) { riga.esito = 'invariata'; righe.push(`  =    ${fonte.nome}: invariata e senza schede nuove`); return chiudi(); }
+    }
+    const fonteNota = !fonte.pagineDirette && !telegram && !fonte.pdf && !htmlLocale && !fonte.codiceComune && !fonte.codiceLocale && !fonte.codicePortale && !fonte.codiceCitta ? stato.fonti[fonte.url] : null; // pagine note di ricerca/fonti-automatiche.json
+    if (fonteNota) {
+      hashNuovo = createHash('sha1').update([pagine[0].testo, ...pagine.slice(1).map((p) => p.url)].join('\n')).digest('hex').slice(0, 16);
+      riga.hash = hashNuovo; riga.letta = OGGI;
+      if (fonteNota.hash === hashNuovo && giorniFa(fonteNota.letta) < 7) {
+        riga.letta = fonteNota.letta; riga.falliti = 0; riga.eventi = fonteNota.eventi ?? 0; riga.esito = 'invariata';
+        righe.push(`  =    ${fonte.nome}: invariata (nessuna richiesta al modello)`);
+        return chiudi();
+      }
     }
     if (fonte.codiceComune || fonte.codiceLocale || fonte.codicePortale) {
       const schede = fonte.dettagli && !htmlLocale && html ? linkDettaglio(html, urlFinale).slice(0, MAX_DETTAGLI) : [];
@@ -1396,6 +1443,9 @@ async function lavora(fonteOriginale) {
       if ((fonte.senzaStato || fonte.codiceRicerca) && !motivi.length) {
         const ti = String(e.titolo).trim();
         if (/(\.{3}|…)$/.test(ti) || /(\.{3}|…)$/.test(String(e.luogo).trim())) motivi.push('titolo o luogo tagliato a metà');
+        if (fonte.senzaStato && !fonte.codiceCorsi && !comuneNelPost(e.comune, mappa.get(normUrl(e.fonte_url)) ?? '', e.fonte_url)) motivi.push('il comune non è scritto nel post');
+        if (/\b(della|dello|del|dei|delle|di|con|e|il|la|le|per|al|alla)$/i.test(ti)) motivi.push('titolo tagliato a metà');
+        if (/^(finale \w+|evento (al|allo|alla|presso|spazio) .*|spettacolo teatrale|spettacoli (al|allo) .*|apertura straordinaria|cantata)$/i.test(ti)) motivi.push('titolo generico');
         if (/^(uno? |una |grande )?(spettacolo|concerto|evento|serata( pubblica)?|festa|mostra( visitabile)?|incontro|appuntamento|laboratorio|corso|musica( dal vivo)?|inaugurazione( mostra)?|concerto natalizio|proiezione|lettura)$/i.test(ti)) motivi.push('titolo generico');
       }
       if (scivolate.has(e)) motivi.push('nella pagina quella data è di un altro evento');
@@ -1466,6 +1516,7 @@ for (const r of risultati) { resoconto.push(...r.righe); blocchi.push(...r.nuovi
 if (modalitaCitta) blocchi.sort((a, b) => (pesoBlocco.get(b) ?? 0) - (pesoBlocco.get(a) ?? 0));
 if (saltateTempo) resoconto.push(`  ..   tempo a disposizione finito: ${saltateTempo} pagine saranno lette al prossimo giro`);
 const invariate = risultati.filter((r) => r.righe.some((l) => l.includes('invariata'))).length;
+if (Object.keys(usoModelli).length) resoconto.push(`Modelli che hanno risposto: ${Object.entries(usoModelli).sort((a, b) => b[1] - a[1]).map(([m, n]) => `${m} ${n}`).join(', ')}.${inPausa.size ? ` Esauriti: ${[...inPausa.keys()].join(', ')}.` : ''}`);
 resoconto.push(`Riepilogo: ${risultati.length} pagine lavorate (${invariate} invariate, senza chiamate al modello), ${blocchi.length} eventi superano il controllo.`);
 
 if (prova) {
