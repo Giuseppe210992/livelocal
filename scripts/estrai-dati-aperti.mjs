@@ -110,11 +110,14 @@ export function descrizione(e) {
   for (const f of e.extra ?? []) frasi.push(f);
   return frasi.join(' ').replace(/\s+/g, ' ').slice(0, 690);
 }
+/** Lezioni di benessere a pagamento messe nei calendari turistici: non sono eventi del paese. */
+const LEZIONE = /\b(yoga|pilates|kundalini)\b/i;
 /** Scheda → blocco di testo per l'importatore. null se manca qualcosa di essenziale. */
 export function blocco(e) {
   if (!e || !e.titolo || !e.categoria || !e.comune || !e.luogo || !e.inizio || !e.fonte_url) return null;
   if (e.titolo.length < 4 || !/\p{L}{3}/u.test(e.titolo) || !/\p{L}{3}/u.test(e.luogo)) return null;
   if ((e.fine ?? e.inizio).slice(0, 10) < OGGI || e.inizio.slice(0, 10) > LIMITE) return null;
+  if (LEZIONE.test(e.titolo) && !/festival|raduno|muse[oi]/i.test(e.titolo)) return null;
   const f = (d) => d.replace('T', ' ');
   const righe = {
     titolo: e.titolo.slice(0, 150), categoria: e.categoria, comune: e.comune.nome, provincia: siglaDi(e.comune), luogo: e.luogo.slice(0, 110), indirizzo: e.indirizzo ?? '',
