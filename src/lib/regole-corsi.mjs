@@ -65,5 +65,9 @@ export function temaCorso(titolo, descrizione = '') {
   return cerca(titolo) ?? cerca(String(descrizione).slice(0, 260)) ?? ALTRO_TEMA.slug;
 }
 export const PER_BAMBINI = /\b(bambin\w*|bimb\w*|ragazz\w*|kids|famigli\w*|scuola (primaria|dell'infanzia)|\d{1,2} ?[-–] ?1?\d anni)\b/i;
-/** Fino a quando un corso si mostra: fino all'ultima lezione, oppure per due settimane dalla prima se la fine non è scritta (di solito ci si iscrive ancora). */
-export const visibileFino = (inizio, fine) => (fine ? String(fine).slice(0, 10) : new Date(Date.parse(String(inizio).slice(0, 10)) + 14 * 864e5).toISOString().slice(0, 10));
+/** Stagione in corso («2026/2027»): da agosto quella che comincia, prima quella che finisce. Molti corsi di paese durano tutta la stagione e non hanno una data di inizio vicina. */
+export const stagioneDi = (giorno) => { const a = Number(giorno.slice(0, 4)), m = Number(giorno.slice(5, 7)); return m >= 8 ? `${a}/${a + 1}` : `${a - 1}/${a}`; };
+/** La pagina parla di questa stagione? («2026/2027», «2026-27», «2026 – 2027») */
+export const parlaDellaStagione = (testo, stagione) => { const [a, b] = stagione.split('/'); return new RegExp(`\\b${a}\\s*[/–—-]\\s*(${b}|${b.slice(2)})\\b`).test(String(testo).normalize('NFKC')); };
+/** Fino a quando un corso si mostra: fino all'ultima lezione; fino a maggio se è di stagione; per due settimane dalla prima se la fine non è scritta (di solito ci si iscrive ancora). */
+export const visibileFino = (inizio, fine, stagione) => (stagione ? `${stagione.slice(5)}-05-31` : fine ? String(fine).slice(0, 10) : new Date(Date.parse(String(inizio).slice(0, 10)) + 14 * 864e5).toISOString().slice(0, 10));

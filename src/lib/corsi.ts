@@ -11,6 +11,8 @@ import { tipoCorso, temaCorso, visibileFino, PER_BAMBINI, TEMI_CORSI, ALTRO_TEMA
 
 export interface CorsoGrezzo {
   slug: string; titolo: string; tema: string; inizio: string; fine: string | null; luogo: string; indirizzo: string; comune: string;
+  stagione?: string | null; // «2026/2027»: corso attivo tutta la stagione, senza una data di inizio vicina (in quel caso «inizio» serve solo all'ordine)
+  quando?: string | null;   // giorni e orari in parole: «ogni martedì, 18–20»
   descrizione: string; prezzo: { tipo: TipoPrezzo; importo?: number }; organizzatore: string | null; prenotazione?: string | null; fonti: Fonte[]; stato: 'pubblicato' | 'in-revisione'; inserito: string;
 }
 export interface Corso extends Omit<CorsoGrezzo, 'stato' | 'slug'> {
@@ -31,20 +33,21 @@ function completa(c: Omit<CorsoGrezzo, 'stato'>, extra: { giornata: boolean; per
   if (!c.fonti?.length) throw new Error(`[corsi.json] «${c.titolo}»: serve almeno una fonte`);
   const provinciaDati = provincia(comuneDati.provincia);
   const { slug, ...resto } = c;
-  return { ...resto, id: slug, temaNome: nomeTema.get(c.tema) ?? ALTRO_TEMA.nome, bambini: PER_BAMBINI.test(`${c.titolo} ${c.descrizione}`), iniziato: c.inizio.slice(0, 10) < oggi, comuneDati, provinciaDati, regioneDati: regione(provinciaDati.regione), ...extra };
+  return { ...resto, id: slug, temaNome: nomeTema.get(c.tema) ?? ALTRO_TEMA.nome, bambini: PER_BAMBINI.test(`${c.titolo} ${c.descrizione}`), iniziato: !c.stagione && c.inizio.slice(0, 10) < oggi, comuneDati, provinciaDati, regioneDati: regione(provinciaDati.regione), ...extra };
 }
 
 const daEventi = prossimi().filter((e) => e.stato === 'pubblicato' && tipoCorso(e))
   .map((e) => completa({ slug: e.slug, titolo: e.titolo, tema: temaCorso(e.titolo, e.descrizione), inizio: e.inizio, fine: e.fine, luogo: e.luogo, indirizzo: e.indirizzo, comune: e.comune, descrizione: e.descrizione, prezzo: e.prezzo, organizzatore: e.organizzatore, prenotazione: e.prenotazione, fonti: e.fonti, inserito: e.inserito }, { giornata: tipoCorso(e) === 'laboratorio', percorso: e.percorso }));
-const daCorsi = (grezzi as unknown as CorsoGrezzo[]).filter((c) => c.stato === 'pubblicato' && visibileFino(c.inizio, c.fine) >= oggi).map(({ stato: _, ...c }) => completa(c, { giornata: false, percorso: null }));
+const daCorsi = (grezzi as unknown as CorsoGrezzo[]).filter((c) => c.stato === 'pubblicato' && visibileFino(c.inizio, c.fine, c.stagione) >= oggi).map(({ stato: _, ...c }) => completa(c, { giornata: false, percorso: null }));
 
 // Stesso titolo nello stesso comune = stesso corso con più date: si tiene la prossima.
 const unici = new Map<string, Corso>();
-for (const c of [...daCorsi, ...daEventi].sort((a, b) => Number(a.iniziato) - Number(b.iniziato) || a.inizio.localeCompare(b.inizio))) {
+const ordine = (c: Corso) => (c.stagione ? 1 : c.iniziato ? 2 : 0);
+for (const c of [...daCorsi, ...daEventi].sort((a, b) => ordine(a) - ordine(b) || a.inizio.localeCompare(b.inizio))) {
   const k = `${c.comune}|${semplice(c.titolo)}`;
   if (!unici.has(k)) unici.set(k, c);
 }
-/** Prima quelli che devono iniziare, per data; in fondo quelli già iniziati. */
+/** Prima quelli che devono iniziare, per data; poi quelli di tutta la stagione; in fondo quelli già iniziati. */
 export const corsi: Corso[] = [...unici.values()];
 export const corsiDellaRegione = (r: Regione) => corsi.filter((c) => c.regioneDati.codiceIstat === r.codiceIstat);
 export const corsiDelComune = (c: Comune) => corsi.filter((x) => x.comune === c.codiceIstat);

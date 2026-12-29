@@ -28,7 +28,7 @@ import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { soloFattiDellaPagina } from './fatti-della-pagina.mjs';
 import { profiloPersonale } from './profili.mjs';
-import { TEMI_CORSI } from '../src/lib/regole-corsi.mjs';
+import { TEMI_CORSI, stagioneDi, parlaDellaStagione } from '../src/lib/regole-corsi.mjs';
 
 const args = process.argv.slice(2);
 const opz = (nome) => { const i = args.indexOf(nome); return i >= 0 ? args[i + 1] : null; };
@@ -337,7 +337,7 @@ function dataCoerente(iso, citazione) {
   const numerica = new RegExp(`(?:^|[^0-9])0?${g}[/.-]0?${mese}(?:[^0-9]|$)`).test(c) || c.includes(iso.slice(0, 10));
   return conNome || numerica;
 }
-function controlla(e, mappaTesti, locale = false, corso = false) {
+function controlla(e, mappaTesti, locale = false, corso = false, stagione = false) {
   const motivi = [];
   for (const k of locale || corso ? ['titolo', 'categoria', 'comune', 'luogo', 'inizio', 'descrizione', 'fonte_url', 'citazione_data'] : ['titolo', 'categoria', 'comune', 'luogo', 'inizio', 'descrizione', 'fonte_url', 'citazione_data', 'citazione_luogo']) if (!e[k] || !String(e[k]).trim()) motivi.push('manca ' + k);
   if (motivi.length) return motivi;
@@ -350,16 +350,16 @@ function controlla(e, mappaTesti, locale = false, corso = false) {
   // Per i corsi la frase con il luogo spesso non c'è (è la sede di chi organizza, scritta in fondo alla pagina): basta che il luogo compaia nella pagina, controllo più sotto.
   if (!locale && !corso && !tt.includes(nz(e.citazione_luogo))) motivi.push('citazione del luogo non presente nella pagina');
   const t = norm(testo);
-  if (!dataCoerente(String(e.inizio), e.citazione_data)) motivi.push('la data non coincide con la citazione');
+  if (!stagione && !dataCoerente(String(e.inizio), e.citazione_data)) motivi.push('la data non coincide con la citazione');
   // Se la citazione dice il giorno della settimana («sabato 15 novembre»), deve coincidere con la data scelta (smaschera gli anni sbagliati).
   const GIORNI = ['domenica', 'lunedi', 'martedi', 'mercoledi', 'giovedi', 'venerdi', 'sabato'];
   const cit = norm(e.citazione_data);
   const g = GIORNI.findIndex((x) => new RegExp(`\\b${x}\\b`).test(cit));
-  if (g >= 0 && /^\d{4}-\d{2}-\d{2}/.test(String(e.inizio)) && new Date(String(e.inizio).slice(0, 10) + 'T12:00:00Z').getUTCDay() !== g) motivi.push('il giorno della settimana non coincide con la data');
+  if (!stagione && g >= 0 && /^\d{4}-\d{2}-\d{2}/.test(String(e.inizio)) && new Date(String(e.inizio).slice(0, 10) + 'T12:00:00Z').getUTCDay() !== g) motivi.push('il giorno della settimana non coincide con la data');
   // Post Instagram con la data senza l'anno («26 ottobre - 1 novembre»): l'evento deve cadere vicino alla data del post. Se il modello ha scelto l'anno
   // «più vicino nel futuro» per un evento già passato, la data finirebbe a un anno di distanza dal post: si scarta (17/12/2026).
   const dataPost = testo.match(/\(post del (\d{4}-\d{2}-\d{2})\)/)?.[1];
-  if (dataPost && !/\b20\d{2}\b/.test(e.citazione_data) && /^\d{4}-\d{2}-\d{2}/.test(String(e.inizio))) {
+  if (!stagione && dataPost && !/\b20\d{2}\b/.test(e.citazione_data) && /^\d{4}-\d{2}-\d{2}/.test(String(e.inizio))) {
     const giorni = (new Date(String(e.inizio).slice(0, 10) + 'T12:00:00Z') - new Date(dataPost + 'T12:00:00Z')) / 86400000;
     if (giorni < -3 || giorni > 150) motivi.push('la data (senza anno nel post) è troppo lontana dalla data del post: probabile anno sbagliato');
   }
@@ -841,7 +841,7 @@ async function preparaSocialPerData(maxQuery) {
 // Le pagine normali si aprono solo se il loro robots.txt lo consente; Facebook e Instagram mai: vale il testo che mostra il motore di ricerca.
 const fileCorsiStato = 'ricerca/corsi-stato.json'; // comuni: ultima ricerca; letti: impronte delle pagine già lette (si dimenticano dopo 30 giorni)
 const SOCIAL = /(^|\.)(facebook|instagram|tiktok|x|twitter|threads|youtube|linkedin|pinterest)\.com$/i;
-const HINT_CORSI = 'Scrivi SOLO corsi e laboratori aperti a tutti che si frequentano di persona (yoga, pittura, scrittura, ceramica, ballo, canto, teatro, lingue, computer, cucina, orto…), gratuiti o a pagamento, con la data della prima lezione. In "categoria" scrivi sempre «corso». Il titolo deve dire la materia («Corso di acquerello», «Yoga per principianti»). Nella descrizione metti, se scritti: che cosa si impara, a chi è rivolto, quante lezioni e in che giorni e orari, chi tiene le iscrizioni ed entro quando. Se è di una persona privata lascia "organizzatore" vuoto e non copiare nomi, telefoni, email. In "citazione_data" copia la frase con la data della prima lezione. Se un corso ha più turni o date, scrivilo UNA volta sola con la prossima data. Salta: corsi solo online, formazione per insegnanti o istruttori, formazione professionale o obbligatoria, corsi universitari e scolastici, concorsi, saggi di fine corso, pagine senza una data di inizio.';
+const HINT_CORSI = 'Scrivi SOLO corsi e laboratori aperti a tutti che si frequentano di persona (yoga, pittura, scrittura, ceramica, ballo, canto, teatro, lingue, computer, cucina, orto…), gratuiti o a pagamento, con la data della prima lezione. In "categoria" scrivi sempre «corso». Il titolo deve dire la materia («Corso di acquerello», «Yoga per principianti»). Nella descrizione metti, se scritti: che cosa si impara, a chi è rivolto, quante lezioni e in che giorni e orari, chi tiene le iscrizioni ed entro quando. Se è di una persona privata lascia "organizzatore" vuoto e non copiare nomi, telefoni, email. In "citazione_data" copia la frase con la data della prima lezione. Se un corso ha più turni o date, scrivilo UNA volta sola con la prossima data. Se invece il corso è attivo per tutta la stagione (la pagina scrive l\'anno «2026/2027» o simile) e non c\'è una data di inizio ancora da venire: lascia "inizio" vuoto, aggiungi i campi "stagione" (es. «2026/2027») e "quando" (giorni e orari, es. «ogni martedì, 18–20») e in "citazione_data" copia la frase con l\'anno della stagione. Salta: corsi solo online, formazione per insegnanti o istruttori, formazione professionale o obbligatoria, corsi universitari e scolastici, concorsi, saggi di fine corso, pagine senza una data di inizio.';
 async function preparaCorsi(quanti) {
   if (!TINYFISH_KEY) { console.log('Manca TINYFISH_API_KEY: la ricerca dei corsi non parte.'); return { out: [], stato: null }; }
   const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
@@ -855,6 +855,9 @@ async function preparaCorsi(quanti) {
   const avanti = Number(OGGI.slice(8)) >= 15 ? 1 : 0, m = Number(OGGI.slice(5, 7)) - 1 + avanti; // da metà mese si guarda a quello dopo
   const quando = `${MESI[m % 12]} ${Number(OGGI.slice(0, 4)) + (m > 11 ? 1 : 0)}`;
   const nuova = (url) => { const k = impronta(url); if (st.letti[k] || note.has(url) || urlNote.has(url) || /\/(login|dialog|sharer|marketplace|watch)\b/.test(url) || postDaSaltare(url)) return false; st.letti[k] = OGGI; return true; };
+  const frazioni = existsSync('src/data/frazioni.json') ? Object.fromEntries(Object.entries(JSON.parse(readFileSync('src/data/frazioni.json', 'utf8'))).filter(([, v]) => Array.isArray(v?.frazioni)).map(([k, v]) => [k, v.frazioni.map((f) => f.nome)])) : {};
+  const stagione = stagioneDi(OGGI);
+  const attuale = (testo, data) => postAttuale(testo, data) || parlaDellaStagione(testo, stagione); // data da venire, oppure stagione in corso
   const out = []; let fatte = 0, fermo = false;
   const cerca = async (q, o) => {
     if (fermo || fatte >= MAX) return [];
@@ -868,7 +871,7 @@ async function preparaCorsi(quanti) {
     const pagine = new Map();
     for (const [q, pagina] of [[`Comune biblioteca corso gratuito ${t.cerca} iscrizioni ${quando} prima lezione`, 0], [`Comune biblioteca corso gratuito ${t.cerca} iscrizioni ${quando} prima lezione`, 1], [`Biblioteca comunale corso ${t.cerca} ${quando} posti limitati`, 0], [`associazione corso ${t.cerca} ${quando} iscrizioni aperte inizio`, 0]]) for (const x of await cerca(q, { giorni: 30, pagina })) {
       const url = normUrl(x.url), testo = `${x.titolo}\n${x.testo}`.normalize('NFKC').trim();
-      if (testo.length < 60 || !postAttuale(testo, x.data) || !nuova(url)) continue;
+      if (testo.length < 60 || !attuale(testo, x.data) || !nuova(url)) continue;
       pagine.set(url, { url, testo: testo.slice(0, 900) });
     }
     const tutte = [...pagine.values()];
@@ -882,18 +885,22 @@ async function preparaCorsi(quanti) {
     .sort((a, b) => Number(scelte.has(b.codiceIstat)) - Number(scelte.has(a.codiceIstat)) || Number(!!st.comuni[a.codiceIstat]) - Number(!!st.comuni[b.codiceIstat]) || (abitanti[b.codiceIstat] ?? 0) - (abitanti[a.codiceIstat] ?? 0)).slice(0, quanti);
   for (const c of coda) {
     if (fermo || fatte >= MAX) break;
-    const sigla = siglaDi.get(c.provincia) ?? '', pagine = new Map(), nome = norm(c.nome);
+    const sigla = siglaDi.get(c.provincia) ?? '';
+    // Nei paesi scelti (Golfo) i corsi sono quasi tutti di associazioni e durano la stagione intera: una domanda per tema, con l'anno, anche sulle frazioni («Scauri»).
+    const paese = scelte.has(c.codiceIstat) && (abitanti[c.codiceIstat] ?? 0) < 60000, posti = [c.nome, ...(paese ? (frazioni[c.codiceIstat] ?? []).slice(0, 2) : [])];
+    const perTema = paese ? TEMI_CORSI.flatMap((t, i) => [[`${posti[i % posti.length]} corso ${t.cerca} ${stagione}`, { giorni: 150 }], ...(i % 3 === 0 ? [[`${posti.join(' ')} ${sigla} corsi ${t.cerca} ${stagione} associazione orari`, { domini: '' }]] : [])]) : [];
+    const pagine = new Map(), nomi = posti.map(norm), MAX_APERTE = paese ? 14 : 6;
     let aperte = 0;
-    for (const [q, o] of [[`corsi ${c.nome} ${sigla} ${quando} iscrizioni yoga pittura scrittura ballo lingue`, { domini: '' }], [`${c.nome} biblioteca Comune corso gratuito ${quando} iscrizioni prima lezione`, { domini: '' }], [`${c.nome} ${sigla} corso iscrizioni aperte ${quando} prima lezione`, { giorni: 45 }]]) {
+    for (const [q, o] of [...perTema, [`corsi ${c.nome} ${sigla} ${quando} iscrizioni yoga pittura scrittura ballo lingue`, { domini: '' }], [`${c.nome} biblioteca Comune corso gratuito ${quando} iscrizioni prima lezione`, { domini: '' }], [`${c.nome} ${sigla} corso iscrizioni aperte ${quando} prima lezione`, { giorni: 45 }]]) {
       for (const x of await cerca(q, o)) {
         const url = normUrl(x.url), breve = `${x.titolo}\n${x.testo}`.normalize('NFKC').trim(), host = new URL(url).hostname;
-        if (/\.(pdf|docx?)$/i.test(url) || /(^|\.)(google|bing|wikipedia|subito|amazon|superprof|udemy|coursera)\./i.test(host) || !` ${norm(breve)} `.includes(nome)) continue;
-        if (SOCIAL.test(host)) { if (/(facebook|instagram)\.com$/i.test(host) && breve.length >= 60 && postAttuale(breve, x.data) && nuova(url)) pagine.set(url, { url, testo: breve.slice(0, 900) }); continue; }
-        if (aperte >= 6 || !nuova(url)) continue;
+        if (/\.(pdf|docx?)$/i.test(url) || /(^|\.)(google|bing|wikipedia|subito|amazon|superprof|udemy|coursera)\./i.test(host) || !nomi.some((n) => ` ${norm(breve)} `.includes(n))) continue;
+        if (SOCIAL.test(host)) { if (/(facebook|instagram)\.com$/i.test(host) && breve.length >= 60 && attuale(breve, x.data) && nuova(url)) pagine.set(url, { url, testo: breve.slice(0, 900) }); continue; }
+        if (aperte >= MAX_APERTE || !nuova(url)) continue;
         aperte++;
         const d = await scarica(url); // rispetta il robots.txt del sito
         const testo = d.errore ? '' : htmlInTesto(d.html);
-        if (testo.length > 300 && dateFuture(testo)) pagine.set(url, { url, testo: testo.slice(0, 5000) });
+        if (testo.length > 300 && (dateFuture(testo) || parlaDellaStagione(testo, stagione))) pagine.set(url, { url, testo: testo.slice(0, 5000) });
         await pausa(600);
       }
     }
@@ -1441,7 +1448,11 @@ async function lavora(fonteOriginale) {
       if (fonte.codiceCorsi && !String(e.comune ?? '').trim()) { e.comune = fonte.comuneNome; e.provincia = fonte.sigla; }
       const soloIlPaese = (l) => !String(l ?? '').trim() || norm(String(l)) === norm(String(e.comune ?? ''));
       if (fonte.corsi && soloIlPaese(e.luogo) && String(e.organizzatore ?? '').trim()) e.luogo = String(e.organizzatore).trim(); // la sede è quella di chi organizza
-      const motivi = controlla(e, mappa, !!fonte.locale, !!fonte.corsi);
+      // Corso di tutta la stagione: vale solo se la pagina scrive davvero la stagione in corso; l'inizio è convenzionale (settembre) e sul sito non si mostra.
+      const stagione = stagioneDi(OGGI), testoCorso = fonte.corsi ? mappa.get(normUrl(String(e.fonte_url ?? ''))) ?? '' : '';
+      const diStagione = !!fonte.corsi && parlaDellaStagione(testoCorso, stagione) && (!e.inizio || (String(e.inizio).slice(0, 10) < OGGI && !(e.fine && String(e.fine).slice(0, 10) >= OGGI)));
+      if (diStagione) { e.inizio = `${stagione.slice(0, 4)}-09-01`; e.fine = ''; e.citazione_data = testoCorso.match(new RegExp(`${stagione.slice(0, 4)}\\s*[/–—-]\\s*(20)?\\d{2}`))?.[0] ?? e.citazione_data; }
+      const motivi = controlla(e, mappa, !!fonte.locale, !!fonte.corsi, diStagione);
       if ((fonte.senzaStato || fonte.codiceRicerca) && !motivi.length && soloIlPaese(e.luogo)) motivi.push('luogo troppo generico: c\'è solo il nome del paese');
       // Estratti dei motori di ricerca: spesso tagliati a metà. Si scartano titoli o luoghi troncati e titoli che non dicono niente.
       if ((fonte.senzaStato || fonte.codiceRicerca) && !motivi.length) {
@@ -1479,6 +1490,7 @@ async function lavora(fonteOriginale) {
       const blocco = [
         `titolo: ${campo(e.titolo)}`, `categoria: ${campo(e.categoria)}`, `comune: ${campo(e.comune)}`, `provincia: ${campo(e.provincia)}`,
         `luogo: ${campo(e.luogo)}`, `indirizzo: ${campo(fonte.locale?.indirizzo || e.indirizzo)}`, `inizio: ${campo(e.inizio)}`, `fine: ${campo(e.fine)}`,
+        ...(diStagione ? [`stagione: ${stagione}`] : []), ...(fonte.corsi && e.quando ? [`quando: ${campo(e.quando)}`] : []),
         `descrizione: ${campo(e.descrizione)}`, `prezzo: ${campo(e.prezzo)}`, `organizzatore: ${campo(e.organizzatore)}`,
         `fonte_url: ${campo(e.fonte_url)}`, `fonte_nome: ${campo(fonte.nome)}`, `fonte_tipo: ${fonte.tipo ?? 'aggregatore'}`,
         ...(fonte.locale && Number.isFinite(fonte.locale.lat) ? [`lat: ${fonte.locale.lat}`, `lon: ${fonte.locale.lon}`] : []),

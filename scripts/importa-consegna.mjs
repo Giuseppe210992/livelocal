@@ -37,7 +37,7 @@ for (const c of territorio.comuni) {
 }
 
 // Corsi a più lezioni (yoga, pittura, scrittura…): stessi controlli degli eventi, ma vanno in un elenco a parte (src/data/corsi.json, pagina /corsi/).
-import { tipoCorso, temaCorso } from '../src/lib/regole-corsi.mjs';
+import { tipoCorso, temaCorso, stagioneDi } from '../src/lib/regole-corsi.mjs';
 const FILE_CORSI = 'src/data/corsi.json';
 const corsi = existsSync(FILE_CORSI) ? JSON.parse(readFileSync(FILE_CORSI, 'utf8')) : [];
 const chiaveCorso = (titolo, comune) => `${comune}|${norm(titolo).replace(/-/g, '').slice(0, 60)}`;
@@ -71,7 +71,7 @@ for (const b of blocchi) {
   let ultima = null;
   for (const riga of b.split('\n')) {
     const m = riga.match(/^\s*([a-z_]+)\s*:\s*(.*)$/i);
-    if (m && /^(titolo|categoria|comune|provincia|luogo|indirizzo|inizio|fine|descrizione|prezzo|organizzatore|prenotazione|fonte_url|fonte_nome|fonte_tipo|lat|lon)$/i.test(m[1])) {
+    if (m && /^(titolo|categoria|comune|provincia|luogo|indirizzo|inizio|fine|descrizione|prezzo|organizzatore|prenotazione|fonte_url|fonte_nome|fonte_tipo|lat|lon|stagione|quando)$/i.test(m[1])) {
       ultima = m[1].toLowerCase();
       campi[ultima] = m[2].trim();
     } else if (ultima && riga.trim()) {
@@ -125,6 +125,9 @@ lettura: for (const c of lette) {
   if (c.titolo && !norm(c.titolo)) err.push('titolo senza lettere leggibili');
   if (c.titolo) c.titolo = sistemaTitolo(c.titolo, comuneNeiTesti, c.descrizione, c.luogo, c.organizzatore);
   if (c.descrizione) c.descrizione = pulisciDescrizione(c.descrizione);
+  // Corso di tutta la stagione («2026/2027»): non ha una data di inizio vicina. Vale solo la stagione in corso; l'inizio serve solo a ordinarlo.
+  const stagione = norm(c.categoria ?? '') === 'corso' && c.stagione === stagioneDi(OGGI) ? c.stagione : null;
+  if (stagione) { c.inizio = `${stagione.slice(0, 4)}-09-01`; c.fine = ''; }
   for (const k of ['titolo', 'categoria', 'comune', 'luogo', 'inizio', 'descrizione', 'fonte_url']) if (vuoto(c[k])) err.push('manca ' + k);
   if (err.length) { scarti.push({ nome, err }); continue; }
   const corso = tipoCorso({ titolo: c.titolo, descrizione: c.descrizione, categoria: norm(c.categoria), inizio: c.inizio, fine: vuoto(c.fine) ? '' : c.fine }) === 'corso';
@@ -169,7 +172,7 @@ lettura: for (const c of lette) {
   if (mostraVisitata && eventi.some((e) => e.comune === comune?.codiceIstat && e.fine && e.categoria === 'mostra' && norm(e.titolo).slice(0, 12) === mostraVisitata.slice(0, 12))) err.push('visita guidata a una mostra già presente');
   if (inizio) {
     const fineGiorno = (fine ?? inizio).slice(0, 10);
-    if (fineGiorno < OGGI) err.push('già finito');
+    if (fineGiorno < OGGI && !stagione) err.push('già finito');
     if (inizio.slice(0, 10) > FINE) err.push('troppo lontano');
     if (fine && fine < inizio) err.push('la fine è prima dell\'inizio');
     if (fine && (Date.parse(fine.slice(0, 10)) - Date.parse(inizio.slice(0, 10))) / 864e5 > 400) err.push('durata oltre 13 mesi: controlla gli anni');
@@ -197,12 +200,12 @@ lettura: for (const c of lette) {
   if (c.descrizione.length < 60) err.push('descrizione troppo corta (minimo 60 caratteri)');
   if (/[A-Za-zÀ-ÿ]{26,}/.test(c.descrizione)) err.push('descrizione con parole attaccate (testo rovinato)');
   if (c.descrizione.length > 700) err.push('descrizione troppo lunga (massimo 700 caratteri)');
-  if (CONTATTO.test(`${c.titolo} ${c.descrizione} ${c.organizzatore ?? ''} ${c.luogo} ${c.indirizzo ?? ''}`)) err.push('contatto privato (telefono o email) nel testo');
+  if (CONTATTO.test(`${c.titolo} ${c.descrizione} ${c.organizzatore ?? ''} ${c.luogo} ${c.indirizzo ?? ''} ${c.quando ?? ''}`)) err.push('contatto privato (telefono o email) nel testo');
   if (!vuoto(c.prenotazione) && !/^https?:\/\//.test(c.prenotazione)) err.push('prenotazione: solo link, mai telefoni');
   // Lo stesso controllo della costruzione del sito (src/lib/eventi.ts): un «@» (o un telefono) in descrizione o organizzatore la fa fallire. Meglio scartare l'evento qui che bloccare tutta la pubblicazione.
   if (/@|\b\d{3}[\s.]?\d{6,7}\b/.test(`${c.descrizione} ${c.organizzatore ?? ''}`)) err.push('descrizione o organizzatore con «@» o con un numero di telefono: non ammesso');
   // Difesa da «prompt injection»: il testo delle pagine lette è dato altrui, non istruzione. Si scartano HTML, link nel testo e frasi rivolte alle IA.
-  const testoLibero = `${c.titolo} ${c.descrizione} ${c.organizzatore ?? ''} ${c.luogo} ${c.indirizzo ?? ''}`;
+  const testoLibero = `${c.titolo} ${c.descrizione} ${c.organizzatore ?? ''} ${c.luogo} ${c.indirizzo ?? ''} ${c.quando ?? ''}`;
   if (/[<>]|https?:\/\/|www\./i.test(testoLibero)) err.push('testo con codice o indirizzi web (non ammessi nei campi di testo)');
   if (INIEZIONE.test(testoLibero)) err.push('testo che sembra rivolto a un\'IA (istruzioni nascoste): scartato');
   if (!vuoto(c.prenotazione) && (/@/.test(c.prenotazione) || /^https?:\/\/(\d{1,3}\.){3}\d{1,3}/.test(c.prenotazione))) err.push('prenotazione: indirizzo non ammesso');
@@ -231,11 +234,11 @@ lettura: for (const c of lette) {
   if (corso && inizio && comune && !err.length) {
     const k = chiaveCorso(c.titolo, comune.codiceIstat), gia = corsiNoti.get(k);
     // Corso già in elenco: se quello vecchio è cominciato e questo no, è una nuova edizione e si aggiornano date e fonte. Altrimenti è un doppione.
-    if (gia && !(gia.inizio.slice(0, 10) < OGGI && inizio.slice(0, 10) >= OGGI)) err.push('corso già in elenco (stesso titolo e comune)');
+    if (gia && !(gia.inizio.slice(0, 10) < OGGI && inizio.slice(0, 10) >= OGGI) && !(stagione && gia.stagione !== stagione && !gia.fine)) err.push('corso già in elenco (stesso titolo e comune)');
     else {
       const scheda = {
         slug: gia?.slug ?? `${norm(c.titolo).slice(0, 70).replace(/-+$/, '')}-${comune.slug}`.replace(/-{2,}/g, '-'), titolo: c.titolo.trim(), tema: temaCorso(c.titolo, c.descrizione), inizio, fine: fine && fine.slice(0, 10) === inizio.slice(0, 10) ? null : fine, // fine nello stesso giorno = fine della prima lezione
-        luogo: c.luogo.trim(), indirizzo: vuoto(c.indirizzo) ? comune.nome : c.indirizzo.trim(), comune: comune.codiceIstat, descrizione: c.descrizione.trim(), prezzo,
+        luogo: c.luogo.trim(), indirizzo: vuoto(c.indirizzo) ? comune.nome : c.indirizzo.trim(), comune: comune.codiceIstat, descrizione: c.descrizione.trim(), prezzo, stagione, quando: vuoto(c.quando) ? null : c.quando.trim().slice(0, 120),
         organizzatore: vuoto(c.organizzatore) ? null : c.organizzatore.trim(), prenotazione: vuoto(c.prenotazione) ? null : c.prenotazione.trim(),
         fonti: [{ nome: vuoto(c.fonte_nome) ? new URL(url).hostname.replace(/^www\./, '') : c.fonte_nome.trim(), tipo, url, consultata: OGGI }], stato: 'pubblicato', inserito: OGGI, inseritoDa: 'consegna',
       };

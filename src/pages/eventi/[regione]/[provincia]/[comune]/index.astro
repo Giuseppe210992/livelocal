@@ -15,6 +15,8 @@ import { jsonLdBriciole } from '../../../../../lib/jsonld';
 import { SITO } from '../../../../../lib/sito';
 import { introZona, elencoLd } from '../../../../../lib/zone';
 import { HUB, COMUNI_PILOTA } from '../../../../../lib/hub';
+import CorsiDelPosto from '../../../../../components/CorsiDelPosto.astro';
+import { corsiDelComune } from '../../../../../lib/corsi';
 import VicinoAlPaese from '../../../../../components/VicinoAlPaese.astro';
 
 export function getStaticPaths() {
@@ -67,6 +69,8 @@ const conFrazioni = nomiFrazioni.length > 1
   <InEvidenza lista={tutti} nome={c.nome} />
   <ElencoEventi lista={tutti} nomeLuogo={`a ${c.nome}`} />
   {zonaPilota && <VicinoAlPaese nome={c.nome} lat={c.lat} lon={c.lon} propri={tutti} />}
+
+  <CorsiDelPosto lista={corsiDelComune(c)} nome={c.nome} />
 
   {(schedeLuoghi.length > 0 || altriLuoghi.length > 0) && (
     <section aria-labelledby="titolo-luoghi">

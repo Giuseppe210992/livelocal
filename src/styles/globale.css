@@ -150,6 +150,7 @@ a.pastiglia:hover { border-color: var(--mare); }
 .evento__etichette { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
 .stato--gratis { background: var(--mare-tenue); color: var(--mare); }
 .stato--bambini { background: var(--sole-tenue); color: var(--sole); }
+.data__anno { font-size: 1.05rem; font-weight: 800; }
 .scheda__testo { margin: 6px 0; font-size: .95rem; }
 .scheda--corso > div:nth-of-type(2) { padding-right: 0; }
 .evento__etichette .stato { margin-left: 0; font-size: .78rem; }

@@ -1,4 +1,4 @@
-// Filtri della pagina /corsi/: tutto nel telefono, nessuna richiesta di rete. Il tema si può aprire già scelto con ?tema=benessere.
+// Filtri della pagina /corsi/: tutto nel telefono, nessuna richiesta di rete. Si può aprire già filtrata: ?tema=benessere, ?cerca=formia.
 const radice = document.querySelector<HTMLElement>('[data-corsi]');
 if (radice) {
   const pulito = (s: string) => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -28,6 +28,8 @@ if (radice) {
   gratis.addEventListener('click', () => { gratis.setAttribute('aria-pressed', String(gratis.getAttribute('aria-pressed') !== 'true')); applica(); });
   testo.addEventListener('input', applica);
   radice.querySelector('[data-corsi-form]')!.addEventListener('submit', (e) => { e.preventDefault(); testo.blur(); });
-  const daIndirizzo = new URLSearchParams(location.search).get('tema');
+  const parametri = new URLSearchParams(location.search);
+  const daIndirizzo = parametri.get('tema');
+  if (parametri.get('cerca')) { testo.value = parametri.get('cerca')!.slice(0, 60); applica(); }
   if (daIndirizzo && temi.some((b) => b.dataset.corsiTema === daIndirizzo)) scegli(daIndirizzo);
 }

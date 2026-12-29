@@ -1,0 +1,17 @@
+---
+// Corsi e laboratori di un paese, nelle pagine di comune e frazione. Se non ce ne sono non mostra niente.
+import SchedaCorso from './SchedaCorso.astro';
+import type { Corso } from '../lib/corsi';
+import { percorsoCorsi } from '../lib/corsi';
+import { href } from '../lib/sito';
+interface Props { lista: Corso[]; nome: string }
+const { lista, nome } = Astro.props;
+const MOSTRATI = 8;
+---
+{lista.length > 0 && (
+  <section aria-labelledby="titolo-corsi">
+    <h2 id="titolo-corsi">Corsi e laboratori a {nome}</h2>
+    <ul class="elenco">{lista.slice(0, MOSTRATI).map((c) => <SchedaCorso corso={c} />)}</ul>
+    <p><a href={`${href(percorsoCorsi(lista[0].regioneDati))}${lista.length > MOSTRATI ? `?cerca=${encodeURIComponent(nome.toLowerCase())}` : ''}`} rel="nofollow">{lista.length > MOSTRATI ? `Tutti i ${lista.length} corsi a ${nome}` : 'Altri corsi nella regione'} →</a></p>
+  </section>
+)}

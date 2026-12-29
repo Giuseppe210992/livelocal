@@ -44,7 +44,7 @@ jobs:
           FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
           FREELLMAPI_MODEL: ${{ vars.FREELLMAPI_MODEL }}
           TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
-          RICERCA_MAX_QUERY: '200'
+          RICERCA_MAX_QUERY: '320'
           BUDGET_MINUTI: '75'
           CONCORRENZA: '3'
           COMUNI: ${{ inputs.comuni || vars.COMUNI_CORSI_PER_GIRO || '40' }}

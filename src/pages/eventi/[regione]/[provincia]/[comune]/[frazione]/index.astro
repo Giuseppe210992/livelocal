@@ -10,6 +10,8 @@ import { eventiDellaFrazione, prossimi } from '../../../../../../lib/eventi';
 import { jsonLdBriciole } from '../../../../../../lib/jsonld';
 import { SITO, href } from '../../../../../../lib/sito';
 import { introZona, elencoLd } from '../../../../../../lib/zone';
+import CorsiDelPosto from '../../../../../../components/CorsiDelPosto.astro';
+import { corsiDelComune } from '../../../../../../lib/corsi';
 import VicinoAlPaese from '../../../../../../components/VicinoAlPaese.astro';
 
 export function getStaticPaths() {
@@ -45,6 +47,7 @@ const elenco = elencoLd(f.nome, propri);
     {prossimi(propri).length > 0 && <Condividi testo={`Eventi a ${f.nome}: ${prossimi(propri).length} in programma`} percorso={percorsoFrazione(c, f)} />}
   </section>
   <ElencoEventi lista={propri} nomeLuogo={`a ${f.nome}`} mostraLocalita={false} />
+  <CorsiDelPosto lista={corsiDelComune(c).filter((x) => `${x.titolo} ${x.luogo} ${x.indirizzo}`.toLowerCase().includes(f.nome.toLowerCase()))} nome={f.nome} />
   <VicinoAlPaese comune={c.codiceIstat} nome={f.nome} lat={f.lat} lon={f.lon} propri={propri} />
   <h2>Le altre frazioni di {c.nome}</h2>
   <ul class="pastiglie">
