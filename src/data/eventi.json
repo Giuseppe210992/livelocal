@@ -839397,5 +839397,2351 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-tematica-al-museo-nazionale-rossini-pesaro",
+    "titolo": "Visita guidata tematica al Museo Nazionale Rossini",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Museo Nazionale Rossini",
+    "indirizzo": "Pesaro",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata tematica al Museo Nazionale Rossini. Un'opportunità per approfondire la conoscenza del grande compositore.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pesaro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pesaro.pu.it/novita-in-comune/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "romeo-e-giulietta-palermo",
+    "titolo": "Romeo e Giulietta",
+    "categoria": "teatro",
+    "inizio": "2027-02-20T19:00",
+    "fine": "2027-02-28T17:00",
+    "luogo": "Sala Grande",
+    "indirizzo": "Via Roma, 258, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale in programma alla Sala Grande per una settimana, con repliche serali e pomeridiane tra cui ingressi dedicati a scuole e pubblico generale. Fa parte della stagione 2026-2027 del Teatro Biondo di Palermo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Biondo Palermo",
+    "fonti": [
+      {
+        "nome": "Teatro Biondo Palermo",
+        "tipo": "ufficiale",
+        "url": "https://teatrobiondo.it/calendario",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "casanova-dell-infinita-fuga-palermo",
+    "titolo": "Casanova dell'infinita fuga",
+    "categoria": "teatro",
+    "inizio": "2027-03-04T20:30",
+    "fine": "2027-03-07T17:00",
+    "luogo": "Sala Grande",
+    "indirizzo": "Via Roma, 258, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento a Palermo, Sala Grande: il programma completo è sulla pagina della fonte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro di Napoli – Teatro Nazionale / Teatro Segreto",
+    "fonti": [
+      {
+        "nome": "Teatro Biondo Palermo",
+        "tipo": "ufficiale",
+        "url": "https://teatrobiondo.it/calendario",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sulle-vie-dell-inferno-palermo",
+    "titolo": "Sulle vie dell'inferno",
+    "categoria": "teatro",
+    "inizio": "2027-03-09T20:30",
+    "fine": "2027-03-14T17:00",
+    "luogo": "Sala Grande",
+    "indirizzo": "Via Roma, 258, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale in programma alla Sala Grande per una settimana, con repliche pomeridiane e serali e una data mattutina alle 10:00. Fa parte della stagione 2026-2027 del Teatro Biondo di Palermo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Biondo Palermo",
+    "fonti": [
+      {
+        "nome": "Teatro Biondo Palermo",
+        "tipo": "ufficiale",
+        "url": "https://teatrobiondo.it/calendario",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "storie-di-pulcinella-palermo",
+    "titolo": "Storie di Pulcinella",
+    "categoria": "teatro",
+    "inizio": "2027-03-10T20:30",
+    "fine": "2027-03-14T20:30",
+    "luogo": "Sala Strehler",
+    "indirizzo": "Via Roma, 258, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale in scena alla Sala Strehler per una settimana, con repliche pomeridiane e serali. Fa parte della stagione 2026-2027 del Teatro Biondo di Palermo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Biondo Palermo",
+    "fonti": [
+      {
+        "nome": "Teatro Biondo Palermo",
+        "tipo": "ufficiale",
+        "url": "https://teatrobiondo.it/calendario",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "autodifesa-di-caino-palermo",
+    "titolo": "Autodifesa di Caino",
+    "categoria": "teatro",
+    "inizio": "2027-03-16T20:30",
+    "fine": "2027-03-21T17:00",
+    "luogo": "Sala Grande",
+    "indirizzo": "Via Roma, 258, Palermo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo narra il primo assassinio della storia in chiave di tribunale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Zocotoco Srl / Fondazione Teatro della Toscana",
+    "fonti": [
+      {
+        "nome": "Teatro Biondo Palermo",
+        "tipo": "ufficiale",
+        "url": "https://teatrobiondo.it/calendario",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-della-befana-2027-bertinoro",
+    "titolo": "Festa della Befana 2027",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T18:00",
+    "fine": "2027-01-05T23:00",
+    "luogo": "Fratta Terme",
+    "indirizzo": "Via Loreta",
+    "cap": null,
+    "comune": "040003",
+    "frazione": null,
+    "lat": 44.15685,
+    "lon": 12.14525,
+    "coordinateApprossimate": true,
+    "descrizione": "La Pro Loco di Fratta Terme organizza la Festa della Befana 2027 a Bertinoro e Fratta Terme.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco di Fratta Terme",
+    "fonti": [
+      {
+        "nome": "Visit Bertinoro",
+        "tipo": "ufficiale",
+        "url": "https://www.visitbertinoro.it/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cap-d-any-de-l-alguer-alghero",
+    "titolo": "Cap d'Any de l'Alguer",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-23",
+    "fine": "2027-01-06",
+    "luogo": "Centro Storico",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "Uno dei maggiori eventi di fine anno della Sardegna torna per far divertire ed emozionare con un programma ricco di appuntamenti: Alghero si veste a festa per il Cap d'Any de l'Alguer. Come da tradizione ormai consolidata, la cittadina catalana propone un calendario nel quale, per più di un mese, da lunedì 23 novembre 2026 a mercoledì 9 gennaio 2027, ogni giorno vede in programma uno o più eventi, culminanti con il grande show di Capodanno di giovedì 31 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Sardegna Turismo",
+        "tipo": "ufficiale",
+        "url": "https://www.sardegnaturismo.it/it/eventi/cap-dany-de-lalguer",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-muraverese-muravera",
+    "titolo": "Natale muraverese",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-17",
+    "luogo": "Centro Storico",
+    "indirizzo": "Muravera",
+    "cap": null,
+    "comune": "118029",
+    "frazione": null,
+    "lat": 39.34305,
+    "lon": 9.57595,
+    "coordinateApprossimate": true,
+    "descrizione": "Tra gli appuntamenti natalizi del Sarrabus del 2026, spicca l'ampio programma di Muravera: dal 28 novembre fino al 17 gennaio si festeggia con il Natale muraverese. Si parte già a fine novembre con serate teatrali e letterarie, per poi associare il clima delle festività natalizie alle celebrazioni in onore di San Nicola (6 dicembre) e Santa Lucia (dal 7 al 13 dicembre).",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Sardegna Turismo",
+        "tipo": "ufficiale",
+        "url": "https://www.sardegnaturismo.it/it/eventi/natale-muraverese",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-san-biagio-della-cima-luci-spettacoli-e-tradizioni-san-biagio-della-cima",
+    "titolo": "Natale a San Biagio della Cima – Luci, spettacoli e tradizioni",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08",
+    "fine": "2026-12-29",
+    "luogo": "Centro Storico",
+    "indirizzo": "San Biagio della Cima",
+    "cap": null,
+    "comune": "008053",
+    "frazione": null,
+    "lat": 43.82433,
+    "lon": 7.6457,
+    "coordinateApprossimate": true,
+    "descrizione": "Il centro storico di San Biagio della Cima si trasforma in un villaggio natalizio con luci, spettacoli e tradizioni. Il programma include un mercatino e un'esibizione musicale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "La Mia Liguria (agenzia regionale «in Liguria»)",
+        "tipo": "ufficiale",
+        "url": "https://lamialiguria.it/eventi/natale-a-san-biagio-della-cima-luci-spettacoli-e-tradizioni",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-magia-del-natale-a-cogoleto-cogoleto",
+    "titolo": "La magia del Natale a Cogoleto",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-05",
+    "fine": "2026-12-31",
+    "luogo": "Centro Storico",
+    "indirizzo": "Cogoleto",
+    "cap": null,
+    "comune": "010017",
+    "frazione": null,
+    "lat": 44.4082,
+    "lon": 8.62224,
+    "coordinateApprossimate": true,
+    "descrizione": "Cogoleto si trasforma in un villaggio di Natale con animazioni itineranti, street band, mercatini, spettacoli e laboratori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "La Mia Liguria (agenzia regionale «in Liguria»)",
+        "tipo": "ufficiale",
+        "url": "https://lamialiguria.it/eventi/la-magia-del-natale-a-cogoleto",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "commedia-dialettale-al-teatro-rizzini-cazzago-san-martino-16-01",
+    "titolo": "Commedia dialettale al Teatro Rizzini",
+    "categoria": "teatro",
+    "inizio": "2027-01-16",
+    "fine": null,
+    "luogo": "Teatro Rizzini",
+    "indirizzo": "Cazzago San Martino",
+    "cap": null,
+    "comune": "017046",
+    "frazione": null,
+    "lat": 45.57538,
+    "lon": 10.03578,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione di commedia in dialetto in programma al Teatro Rizzini. Evento di tempo libero nella programmazione culturale del Comune di Cazzago San Martino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cazzago San Martino",
+        "tipo": "ufficiale",
+        "url": "https://comune.cazzago.bs.it/vivere-il-comune/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "commedia-dialettale-al-teatro-rizzini-cazzago-san-martino-17-01",
+    "titolo": "Commedia dialettale al Teatro Rizzini",
+    "categoria": "teatro",
+    "inizio": "2027-01-17",
+    "fine": null,
+    "luogo": "Teatro Rizzini",
+    "indirizzo": "Cazzago San Martino",
+    "cap": null,
+    "comune": "017046",
+    "frazione": null,
+    "lat": 45.57538,
+    "lon": 10.03578,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Rizzini, Cazzago San Martino, 17/01. Rappresentazione di commedia in dialetto in programma al Teatro Rizzini. Evento di tempo libero nella programmazione culturale del Comune di Cazzago San Martino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cazzago San Martino",
+        "tipo": "ufficiale",
+        "url": "https://comune.cazzago.bs.it/vivere-il-comune/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "commedia-dialettale-al-teatro-rizzini-cazzago-san-martino-30-01",
+    "titolo": "Commedia dialettale al Teatro Rizzini",
+    "categoria": "teatro",
+    "inizio": "2027-01-30",
+    "fine": null,
+    "luogo": "Teatro Rizzini",
+    "indirizzo": "Cazzago San Martino",
+    "cap": null,
+    "comune": "017046",
+    "frazione": null,
+    "lat": 45.57538,
+    "lon": 10.03578,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Rizzini, Cazzago San Martino, 30/01. Rappresentazione di commedia in dialetto in programma al Teatro Rizzini. Evento di tempo libero nella programmazione culturale del Comune di Cazzago San Martino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cazzago San Martino",
+        "tipo": "ufficiale",
+        "url": "https://comune.cazzago.bs.it/vivere-il-comune/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "commedia-dialettale-al-teatro-rizzini-cazzago-san-martino-31-01",
+    "titolo": "Commedia dialettale al Teatro Rizzini",
+    "categoria": "teatro",
+    "inizio": "2027-01-31",
+    "fine": null,
+    "luogo": "Teatro Rizzini",
+    "indirizzo": "Cazzago San Martino",
+    "cap": null,
+    "comune": "017046",
+    "frazione": null,
+    "lat": 45.57538,
+    "lon": 10.03578,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Rizzini, Cazzago San Martino, 31/01. Rappresentazione di commedia in dialetto in programma al Teatro Rizzini. Evento di tempo libero nella programmazione culturale del Comune di Cazzago San Martino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cazzago San Martino",
+        "tipo": "ufficiale",
+        "url": "https://comune.cazzago.bs.it/vivere-il-comune/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "artisti-luci-voci-di-luce-coro-giovanile-il-calicanto-salerno",
+    "titolo": "Artisti & Luci – “Voci di Luce” – Coro giovanile Il Calicanto",
+    "categoria": "concerto",
+    "inizio": "2026-12-29",
+    "fine": null,
+    "luogo": "Piccolo Teatro Porta Catena",
+    "indirizzo": "Via Portacatena",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Artisti & Luci – Musicisti e attori a porte aperte: appuntamento il 29 dicembre con “Voci di Luce” – Coro giovanile Il Calicanto.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "salerno-classica-omaggio-alla-canzone-italiana-di-sanremo-salerno",
+    "titolo": "Salerno Classica – Omaggio alla canzone italiana di Sanremo",
+    "categoria": "concerto",
+    "inizio": "2026-12-29",
+    "fine": null,
+    "luogo": "Cinema Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Salerno Classica – Omaggio alla canzone italiana di Sanremo: il 29 dicembre al Teatro Augusteo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 12
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "calzini-spaiati-salerno",
+    "titolo": "Calzini spaiati",
+    "categoria": "teatro",
+    "inizio": "2026-12-30",
+    "fine": null,
+    "luogo": "Piccolo Teatro Porta catena",
+    "indirizzo": "via Portacatena 60",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "“Calzini spaiati” è lo spettacolo finale dell’ultima edizione del laboratorio teatrale per ragazzi “Uno…Due…Tre…Fornelle!”: appuntamento mercoledì 30 dicembre 2026.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-in-piazza-2027-rocco-hunt-salerno",
+    "titolo": "Capodanno in piazza 2027 – Rocco Hunt",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Crescent e Piazza della Libertà",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Il ritorno del “Ragazzo di Giù” per la grande festa in Piazza della Libertà giovedì 31 dicembre alle 22.00. Inizio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "artisti-luci-folk-songs-salerno",
+    "titolo": "Artisti & Luci – “Folk Songs”",
+    "categoria": "concerto",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Piccolo Teatro Porta Catena",
+    "indirizzo": "Via Portacatena",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Artisti & Luci – Musicisti e attori a porte aperte: appuntamento il 3 gernnaio 2027 con “Folk Songs” – Giovanni.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiabe-sotto-l-albero-pinocchio-ragazzo-fortunato-salerno",
+    "titolo": "Fiabe sotto l’Albero – Pinocchio ragazzo fortunato",
+    "categoria": "teatro",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Teatro Municipale Giuseppe Verdi",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Per “Fiabe sotto l’Albero”, appuntamento il 6 gennaio 2027 con “Pinocchio ragazzo fortunato”.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "artisti-luci-pulcinella-la-maschera-l-attore-salerno",
+    "titolo": "Artisti & Luci – “Pulcinella – La Maschera – L’Attore”",
+    "categoria": "teatro",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Piccolo Teatro Porta Catena",
+    "indirizzo": "Via Portacatena",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Artisti & Luci – Musicisti e attori a porte aperte: appuntamento il 6 gernnaio 2027 con “Pulcinella – La Maschera.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sebastiano-somma-lucio-incontra-lucio-andria",
+    "titolo": "Sebastiano Somma – Lucio Incontra Lucio",
+    "categoria": "concerto",
+    "inizio": "2027-02-06T21:00",
+    "fine": "2027-02-06T23:00",
+    "luogo": "Spazio Duende",
+    "indirizzo": "Via Trani km2",
+    "cap": null,
+    "comune": "110001",
+    "frazione": null,
+    "lat": 41.1572,
+    "lon": 16.23553,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento a Andria, Spazio Duende: il programma completo è sulla pagina della fonte.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 24
+    },
+    "prenotazione": null,
+    "organizzatore": "Spazio Duende",
+    "fonti": [
+      {
+        "nome": "Spazio Duende",
+        "tipo": "organizzatore",
+        "url": "https://spazioduende.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-in-memoria-delle-vittime-del-bombardamento-del-1943-borgo-san-lorenzo",
+    "titolo": "Concerto in memoria delle vittime del bombardamento del 1943",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T21:00",
+    "fine": "2026-12-30T23:00",
+    "luogo": "Cinema Teatro Don Bosco",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in occasione dell'83° anniversario del bombardamento del 1943 su Borgo San Lorenzo. L'Orchestra Camerata de' Bardi, diretta da Gabriele Centorbi, esegue brani di Beethoven. L'evento è rivolto al pubblico adulto.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Orchestra Camerata de' Bardi",
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/concerto-in-memoria-delle-vittime-del-bombardamento-del-1943",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-al-foro-boario-borgo-san-lorenzo",
+    "titolo": "Capodanno al Foro Boario",
+    "categoria": "sagra",
+    "inizio": "2026-12-31T19:00",
+    "fine": "2027-01-01T03:00",
+    "luogo": "Foro Boario",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di festa per accogliere il nuovo anno 2027 sotto le stelle, con musica, giochi, animazione per tutte le età, cibo e bevande. Include una pista di pattinaggio su ghiaccio aperta per tutta la serata. Organizzato dalla Pro Loco in collaborazione con il Palio di San Lorenzo e GN Spettacoli.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco di Borgo San Lorenzo",
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/capodanno-al-foro-boario",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cpm-sport-day-borgo-san-lorenzo",
+    "titolo": "CPM Sport Day",
+    "categoria": "sport",
+    "inizio": "2027-01-02T10:15",
+    "fine": "2027-01-02T13:00",
+    "luogo": "Centro Piscine Mugello",
+    "indirizzo": "Borgo San Lorenzo",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Mattinata sportiva con cammino, corsa lenta o veloce, nuoto o combo corsa e nuoto. L'evento nasce dalla collaborazione tra il Centro Piscine Mugello e la Mugello Social Run. Spogliatoi e docce inclusi, aperitivo dalle 12:00. Rivolto ad adulti e bambini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Centro Piscine Mugello e Mugello Social Run",
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/cpm-sport-day",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "echi-dal-borgo-borgo-san-lorenzo",
+    "titolo": "Echi dal Borgo",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-11T15:00",
+    "fine": "2027-01-11T18:00",
+    "luogo": "Piazza Garibaldi",
+    "indirizzo": "Piazza Giuseppe Garibaldi, 10",
+    "cap": null,
+    "comune": "048004",
+    "frazione": null,
+    "lat": 43.96346,
+    "lon": 11.40486,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata sonora per riscoprire il patrimonio acustico di Borgo San Lorenzo, basata su registrazioni delle studentesse del Liceo Giotto Ulivi. Alle 16:00 il programma prosegue in Sala Benvenuti della Biblioteca Comunale con un'installazione sonora e un racconto dei ragazzi. A cura di Fonosfera APS.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fonosfera APS",
+    "fonti": [
+      {
+        "nome": "Comune di Borgo San Lorenzo, eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi/echi-dal-borgo",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "una-storia-di-altri-alfabeti-brescia-29-12",
+    "titolo": "Una storia di Altri Alfabeti",
+    "categoria": "mostra",
+    "inizio": "2026-12-29",
+    "fine": "2027-01-03",
+    "luogo": "Museo di Santa Giulia",
+    "indirizzo": "Via dei Musei, 81/b, Brescia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata a Franca Ghitti, con opere in dialogo con le testimonianze del mondo romano, longobardo-carolingio, romanico e rinascimentale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/una-storia-di-altri-alfabeti-2516594-2521633-2521779",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-grande-saggezza-brescia-29-12",
+    "titolo": "La grande saggezza",
+    "categoria": "mostra",
+    "inizio": "2026-12-29",
+    "fine": "2027-01-03",
+    "luogo": "Castello di Brescia",
+    "indirizzo": "Via del Castello, 9, 25121 Brescia BS, Italia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di Cristina Mittermeier, con oltre 80 scatti che celebrano la bellezza del pianeta, dai paesaggi alla fauna selvatica e alle diverse culture.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/la-grande-saggezza-2521634-2521780",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "buon-natale-brescia-2026-brescia-30-12",
+    "titolo": "Buon Natale Brescia 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-30T09:00",
+    "fine": "2026-12-30T23:55",
+    "luogo": "Centro città di Brescia",
+    "indirizzo": "Brescia BS, Italia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Il festival Buon Natale Brescia 2026 offre una serie di appuntamenti gratuiti e a pagamento, tra cui pista di ghiaccio, giostra di cavalli d'epoca, attrazioni al Brixia Christmas Park, luminarie e mostre di presepi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/buon-natale-brescia-2026-2520959-2520966-2521706-2521708-2521709-2521711-2521713-2521716-2521718",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ctb-lu-santo-jullare-francesco-brescia",
+    "titolo": "CTB. Lu santo Jullare Francesco",
+    "categoria": "teatro",
+    "inizio": "2026-12-30T20:30",
+    "fine": "2026-12-30T22:30",
+    "luogo": "Teatro Sociale",
+    "indirizzo": "Via Felice Cavallotti, 20, 25121 Brescia BS, Italia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale \"Lu santo Jullare Francesco\" di Dario Fo e Franca Rame, interpretato da Ugo Dighero, inserito nel cartellone della stagione 2026-2027 del Centro teatrale Bresciano.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 11
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/ctb-lu-santo-jullare-francesco",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "buon-natale-brescia-2026-brescia-31-12",
+    "titolo": "Buon Natale Brescia 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31T09:00",
+    "fine": "2026-12-31T23:55",
+    "luogo": "Centro città di Brescia",
+    "indirizzo": "Brescia BS, Italia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Centro città di Brescia, Brescia, 31/12. Il festival Buon Natale Brescia 2026 offre una serie di appuntamenti gratuiti e a pagamento, tra cui pista di ghiaccio, giostra di cavalli d'epoca, attrazioni al Brixia Christmas Park, luminarie e mostre di presepi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/buon-natale-brescia-2026-2520959-2520966-2521706-2521708-2521709-2521711-2521713-2521788",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-al-parco-tarello-brescia-31-12",
+    "titolo": "Natale al parco Tarello",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31T10:00",
+    "fine": "2026-12-31T18:00",
+    "luogo": "Parco Tarello",
+    "indirizzo": "Via Cefalonia, 55, 25124 Brescia BS, Italia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Natale al parco Tarello offre appuntamenti gratuiti per bambini e famiglie, tra cui pista di pattinaggio, stand truccabimbi, spettacoli di magia e attività ludiche.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/natale-al-parco-tarello-2521773-2521782-2521800",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-chat-with-friends-on-john-keats-and-jane-austen-concesio",
+    "titolo": "A chat with friends on John Keats and Jane Austen",
+    "categoria": "conferenza",
+    "inizio": "2027-01-07T18:30",
+    "fine": "2027-01-07T19:30",
+    "luogo": "Biblioteca Comunale di Concesio - BICO",
+    "indirizzo": "Via Enrico Mattei, 99, 25062 Concesio BS, Italia",
+    "cap": null,
+    "comune": "017061",
+    "frazione": null,
+    "lat": 45.61149,
+    "lon": 10.21419,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamenti per gli appassionati di letteratura inglese con lezioni su John Keats e Jane Austen in lingua inglese.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Concesio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.concesio.bs.it/it/eventi/a-chat-with-friends-on-john-keats-and-jane-austen",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gennaio-all-hub-concesio",
+    "titolo": "Gennaio all'HUB",
+    "categoria": "bambini",
+    "inizio": "2027-01-07T16:30",
+    "fine": "2027-01-28T18:30",
+    "luogo": "Biblioteca Comunale di Concesio - BICO",
+    "indirizzo": "Via Enrico Mattei, 99, 25062 Concesio BS, Italia",
+    "cap": null,
+    "comune": "017061",
+    "frazione": null,
+    "lat": 45.61149,
+    "lon": 10.21419,
+    "coordinateApprossimate": true,
+    "descrizione": "Per tutti i ragazzi e le ragazze dai 10 anni, il 2027 dell’hub riparte con un ricco programma per sperimentare con le arti STEAM e non solo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Concesio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.concesio.bs.it/it/eventi/gennaio-all-hub",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "game-night-spetom-zugom-concesio",
+    "titolo": "Game night - Spetòm ZÜGOM",
+    "categoria": "sport",
+    "inizio": "2027-01-08T20:30",
+    "fine": "2027-01-08T23:50",
+    "luogo": "Biblioteca Comunale di Concesio - BICO",
+    "indirizzo": "Via Enrico Mattei, 99, 25062 Concesio BS, Italia",
+    "cap": null,
+    "comune": "017061",
+    "frazione": null,
+    "lat": 45.61149,
+    "lon": 10.21419,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di giochi da tavolo alla BiCO con l’associazione ludica Montichiari.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Concesio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.concesio.bs.it/it/eventi/game-night-spetom-zuegom",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "strategie-per-combattere-l-ansia-da-pagellino-concesio",
+    "titolo": "Strategie per combattere l'ansia da pagellino",
+    "categoria": "conferenza",
+    "inizio": "2027-01-20T20:30",
+    "fine": "2027-01-20T22:30",
+    "luogo": "Sala Alberina - Casa delle Associazioni",
+    "indirizzo": "Via Enrico Mattei, 97, 25062 Concesio BS, Italia",
+    "cap": null,
+    "comune": "017061",
+    "frazione": null,
+    "lat": 45.61149,
+    "lon": 10.21419,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento per genitori proposto da Noesis - Servizi Psicoeducativi con il supporto del Comune di Concesio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Noesis - Servizi Psicoeducativi",
+    "fonti": [
+      {
+        "nome": "Comune di Concesio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.concesio.bs.it/it/eventi/strategie-per-combattere-l-ansia-da-pagellino",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "leggere-esplorando-grezzana",
+    "titolo": "Leggere Esplorando! 📚✨",
+    "categoria": "bambini",
+    "inizio": "2027-01-11T16:30",
+    "fine": "2027-01-11T17:30",
+    "luogo": "Biblioteca comunale",
+    "indirizzo": "Via Antonio Segni, 2, 37023 Grezzana VR, Italia",
+    "cap": null,
+    "comune": "023038",
+    "frazione": null,
+    "lat": 45.54708,
+    "lon": 11.01756,
+    "coordinateApprossimate": true,
+    "descrizione": "Gruppo di lettura per bambini/e dai 7 ai 9 anni con incontri mensili.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Grezzana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.grezzana.vr.it/it/eventi/leggere-esplorando-nuove-avventure-in-biblioteca-739053",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "leggere-esplorando-grezzana-25-01",
+    "titolo": "Leggere Esplorando! 📚✨",
+    "categoria": "bambini",
+    "inizio": "2027-01-25T16:30",
+    "fine": "2027-01-25T17:30",
+    "luogo": "Biblioteca comunale",
+    "indirizzo": "Via Antonio Segni, 2, 37023 Grezzana VR, Italia",
+    "cap": null,
+    "comune": "023038",
+    "frazione": null,
+    "lat": 45.54708,
+    "lon": 11.01756,
+    "coordinateApprossimate": true,
+    "descrizione": "Biblioteca comunale, Grezzana, 25/01. Gruppo di lettura per bambini/e dai 7 ai 9 anni con incontri mensili.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Grezzana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.grezzana.vr.it/it/eventi/leggere-esplorando-nuove-avventure-in-biblioteca-739053-739055",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fantasie-di-natale-pistoia",
+    "titolo": "Fantasie di Natale",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T17:00",
+    "fine": "2027-01-05T23:00",
+    "luogo": "Centro storico",
+    "indirizzo": "Pistoia",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Musica, spettacoli e animazioni nel centro storico per le Fantasie di Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pistoia città del Natale",
+    "fonti": [
+      {
+        "nome": "Comune di Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pistoia.it/it/categorie-eventi/70660",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-dei-vigili-del-fuoco-pistoia",
+    "titolo": "La Befana dei Vigili del Fuoco",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-06T15:00",
+    "fine": "2027-01-06T16:00",
+    "luogo": "Campanile",
+    "indirizzo": "Pistoia",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia della Befana dei Vigili del Fuoco con la Befana che scende dal Campanile.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Vigili del Fuoco",
+    "fonti": [
+      {
+        "nome": "Comune di Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pistoia.it/it/categorie-eventi/70669",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-miracoloso-a-capodimonte-napoli",
+    "titolo": "Il Miracoloso a Capodimonte",
+    "categoria": "mostra",
+    "inizio": "2026-12-04",
+    "fine": "2027-02-23",
+    "luogo": "Museo e Real Bosco di Capodimonte",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Sezione del progetto espositivo Isabella Ducrot che presenta tre opere dell'artista – Annunciazione, Adorazione e Discesa dello Spirito Santo – ospitata dal Real Bosco di Capodimonte in parallelo alla retrospettiva al museo Madre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Donnaregina per le arti contemporanee – museo Madre, Astrup Fearnley Museet",
+    "fonti": [
+      {
+        "nome": "Museo Madre Napoli",
+        "tipo": "ufficiale",
+        "url": "https://www.madrenapoli.it/mostre/isabella-ducrot",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-urgenza-del-segno-ed-esplosione-di-colore-aversa",
+    "titolo": "Mostra \"Urgenza del segno ed esplosione di colore\"",
+    "categoria": "mostra",
+    "inizio": "2026-12-19",
+    "fine": "2027-01-03",
+    "luogo": "Casa Cimarosa",
+    "indirizzo": "Piazza Principe Amedeo, 4, Aversa",
+    "cap": null,
+    "comune": "061005",
+    "frazione": null,
+    "lat": 40.97123,
+    "lon": 14.20714,
+    "coordinateApprossimate": true,
+    "descrizione": "Prima mostra personale della pittrice autodidatta Valentina Malpeso, promossa dall'Associazione Gioventù Aversana e curata dall'architetto Umberto Panarella. Le opere, caratterizzate da un tratto libero e colori intensi, esplorano volti dalla forte carica espressiva. L'esposizione è aperta tutti i giorni dalle 18.30 alle 22.00, inserita nel cartellone natalizio con il patrocinio del Comune di Aversa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Gioventù Aversana",
+    "fonti": [
+      {
+        "nome": "Pro Loco Aversa Normanna",
+        "tipo": "organizzatore",
+        "url": "https://prolocoaversa.it/evento/mostra-urgenza-del-segno-ed-esplosione-di-colore",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stregherie-la-sfida-cesano-maderno-10-01",
+    "titolo": "Stregherie – La Sfida!",
+    "categoria": "bambini",
+    "inizio": "2027-01-10T16:00",
+    "fine": "2027-01-10T18:00",
+    "luogo": "Infopoint di Palazzo Arese Borromeo - Aula didattica",
+    "indirizzo": "Via Borromeo 41",
+    "cap": null,
+    "comune": "108019",
+    "frazione": null,
+    "lat": 45.62859,
+    "lon": 9.14822,
+    "coordinateApprossimate": true,
+    "descrizione": "Un gioco da tavolo per streghe con sortilegi e incantesimi. Infopoint di Palazzo Arese Borromeo - Aula didattica, Cesano Maderno: 10 gennaio 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Herne Fun Hunters",
+    "fonti": [
+      {
+        "nome": "Palazzo Arese Borromeo",
+        "tipo": "organizzatore",
+        "url": "https://palazzoareseborromeo.it/evento/stregherie-la-sfida-copy-copy",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-apogeo-del-simbolo-tarocchi-rider-waite-smith-cesano-maderno",
+    "titolo": "L’apogeo del simbolo – Tarocchi Rider Waite Smith",
+    "categoria": "conferenza",
+    "inizio": "2027-01-17T15:00",
+    "fine": "2027-01-17T18:45",
+    "luogo": "Palazzo Arese Borromeo",
+    "indirizzo": "Via Borromeo 41",
+    "cap": null,
+    "comune": "108019",
+    "frazione": null,
+    "lat": 45.62859,
+    "lon": 9.14822,
+    "coordinateApprossimate": true,
+    "descrizione": "Sessioni individuali di lettura dei Tarocchi Rider-Waite-Smith con Irene Angelini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Scuola di Divinazione Ancestrale",
+    "fonti": [
+      {
+        "nome": "Palazzo Arese Borromeo",
+        "tipo": "organizzatore",
+        "url": "https://palazzoareseborromeo.it/evento/lapogeo-del-simbolo-tarocchi-rider-waite-smith",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rituali-di-versi-aosta-18-10",
+    "titolo": "Rituali Di-versi",
+    "categoria": "conferenza",
+    "inizio": "2026-10-18",
+    "fine": "2027-02-07",
+    "luogo": "MegaMuseo – Museo Archeologico Contemporaneo",
+    "indirizzo": "Aosta",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Serie di incontri al MegaMuseo che invitano a riscoprire la dimensione profonda e rituale della parola. Partendo dagli spazi del museo, i partecipanti mettono in relazione linguaggio, emozioni, immaginazione ed esperienza personale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Valle d'Aosta Heritage",
+        "tipo": "ufficiale",
+        "url": "https://valledaostaheritage.com/whats-on",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "e-la-casa-com-era-abitare-vivere-produrre-un-viaggio-dalla-preistoria-aosta",
+    "titolo": "E la casa com'era? Abitare, vivere, produrre. Un viaggio dalla Preistoria al mondo romano",
+    "categoria": "mostra",
+    "inizio": "2026-12-16",
+    "fine": "2027-05-30",
+    "luogo": "MegaMuseo – Museo Archeologico Contemporaneo",
+    "indirizzo": "Aosta",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra al MegaMuseo che racconta la vita quotidiana delle comunità antiche, dai villaggi del Neolitico agli insediamenti romani di alta quota. Il percorso prende avvio dall'area archeologica di Saint-Martin-de-Corléans, esplorando case, abitudini e relazioni. Inaugurata il 16 dicembre 2026.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Valle d'Aosta Heritage",
+        "tipo": "ufficiale",
+        "url": "https://valledaostaheritage.com/events/mostra-e-la-casa-com-era",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aprire-il-cuore-al-nuovo-anno-aosta",
+    "titolo": "Aprire il Cuore al Nuovo Anno",
+    "categoria": "sport",
+    "inizio": "2026-12-29T18:00",
+    "fine": null,
+    "luogo": "MegaMuseo – Museo Archeologico Contemporaneo",
+    "indirizzo": "Aosta",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Pratica di yoga dedicata all'apertura del cuore e alla formulazione dei propositi per il nuovo anno, condotta da Sara Alì. Si svolge nello spazio millenario del MegaMuseo, in profonda connessione con la valenza simbolica dell'area archeologica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Valle d'Aosta Heritage",
+        "tipo": "ufficiale",
+        "url": "https://valledaostaheritage.com/events/il-tempo-delle-feste",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "yoga-al-megamuseo-aosta",
+    "titolo": "Yoga al MegaMuseo",
+    "categoria": "sport",
+    "inizio": "2027-01-05T18:00",
+    "fine": null,
+    "luogo": "MegaMuseo – Museo Archeologico Contemporaneo",
+    "indirizzo": "Aosta",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso introspettivo di yoga e percezione di sé, condotto da Sara Alì, realizzato nello spazio del MegaMuseo. Le sessioni permettono ai partecipanti di percepire la vocazione rituale iniziale dell'area archeologica in un luogo dalla forte valenza simbolica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Valle d'Aosta Heritage",
+        "tipo": "ufficiale",
+        "url": "https://valledaostaheritage.com/events/il-tempo-delle-feste",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mini-vs-mega-la-sfida-dei-giganti-aosta",
+    "titolo": "Mini vs mega. La sfida dei Giganti",
+    "categoria": "bambini",
+    "inizio": "2027-01-04T16:00",
+    "fine": null,
+    "luogo": "MegaMuseo – Museo Archeologico Contemporaneo",
+    "indirizzo": "Aosta",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività interattiva per famiglie con bambini dai 6 ai 11 anni al MegaMuseo. Grandi e piccoli si confrontano con enigmi e giochi per svelare segreti e curiosità dei reperti del museo e del sito archeologico, in un'opportunità educativa e divertente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Valle d'Aosta Heritage",
+        "tipo": "ufficiale",
+        "url": "https://valledaostaheritage.com/events/il-tempo-delle-feste",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-vie-dei-presepi-viano",
+    "titolo": "Le vie dei presepi",
+    "categoria": "mostra",
+    "inizio": "2026-12-06T01:00",
+    "fine": "2027-01-10T23:50",
+    "luogo": "Borghi di Casola Querciola, Castello Querciola, Regnano, Fondiano, San Giovanni Querciola e Viano",
+    "indirizzo": "Viano (RE)",
+    "cap": null,
+    "comune": "035044",
+    "frazione": null,
+    "lat": 44.54975,
+    "lon": 10.59434,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso gratuito tra presepi all'aperto nei borghi del territorio di Viano. Le vie dei presepi invita a scoprire le rappresentazioni della Natività allestite da cittadini, famiglie e comunità nei borghi di Viano.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Il Girasole",
+    "fonti": [
+      {
+        "nome": "Unione Tresinaro Secchia",
+        "tipo": "ufficiale",
+        "url": "https://unionetresinarosecchia.it/eventi/le-vie-dei-presepi-viano-6-dicembre-2026-10-gennaio-2027-yTaOk",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mare-d-inverno-in-liguria-capodanno-con-arcobaleno-sulla-citta-scandiano",
+    "titolo": "«Mare d'inverno… in Liguria» – Capodanno con Arcobaleno sulla città",
+    "categoria": "sport",
+    "inizio": "2026-12-30T07:00",
+    "fine": "2027-01-02T20:00",
+    "luogo": "Arceto",
+    "indirizzo": "Via Pablo Neruda 21, Arceto di Scandiano (RE)",
+    "cap": null,
+    "comune": "035040",
+    "frazione": null,
+    "lat": 44.59875,
+    "lon": 10.68975,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 30 dicembre 2026 al 2 gennaio 2027: «Mare d'inverno… in Liguria» con l'associazione «Arcobaleno sulla città» di Arceto. Genova con il cimitero monumentale di Staglieno, cenone e soggiorno a La Spezia, treno per le Cinque Terre (Monterosso e Vernazza) e visita a Sarzana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione «Arcobaleno sulla città»",
+    "fonti": [
+      {
+        "nome": "Unione Tresinaro Secchia",
+        "tipo": "ufficiale",
+        "url": "https://unionetresinarosecchia.it/eventi/mare-dinverno-in-liguria-capodanno-con-arcobaleno-sulla-citta-dal-30-dicembre-2026-al-2-gennaio-2027-U3Jki",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "east-west-calligraphy-2026-venezia",
+    "titolo": "East-West Calligraphy 2026",
+    "categoria": "mostra",
+    "inizio": "2027-10-24",
+    "fine": "2027-10-25",
+    "luogo": "Museo Fortuny",
+    "indirizzo": "Campo San Barnaba, 1267",
+    "cap": null,
+    "comune": "027042",
+    "frazione": null,
+    "lat": 45.46695,
+    "lon": 12.34601,
+    "coordinateApprossimate": true,
+    "descrizione": "La rassegna a cura di Monica Viero e Monica Dengo in collaborazione con la School of Art Administration and Education della China Academy of Art. La masterclass di due giorni La scrittura cinese tra tempo, corpo e pennello presso le sale del Museo Fortuny.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musei Civici di Venezia",
+    "fonti": [
+      {
+        "nome": "MUVE, Agenda Contemporanea 2026",
+        "tipo": "ufficiale",
+        "url": "https://www.visitmuve.it/evento/east-west-calligraphy-2026",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerts-live-music-and-dj-sets-rimini",
+    "titolo": "Concerts, live music, and DJ sets",
+    "categoria": "concerto",
+    "inizio": "2026-08-14",
+    "fine": "2026-12-31",
+    "luogo": "Rimini and surroundings",
+    "indirizzo": "Rimini",
+    "cap": null,
+    "comune": "099014",
+    "frazione": null,
+    "lat": 44.03879,
+    "lon": 12.53052,
+    "coordinateApprossimate": true,
+    "descrizione": "Eventi musicali locali che includono concerti, musica dal vivo e DJ set. Gli appuntamenti sono disponibili ogni giorno e possono essere cercati tramite l'app Clubbel.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rimini",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrimini.com/en/events/concerts-live-music-and-dj-sets",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tra-boschi-e-tracce-degli-animali-vallarsa-02-01",
+    "titolo": "Tra boschi e tracce degli animali",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Vallarsa",
+    "indirizzo": "Vallarsa",
+    "cap": null,
+    "comune": "022210",
+    "frazione": null,
+    "lat": 45.78259,
+    "lon": 11.11921,
+    "coordinateApprossimate": true,
+    "descrizione": "Camminata sul sentiero Lupus in Fabula, itinerario facile tra boschi e pascoli, adatto a tutte le età.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/tra-boschi-e-tracce-degli-animali",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alla-scoperta-del-vino-artigianale-di-montagna-isera",
+    "titolo": "Alla scoperta del vino artigianale di montagna",
+    "categoria": "visita-guidata",
+    "inizio": "2026-01-01",
+    "fine": "2026-12-31",
+    "luogo": "Azienda Agricola Vignali Varás",
+    "indirizzo": "Isera",
+    "cap": null,
+    "comune": "022098",
+    "frazione": null,
+    "lat": 45.89294,
+    "lon": 10.99724,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita ai vigneti di montagna di Isera, con degustazione di vini prodotti localmente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/alla-scoperta-del-vino-artigianale-di-montagna",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "emozioni-da-degustare-nella-basilica-del-vino-grigoletti-nomi",
+    "titolo": "Emozioni da degustare nella Basilica del Vino Grigoletti",
+    "categoria": "visita-guidata",
+    "inizio": "2026-11-15",
+    "fine": "2026-12-31",
+    "luogo": "Cantina Grigoletti",
+    "indirizzo": "Nomi",
+    "cap": null,
+    "comune": "022128",
+    "frazione": null,
+    "lat": 45.94001,
+    "lon": 11.08513,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita alla cantina Grigoletti con degustazione di vini prodotti localmente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/emozioni-da-degustare-grigoletti",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-e-degustazione-da-balter-rovereto",
+    "titolo": "Visita e Degustazione da Balter",
+    "categoria": "visita-guidata",
+    "inizio": "2026-01-01",
+    "fine": "2026-12-31",
+    "luogo": "Azienda Agricola Balter",
+    "indirizzo": "Rovereto",
+    "cap": null,
+    "comune": "022161",
+    "frazione": null,
+    "lat": 45.86489,
+    "lon": 11.04545,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita alla cantina Balter con degustazione di vini prodotti localmente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/visita-e-degustazione-da-balter",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-e-degustazione-da-letrari-rovereto",
+    "titolo": "Visita e Degustazione da Letrari",
+    "categoria": "visita-guidata",
+    "inizio": "2026-01-01",
+    "fine": "2026-12-31",
+    "luogo": "Letrari Soc. Agr.",
+    "indirizzo": "Rovereto",
+    "cap": null,
+    "comune": "022161",
+    "frazione": null,
+    "lat": 45.86489,
+    "lon": 11.04545,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita alla cantina Letrari con degustazione di vini prodotti localmente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/visita-e-degustazione-da-letrari",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-reale-il-villaggio-della-disconnessione-napoli",
+    "titolo": "Natale Reale - Il Villaggio della Disconnessione",
+    "categoria": "mostra",
+    "inizio": "2026-12-16",
+    "fine": "2026-12-30",
+    "luogo": "Terrazza dei Cavalli di Bronzo di Palazzo Reale",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Installazione artistica e spazio dedicato alla disconnessione digitale durante le festività natalizie. L'evento, organizzato da Palazzo Reale, offre un'atmosfera immersiva con arte e riflessione sul tema della connessione umana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "napoli-gospel-festival-napoli",
+    "titolo": "Napoli Gospel Festival",
+    "categoria": "concerto",
+    "inizio": "2026-12-27",
+    "fine": "2026-12-29",
+    "luogo": "Complesso monumentale di Santa Maria la Nova",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival di musica gospel che si svolge in tre giorni all'interno del Complesso monumentale di Santa Maria la Nova. L'evento, gratuito, propone concerti di artisti gospel e momenti di preghiera e riflessione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-piazza-napoli",
+    "titolo": "Natale in piazza",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-01",
+    "fine": "2026-12-29",
+    "luogo": "Piazza Garibaldi",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio che si svolge in piazza Garibaldi con 43 appuntamenti tra concerti, spettacoli e momenti di aggregazione. L'evento, gratuito, celebra le tradizioni natalizie con un programma vario e coinvolgente per tutta la città.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-scugnizzo-gran-cenone-di-capodanno-napoli",
+    "titolo": "Capodanno Scugnizzo: Gran cenone di Capodanno",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "Vic' Street",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Cenone di Capodanno organizzato in un locale storico del quartiere Scugnizzi. L'evento propone una serata con cibo tipico napoletano, musica e divertimento per festeggiare l'arrivo del nuovo anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-magico-natale-con-carolina-napoli",
+    "titolo": "Un magico Natale con Carolina",
+    "categoria": "teatro",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Palapartenope",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale natalizio con Carolina Benvenga. Lo show, dedicato a un pubblico di tutte le età, propone una serata di intrattenimento con musica, balli e momenti di riflessione sulle tradizioni natalizie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "note-di-luce-sogni-di-pace-napoli",
+    "titolo": "Note di Luce, Sogni di Pace",
+    "categoria": "concerto",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Chiesa della Santissima Trinità",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Capodanno con Lino Blandizzi presso l'Arciconfraternita dei Pellegrini. L'evento, gratuito, propone una serata di musica corale e spirituale per celebrare la pace e l'unità.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-napoli-festa-diffusa-napoli",
+    "titolo": "Capodanno a Napoli: festa diffusa",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-29",
+    "fine": "2027-01-01",
+    "luogo": "Casa della Musica Federico I, Palavesuvio, Piazza Plebiscito, Rotonda Diaz, Piazza Municipio",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento diffuso per celebrare Capodanno in vari luoghi della città, tra cui Piazza Plebiscito con la partecipazione di artisti come Marco Mengoni e Angelina Mango. L'evento propone musica, spettacoli e momenti di aggregazione per tutta la città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luminaria-rassegna-natalizia-di-musica-laboratori-e-visite-guidate-napoli",
+    "titolo": "Luminaria: rassegna natalizia di musica, laboratori e visite guidate",
+    "categoria": "mostra",
+    "inizio": "2026-12-10",
+    "fine": "2027-01-06",
+    "luogo": "Musei nazionali del Vomero",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna natalizia che include concerti, laboratori per bambini e visite guidate nei musei del Vomero. L'evento, gratuito, offre un programma vario per celebrare il Natale con cultura e intrattenimento.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "al-cilea-feste-in-allegria-con-biagio-izzo-e-il-quadrifoglio-napoletan-napoli",
+    "titolo": "Al Cilea feste in allegria con Biagio Izzo e il Quadrifoglio Napoletano",
+    "categoria": "teatro",
+    "inizio": "2026-12-25",
+    "fine": "2027-01-10",
+    "luogo": "Teatro Cilea",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale con Biagio Izzo e il gruppo Quadrifoglio Napoletano. Lo show, che si svolge al Teatro Cilea, propone una serata di musica e intrattenimento per festeggiare le festività natalizie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "castel-dell-ovo-riapre-per-le-festivita-con-ovum-napoli",
+    "titolo": "Castel dell’Ovo riapre per le festività con OVUM",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-27",
+    "fine": "2027-01-08",
+    "luogo": "Castel dell’Ovo",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite gratuite sulle terrazze di Castel dell’Ovo e un viaggio nella storia di Napoli attraverso realtà virtuale. L'evento, organizzato per le festività natalizie, offre un'esperienza immersiva nella storia e nell'architettura del castello.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "NapoliToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.napolitoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "abbonatale-2026-quattro-palcoscenici-per-un-unico-dono-roma",
+    "titolo": "Abbonatale 2026: quattro palcoscenici per un unico dono",
+    "categoria": "teatro",
+    "inizio": "2026-12-07",
+    "fine": "2027-01-10",
+    "luogo": "Teatro India, Teatro Argentina, Teatro Torlonia, Teatro Valle",
+    "indirizzo": "Lungotevere Vittorio Gassman, 1; Largo di Torre Argentina, 52; Via Lazzaro Spallanzani, 1A; Via del Teatro Valle, 21",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna teatrale che unisce grandi classici, visioni contemporanee e spettacoli per tutta la famiglia. Gli spettacoli si svolgono in quattro teatri diversi, offrendo una vasta scelta di proposte culturali per ogni pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "RomaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aqua-il-circo-senza-animali-roma",
+    "titolo": "Aqua, il circo senza animali",
+    "categoria": "teatro",
+    "inizio": "2026-12-25",
+    "fine": "2027-02-14",
+    "luogo": "Viale dell’Oceano Atlantico (angolo Via Cristoforo Colombo; Fronte di Euroma2)",
+    "indirizzo": "Viale dell’Oceano Atlantico, 12",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo circense innovativo che utilizza l'acqua come elemento principale, senza l'uso di animali. L'evento si rivolge a un pubblico di tutte le età, offrendo uno spettacolo visivamente suggestivo e coinvolgente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "RomaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
