@@ -947265,5 +947265,72 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "algoritmo-lui-e-l-ai-festa-di-capodanno-con-cenone-lodi",
+    "titolo": "Algoritmo - lui e l'AI | Festa di Capodanno con Cenone",
+    "categoria": "teatro",
+    "inizio": "2026-12-31T20:00",
+    "fine": "2026-12-31T23:30",
+    "luogo": "Teatro alle Vigne",
+    "indirizzo": "Lodi",
+    "cap": null,
+    "comune": "098031",
+    "frazione": null,
+    "lat": 45.31469,
+    "lon": 9.5037,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Teatro alle Vigne ospita una serata di Capodanno con un cenone di San Silvestro nella Sala Rivolta, seguito dallo spettacolo ironico e brillante 'Algoritmo - lui e l'AI' e un brindisi di mezzanotte con spumante e panettone.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 50
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedilodi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhiWYDhjbPi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-notte-in-cui-nevico-oro-laboratorio-ispirato-a-klimt-lodi",
+    "titolo": "La notte in cui nevicò oro - Laboratorio ispirato a Klimt",
+    "categoria": "bambini",
+    "inizio": "2026-12-29T16:00",
+    "fine": "2026-12-29T18:00",
+    "luogo": "Biblioteca Laudense",
+    "indirizzo": "Lodi",
+    "cap": null,
+    "comune": "098031",
+    "frazione": null,
+    "lat": 45.31469,
+    "lon": 9.5037,
+    "coordinateApprossimate": true,
+    "descrizione": "Un laboratorio espressivo e sensoriale ispirato all'universo dorato di Gustav Klimt, proposto dall'atelier Pedagogico Sottosopra.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Atelier Pedagogico Sottosopra",
+    "fonti": [
+      {
+        "nome": "@comunedilodi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhcm-4aD8G4",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
