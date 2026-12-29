@@ -952416,5 +952416,38 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-anteprima-giovani-talenti-colleferro",
+    "titolo": "Concerto anteprima – Giovani talenti",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T11:00",
+    "fine": "2027-01-03T14:00",
+    "luogo": "Nuova Sala Consiliare, Palazzo Morandi",
+    "indirizzo": "Corso Giuseppe Garibaldi, 72, 00034 Colleferro RM, Italia",
+    "cap": null,
+    "comune": "058034",
+    "frazione": null,
+    "lat": 41.73704,
+    "lon": 12.99022,
+    "coordinateApprossimate": true,
+    "descrizione": "Il concerto anteprima presenta giovani talenti nell'ambito del Festival chitarristico \"Corde di Primavera\" IX edizione. L'evento è realizzato in collaborazione con l'Associazione Neos Kronos e sotto la direzione artistica del Maestro Stefano Spallotta. Si svolge nella Nuova Sala Consiliare del Palazzo Morandi e non prevede la vendita di biglietti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Città di Colleferro APS",
+    "fonti": [
+      {
+        "nome": "Pro Loco Città di Colleferro, agenda eventi",
+        "tipo": "organizzatore",
+        "url": "https://www.prolococolleferro.it/event-details/concerto-anteprima-giovani-talenti",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
