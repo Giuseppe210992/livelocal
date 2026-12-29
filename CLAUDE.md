@@ -1,4 +1,4 @@
-# LiveLocal — punto della situazione (aggiornato il 28/12/2026)
+# LiveLocal — punto della situazione (aggiornato il 29/12/2026)
 
 Questo file è l'unico punto di partenza: con il repository basta per continuare il lavoro senza le vecchie conversazioni.
 - Cronologia completa, decisioni e brief originale: `docs/storia-lavori.md` (leggerla quando serve il «perché» di una scelta).
@@ -12,7 +12,7 @@ Questo file è l'unico punto di partenza: con il repository basta per continuare
 ## Che cos'è
 Calendario gratuito degli eventi d'Italia, neutro rispetto al B&B («Un progetto promosso da Room & Relax Scauri» nel piè di pagina).
 Sito: https://livelocal.roomandrelax.it · repository `Giuseppe210992/livelocal` (pubblico) · Astro statico su GitHub Pages.
-Dati: `src/data/eventi.json` (circa 24.800 schede, circa 6.600 attive il 28/12).
+Dati: `src/data/eventi.json` (circa 28.500 schede, circa 9.300 attive il 29/12).
 
 ## Regole che non si cambiano
 - Non inventare eventi; ogni evento ha la sua fonte; descrizioni con parole proprie.
