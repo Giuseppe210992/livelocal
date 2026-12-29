@@ -29,6 +29,13 @@ const risolutori = {
     scrivi(f, [...online, ...nuovi], 2);
     return `${online.length} eventi online + ${nuovi.length} nuovi`;
   },
+  // Corsi: quelli online più i nostri nuovi; se lo stesso corso è cambiato da entrambe le parti vale la versione inserita più di recente.
+  'src/data/corsi.json': (f) => {
+    const unito = new Map(leggi(2, f).map((c) => [c.slug, c]));
+    for (const c of leggi(3, f)) { const o = unito.get(c.slug); if (!o || String(c.inserito) > String(o.inserito)) unito.set(c.slug, c); }
+    scrivi(f, [...unito.values()], 2);
+    return `${unito.size} corsi`;
+  },
   'ricerca/comuni-progresso.json': (f) => {
     const online = leggi(2, f), nostra = leggi(3, f);
     const fatti = { ...online.fatti };

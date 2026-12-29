@@ -36,6 +36,14 @@ for (const c of territorio.comuni) {
   comuniPerNome.set(norm(c.nome) + '|', solo ? null : c); // null = nome ambiguo
 }
 
+// Corsi a più lezioni (yoga, pittura, scrittura…): stessi controlli degli eventi, ma vanno in un elenco a parte (src/data/corsi.json, pagina /corsi/).
+import { tipoCorso, temaCorso } from '../src/lib/regole-corsi.mjs';
+const FILE_CORSI = 'src/data/corsi.json';
+const corsi = existsSync(FILE_CORSI) ? JSON.parse(readFileSync(FILE_CORSI, 'utf8')) : [];
+const chiaveCorso = (titolo, comune) => `${comune}|${norm(titolo).replace(/-/g, '').slice(0, 60)}`;
+const corsiNoti = new Map(corsi.map((c) => [chiaveCorso(c.titolo, c.comune), c]));
+const nuoviCorsi = [], corsiAggiornati = [];
+
 const slugEsistenti = new Set(eventi.map((e) => e.slug));
 // Indirizzi di schede già unite a un'altra: non si ricreano (altrimenti il doppione tornerebbe a ogni rilettura della stessa pagina).
 const schedeUnite = existsSync('src/data/reindirizzamenti.json') ? JSON.parse(readFileSync('src/data/reindirizzamenti.json', 'utf8')) : {};
@@ -117,6 +125,8 @@ lettura: for (const c of lette) {
   if (c.descrizione) c.descrizione = pulisciDescrizione(c.descrizione);
   for (const k of ['titolo', 'categoria', 'comune', 'luogo', 'inizio', 'descrizione', 'fonte_url']) if (vuoto(c[k])) err.push('manca ' + k);
   if (err.length) { scarti.push({ nome, err }); continue; }
+  const corso = tipoCorso({ titolo: c.titolo, descrizione: c.descrizione, categoria: norm(c.categoria), inizio: c.inizio, fine: vuoto(c.fine) ? '' : c.fine }) === 'corso';
+  if (!corso && norm(c.categoria) === 'corso') { scarti.push({ nome, err: ['corso di mestiere o fuori dai temi della pagina /corsi/'] }); continue; }
 
   // Il modello a volte inventa categorie vicine a quelle ammesse: si riportano alla più simile.
   const ALIAS = { danza: 'teatro', balletto: 'teatro', prosa: 'teatro', commedia: 'teatro', spettacolo: 'teatro', musical: 'teatro', opera: 'concerto', lirica: 'concerto', musica: 'concerto', festival: 'concerto', libri: 'conferenza', presentazione: 'conferenza', incontro: 'conferenza', laboratorio: 'bambini', fiera: 'mercatino', mercato: 'mercatino', esposizione: 'mostra', visita: 'visita-guidata', festa: 'sagra' };
@@ -127,7 +137,7 @@ lettura: for (const c of lette) {
     const da = [['visita-guidata', /visit[ae]-|visita-immersiva|tour-guidat|passeggiat/], ['mostra', /mostra|esposizion/], ['concerto', /concert|gospel|festival-(jazz|musica)|orchestra/], ['teatro', /circ[oe]|spettacol|teatr|musical|balletto|show/], ['mercatino', /mercat|fiera/], ['sagra', /sagra/], ['bambini', /bambin|bimbi|famigli/]].find(([, re]) => re.test(t))?.[0] ?? (/muse|galleri|pinacotec/.test(norm(c.luogo)) ? 'mostra' : null);
     if (da && categorie.has(da)) categoria = da;
   }
-  if (!categorie.has(categoria)) err.push('categoria non valida: ' + c.categoria);
+  if (!corso && !categorie.has(categoria)) err.push('categoria non valida: ' + c.categoria);
 
   const comune = comuniPerNome.get(norm(c.comune) + '|' + (c.provincia ?? '').toLowerCase().trim()) ?? (vuoto(c.provincia) ? comuniPerNome.get(norm(c.comune) + '|') : null);
   if (!comune) err.push(vuoto(c.provincia) ? 'comune ambiguo o sconosciuto (scrivi anche la sigla di provincia)' : 'comune non trovato: ' + c.comune + ' (' + c.provincia + ')');
@@ -145,7 +155,7 @@ lettura: for (const c of lette) {
     c.descrizione = `${c.descrizione.replace(/[.\s]+$/, '')}. ${c.luogo.trim()}, ${c.comune.trim()}: ${fine && fine.slice(0, 10) !== inizio.slice(0, 10) ? `dal ${g(inizio)} al ${g(fine)}` : g(inizio)}.`;
   }
   if (perAdulti(c, c.fonte_url)) err.push('locale per adulti: fuori dal calendario');
-  if (NON_EVENTO.test(c.titolo) || NON_EVENTO_BIS.test(c.titolo)) err.push('non è un evento a cui andare (elenco, atto del Comune, abbonamento…)');
+  if (NON_EVENTO.test(c.titolo) || (!corso && NON_EVENTO_BIS.test(c.titolo))) err.push('non è un evento a cui andare (elenco, atto del Comune, abbonamento…)');
   if (!inizio) err.push('inizio non valido (serve AAAA-MM-GG oppure AAAA-MM-GG HH:MM): ' + c.inizio);
   if (!vuoto(c.fine) && !fine) err.push('fine non valida: ' + c.fine);
   if (norm(c.titolo) === norm(c.luogo)) err.push('il titolo è solo il nome del luogo');
@@ -204,6 +214,21 @@ lettura: for (const c of lette) {
     if (altraData) err.push(`doppione di «${altraData.titolo}», già presente dal ${altraData.inizio.slice(0, 10)} al ${altraData.fine.slice(0, 10)} (periodi accavallati)`);
   }
   if (inizio && nuovi.some((n) => chiave(n.titolo, n.inizio) === chiave(c.titolo, inizio))) err.push('doppione dentro lo stesso file');
+  if (corso && inizio && comune && !err.length) {
+    const k = chiaveCorso(c.titolo, comune.codiceIstat), gia = corsiNoti.get(k);
+    // Corso già in elenco: se quello vecchio è cominciato e questo no, è una nuova edizione e si aggiornano date e fonte. Altrimenti è un doppione.
+    if (gia && !(gia.inizio.slice(0, 10) < OGGI && inizio.slice(0, 10) >= OGGI)) err.push('corso già in elenco (stesso titolo e comune)');
+    else {
+      const scheda = {
+        slug: gia?.slug ?? `${norm(c.titolo).slice(0, 70).replace(/-+$/, '')}-${comune.slug}`.replace(/-{2,}/g, '-'), titolo: c.titolo.trim(), tema: temaCorso(c.titolo, c.descrizione), inizio, fine: fine && fine.slice(0, 10) === inizio.slice(0, 10) ? null : fine, // fine nello stesso giorno = fine della prima lezione
+        luogo: c.luogo.trim(), indirizzo: vuoto(c.indirizzo) ? comune.nome : c.indirizzo.trim(), comune: comune.codiceIstat, descrizione: c.descrizione.trim(), prezzo,
+        organizzatore: vuoto(c.organizzatore) ? null : c.organizzatore.trim(), prenotazione: vuoto(c.prenotazione) ? null : c.prenotazione.trim(),
+        fonti: [{ nome: vuoto(c.fonte_nome) ? new URL(url).hostname.replace(/^www\./, '') : c.fonte_nome.trim(), tipo, url, consultata: OGGI }], stato: 'pubblicato', inserito: OGGI, inseritoDa: 'consegna',
+      };
+      if (gia) { Object.assign(gia, scheda); corsiAggiornati.push(gia); } else { corsiNoti.set(k, scheda); nuoviCorsi.push(scheda); }
+      continue lettura;
+    }
+  }
   if (err.length) { scarti.push({ nome, err }); continue lettura; }
 
   const base = `${norm(c.titolo).slice(0, 70).replace(/-+$/, '')}-${comune.slug}`.replace(/-{2,}/g, '-'); // mai due trattini di fila (il taglio a 70 caratteri può lasciarne uno in fondo)
@@ -249,14 +274,15 @@ lettura: for (const c of lette) {
 
 // 3) Resoconto (questo è l'unico testo che serve leggere)
 const righe = [];
-righe.push(`Consegna ${basename(file)}: ${lette.length} eventi letti, ${nuovi.length} validi, ${scarti.length} scartati.`);
+righe.push(`Consegna ${basename(file)}: ${lette.length} eventi letti, ${nuovi.length} validi, ${scarti.length} scartati.${nuoviCorsi.length + corsiAggiornati.length ? ` In più ${nuoviCorsi.length} corsi nuovi e ${corsiAggiornati.length} con date nuove.` : ''}`);
 for (const n of nuovi) righe.push(`  ok   ${n.inizio.slice(0, 10)} ${n.fonti[0].tipo.slice(0, 5).padEnd(5)} ${n.titolo.slice(0, 60)}`);
+for (const n of [...nuoviCorsi, ...corsiAggiornati]) righe.push(`  corso ${n.inizio.slice(0, 10)} ${n.tema.padEnd(11)} ${n.titolo.slice(0, 60)}`);
 for (const s of scarti) righe.push(`  KO   ${s.nome.slice(0, 60)} → ${s.err.join('; ')}`);
 console.log(righe.join('\n'));
 
-if (!prova && nuovi.length) {
-  eventi.push(...nuovi);
-  writeFileSync('src/data/eventi.json', JSON.stringify(eventi, null, 2) + '\n');
+if (!prova && nuovi.length + nuoviCorsi.length + corsiAggiornati.length) {
+  if (nuovi.length) { eventi.push(...nuovi); writeFileSync('src/data/eventi.json', JSON.stringify(eventi, null, 2) + '\n'); }
+  if (nuoviCorsi.length + corsiAggiornati.length) writeFileSync(FILE_CORSI, JSON.stringify([...corsi, ...nuoviCorsi], null, 2) + '\n');
   mkdirSync('ricerca/consegne/importate', { recursive: true });
   writeFileSync(`ricerca/consegne/importate/${basename(file, '.txt')}-esito.txt`, righe.join('\n') + '\n');
   renameSync(file, `ricerca/consegne/importate/${basename(file)}`);

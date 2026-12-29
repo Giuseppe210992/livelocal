@@ -20,6 +20,7 @@ quello più in ritardo; ogni giro, quando finisce, la richiama. Le ricerche stan
 | Pagine Facebook (Apify) | `leggi-facebook.yml` | 24 ore (`ORE_FACEBOOK`) |
 | **Dati aperti** di Regioni e Comuni (senza IA) | `estrai-dati-aperti.yml` | 12 ore (`ORE_DATI_APERTI`) |
 | **Social**: post pubblici dall'indice dei motori di ricerca (serve `TINYFISH_API_KEY`) | `estrai-social.yml` | 8 ore (`ORE_SOCIAL`) |
+| **Corsi e laboratori** per `/corsi/` (serve `TINYFISH_API_KEY`) | `estrai-corsi.yml` | 24 ore (`ORE_CORSI`) |
 | Posizione esatta dei luoghi (Nominatim) | `geocodifica.yml` | 6 ore |
 | **Pubblicazione** + avviso ai motori di ricerca | `pubblica.yml` | quando ci sono dati nuovi (al massimo ogni 25 minuti), **subito dopo mezzanotte**, e comunque ogni 3 ore |
 | Controllo del sito online | `controlla-online.yml` | dopo ogni pubblicazione e ogni giorno |

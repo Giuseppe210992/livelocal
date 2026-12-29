@@ -29,7 +29,7 @@ Nessuna IA: i dati sono già ordinati, quindi non ci sono invenzioni. La descriz
 
 - I Comuni con OpenCity si scoprono da soli: ogni giro prova 2.500 siti e scrive in `ricerca/comuni-api.json` chi ha l'API. Quelli riconosciuti si rileggono ogni giorno, gli altri si riprovano dopo 60 giorni.
 - Come organizzatore si scrivono solo enti e associazioni, mai nomi di persone. Email e telefoni non vengono letti.
-- Restano fuori le lezioni di yoga e pilates dei calendari turistici (`LEZIONE`); festival, raduni e giornate al museo passano.
+- I corsi a più lezioni (yoga, pilates, pittura…) vanno nella sezione `/corsi/` e non nel calendario (`docs/corsi.md`); festival, raduni e giornate al museo restano eventi.
 - Il titolo sta sempre all'inizio della descrizione: serve al riassunto per i motori di ricerca, che si ferma a 155 caratteri.
 - **Provate e scartate**: Regione Puglia (file da oltre 20 MB, quasi tutto passato: da riprendere), calendario fieristico del Piemonte (solo mappa shapefile), Umbria, Sicilia, Toscana, Marche, Firenze (archivi fermi), rete Gancio (agende quasi solo politiche: LiveLocal resta neutro).
 - Prova: `node scripts/estrai-dati-aperti.mjs --prova --solo lombardia`. Impostazioni: `ORE_DATI_APERTI`, `SITI_DATI_APERTI`.

@@ -1,0 +1,42 @@
+---
+// Corsi e laboratori di una regione, divisi per provincia. La pagina esiste per tutte le regioni, anche quando è vuota.
+import Base from '../../../layouts/Base.astro';
+import Briciole from '../../../components/Briciole.astro';
+import ElencoCorsi from '../../../components/ElencoCorsi.astro';
+import { regioni, provinceDi, nomeProvincia, inRegione, percorsoRegione } from '../../../lib/luoghi';
+import type { Regione } from '../../../lib/luoghi';
+import { corsiDellaRegione, percorsoCorsi, regioniCorsi } from '../../../lib/corsi';
+import { jsonLdBriciole } from '../../../lib/jsonld';
+import { SITO, href } from '../../../lib/sito';
+
+export function getStaticPaths() {
+  return regioni.map((r) => ({ params: { regione: r.slug }, props: { r } }));
+}
+const { r } = Astro.props as { r: Regione };
+const lista = corsiDellaRegione(r);
+const gruppi = provinceDi(r).map((p) => ({ id: p.slug, nome: nomeProvincia(p), corsi: lista.filter((c) => c.provinciaDati.codiceIstat === p.codiceIstat) }))
+  .filter((g) => g.corsi.length > 0).sort((a, b) => b.corsi.length - a.corsi.length);
+const voci = [{ nome: 'Corsi e laboratori', percorso: '/corsi/' }, { nome: r.nome, percorso: percorsoCorsi(r) }];
+const altre = regioniCorsi().filter((x) => x.quanti > 0 && x.regione.codiceIstat !== r.codiceIstat);
+---
+<Base
+  titolo={`Corsi e laboratori ${inRegione(r)}: gratuiti e a pagamento | ${SITO.nome}`}
+  descrizione={`Corsi e laboratori ${inRegione(r)}, provincia per provincia: yoga, pittura, scrittura, ballo, lingue e altro, con date, costo e fonte.`}
+  percorso={percorsoCorsi(r)}
+  jsonLd={[jsonLdBriciole(voci)]}
+>
+  <Briciole voci={voci} />
+  <section class="apertura">
+    <h1>Corsi e laboratori {inRegione(r)}</h1>
+    <p class="apertura__testo">{lista.length > 0 ? 'Corsi in partenza e laboratori, provincia per provincia. Tocca un corso per aprire la pagina di chi lo organizza.' : `Per ora non ci sono corsi in elenco ${inRegione(r)}. La ricerca si aggiorna ogni giorno.`}</p>
+    <p><a class="bottone bottone--secondario" href={href(percorsoRegione(r))}>Eventi {inRegione(r)}</a></p>
+  </section>
+  {lista.length > 0 && <ElencoCorsi lista={lista} gruppi={gruppi} />}
+  {altre.length > 0 && (
+    <>
+      <h2>Corsi nelle altre regioni</h2>
+      <ul class="pastiglie">{altre.map((x) => <li><a class="pastiglia" href={href(percorsoCorsi(x.regione))} rel="nofollow">{x.regione.nome} <small>{x.quanti}</small></a></li>)}</ul>
+    </>
+  )}
+  <p class="nota">I corsi sono raccolti da fonti pubbliche e possono esserci errori: prima di iscriverti controlla date, posti e costo con chi organizza.</p>
+</Base>

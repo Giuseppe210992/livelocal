@@ -1,0 +1,35 @@
+---
+// Filtri ed elenco dei corsi. Senza JavaScript si vede tutto l'elenco; i filtri si accendono con src/scripts/corsi.ts.
+import SchedaCorso from './SchedaCorso.astro';
+import { TEMI } from '../lib/corsi';
+import type { Corso } from '../lib/corsi';
+
+interface Props { lista: Corso[]; gruppi: { id: string; nome: string; corsi: Corso[]; altri?: { percorso: string; quanti: number } }[] }
+const { lista, gruppi } = Astro.props;
+const conta = (slug: string) => lista.filter((c) => c.tema === slug).length;
+const temi = TEMI.filter((t) => conta(t.slug) > 0);
+---
+<div data-corsi>
+  <noscript><style>.solo-js { display: none !important; }</style></noscript>
+  <form class="solo-js" role="search" data-corsi-form>
+    <label class="sr-only" for="corsi-testo">Cerca un corso o un comune</label>
+    <input id="corsi-testo" class="cerca__campo" type="search" autocomplete="off" enterkeyhint="search" placeholder="Corso o comune (es. yoga Trento)" data-corsi-testo />
+  </form>
+  <div class="filtri solo-js" role="group" aria-label="Prezzo" style="margin-top:12px">
+    <button type="button" class="chip" data-corsi-gratis aria-pressed="false">Solo gratuiti</button>
+  </div>
+  <div class="filtri filtri--scorri solo-js" role="group" aria-label="Tema">
+    <button type="button" class="chip" data-corsi-tema="" aria-pressed="true">Tutti</button>
+    {temi.map((t) => <button type="button" class="chip" data-corsi-tema={t.slug} aria-pressed="false">{t.nome} <small>{conta(t.slug)}</small></button>)}
+  </div>
+  <p class="cerca__stato" aria-live="polite"><span data-corsi-stato>{lista.length.toLocaleString('it-IT')} {lista.length === 1 ? 'corso' : 'corsi'}</span></p>
+  <p class="vuoto" data-corsi-vuoto hidden>Nessun corso con questi filtri. Prova a toglierne uno.</p>
+  {gruppi.map((g) => (
+    <section aria-labelledby={g.id} data-corsi-gruppo>
+      <h2 id={g.id}>{g.nome}</h2>
+      <ul class="elenco">{g.corsi.map((c) => <SchedaCorso corso={c} />)}</ul>
+      <slot name={g.id} />
+    </section>
+  ))}
+</div>
+<script>import '../scripts/corsi.ts';</script>

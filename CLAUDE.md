@@ -32,6 +32,7 @@ Dati: `src/data/eventi.json` (circa 28.500 schede, circa 9.300 attive il 29/12).
 ## Cosa gira da solo
 GitHub Actions comandate dalla «Regia» (`docs/autonomia.md`): ricerche eventi e luoghi, pubblicazione, controllo online, rapporto serale.
 Dal 29/12: **dati aperti** di Regioni e Comuni e **post pubblici dall'indice dei motori di ricerca**, al posto della lettura diretta di Facebook, che la vieta (`docs/dati-aperti.md`).
+**Corsi e laboratori** (`/corsi/`, `src/data/corsi.json`, `docs/corsi.md`): sezione a parte dal calendario, dal 29/12. La riempiono gli stessi giri degli eventi e `estrai-corsi.yml` una volta al giorno. Niente pagina per ogni corso, «noindex».
 Le due vecchie ricerche programmate di Claude (`trig_01SxzEGSiVztXDa9yf9sCBXE`, `trig_019yZWr1NBF4CcwD4nWiAhwD`) sono spente dal 14/12.
 
 Attività programmate di Claude per i social (partono in sessioni nuove, non dipendono dalle conversazioni):
@@ -47,12 +48,12 @@ Social tramite Buffer (piano gratuito): Instagram `livelocal21`, TikTok `@livelo
 Video: 1080x1920, apertura con paese ed evento già al primo fotogramma, musica originale allegra (bocciata quella triste o robotica).
 
 ## Accessi e scadenze (i valori segreti non stanno qui)
-- Segreti in GitHub → Settings → Secrets (FreeLLMAPI, Meta, Search Console se presente, Apify). Token Meta senza scadenza dal 26/12 (`docs/rinnovo-token-meta.md`).
+- Segreti in GitHub → Settings → Secrets (FreeLLMAPI, Meta, Search Console se presente, Apify, TinyFish). Token Meta senza scadenza dal 26/12 (`docs/rinnovo-token-meta.md`).
 - Worker Cloudflare per avviare le ricerche dalla chat: **token GitHub da rifare entro il 7/2/2027** (`docs/avvio-da-chat.md`, `ricerca/scadenze.json`).
 - Bing Webmaster e Search Console verificati (codici in `src/data/impostazioni.json`, non toglierli).
 
 ## Aperto
-0. **Segreto `TINYFISH_API_KEY`** da aggiungere su GitHub (gratis, 3 minuti: `docs/dati-aperti.md`): accende la ricerca automatica degli eventi annunciati su Facebook. Poi decidere se spegnere Apify.
+0. Segreto `TINYFISH_API_KEY` aggiunto da Giuseppe il 29/12: la ricerca sui post pubblici è accesa. Da decidere se spegnere Apify (`ORE_FACEBOOK` = `99999`).
 1. Chiedere cinque consigli su Scauri (per una guida) e se ci sono serate nei locali il 28–30/12.
 2. Screenshot di TikTok «Controllo account».
 3. Chiave API di Bing condivisa in passato in chat: da rigenerare, se non già fatto.

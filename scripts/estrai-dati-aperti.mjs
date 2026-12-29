@@ -20,6 +20,9 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from 'node
 import { spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import { sistemaTitolo, vocabolario } from './non-eventi.mjs';
+import { tipoCorso } from '../src/lib/regole-corsi.mjs';
+/** I corsi a più lezioni (yoga, pittura…) prendono la categoria «corso»: l'importatore li mette in src/data/corsi.json, fuori dal calendario. */
+const eCorso = (titolo, testo = '') => tipoCorso({ titolo, descrizione: testo }) === 'corso';
 
 const UA = 'LiveLocalBot/1.0 (+https://livelocal.roomandrelax.it/chi-siamo/)';
 const OGGI = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
@@ -88,7 +91,7 @@ export function categoria(titolo, tipi = '', base = null) {
   if (u) for (const [c, re] of CATEGORIE) if (re.test(u)) return c;
   return base;
 }
-const NOMI_CAT = { mostra: 'Mostra', concerto: 'Concerto', teatro: 'Spettacolo', sagra: 'Festa', 'festa-religiosa': 'Festa della tradizione', mercatino: 'Mercatino o fiera', conferenza: 'Incontro', sport: 'Appuntamento sportivo o all\'aperto', bambini: 'Appuntamento per bambini e famiglie', 'visita-guidata': 'Visita', cerimonia: 'Cerimonia', 'apertura-straordinaria': 'Apertura straordinaria' };
+const NOMI_CAT = { corso: 'Corso', mostra: 'Mostra', concerto: 'Concerto', teatro: 'Spettacolo', sagra: 'Festa', 'festa-religiosa': 'Festa della tradizione', mercatino: 'Mercatino o fiera', conferenza: 'Incontro', sport: 'Appuntamento sportivo o all\'aperto', bambini: 'Appuntamento per bambini e famiglie', 'visita-guidata': 'Visita', cerimonia: 'Cerimonia', 'apertura-straordinaria': 'Apertura straordinaria' };
 
 const esteso = (d) => new Date(d.slice(0, 10) + 'T12:00:00Z').toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const primo = (s) => s.replace(/^((?:\p{L}+ )?)1 /u, '$11° '); // «1 giugno» → «1° giugno»
@@ -110,14 +113,11 @@ export function descrizione(e) {
   for (const f of e.extra ?? []) frasi.push(f);
   return frasi.join(' ').replace(/\s+/g, ' ').slice(0, 690);
 }
-/** Lezioni di benessere a pagamento messe nei calendari turistici: non sono eventi del paese. */
-const LEZIONE = /\b(yoga|pilates|kundalini)\b/i;
 /** Scheda → blocco di testo per l'importatore. null se manca qualcosa di essenziale. */
 export function blocco(e) {
   if (!e || !e.titolo || !e.categoria || !e.comune || !e.luogo || !e.inizio || !e.fonte_url) return null;
   if (e.titolo.length < 4 || !/\p{L}{3}/u.test(e.titolo) || !/\p{L}{3}/u.test(e.luogo)) return null;
   if ((e.fine ?? e.inizio).slice(0, 10) < OGGI || e.inizio.slice(0, 10) > LIMITE) return null;
-  if (LEZIONE.test(e.titolo) && !/festival|raduno|muse[oi]/i.test(e.titolo)) return null;
   const f = (d) => d.replace('T', ' ');
   const righe = {
     titolo: e.titolo.slice(0, 150), categoria: e.categoria, comune: e.comune.nome, provincia: siglaDi(e.comune), luogo: e.luogo.slice(0, 110), indirizzo: e.indirizzo ?? '',
@@ -136,7 +136,7 @@ export function periodo(daISO, aISO, cat) {
   const ora = (s) => (s && s.length === 16 && !/T(00:00|23:59)$/.test(s) ? s : null);
   // Serata che finisce dopo mezzanotte: resta un evento di un giorno.
   if (g === 0 || (g === 1 && ora(a) && a.slice(11) <= '06:00')) { const i = ora(da); return i ? { inizio: i, fine: g === 0 && ora(a) && a > i ? a : null } : { inizio: da.slice(0, 10), fine: null }; }
-  if (g > (cat === 'mostra' ? 390 : 60)) return null;
+  if (g > (cat === 'mostra' || cat === 'corso' ? 390 : 60)) return null;
   return { inizio: da.slice(0, 10), fine: a.slice(0, 10) };
 }
 
@@ -226,8 +226,9 @@ export function daAltoAdige(x) {
   const nome = norm(g('LocationInfo.MunicipalityInfo.Name.it'));
   const comune = perNome.get(`${nome}|BZ`);
   if (!comune || !titolo) return null;
-  if (/\b(corso|kurs|lezion|skipass|noleggio|abbonament)/i.test(titolo)) return null;
-  const cat = categoria(titolo);
+  const corso = eCorso(titolo);
+  if (/\b(skipass|noleggio|abbonament)/i.test(titolo) || (!corso && /\b(corso|kurs|lezion)/i.test(titolo))) return null;
+  const cat = corso ? 'corso' : categoria(titolo);
   if (!cat) return null;
   // Date singole: fino a 6 → la prossima; molte e consecutive → periodo; molte e sparse → appuntamento ricorrente, fuori.
   const date = [...new Set((g('EventDatesBegin') ?? []).map((d) => d.slice(0, 10)))].sort();
@@ -236,7 +237,8 @@ export function daAltoAdige(x) {
   let p;
   if (date.length > 1) {
     const tutte = giorni(date[0], date.at(-1)) + 1 === date.length;
-    if (tutte && date.length > 1 && (cat === 'mostra' || date.length <= 60)) p = { inizio: date[0], fine: date.at(-1) };
+    if (corso) p = future.length ? { inizio: future[0], fine: future.length > 1 ? date.at(-1) : null } : null;
+    else if (tutte && date.length > 1 && (cat === 'mostra' || date.length <= 60)) p = { inizio: date[0], fine: date.at(-1) };
     else if (date.length <= 6 && future.length) p = periodo(`${future[0]}T${hh}`, `${future[0]}T${ff}`, cat);
     else return null;
   } else p = periodo(`${da?.slice(0, 10)}T${hh}`, `${a?.slice(0, 10)}T${ff}`, cat);
@@ -244,7 +246,7 @@ export function daAltoAdige(x) {
   const via = indirizzoPulito(g('ContactInfos.it.Address')), posto = indirizzoPulito(g('EventAdditionalInfos.it.Location') || g('ContactInfos.it.CompanyName') || '');
   const luogo = posto || via;
   if (!luogo || /^(varie|diverse|\.+|online)\b/i.test(luogo) || /^[\dA-Z]{4}\+/.test(luogo)) return null;
-  const altre = date.length > 1 && !p.fine ? future.length - 1 : 0;
+  const altre = date.length > 1 && (corso || !p.fine) ? future.length - 1 : 0;
   const url = g('ContactInfos.it.Url');
   return {
     titolo, categoria: cat, comune, luogo, indirizzo: posto ? via : '', ...p, organizzatore: organizzatore(g('OrganizerInfos.it.CompanyName')),
@@ -300,12 +302,13 @@ export function daBologna(x) {
   const comune = comuniBO.find((c) => c.nome !== 'Bologna' && ` ${coda} `.includes(` ${norm(c.nome)} `)) ?? (ind.includes('bologna') ? comuniBO.find((c) => c.nome === 'Bologna') : null);
   if (!comune) return null;
   const titolo = titoloBello(x.title, x.description);
+  const corso = eCorso(titolo, pulito(x.description));
   const daTitolo = categoria(titolo), tema = { musica: 'concerto', spettacoli: 'teatro', mostre: 'mostra', 'visite-guidate': 'visita-guidata', laboratori: 'conferenza', cinema: 'conferenza', incontri: 'conferenza' }[x.categories_1];
-  const cat = tema === 'conferenza' && /bambin|famigli|\d+ (a|ai) \d+ anni/i.test(`${x.title} ${x.description}`) ? 'bambini' : ['bambini', 'mercatino', 'mostra'].includes(daTitolo) && tema !== 'concerto' ? daTitolo : tema ?? categoria(titolo, `${x.categories_1 ?? ''} ${x.categories_2 ?? ''} ${pulito(x.description).slice(0, 200)}`);
+  const cat = corso ? 'corso' : tema === 'conferenza' && /bambin|famigli|\d+ (a|ai) \d+ anni/i.test(`${x.title} ${x.description}`) ? 'bambini' : ['bambini', 'mercatino', 'mostra'].includes(daTitolo) && tema !== 'concerto' ? daTitolo : tema ?? categoria(titolo, `${x.categories_1 ?? ''} ${x.categories_2 ?? ''} ${pulito(x.description).slice(0, 200)}`);
   if (!cat) return null;
   const date = String(x.date_multiple ?? '').split(',').map((d) => d.trim().slice(0, 10)).filter((d) => /^\d{4}/.test(d)).sort();
   const consecutive = date.length < 2 || giorni(date[0], date.at(-1)) + 1 <= new Set(date).size + 2;
-  if (date.length && !consecutive && giorni(date[0], date.at(-1)) > 21) return null; // incontri ripetuti nei mesi
+  if (!corso && date.length && !consecutive && giorni(date[0], date.at(-1)) > 21) return null; // incontri ripetuti nei mesi
   const p = periodo(x.start, x.end ?? date.at(-1) ?? x.start, cat);
   if (!p) return null;
   const via = indirizzoPulito(x.address.replace(/[-–(]?\s*\b\d{5}\b.*$/, '')).replace(/\s*[-–,]?\s*Bologna$/i, '');
@@ -335,13 +338,14 @@ export function daOpenCity(h, comuneSito, origine) {
   const tipi = [...(D.has_public_event_typology ?? []), ...(D.virtual_has_public_event_typology ?? []).map((v) => v.name)].map(String);
   const titolo = titoloBello(D.event_title ?? nomeIt(h.metadata?.name));
   if (!titolo || TIPI_FUORI.test(tipi.join(' ')) || /consiglio comunale|commissione|consulta |mercato settimanale|chiusur|sportello|(winter|summer) camp|centro estivo/i.test(titolo)) return null;
-  const cat = categoria(titolo, `${tipi.join(' ')} ${pulito(D.event_abstract).slice(0, 160)}`);
+  const corso = eCorso(titolo, pulito(D.event_abstract));
+  const cat = corso ? 'corso' : categoria(titolo, `${tipi.join(' ')} ${pulito(D.event_abstract).slice(0, 160)}`);
   if (!cat) return null;
   let da = t.startDateTime?.slice(0, 16), a = t.endDateTime?.slice(0, 16);
   if (!da) return null;
   if (String(t.freq) !== 'none' && t.until) { // appuntamento che si ripete: solo se ogni giorno (freq 3) e per poco
     const g = giorni(da, t.until.slice(0, 10));
-    if (String(t.freq) === '3' && Number(t.interval ?? 1) === 1 && g >= 0 && g <= 60) a = `${t.until.slice(0, 10)}T00:00`; else return null;
+    if (corso ? g >= 0 : String(t.freq) === '3' && Number(t.interval ?? 1) === 1 && g >= 0 && g <= 60) a = `${t.until.slice(0, 10)}T00:00`; else return null;
   }
   const p = periodo(da, a, cat);
   if (!p) return null;
@@ -435,7 +439,7 @@ export function daTribe(x, sito) {
   // Comune scritto nella scheda; se manca, quello abituale del sito (solo se il sito parla quasi sempre dello stesso comune).
   const comune = citta ? perNome.get(`${citta}|${sigla}`) ?? perSoloNome.get(citta) ?? (sito.comune && citta === norm(nomeBreve(sito.comune)) ? sito.comune : null) : sito.comune;
   if (!comune) return null;
-  const cat = categoria(titolo, `${tipi} ${pulito(x.excerpt || x.description).slice(0, 160)}`);
+  const cat = eCorso(titolo, pulito(x.excerpt || x.description)) ? 'corso' : categoria(titolo, `${tipi} ${pulito(x.excerpt || x.description).slice(0, 160)}`);
   if (!cat) return null;
   const p = periodo(x.start_date?.replace(' ', 'T').slice(0, x.all_day ? 10 : 16), x.end_date?.replace(' ', 'T').slice(0, x.all_day ? 10 : 16), cat);
   if (!p) return null;

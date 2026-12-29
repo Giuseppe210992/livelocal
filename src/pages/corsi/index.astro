@@ -1,0 +1,33 @@
+---
+// Corsi e laboratori in tutta Italia: sezione a parte dal calendario degli eventi.
+import Base from '../../layouts/Base.astro';
+import ElencoCorsi from '../../components/ElencoCorsi.astro';
+import { corsi, regioniCorsi, corsiDellaRegione, percorsoCorsi } from '../../lib/corsi';
+import { jsonLdBriciole } from '../../lib/jsonld';
+import { SITO, href } from '../../lib/sito';
+
+// Fino a questo numero la pagina nazionale mostra tutto; oltre, di ogni regione solo i primi (gli altri nella pagina della regione).
+const TUTTI = 400, PER_REGIONE = 15;
+const regioni = regioniCorsi().filter((r) => r.quanti > 0);
+const gruppi = regioni.map(({ regione }) => ({ id: regione.slug, nome: regione.nome, corsi: corsi.length <= TUTTI ? corsiDellaRegione(regione) : corsiDellaRegione(regione).slice(0, PER_REGIONE) }));
+const lista = gruppi.flatMap((g) => g.corsi);
+const gratuiti = corsi.filter((c) => c.prezzo.tipo === 'gratuito').length;
+---
+<Base
+  titolo={`Corsi e laboratori nei comuni italiani, gratuiti e a pagamento | ${SITO.nome}`}
+  descrizione="Yoga, pittura, scrittura, ceramica, ballo, lingue, computer: corsi e laboratori in partenza nei comuni italiani, gratuiti e a pagamento, con la fonte."
+  percorso="/corsi/"
+  jsonLd={[jsonLdBriciole([{ nome: 'Corsi e laboratori', percorso: '/corsi/' }])]}
+>
+  <section class="apertura">
+    <h1>Corsi e laboratori</h1>
+    <p class="apertura__testo">Yoga, pittura, scrittura, ceramica, ballo, lingue, computer: {corsi.length.toLocaleString('it-IT')} corsi e laboratori nei comuni italiani{gratuiti > 0 ? `, ${gratuiti.toLocaleString('it-IT')} indicati come gratuiti` : ''}. Tocca un corso per aprire la pagina di chi lo organizza: lì trovi come iscriverti.</p>
+  </section>
+  {regioni.length > 1 && (
+    <nav class="pastiglie pastiglie--scorri" aria-label="Regioni">
+      {regioni.map((r) => <a class="pastiglia" href={href(percorsoCorsi(r.regione))} rel="nofollow">{r.regione.nome} <small>{r.quanti}</small></a>)}
+    </nav>
+  )}
+  <ElencoCorsi lista={lista} gruppi={gruppi} />
+  <p class="nota">I corsi sono raccolti da fonti pubbliche (Comuni, biblioteche, associazioni, calendari turistici) e possono esserci errori: prima di iscriverti controlla date, posti e costo con chi organizza. LiveLocal non organizza corsi e non prende iscrizioni.</p>
+</Base>

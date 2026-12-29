@@ -1,0 +1,34 @@
+---
+// Una riga dell'elenco corsi. Non ha una pagina propria: il titolo porta alla fonte (o alla scheda dell'evento, per i laboratori di un giorno).
+import type { Corso } from '../lib/corsi';
+import { testoPrezzo, riassunto } from '../lib/eventi';
+import { quandoBreve, riquadroData } from '../lib/date';
+import { oggiData } from '../lib/giorni';
+import { href } from '../lib/sito';
+
+interface Props { corso: Corso }
+const { corso: c } = Astro.props;
+const d = riquadroData(c.inizio, c.fine, oggiData());
+const fonte = c.fonti[0];
+// Le schede prese dai siti di biglietti hanno solo un testo di servizio («appuntamento in programma il…»): non aggiunge niente.
+const testo = /appuntamento in programma il \d|Informazioni, orari aggiornati/.test(c.descrizione) ? '' : riassunto(c.descrizione, 200);
+const cerca = `${c.titolo} ${c.comuneDati.nome} ${c.provinciaDati.nome} ${c.temaNome}`.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+---
+<li class="scheda scheda--corso" data-corso data-tema={c.tema} data-gratis={c.prezzo.tipo === 'gratuito' ? '1' : undefined} data-cerca={cerca}>
+  <div class="data" aria-hidden="true">
+    <span class="data__settimana">{d.settimana}</span>
+    <span class="data__giorno">{d.giorno}</span>
+    <span class="data__mese">{d.mese}</span>
+  </div>
+  <div>
+    <span class="scheda__categoria">{c.temaNome}</span>
+    {c.prezzo.tipo === 'gratuito' && <span class="stato stato--gratis">Gratuito</span>}
+    {c.bambini && <span class="stato stato--bambini">Per bambini e ragazzi</span>}
+    <h3 class="scheda__titolo">
+      {c.percorso ? <a href={href(c.percorso)} rel="nofollow">{c.titolo}</a> : <a href={fonte.url} rel="noopener nofollow" target="_blank">{c.titolo}</a>}
+    </h3>
+    <p class="scheda__info">{c.giornata ? 'Un incontro' : c.iniziato ? 'Già iniziato' : 'Inizia'}: {quandoBreve(c.inizio, c.fine)} · {c.luogo}, {c.comuneDati.nome} ({c.provinciaDati.sigla})</p>
+    {testo && <p class="scheda__testo">{testo}</p>}
+    <p class="scheda__info">{c.prezzo.tipo === 'non-indicato' ? 'Costo non indicato: chiedi a chi organizza' : testoPrezzo(c)}{c.organizzatore ? ` · ${c.organizzatore}` : ''} · fonte: {fonte.nome}</p>
+  </div>
+</li>

@@ -1,0 +1,103 @@
+# Corsi e laboratori per la pagina /corsi/ (yoga, pittura, scrittura, ballo, lingue…), gratuiti e a pagamento: ricerca per tema in tutta Italia e città per città.
+# Ricerca: TinyFish Search, gratuita (segreto TINYFISH_API_KEY). Lettura e controlli: FreeLLMAPI, come gli altri giri. Dettagli: docs/corsi.md.
+# Le pagine si aprono solo se il loro robots.txt lo consente; Facebook e Instagram non si aprono mai.
+# Quando parte: lo decide la Regia (ORE_CORSI, predefinito 24). Quante città: COMUNI_CORSI_PER_GIRO (predefinito 40).
+name: Estrai corsi e laboratori (ricerca web)
+
+on:
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: 'Solo prova: mostra cosa troverebbe, senza salvare'
+        type: boolean
+        default: true
+      comuni:
+        description: 'Quante città in questo giro'
+        default: '10'
+      solo:
+        description: 'Solo questi comuni (codici ISTAT separati da virgola); vuoto = a rotazione'
+        default: ''
+
+permissions:
+  contents: write
+  actions: write   # per richiamare la Regia
+
+concurrency:
+  group: estrai-eventi
+  queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
+
+jobs:
+  corsi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Cerca ed estrai
+        id: cerca
+        env:
+          FREELLMAPI_KEY: ${{ secrets.FREELLMAPI_KEY }}
+          FREELLMAPI_URL: ${{ vars.FREELLMAPI_URL }}
+          FREELLMAPI_MODEL: ${{ vars.FREELLMAPI_MODEL }}
+          TINYFISH_API_KEY: ${{ secrets.TINYFISH_API_KEY }}
+          RICERCA_MAX_QUERY: '200'
+          BUDGET_MINUTI: '75'
+          CONCORRENZA: '3'
+          COMUNI: ${{ inputs.comuni || vars.COMUNI_CORSI_PER_GIRO || '40' }}
+          SOLO_COMUNI: ${{ inputs.solo }}
+          PROVA: ${{ inputs.prova && '1' || '' }}
+          TZ: Europe/Rome
+        run: |
+          if [ -z "$TINYFISH_API_KEY" ]; then echo "Manca il segreto TINYFISH_API_KEY: niente da fare (vedi docs/dati-aperti.md)." | tee giro.txt; echo "salta=si" >> "$GITHUB_OUTPUT"; exit 0; fi
+          SOLO=""
+          if [ -n "$SOLO_COMUNI" ]; then SOLO="--solo $SOLO_COMUNI"; fi
+          if [ -n "$PROVA" ]; then
+            node scripts/estrai-eventi-ia.mjs --corsi $COMUNI $SOLO --prova | tee giro.txt
+          else
+            node scripts/estrai-eventi-ia.mjs --corsi $COMUNI $SOLO | tee giro.txt
+          fi
+      - name: Controlla che il sito si costruisca
+        if: ${{ !inputs.prova && steps.cerca.outputs.salta != 'si' }}
+        run: npm run build
+        env:
+          TZ: Europe/Rome
+          SENZA_IMMAGINI: '1'   # qui il sito si costruisce solo per controllarlo
+      - name: Salva
+        if: ${{ !inputs.prova && steps.cerca.outputs.salta != 'si' }}
+        run: |
+          git config user.name "livelocal-bot"
+          git config user.email "livelocal-bot@users.noreply.github.com"
+          git add src/data/eventi.json src/data/corsi.json ricerca
+          if git diff --cached --quiet; then echo "Niente da salvare."; exit 0; fi
+          git commit -m "Corsi e laboratori dalla ricerca web (FreeLLMAPI): $(date +%F-%H%M)"
+          for i in 1 2 3 4; do
+            if ! git pull --rebase origin main; then
+              if node scripts/risolvi-conflitto-eventi.mjs; then
+                git add src/data/eventi.json src/data/corsi.json ricerca
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort; sleep $((i * 5)); continue; }
+              else
+                git rebase --abort; sleep $((i * 5)); continue
+              fi
+            fi
+            git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo '::error::Salvataggio non riuscito dopo 4 tentativi: i corsi di questo giro si rileggono al prossimo.'; exit 1
+      - name: Riepilogo
+        if: ${{ always() }}
+        run: |
+          echo '### Giro dei corsi (ricerca web)' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          tail -80 giro.txt >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      # GitHub non sveglia da sola la Regia quando finisce un giro avviato da lei: la si richiama qui, anche se il giro è fallito.
+      - name: Richiama la Regia
+        if: ${{ always() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run regia.yml --repo "$GITHUB_REPOSITORY" --ref main -f da="$GITHUB_RUN_ID"

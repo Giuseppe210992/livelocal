@@ -148,6 +148,10 @@ a.pastiglia:hover { border-color: var(--mare); }
 
 /* Pagina evento */
 .evento__etichette { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
+.stato--gratis { background: var(--mare-tenue); color: var(--mare); }
+.stato--bambini { background: var(--sole-tenue); color: var(--sole); }
+.scheda__testo { margin: 6px 0; font-size: .95rem; }
+.scheda--corso > div:nth-of-type(2) { padding-right: 0; }
 .evento__etichette .stato { margin-left: 0; font-size: .78rem; }
 .etichetta-cat { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--sole); text-decoration: none; }
 .fatti {

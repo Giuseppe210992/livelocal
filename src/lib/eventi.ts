@@ -261,7 +261,7 @@ export function percorsoLocalita(e: Evento): string {
   return e.frazioneDati ? percorsoFrazione(e.comuneDati, e.frazioneDati) : percorsoComune(e.comuneDati);
 }
 
-export function testoPrezzo(e: Evento): string {
+export function testoPrezzo(e: Pick<Evento, 'prezzo'>): string {
   switch (e.prezzo.tipo) {
     case 'gratuito': return 'Gratuito';
     case 'euro': return `${e.prezzo.importo?.toLocaleString('it-IT', { style: 'currency', currency: 'EUR' })}`;

@@ -27,6 +27,7 @@ import { tmpdir } from 'node:os';
 import { spawnSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { soloFattiDellaPagina } from './fatti-della-pagina.mjs';
+import { TEMI_CORSI } from '../src/lib/regole-corsi.mjs';
 
 const args = process.argv.slice(2);
 const opz = (nome) => { const i = args.indexOf(nome); return i >= 0 ? args[i + 1] : null; };
@@ -225,7 +226,8 @@ Regole:
 - "descrizione": 200-500 caratteri, in 2-4 frasi tue, solo fatti letti nella pagina (di che cosa si tratta, programma, ospiti o artisti, a chi è rivolto, cosa si vede o si fa), senza ipotesi, senza ripetere il titolo e senza copiare frasi intere. Se la pagina dice poco, scrivi solo quello che dice (anche meno di 200 caratteri): mai inventare.
 - "titolo" e "luogo" in maiuscole e minuscole normali (non tutto in maiuscolo), senza virgolette attorno al titolo e senza articoli iniziali nel luogo (scrivi «Auditorium Norma Cossetto», non «ALL'AUDITORIUM NORMA COSSETTO»). Le citazioni invece vanno copiate identiche alla pagina.
 - Mai telefoni, email, nomi di privati o contatti in nessun campo.
-- categoria: una sola tra ${categorie.join(', ')} (danza e balletto = teatro; opera e musica = concerto). Nessun'altra parola.
+- categoria: una sola tra ${categorie.join(', ')} (danza e balletto = teatro; opera e musica = concerto). Nessun'altra parola, tranne «corso».
+- Corsi: se la pagina annuncia un corso o un laboratorio A PIÙ LEZIONI aperto a tutti (yoga, pittura, scrittura, ballo, lingue, computer…) con la data della prima lezione, usa categoria «corso», inizio = prima lezione, fine = ultima lezione se è scritta. La scadenza delle iscrizioni non è la data di inizio: se c'è solo quella, salta. Salta i corsi solo online e quelli professionali o obbligatori per lavoro.
 - Controlla che nei testi non ci siano parole attaccate o frasi spezzate: riscrivi con cura.
 - Al massimo ${massimo} eventi.
 
@@ -352,7 +354,7 @@ function controlla(e, mappaTesti, locale = false) {
   const paroleTitolo = norm(e.titolo).split(/[^a-z0-9]+/).filter((p) => p.length >= 4);
   if (paroleTitolo.length && paroleTitolo.filter((p) => t.includes(p)).length < Math.ceil(paroleTitolo.length * 0.6)) motivi.push('il titolo non compare nella pagina');
   // 27/12/2026: da «FLORENCE ROAD» il modello aveva scritto «Florence + the Machine». Ogni nome proprio del titolo deve essere scritto nella pagina.
-  const GENERICHE = /^(mostra|concerto|spettacolo|festa|evento|teatro|visita|visite|guidata|guidate|laboratorio|laboratori|edizione|natale|capodanno|befana|musical|tour|live|show|festival|rassegna|presentazione|incontro|proiezione|serata|mercatino|mercatini|apertura|straordinaria|bambini|famiglie|incontri)$/;
+  const GENERICHE = /^(mostra|concerto|spettacolo|festa|evento|teatro|visita|visite|guidata|guidate|laboratorio|laboratori|corso|corsi|lezione|edizione|natale|capodanno|befana|musical|tour|live|show|festival|rassegna|presentazione|incontro|proiezione|serata|mercatino|mercatini|apertura|straordinaria|bambini|famiglie|incontri)$/;
   const inventato = [...String(e.titolo).matchAll(/\p{Lu}\p{Ll}[\p{L}]{2,}/gu)].map((m) => norm(m[0])).find((x) => !t.includes(x) && !GENERICHE.test(x) && !norm(`${e.luogo} ${e.comune}`).includes(x));
   if (inventato) motivi.push(`nel titolo c'è «${inventato}», che la pagina non scrive`);
   return motivi;
@@ -401,6 +403,7 @@ const filePagine = 'ricerca/comuni-pagine.json'; // per ogni comune: pagina «Ev
 const paginComuni = existsSync(filePagine) ? JSON.parse(readFileSync(filePagine, 'utf8')) : {};
 const modalitaComuni = args.includes('--comuni');
 const modalitaLocali = args.includes('--locali');
+const modalitaCorsi = args.includes('--corsi'); // corsi e laboratori per la pagina /corsi/: ricerca web per tema e per città (serve TINYFISH_API_KEY)
 const fileLocali = 'ricerca/locali.json';            // pub, bar, club, locali con musica: da OpenStreetMap (scripts/scopri-locali.mjs)
 const fileStatoLocali = 'ricerca/locali-stato.json';  // per ogni locale: ultimo controllo, esito, impronta dei post
 const statoLocali = existsSync(fileStatoLocali) ? JSON.parse(readFileSync(fileStatoLocali, 'utf8')) : {};
@@ -718,14 +721,14 @@ async function cercaWeb(query, max = 10) {
 const TINYFISH_KEY = process.env.TINYFISH_API_KEY || '';
 const TINYFISH_BASE = process.env.TINYFISH_BASE || 'https://api.search.tinyfish.ai';
 let prossimaSocial = 0; // 30 ricerche al minuto al massimo: una ogni 2,2 secondi
-async function cercaSocial(query, { giorni = 0, pagina = 0 } = {}) {
+async function cercaSocial(query, { giorni = 0, pagina = 0, domini = 'facebook.com,instagram.com' } = {}) {
   for (let tentativo = 1; tentativo <= 3; tentativo++) {
     const attesa = Math.max(0, prossimaSocial - Date.now());
     prossimaSocial = Math.max(Date.now(), prossimaSocial) + (process.env.TINYFISH_BASE ? 0 : 2200);
     if (attesa) await pausa(attesa);
     try {
       const u = new URL(TINYFISH_BASE);
-      u.search = new URLSearchParams({ query, include_domains: 'facebook.com,instagram.com', location: 'IT', language: 'it', ...(giorni ? { recency_minutes: String(giorni * 1440) } : {}), ...(pagina ? { page: String(pagina) } : {}) });
+      u.search = new URLSearchParams({ query, ...(domini ? { include_domains: domini } : {}), location: 'IT', language: 'it', ...(giorni ? { recency_minutes: String(giorni * 1440) } : {}), ...(pagina ? { page: String(pagina) } : {}) });
       const r = await fetch(u, { headers: { 'X-API-Key': TINYFISH_KEY }, signal: AbortSignal.timeout(45000) });
       if (r.status === 429 || r.status >= 500) { if (tentativo === 3) return { errore: `HTTP ${r.status}`, limite: r.status === 429, risultati: [] }; await pausa(20000 * tentativo); continue; }
       if (!r.ok) return { errore: `HTTP ${r.status}`, fermo: r.status === 401 || r.status === 402 || r.status === 403, risultati: [] };
@@ -795,6 +798,75 @@ async function preparaSocialPerData(maxQuery) {
   if (!prova) writeFileSync(fileSocialLetti, JSON.stringify(letti) + '\n');
   console.log(`Social per data: ${fatte} ricerche, ${out.reduce((n, f) => n + f.pagineDirette.length, 0)} post nuovi con una data dei prossimi mesi, ${scartati} scartati.`);
   return { out, fatte };
+}
+// ---------- Corsi e laboratori (29/12/2026, richiesta di Giuseppe) ----------
+// Due strade: per tema in tutta Italia (post pubblici del mese) e per città (pagine di Comuni, biblioteche, associazioni, università popolari).
+// Le pagine normali si aprono solo se il loro robots.txt lo consente; Facebook e Instagram mai: vale il testo che mostra il motore di ricerca.
+const fileCorsiStato = 'ricerca/corsi-stato.json'; // comuni: ultima ricerca; letti: impronte delle pagine già lette (si dimenticano dopo 30 giorni)
+const SOCIAL = /(^|\.)(facebook|instagram|tiktok|x|twitter|threads|youtube|linkedin|pinterest)\.com$/i;
+const HINT_CORSI = 'Scrivi SOLO corsi e laboratori aperti a tutti che si frequentano di persona (yoga, pittura, scrittura, ceramica, ballo, canto, teatro, lingue, computer, cucina, orto…), gratuiti o a pagamento, con la data della prima lezione. In "categoria" scrivi sempre «corso». Il titolo deve dire la materia («Corso di acquerello», «Yoga per principianti»). Nella descrizione metti, se scritti: che cosa si impara, a chi è rivolto, quante lezioni e in che giorni e orari, chi tiene le iscrizioni ed entro quando. Se è di una persona privata lascia "organizzatore" vuoto e non copiare nomi, telefoni, email. Salta: corsi solo online, formazione professionale o obbligatoria, corsi universitari e scolastici, concorsi, saggi di fine corso, pagine senza una data di inizio.';
+async function preparaCorsi(quanti) {
+  if (!TINYFISH_KEY) { console.log('Manca TINYFISH_API_KEY: la ricerca dei corsi non parte.'); return { out: [], stato: null }; }
+  const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
+  const siglaDi = new Map(territorio.province.map((p) => [p.codiceIstat, p.sigla]));
+  const abitanti = existsSync(fileAbitanti) ? JSON.parse(readFileSync(fileAbitanti, 'utf8')) : {};
+  const st = existsSync(fileCorsiStato) ? JSON.parse(readFileSync(fileCorsiStato, 'utf8')) : { comuni: {}, letti: {} };
+  const giorniDa = (d) => (Date.now() - Date.parse(d || '2000-01-01')) / 864e5;
+  for (const [k, d] of Object.entries(st.letti)) if (giorniDa(d) > 30) delete st.letti[k];
+  const note = new Set(existsSync('src/data/corsi.json') ? JSON.parse(readFileSync('src/data/corsi.json', 'utf8')).flatMap((c) => c.fonti.map((f) => normUrl(f.url))) : []);
+  const MAX = Number(process.env.RICERCA_MAX_QUERY ?? 200);
+  const avanti = Number(OGGI.slice(8)) >= 15 ? 1 : 0, m = Number(OGGI.slice(5, 7)) - 1 + avanti; // da metà mese si guarda a quello dopo
+  const quando = `${MESI[m % 12]} ${Number(OGGI.slice(0, 4)) + (m > 11 ? 1 : 0)}`;
+  const nuova = (url) => { const k = impronta(url); if (st.letti[k] || note.has(url) || urlNote.has(url) || /\/(login|dialog|sharer|marketplace|watch)\b/.test(url)) return false; st.letti[k] = OGGI; return true; };
+  const out = []; let fatte = 0, fermo = false;
+  const cerca = async (q, o) => {
+    if (fermo || fatte >= MAX) return [];
+    fatte++;
+    const r = await cercaSocial(q, o);
+    if (r.errore) { console.log(`  «${q}»: ${r.errore}`); if (r.fermo || r.limite) { fermo = true; console.log(r.limite ? '  Limite gratuito raggiunto: si riprende al prossimo giro.' : '  Chiave TINYFISH_API_KEY non accettata.'); } return []; }
+    return r.risultati;
+  };
+  // 1) Per tema, in tutta Italia.
+  for (const t of quanti > 0 && !opz('--solo') ? TEMI_CORSI : []) {
+    const pagine = new Map();
+    for (const q of [`Comune biblioteca corso gratuito ${t.cerca} iscrizioni ${quando} prima lezione`, `associazione corso ${t.cerca} ${quando} iscrizioni aperte inizio`]) for (const x of await cerca(q, { giorni: 30 })) {
+      const url = normUrl(x.url), testo = `${x.titolo}\n${x.testo}`.normalize('NFKC').trim();
+      if (testo.length < 60 || !postAttuale(testo, x.data) || !nuova(url)) continue;
+      pagine.set(url, { url, testo: testo.slice(0, 900) });
+    }
+    const tutte = [...pagine.values()];
+    for (let i = 0; i < tutte.length; i += 10) out.push({ nome: `Corsi: ${t.nome} (${i / 10 + 1})`, url: `corsi:${t.slug}:${i / 10}`, tipo: 'organizzatore', dettagli: false, senzaStato: true, corsi: true, pagineDirette: tutte.slice(i, i + 10),
+      hint: `Le pagine qui sotto sono brevi estratti di post pubblici trovati da un motore di ricerca: ognuna parla di un paese diverso d'Italia. Il comune deve essere scritto nel testo o nel nome della pagina («Comune di Argenta», «Biblioteca di Legnano»): scrivi comune e sigla della provincia solo se sei certo, altrimenti salta. Il luogo (biblioteca, sala, palestra, sede) deve essere scritto. Se l'estratto è tagliato, non completare con la fantasia. ${HINT_CORSI}` });
+  }
+  // 2) Per città: prima quelle scelte, poi le altre a rotazione dalla più grande. Ogni città ogni 14 giorni (7 quelle scelte).
+  const scelte = new Set(existsSync('src/data/citta-scelte.json') ? JSON.parse(readFileSync('src/data/citta-scelte.json', 'utf8')).citta.map((c) => c.codice) : []);
+  const solo = opz('--solo') ? new Set(opz('--solo').split(',')) : null;
+  const coda = territorio.comuni.filter((c) => solo ? solo.has(c.codiceIstat) : ((abitanti[c.codiceIstat] ?? 0) >= 10000 || scelte.has(c.codiceIstat)) && giorniDa(st.comuni[c.codiceIstat]) >= (scelte.has(c.codiceIstat) ? 7 : 14))
+    .sort((a, b) => Number(scelte.has(b.codiceIstat)) - Number(scelte.has(a.codiceIstat)) || Number(!!st.comuni[a.codiceIstat]) - Number(!!st.comuni[b.codiceIstat]) || (abitanti[b.codiceIstat] ?? 0) - (abitanti[a.codiceIstat] ?? 0)).slice(0, quanti);
+  for (const c of coda) {
+    if (fermo || fatte >= MAX) break;
+    const sigla = siglaDi.get(c.provincia) ?? '', pagine = new Map(), nome = norm(c.nome);
+    let aperte = 0;
+    for (const [q, o] of [[`corsi ${c.nome} ${sigla} ${quando} iscrizioni yoga pittura scrittura ballo lingue`, { domini: '' }], [`${c.nome} biblioteca Comune corso gratuito ${quando} iscrizioni prima lezione`, { domini: '' }], [`${c.nome} ${sigla} corso iscrizioni aperte ${quando} prima lezione`, { giorni: 45 }]]) {
+      for (const x of await cerca(q, o)) {
+        const url = normUrl(x.url), breve = `${x.titolo}\n${x.testo}`.normalize('NFKC').trim(), host = new URL(url).hostname;
+        if (/\.(pdf|docx?)$/i.test(url) || /(^|\.)(google|bing|wikipedia|subito|amazon|superprof|udemy|coursera)\./i.test(host) || !` ${norm(breve)} `.includes(nome)) continue;
+        if (SOCIAL.test(host)) { if (/(facebook|instagram)\.com$/i.test(host) && breve.length >= 60 && postAttuale(breve, x.data) && nuova(url)) pagine.set(url, { url, testo: breve.slice(0, 900) }); continue; }
+        if (aperte >= 6 || !nuova(url)) continue;
+        aperte++;
+        const d = await scarica(url); // rispetta il robots.txt del sito
+        const testo = d.errore ? '' : htmlInTesto(d.html);
+        if (testo.length > 300 && dateFuture(testo)) pagine.set(url, { url, testo: testo.slice(0, 5000) });
+        await pausa(600);
+      }
+    }
+    if (!fermo) st.comuni[c.codiceIstat] = OGGI;
+    const tutte = [...pagine.values()];
+    for (let i = 0; i < tutte.length; i += 5) out.push({ nome: `Corsi a ${c.nome}`, url: `corsi:${c.codiceIstat}:${i / 5}`, tipo: 'aggregatore', dettagli: false, senzaStato: true, corsi: true, comuneNome: c.nome, codiceCorsi: c.codiceIstat, pagineDirette: tutte.slice(i, i + 5),
+      hint: `Le pagine qui sotto parlano di corsi a ${c.nome} (${sigla}). Scrivi solo quelli che si tengono a ${c.nome}: comune: ${c.nome}, provincia: ${sigla}. ${HINT_CORSI}` });
+  }
+  console.log(`Corsi: ${fatte} ricerche, ${out.reduce((n, f) => n + f.pagineDirette.length, 0)} pagine e post da leggere, ${coda.length} città.`);
+  return { out, stato: st };
 }
 async function preparaRicerca(quanti) {
   const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
@@ -1133,8 +1205,9 @@ if (args.includes('--verifica')) {
   process.exit(0);
 }
 
-let elenco;
-if (modalitaFacebook) elenco = preparaFacebook();
+let elenco, statoCorsi = null;
+if (modalitaCorsi) { const c = await preparaCorsi(/^\d+$/.test(opz('--corsi') ?? '') ? Number(opz('--corsi')) : 40); elenco = c.out; statoCorsi = c.stato; }
+else if (modalitaFacebook) elenco = preparaFacebook();
 else if (modalitaCitta) elenco = await preparaCitta();
 else if (modalitaPortali) elenco = await preparaPortali(/^\d+$/.test(opz('--portali') ?? '') ? Number(opz('--portali')) : Number(process.env.COMUNI_PORTALI_PER_GIRO || 60));
 else if (modalitaRicerca) elenco = await preparaRicerca(/^\d+$/.test(opz(modalitaBiglietti ? '--biglietti' : '--ricerca') ?? '') ? Number(opz(modalitaBiglietti ? '--biglietti' : '--ricerca')) : Number(process.env.COMUNI_RICERCA_PER_GIRO || 25));
@@ -1156,8 +1229,8 @@ else {
 }
 const ROTTA_DA_GIORNI = 14;
 const giorniFa = (d) => (Date.now() - new Date(d || '2000-01-01').getTime()) / 86400000;
-if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook && !modalitaCitta) elenco = elenco.filter((f) => { const s = stato.fonti[f.url]; return !(s && (s.falliti ?? 0) >= 3 && giorniFa(s.ultima) < ROTTA_DA_GIORNI); }); // pagine che falliscono da 3 giri: si riprova dopo 14 giorni
-if (!modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook && !modalitaCitta) elenco = [...elenco].sort((a, b) => (stato.fonti[a.url]?.ultima ?? '').localeCompare(stato.fonti[b.url]?.ultima ?? '')).slice(0, MAX_FONTI);
+if (!modalitaCorsi && !modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook && !modalitaCitta) elenco = elenco.filter((f) => { const s = stato.fonti[f.url]; return !(s && (s.falliti ?? 0) >= 3 && giorniFa(s.ultima) < ROTTA_DA_GIORNI); }); // pagine che falliscono da 3 giri: si riprova dopo 14 giorni
+if (!modalitaCorsi && !modalitaComuni && !modalitaLocali && !modalitaRicerca && !modalitaPortali && !modalitaFacebook && !modalitaCitta) elenco = [...elenco].sort((a, b) => (stato.fonti[a.url]?.ultima ?? '').localeCompare(stato.fonti[b.url]?.ultima ?? '')).slice(0, MAX_FONTI);
 
 // Prima di cominciare: il modello risponde? Se no, ci si ferma subito con un messaggio chiaro.
 if (!simula && !args.includes('--prompt')) {
@@ -1324,7 +1397,8 @@ async function lavora(fonteOriginale) {
       // «Gratuito» nella descrizione solo se il post lo scrive (audit del 17/12/2026: «Evento gratuito» inventato).
       if (/gratuit|gratis/i.test(String(e.descrizione ?? '')) && !/gratuit|gratis|ingresso libero|entrata libera|free entry/i.test(String(mappa.get(normUrl(e.fonte_url)) ?? ''))) e.descrizione = String(e.descrizione).replace(/[^.!?]*\b(gratuit\w*|gratis)\b[^.!?]*[.!?]?\s*/gi, '').trim();
       // Il comune è quello in cui l'evento SI SVOLGE (lo scrive il modello dalla scheda): gite e partenze da questo comune verso altre città non valgono.
-      if ((fonte.codiceRicerca || fonte.codicePortale || fonte.codiceCitta) && norm(String(e.comune ?? '')) !== norm(fonte.comuneNome)) motivi.push(`il comune non è ${fonte.comuneNome}`);
+      if (fonte.corsi) e.categoria = 'corso';
+      if ((fonte.codiceRicerca || fonte.codicePortale || fonte.codiceCitta || fonte.codiceCorsi) && norm(String(e.comune ?? '')) !== norm(fonte.comuneNome)) motivi.push(`il comune non è ${fonte.comuneNome}`);
       if ((fonte.codiceRicerca || fonte.codicePortale || fonte.codiceCitta) && String(e.fine || e.inizio).slice(0, 10) < OGGI) motivi.push('evento già concluso'); // le pagine della ricerca possono essere vecchie: si tengono solo eventi da oggi in poi
       if (motivi.length) { righe.push(`  KO   ${String(e.titolo ?? '?').slice(0, 55)} → ${motivi.join('; ')}`); continue; }
       // Descrizione: via le frasi con nomi o numeri che la pagina non scrive (28/12/2026, scaletta inventata per il concerto al Circo Massimo).
@@ -1393,6 +1467,7 @@ writeFileSync(fileStato, JSON.stringify(stato, null, 1) + '\n');
 if (modalitaLocali) writeFileSync(fileStatoLocali, JSON.stringify(statoLocali) + '\n');
 if (modalitaCitta) writeFileSync(fileStatoCitta, JSON.stringify(statoCitta) + '\n');
 if (modalitaPortali) writeFileSync(fileStatoPortali, JSON.stringify(statoPortali) + '\n');
+if (statoCorsi) writeFileSync(fileCorsiStato, JSON.stringify(statoCorsi) + '\n');
 if (modalitaRicerca) writeFileSync(fileStatoRicerca, JSON.stringify(statoRicerca) + '\n');
 if (modalitaComuni) {
   writeFileSync(fileProgresso, JSON.stringify(progresso, null, 1) + '\n');
