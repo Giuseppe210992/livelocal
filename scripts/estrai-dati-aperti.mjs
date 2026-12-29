@@ -9,6 +9,7 @@
 //   altoadige  Open Data Hub Alto Adige, eventi (CC0)
 //   emilia     Emilia-Romagna Turismo, eventi (CC BY 4.0)
 //   bologna    Comune di Bologna, agenda cultura (CC BY 4.0)
+//   wordpress  siti già tra le nostre fonti che usano «The Events Calendar» (calendario aperto di WordPress)
 //   opencity   siti dei Comuni con OpenCity: /api/opendata/v2/ (scoperti da soli, a rotazione; elenco in ricerca/comuni-api.json)
 //
 // Regole del progetto: descrizione scritta da noi con i soli fatti (mai copiata), nessun contatto, nessun nome di persona come organizzatore,
@@ -411,8 +412,70 @@ async function opencity(quanti) {
   const noti = Object.values(api.comuni).filter((x) => x.tipo === 'opencity').length;
   console.log(`  OpenCity: ${i} siti provati, ${nuovi} nuovi Comuni con dati aperti, ${noti} in tutto (${Object.keys(api.comuni).length} siti controllati finora).`);
   api.comuni = Object.fromEntries(Object.entries(api.comuni).sort());
-  return { schede, salva: () => writeFileSync(FILE_API, JSON.stringify(api, null, 0).replace(/\},"/g, '},\n"') + '\n') };
+  return { schede, salva: () => scriviApi(api) };
 }
+
+// ---------- 6. Siti WordPress con «The Events Calendar» (teatri, Pro Loco, portali locali) ----------
+// Il programma più usato per i calendari su WordPress pubblica gli eventi anche come dati: /wp-json/tribe/events/v1/events.
+// Si provano solo i siti che sono GIÀ tra le nostre fonti, e solo se il loro robots.txt lo consente.
+const perSoloNome = new Map(); // nome → comune, null se il nome è di più comuni
+for (const c of territorio.comuni) for (const n of new Set([c.nome, c.nome.split('/')[0]])) { const k = norm(n); perSoloNome.set(k, perSoloNome.has(k) && perSoloNome.get(k) !== c ? null : c); }
+export function daTribe(x, sito) {
+  if (x.status !== 'publish' || x.is_virtual || x.hide_from_listings) return null;
+  const v = Array.isArray(x.venue) ? x.venue[0] : x.venue;
+  const titolo = titoloBello(x.title), tipi = (x.categories ?? []).map((c) => c.name).join(' ');
+  if (!v?.venue || !titolo || /consiglio comunale|webinar|corso di formazione/i.test(titolo)) return null;
+  const citta = norm(pulito(v.city)), sigla = String(v.province ?? '').trim().toUpperCase();
+  // Comune scritto nella scheda; se manca, quello abituale del sito (solo se il sito parla quasi sempre dello stesso comune).
+  const comune = citta ? perNome.get(`${citta}|${sigla}`) ?? perSoloNome.get(citta) ?? (sito.comune && citta === norm(nomeBreve(sito.comune)) ? sito.comune : null) : sito.comune;
+  if (!comune) return null;
+  const cat = categoria(titolo, `${tipi} ${pulito(x.excerpt || x.description).slice(0, 160)}`);
+  if (!cat) return null;
+  const p = periodo(x.start_date?.replace(' ', 'T').slice(0, x.all_day ? 10 : 16), x.end_date?.replace(' ', 'T').slice(0, x.all_day ? 10 : 16), cat);
+  if (!p) return null;
+  const luogo = indirizzoPulito(v.venue), via = indirizzoPulito(v.address);
+  const org = organizzatore((Array.isArray(x.organizer) ? x.organizer[0] : x.organizer)?.organizer ?? '');
+  const costo = pulito(x.cost);
+  return { titolo, categoria: cat, comune, luogo, indirizzo: via, ...p, organizzatore: org, prezzo: /^(gratuit\w*|gratis|free|ingresso libero)$/i.test(costo) ? 'gratuito' : /^€?\s?\d+([.,]\d+)?\s?€?$/.test(costo) && Number(costo.replace(/[^\d.,]/g, '').replace(',', '.')) > 0 ? `${costo.replace(/[^\d.,]/g, '')} euro` : '',
+    lat: Number(v.geo_lat), lon: Number(v.geo_lng), fonte_url: String(x.url).split('?')[0], fonte_nome: sito.nome, fonte_tipo: sito.tipo };
+}
+async function wordpress(quanti) {
+  const api = existsSync(FILE_API) ? JSON.parse(readFileSync(FILE_API, 'utf8')) : { comuni: {} };
+  api.siti ??= {};
+  const eventi = JSON.parse(readFileSync('src/data/eventi.json', 'utf8'));
+  const siti = new Map(); // host → quanti eventi per comune, nome e tipo della fonte
+  for (const e of eventi) for (const f of e.fonti) {
+    let u; try { u = new URL(f.url); } catch { continue; }
+    if (/facebook|instagram|eventbrite|cheventi|ticketone|vivaticket|today\.it|google|youtube|opendatahub|servizirl/.test(u.hostname)) continue;
+    const s = siti.get(u.hostname) ?? siti.set(u.hostname, { host: u.hostname, n: 0, comuni: new Map(), nome: f.nome.replace(/^Ricerca web:.*/, u.hostname.replace(/^www\./, '')), tipo: f.tipo }).get(u.hostname);
+    s.n++; s.comuni.set(e.comune, (s.comuni.get(e.comune) ?? 0) + 1);
+  }
+  const giorniDa = (d) => (Date.now() - Date.parse(d || '2000-01-01')) / 864e5;
+  const dovuto = (h) => { const x = api.siti[h]; return !x || giorniDa(x.ultima) >= (x.tipo === 'tribe' ? 1 : x.tipo === 'errore' ? 10 : 60); };
+  const coda = [...siti.values()].filter((s) => dovuto(s.host)).sort((a, b) => Number(api.siti[b.host]?.tipo === 'tribe') - Number(api.siti[a.host]?.tipo === 'tribe') || b.n - a.n).slice(0, quanti);
+  const schede = []; let i = 0; const scadenza = Date.now() + 15 * 60000;
+  async function lavora() {
+    while (i < coda.length && Date.now() < scadenza) {
+      const s = coda[i++], [cod, n] = [...s.comuni].sort((a, b) => b[1] - a[1])[0];
+      s.comune = n >= 3 && n / s.n >= 0.85 ? perCodice.get(cod) : null;
+      const base = `https://${s.host}/wp-json/tribe/events/v1/events?per_page=50&start_date=${OGGI}&end_date=${LIMITE}`;
+      try {
+        const c = await consentito(base);
+        if (!c.si) { api.siti[s.host] = { tipo: 'non-consentito', ultima: OGGI }; continue; }
+        const tutti = [];
+        for (let n2 = 1; n2 <= 6; n2++) { await pausa(c.attesa); const p = await json(`${base}&page=${n2}`, 30000, 1); if (!Array.isArray(p.events)) throw Object.assign(new Error('altro'), { status: 404 }); tutti.push(...p.events); if (n2 >= (p.total_pages ?? 1)) break; }
+        const buone = tutti.map((x) => { try { return daTribe(x, s); } catch { return null; } }).filter(Boolean);
+        schede.push(...buone); api.siti[s.host] = { tipo: 'tribe', ultima: OGGI, letti: tutti.length, utili: buone.length };
+        if (tutti.length) console.log(`  ${s.host}: ${tutti.length} eventi nel calendario, ${buone.length} utili`);
+      } catch (e) { if (api.siti[s.host]?.tipo !== 'tribe') api.siti[s.host] = { tipo: e.status && e.status < 500 || e instanceof SyntaxError ? 'altro' : 'errore', ultima: OGGI }; }
+    }
+  }
+  await Promise.all(Array.from({ length: 12 }, () => lavora()));
+  console.log(`  WordPress: ${i} siti provati, ${Object.values(api.siti).filter((x) => x.tipo === 'tribe').length} con il calendario aperto.`);
+  api.siti = Object.fromEntries(Object.entries(api.siti).sort());
+  return { schede, salva: () => scriviApi(api) };
+}
+const scriviApi = (api) => writeFileSync(FILE_API, JSON.stringify(api, null, 0).replace(/\},"/g, '},\n"') + '\n');
 
 // ---------- giro ----------
 const FONTI = { lombardia: [lombardia, daLombardia], altoadige: [altoadige, daAltoAdige], emilia: [emilia, daEmilia], bologna: [bologna, daBologna] };
@@ -420,13 +483,14 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const args = process.argv.slice(2), prova = args.includes('--prova');
   const val = (n) => { const i = args.indexOf(n); return i >= 0 ? args[i + 1] : null; };
   const daFile = Object.fromEntries((val('--file') ?? '').split(',').filter(Boolean).map((x) => x.split('=')));
-  const solo = val('--solo')?.split(',') ?? (Object.keys(daFile).length ? Object.keys(daFile) : [...Object.keys(FONTI), 'opencity']);
+  const solo = val('--solo')?.split(',') ?? (Object.keys(daFile).length ? Object.keys(daFile) : [...Object.keys(FONTI), 'opencity', 'wordpress']);
   const timbro = new Date().toISOString().slice(0, 16).replace(/[-:T]/g, '');
-  const blocchi = new Set(), righe = []; let salvaApi = null, riuscite = 0;
+  const blocchi = new Set(), righe = []; let riuscite = 0;
   for (const nome of solo) {
     try {
       let schede, letti;
-      if (nome === 'opencity') { const r = await opencity(Number(val('--siti') ?? process.env.OPENCITY_SITI ?? 700)); schede = r.schede; letti = schede.length; salvaApi = r.salva; }
+      if (nome === 'opencity') { const r = await opencity(Number(val('--siti') ?? process.env.OPENCITY_SITI ?? 700)); schede = r.schede; letti = schede.length; if (!prova) r.salva(); }
+      else if (nome === 'wordpress') { const r = await wordpress(Number(val('--wordpress') ?? 600)); schede = r.schede; letti = schede.length; if (!prova) r.salva(); }
       else { const [leggi, converti] = FONTI[nome]; const dati = daFile[nome] ? JSON.parse(readFileSync(daFile[nome], 'utf8')) : await leggi(); letti = dati.length; schede = dati.map((x) => { try { return converti(x); } catch { return null; } }).filter(Boolean); }
       const b = schede.map(blocco).filter(Boolean);
       b.forEach((x) => blocchi.add(x)); riuscite++;
@@ -434,7 +498,6 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
     } catch (e) { righe.push(`${nome}: NON LETTA (${String(e.message).slice(0, 120)})`); }
     console.log(righe.at(-1));
   }
-  if (!prova && salvaApi) salvaApi();
   if (blocchi.size) {
     mkdirSync('ricerca/consegne', { recursive: true });
     const f = `ricerca/consegne/auto-dati-aperti-${timbro}.txt`;

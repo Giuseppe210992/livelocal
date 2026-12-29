@@ -25,6 +25,7 @@ Nessuna IA: i dati sono già ordinati, quindi non ci sono invenzioni. La descriz
 | Emilia-Romagna Turismo | CC BY 4.0 | il servizio sta cambiando indirizzo: lo script prova prima quello definitivo |
 | Bologna Agenda Cultura | CC BY 4.0 | circa 700 appuntamenti futuri |
 | Comuni con il sito OpenCity (e le agende di Trento e Vicenza) | dati del Comune | `/api/opendata/v2/`, che il loro robots.txt **consente** (l'altra, `/api/openapi/`, è vietata e non si usa) |
+| Siti WordPress con «The Events Calendar» (teatri, Pro Loco, portali locali) | pagina pubblica del sito | solo siti già tra le nostre fonti; se il comune non è scritto nella scheda si usa quello abituale del sito, altrimenti si scarta |
 
 - I Comuni con OpenCity si scoprono da soli: ogni giro prova 2.500 siti e scrive in `ricerca/comuni-api.json` chi ha l'API. Quelli riconosciuti si rileggono ogni giorno, gli altri si riprovano dopo 60 giorni.
 - Come organizzatore si scrivono solo enti e associazioni, mai nomi di persone. Email e telefoni non vengono letti.
