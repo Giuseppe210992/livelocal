@@ -351,5 +351,32 @@
     "stato": "pubblicato",
     "inserito": "2026-12-22",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "workshop-studio-66-treviso",
+    "titolo": "Workshop Studio 66",
+    "tema": "altro",
+    "inizio": "2026-12-02",
+    "fine": "2027-01-14",
+    "luogo": "Studio 66",
+    "indirizzo": "Treviso",
+    "comune": "026086",
+    "descrizione": "Un workshop di dodici ore suddiviso in quattro incontri per un massimo di quindici partecipanti, ospitato presso lo Studio 66 a Treviso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "organizzatore": "Studio 66",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Treviso",
+        "tipo": "aggregatore",
+        "url": "https://instagram.com/reel/DfHtmKMIVOw",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
