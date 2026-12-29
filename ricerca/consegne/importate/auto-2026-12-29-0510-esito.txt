@@ -1,0 +1,65 @@
+Consegna auto-2026-12-29-0510.txt: 64 eventi letti, 48 validi, 16 scartati.
+  ok   2026-12-30 uffic Ouverture des saponettes
+  ok   2026-12-31 uffic Sogno e illusione di Capodanno al Politeama
+  ok   2027-01-01 uffic Dan Daran Dan
+  ok   2027-01-10 uffic Mostra-Scambio C'era una volta
+  ok   2027-01-12 uffic Gruppo di lettura
+  ok   2027-01-13 uffic Festa di S.Antonio abate
+  ok   2027-01-22 uffic Moto in moto con andamento lento
+  ok   2026-12-29 uffic Villa Adele, Natale con i nonni e centro città
+  ok   2026-12-29 uffic Presentazione della pubblicazione 'Anzio, un centro cultural
+  ok   2026-12-30 uffic Animazione itinerante e teatrino dei burattini a Falasche
+  ok   2026-11-28 uffic Presepi al duomo
+  ok   2027-01-01 uffic Camminata della pace
+  ok   2027-01-09 uffic Club del libro “Liberi di leggere” su “Nel mare ci sono i co
+  ok   2027-01-16 uffic Book Club Teen su “Omicidi per signorine” di Robin Stevens
+  ok   2027-01-30 uffic Il posto delle storie (bambini da 3 a 10 anni)
+  ok   2027-01-30 uffic Tiny Tales: piccole letture in lingua inglese (bambini da 6 
+  ok   2026-12-04 uffic Natale nel Bosco 2026
+  ok   2026-11-29 uffic Lanuvio Natale 2026
+  ok   2027-01-14 uffic Impariamo a giocare a scacchi
+  ok   2027-01-16 uffic Laboratorio di musica elettronica e sintetizzatori
+  ok   2027-01-16 uffic I Giusti
+  ok   2027-01-19 uffic Il bar sotto il mare
+  ok   2027-01-24 uffic I racconti di Gloria
+  ok   2027-01-30 uffic Il bel canto
+  ok   2027-02-02 uffic Bestiario idrico
+  ok   2027-02-12 uffic Laboratorio di robotica con LEGO Education Spike Prime
+  ok   2027-02-18 uffic Tecniche di concentrazione e memoria
+  ok   2027-02-20 uffic Ahi Maria!
+  ok   2026-12-12 uffic Viaggi nei mondi del Natale
+  ok   2027-01-13 uffic Una serata di comicità, spettacolo e benemerenze CRI
+  ok   2027-01-17 uffic Torneo di burraco solidale a favore delle famiglie in diffic
+  ok   2027-01-23 uffic Mostra di arte contemporanea "Identità Materiche – Parte II"
+  ok   2026-12-30 uffic La favola di Lucy: un musical per ragazzi
+  ok   2027-01-25 uffic Si può fare
+  ok   2027-02-22 uffic Tutto quello che vuoi
+  ok   2027-03-22 uffic Sotto le stelle di Parigi
+  ok   2027-05-31 uffic Stanno tutti bene
+  ok   2026-12-29 uffic Cinema per bambini: Auf der Suche nach der Weihnachtswerksta
+  ok   2027-01-03 uffic Concerto di capodanno con l'orchestra "Philharmonie Frankfur
+  ok   2027-01-15 uffic Viva la mamma!
+  ok   2027-01-24 uffic La scommessa
+  ok   2027-02-05 uffic Lungs
+  ok   2027-02-13 uffic Galattica
+  ok   2027-02-27 uffic Il Barbiere di Siviglia
+  ok   2027-03-05 uffic Shakespeare Tango Suite
+  ok   2027-03-13 uffic Sinceramente Bugiardi
+  ok   2027-03-20 uffic In tutti i sensi
+  ok   2027-04-09 uffic Focus
+  KO   Concerto Epifania → doppione di un evento già presente (stesso titolo e data)
+  KO   Giornata nazionale della memoria e del sacrifico degli Alpin → fine non valida: 2027-01-26 23:59
+  KO   Mercato agricolo di San Michele → doppione di un evento già presente (stesso titolo e data); doppione di «Mercato agricolo di San Michele» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   14° Stravignaga → già finito
+  KO   Giovan-IA Concorezzo → doppione di un evento già presente (stesso titolo e data)
+  KO   Giovan-IA Concorezzo → doppione di un evento già presente (stesso titolo e data)
+  KO   Giovan-IA Concorezzo → doppione di un evento già presente (stesso titolo e data)
+  KO   Giovan-IA Concorezzo → doppione di un evento già presente (stesso titolo e data)
+  KO   Serata cabaret con Max Pisu e Gianni Astone → già finito
+  KO   Teatro Comunale di Gambettola: stagione teatrale 2026/2027 → doppione di un evento già presente (stesso titolo e data); doppione di «Teatro Comunale di Gambettola: stagione teatrale 2026/2027» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Visitare i Presepi di Lanuvio → doppione di un evento già presente (stesso titolo e data); doppione di «Visitare i Presepi di Lanuvio» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   I Presepi nella Pieve → doppione di un evento già presente (stesso titolo e data)
+  KO   Festa della Befana - Centro Greppi → doppione di un evento già presente (stesso titolo e data); doppione di «Festa della Befana - Centro Greppi» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   La pesca: ieri, oggi, domani → durata oltre 13 mesi: controlla gli anni; inizio di oltre 13 mesi fa: controlla l'anno
+  KO   Disegni di Federico Barocci nella collezione Ubaldini di Urb → già finito; inizio di oltre 13 mesi fa: controlla l'anno
+  KO   Notte azzurra → già finito; inizio di oltre 13 mesi fa: controlla l'anno
