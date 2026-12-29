@@ -1,6 +1,6 @@
 {
  "_nota": "Generato da scripts/fonti.mjs: non modificare a mano. Una riga per pagina: dove ha dato eventi, quanti, in quali province, quando è stata letta. Il testo delle pagine non è salvato.",
- "generato": "2026-12-27",
+ "generato": "2026-12-29",
  "fonti": [
   {
    "url": "https://www.100torri.it/2026/11/24/alba-le-notti-della-nativita-gli-eventi-di-natale",
@@ -508,6 +508,22 @@
     "CH"
    ],
    "consultata": "2026-12-22",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.abruzzonews.eu/francesco-de-gregori-concerto-alba-adriatica-10-agosto-2021-620728.html",
+   "dominio": "abruzzonews.eu",
+   "nome": "Ricerca web: Alba Adriatica",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "TE"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -1649,6 +1665,22 @@
     "SS"
    ],
    "consultata": "2026-11-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://allmusicitalia.it/news/capodanno-torino-2027-inalpi-arena-prenotazione.html",
+   "dominio": "allmusicitalia.it",
+   "nome": "All Music Italia",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -3663,6 +3695,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.auditorium.com/it/event/arthur-gremillion-friends-community-choir-3",
+   "dominio": "auditorium.com",
+   "nome": "Auditorium Parco della Musica",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.auditorium.com/it/event/big-premio-francesco-di-giacomo",
    "dominio": "auditorium.com",
    "nome": "Auditorium Parco della Musica",
@@ -3724,6 +3772,22 @@
     "RM"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.auditorium.com/it/event/dittico-circense-la-vertigine-del-desiderio-e-time-to-loop-3",
+   "dominio": "auditorium.com",
+   "nome": "Auditorium Parco della Musica",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -3919,6 +3983,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.auditorium.com/it/event/luca-barbarossa-pepita-live-club-2",
+   "dominio": "auditorium.com",
+   "nome": "Auditorium Parco della Musica",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.auditorium.com/it/event/macy-gray-the-trouble-with-the-truth-tour",
    "dominio": "auditorium.com",
    "nome": "Auditorium Parco della Musica",
@@ -3999,6 +4079,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.auditorium.com/it/event/max-gazze-lornamento-delle-cose-secondarie-4",
+   "dominio": "auditorium.com",
+   "nome": "Auditorium Parco della Musica",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.auditorium.com/it/event/miguel-angel-zotto-daiana-guspero-in-tango-historias-de-astor",
    "dominio": "auditorium.com",
    "nome": "Auditorium Parco della Musica",
@@ -4044,6 +4140,22 @@
     "RM"
    ],
    "consultata": "2026-11-11",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.auditorium.com/it/event/ricordati",
+   "dominio": "auditorium.com",
+   "nome": "Auditorium Parco della Musica",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -4143,19 +4255,35 @@
    "titolo": ""
   },
   {
-   "url": "https://www.auditorium.com/it/eventi",
+   "url": "https://www.auditorium.com/it/event/vincent-bohanan-the-victorious-army",
    "dominio": "auditorium.com",
-   "nome": "Auditorium Parco della Musica – eventi",
+   "nome": "Auditorium Parco della Musica",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 18,
+   "eventi": 1,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-11-27",
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.auditorium.com/it/eventi",
+   "dominio": "auditorium.com",
+   "nome": "Auditorium Parco della Musica",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 22,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -5030,7 +5158,7 @@
    "province": [
     "RM"
    ],
-   "consultata": "2026-11-06",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -5143,6 +5271,22 @@
     "TO"
    ],
    "consultata": "2026-12-13",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.blogsicilia.it/palermo/sax-rock-e-dj-set-tre-spettacoli-per-il-capodanno-a-al-birrificio-bruno-ribadi-di-terrasini/1351414",
+   "dominio": "blogsicilia.it",
+   "nome": "Ricerca web: Terrasini",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "PA"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -5493,6 +5637,38 @@
     "NO"
    ],
    "consultata": "2026-11-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://buzzeventmap.com/event/048a9478-8a16-402c-ae83-3c14387fbdad",
+   "dominio": "buzzeventmap.com",
+   "nome": "Ricerca web: Bedizzole",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "BS"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://buzzeventmap.com/event/12d87ca1-02b9-4fa1-ac36-802292515452",
+   "dominio": "buzzeventmap.com",
+   "nome": "Ricerca web: Spilimbergo",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "PN"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -6463,6 +6639,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.capodanno31.com/offerte/capodanno-gran-cenone-con-delitto-alla-osteria-oste-contadino-av",
+   "dominio": "capodanno31.com",
+   "nome": "Ricerca web: Mercogliano",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "AV"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.capodannosardegna.it/blog/capodanno-cagliari-2027-negrita",
    "dominio": "capodannosardegna.it",
    "nome": "Capodanno in Sardegna",
@@ -7270,6 +7462,22 @@
    "titolo": ""
   },
   {
+   "url": "https://centroitaliaevents.it/emiliaromagna/ferrara/codigoro/tag/Pista-di-Pattinaggio",
+   "dominio": "centroitaliaevents.it",
+   "nome": "Ricerca web: Codigoro",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://centroitaliaevents.it/lazio/roma/fonte-nuova/mercatino-di-natale-a-fonte-nuova.html",
    "dominio": "centroitaliaevents.it",
    "nome": "Ricerca web: Fonte Nuova",
@@ -7588,6 +7796,38 @@
     "LU"
    ],
    "consultata": "2026-12-18",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-19-dicembre-fitnesswalkr-caserta-giardini-fuori-la-reggia-ce",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Caserta",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "CE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-1a-mostra-mercato-del-disco-moncalieri-to",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Moncalieri",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -8551,6 +8791,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-acieloaperto-festival-3d-cesena-fc",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cesena",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FC"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-acqua-in-bocca-legnago-vr",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Legnago",
@@ -8820,6 +9076,22 @@
     "LC"
    ],
    "consultata": "2026-12-17",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-alessandro-benvenuti-marina-massironi-la-tigre-faenza-ra",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Faenza",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "RA"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -13767,6 +14039,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-cirque-du-soleil-milano-sesto-san-giovanni-mi",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Sesto San Giovanni",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-citta-condivise-sanremo-im-2",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Sanremo",
@@ -14467,7 +14755,7 @@
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -16135,6 +16423,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-dust-a-reason-to-begin-hellgeist-biella-bi",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Biella",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "BI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-e-morte-non-avra-dominio-vinicio-capossela-e-pierpaolo-capovilla-assisi-pg",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Assisi",
@@ -16548,6 +16852,22 @@
     "VA"
    ],
    "consultata": "2026-12-24",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-erano-tutti-miei-figli-carpi-mo",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Carpi",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "MO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -19095,6 +19415,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-gran-bal-di-capodanno-bassano-del-grappa-vi-stage-special-edition-con-anna-paganini",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Bassano del Grappa",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-gran-gala-di-capodanno-salerno-sa",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Salerno",
@@ -20100,6 +20436,22 @@
     "SV"
    ],
    "consultata": "2026-12-12",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-il-caso-marie-claire-anche-in-vos-savona-sv-2",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Savona",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "SV"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -22855,6 +23207,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-lagwagon-vidia-cesena-fc",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cesena",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FC"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-lalba-della-luna-piena-dalle-colline-di-senigallia-an",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Senigallia",
@@ -23303,6 +23671,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-led-zeppelin-ladz-liverenegade-saloon-moncalieri-to",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Moncalieri",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-lega-commander-multiplayer-party-chieti-ch-25",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Chieti",
@@ -23396,6 +23780,22 @@
     "VR"
    ],
    "consultata": "2026-11-23",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-lella-costa-lisistrata-carpi-mo",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Carpi",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "MO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -24679,6 +25079,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-mamacita-new-years-eve-edition-cerchio-nove-teramo-te",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Teramo",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "TE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-mamacita-zenit-pinerolo-to-2",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Pinerolo",
@@ -24964,6 +25380,22 @@
     "FC"
    ],
    "consultata": "2026-12-03",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-maria-pia-timo-in-tutti-i-sensi-faenza-ra",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Faenza",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "RA"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -26228,6 +26660,22 @@
     "AN"
    ],
    "consultata": "2026-12-21",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-moda-cosenza-restartlivefest-24072027-cs",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Cosenza",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Calabria"
+   ],
+   "province": [
+    "CS"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -29335,6 +29783,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-per-quanto-ancora-camminata-audioguidata-dedicata-a-pergolesi-jesi-centro-storico-an",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Jesi",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-percorso-tantra-a-mira-ve-tantra-la-via-dellessere",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Mira",
@@ -30068,6 +30532,22 @@
     "BT"
    ],
    "consultata": "2026-11-21",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-presentazione-del-libro-nel-paese-dei-bracciali-di-ottone-di-annalisa-de-lucia-matera-mt",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Matera",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Basilicata"
+   ],
+   "province": [
+    "MT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -33383,6 +33863,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-stagioni-a-teatro-la-stagione-teatrale-202627-molfetta-ba",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Molfetta",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Puglia"
+   ],
+   "province": [
+    "BA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-standard-showdown-chieti-ch-6",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Chieti",
@@ -33476,6 +33972,22 @@
     "PV"
    ],
    "consultata": "2026-12-02",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-sting-astimusica-piazza-alfieri-4-luglio-asti-at",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Asti",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "AT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -33719,6 +34231,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-sulle-note-di-ultimo-e-baglioni-ragusa-rg",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Ragusa",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "RG"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-sunday-cars-christmas-special-lamborghini-experience-maranello-mo",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Maranello",
@@ -33748,6 +34276,22 @@
     "TO"
    ],
    "consultata": "2026-12-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-super-tombola-matera-mt",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Matera",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Basilicata"
+   ],
+   "province": [
+    "MT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -34292,6 +34836,22 @@
     "RM"
    ],
    "consultata": "2026-12-02",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-the-cult-sesto-san-giovanni-mi-kozel-carroponte",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Sesto San Giovanni",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -35831,6 +36391,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-un-talento-per-il-crimine-anche-in-vos-savona-sv-2",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Savona",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "SV"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-una-cascata-di-doni-da-babbo-natale-terni-tr",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Terni",
@@ -36100,6 +36676,22 @@
     "NA"
    ],
    "consultata": "2026-12-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/eventi/2026-variare-trasformare-improvvisare-nicolas-giacomelli-faenza-ra",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Faenza",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "RA"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -37479,6 +38071,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2026-yoga-da-yang-a-restorative-biella-bi",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Biella",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "BI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2026-yoga-pigiama-pizza-biella-bi",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Biella",
@@ -38327,6 +38935,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/2027-ora-o-mai-piu-il-nuovo-spettacolo-teatrale-di-andrea-scanzi-torino-to",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Torino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/2027-pinguini-tattici-nucleari-a-messina",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Messina",
@@ -39063,6 +39687,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/eventi/torino-fabio-concato-in-concerto-altro-di-me-tour-2027",
+   "dominio": "cheventi.it",
+   "nome": "cheventi.it: Torino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/eventi/trento-fabio-concato-in-concerto-altro-di-me-tour-2026",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Trento",
@@ -39500,14 +40140,14 @@
    "nome": "cheventi.it: Cesena",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 5,
+   "eventi": 6,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "FC"
    ],
-   "consultata": "2026-12-20",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -39815,22 +40455,6 @@
    "titolo": ""
   },
   {
-   "url": "https://www.cheventi.it/regioni/lazio/latina/fondi",
-   "dominio": "cheventi.it",
-   "nome": "Ricerca web: Fondi",
-   "tipo": "aggregatore",
-   "esito": "letta",
-   "eventi": 1,
-   "regioni": [
-    "Lazio"
-   ],
-   "province": [
-    "LT"
-   ],
-   "consultata": "2026-12-22",
-   "titolo": ""
-  },
-  {
    "url": "https://www.cheventi.it/regioni/lazio/latina/latina",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Latina",
@@ -39943,6 +40567,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/lazio/roma/palombara-sabina",
+   "dominio": "cheventi.it",
+   "nome": "Ricerca web: Palombara Sabina",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/lazio/roma/roma",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Roma",
@@ -40012,14 +40652,14 @@
    "nome": "cheventi.it: Imperia",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 3,
+   "eventi": 5,
    "regioni": [
     "Liguria"
    ],
    "province": [
     "IM"
    ],
-   "consultata": "2026-12-08",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -40028,14 +40668,14 @@
    "nome": "cheventi.it: Sanremo",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 7,
+   "eventi": 9,
    "regioni": [
     "Liguria"
    ],
    "province": [
     "IM"
    ],
-   "consultata": "2026-12-18",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -40388,6 +41028,22 @@
     "PV"
    ],
    "consultata": "2026-12-13",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/regioni/lombardia/pavia/stradella",
+   "dominio": "cheventi.it",
+   "nome": "Ricerca web: Stradella",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "PV"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -41340,14 +41996,14 @@
    "nome": "cheventi.it: Arezzo",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 7,
+   "eventi": 9,
    "regioni": [
     "Toscana"
    ],
    "province": [
     "AR"
    ],
-   "consultata": "2026-12-09",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -41799,6 +42455,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.cheventi.it/regioni/veneto/padova/camposampiero",
+   "dominio": "cheventi.it",
+   "nome": "Ricerca web: Camposampiero",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "PD"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.cheventi.it/regioni/veneto/padova/fontaniva",
    "dominio": "cheventi.it",
    "nome": "cheventi.it: Fontaniva",
@@ -41924,6 +42596,22 @@
     "TV"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.cheventi.it/regioni/veneto/treviso/spresiano",
+   "dominio": "cheventi.it",
+   "nome": "Ricerca web: Spresiano",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -42124,14 +42812,14 @@
    "nome": "cheventi.it: Bassano del Grappa",
    "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 7,
+   "eventi": 10,
    "regioni": [
     "Veneto"
    ],
    "province": [
     "VI"
    ],
-   "consultata": "2026-12-17",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -42957,6 +43645,22 @@
     "RC"
    ],
    "consultata": "2026-11-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.civediamoincalabria.it/eventi/locri-on-ice",
+   "dominio": "civediamoincalabria.it",
+   "nome": "Ricerca web: Locri",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Calabria"
+   ],
+   "province": [
+    "RC"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -44065,14 +44769,14 @@
    "nome": "Comune di Alassio",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 14,
+   "eventi": 15,
    "regioni": [
     "Liguria"
    ],
    "province": [
     "SV"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -44097,14 +44801,14 @@
    "nome": "Comune di Albano Laziale",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 13,
+   "eventi": 14,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-11-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -44588,6 +45292,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.albino.bg.it/it/eventi",
+   "dominio": "comune.albino.bg.it",
+   "nome": "Comune di Albino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "BG"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.albino.bg.it/it/eventi/19-dicembre-2026-piccolini-in-biblioteca",
    "dominio": "comune.albino.bg.it",
    "nome": "Comune di Albino",
@@ -44697,6 +45417,22 @@
     "BG"
    ],
    "consultata": "2026-11-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.albino.bg.it/it/eventi/come-nasce-una-dittatura-l-italia-del-delitto-matteotti",
+   "dominio": "comune.albino.bg.it",
+   "nome": "Comune di Albino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "BG"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -44825,6 +45561,38 @@
     "BG"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.albino.bg.it/it/eventi/ensemble-strumentale-i-fiati-di-milano",
+   "dominio": "comune.albino.bg.it",
+   "nome": "Comune di Albino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "BG"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.albino.bg.it/it/eventi/festa-dello-sportivo-15-gennaio-2027",
+   "dominio": "comune.albino.bg.it",
+   "nome": "Comune di Albino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "BG"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -45097,6 +45865,22 @@
     "BG"
    ],
    "consultata": "2026-11-16",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.albino.bg.it/it/eventi/take-it-voices",
+   "dominio": "comune.albino.bg.it",
+   "nome": "Comune di Albino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "BG"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -46494,17 +47278,17 @@
   {
    "url": "https://www.comune.ancona.it/it/eventi",
    "dominio": "comune.ancona.it",
-   "nome": "Comune di Ancona - Eventi",
+   "nome": "Comune di Ancona",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 11,
+   "eventi": 17,
    "regioni": [
     "Marche"
    ],
    "province": [
     "AN"
    ],
-   "consultata": "2026-11-23",
+   "consultata": "2026-12-29",
    "titolo": ""
   },
   {
@@ -46649,6 +47433,54 @@
     "AN"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.ancona.it/it/eventi/ancona-che-brilla-2026-735190-735196-735197-736204-736221-736225-736230-736569-736613-737052-737054-737239-737242-737254-737277-737416-737421-737722-737861-738174-738674-738675-738722",
+   "dominio": "comune.ancona.it",
+   "nome": "Comune di Ancona",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.ancona.it/it/eventi/ancona-che-brilla-2026-735190-735196-735197-736204-736221-736225-736230-736569-736613-737052-737054-737239-737242-737254-737277-737416-737421-737722-737861-738174-738674-738675-738722-738725",
+   "dominio": "comune.ancona.it",
+   "nome": "Comune di Ancona",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.ancona.it/it/eventi/ancona-che-brilla-2026-735190-735196-735197-736204-736221-736225-736230-736569-736613-737052-737054-737239-737242-737254-737277-737416-737421-737722-737861-738174-738674-738675-738722-738725-738832",
+   "dominio": "comune.ancona.it",
+   "nome": "Comune di Ancona",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -47484,6 +48316,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.ancona.it/it/eventi/mostra-effe-una-storia-733477-733478-733479-733480-733481-733483",
+   "dominio": "comune.ancona.it",
+   "nome": "Comune di Ancona",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.ancona.it/it/eventi/mostra-ieratica-inaugurazione-735015",
    "dominio": "comune.ancona.it",
    "nome": "Comune di Ancona",
@@ -47580,6 +48428,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.ancona.it/it/eventi/mostra-mannucci-fuoco-e-genesi-artisti-informali-in-dialogo-732819-732820-732821-732822-732823-732824-732825-732826",
+   "dominio": "comune.ancona.it",
+   "nome": "Comune di Ancona",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.ancona.it/it/eventi/mostra-miti-metamorfosi-visioni-724468-724469-724471-724473-724474-724475-724476",
    "dominio": "comune.ancona.it",
    "nome": "Comune di Ancona",
@@ -47609,6 +48473,22 @@
     "AN"
    ],
    "consultata": "2026-11-16",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.ancona.it/it/eventi/mostra-miti-metamorfosi-visioni-724468-724478-734225-734226-734227-734228-734229-734230",
+   "dominio": "comune.ancona.it",
+   "nome": "Comune di Ancona",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -49697,14 +50577,14 @@
    "nome": "Comune di Asola",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 3,
+   "eventi": 4,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MN"
    ],
-   "consultata": "2026-12-24",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -50380,6 +51260,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.bagheria.pa.it/it/eventi/concerto-di-voci-e-piano-con-il-coro-flavia-favognano",
+   "dominio": "comune.bagheria.pa.it",
+   "nome": "Comune di Bagheria",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "PA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.bagheria.pa.it/it/eventi/concerto-per-violino-e-pianoforte-a-villa-butera",
    "dominio": "comune.bagheria.pa.it",
    "nome": "Comune di Bagheria",
@@ -50505,6 +51401,22 @@
     "PA"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.bagheria.pa.it/it/eventi/natale-2026-la-magia-del-natale-a-suono-di-tamburo",
+   "dominio": "comune.bagheria.pa.it",
+   "nome": "Comune di Bagheria",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "PA"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -50985,6 +51897,22 @@
     "VI"
    ],
    "consultata": "2026-11-25",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.barberinotavarnelle.fi.it/novita/notizie/il-natale-barberino-tavarnelle",
+   "dominio": "comune.barberinotavarnelle.fi.it",
+   "nome": "Ricerca web: Barberino Tavarnelle",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -52005,6 +52933,22 @@
     "RN"
    ],
    "consultata": "2026-11-21",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.bellaria-igea-marina.rn.it/it/eventi/gli-elfi-di-babbo-natale-fantateatro",
+   "dominio": "comune.bellaria-igea-marina.rn.it",
+   "nome": "Comune di Bellaria-Igea Marina",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "RN"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -63472,6 +64416,118 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.calenzano.fi.it/it/eventi/luci-d-inverno-2026-737511",
+   "dominio": "comune.calenzano.fi.it",
+   "nome": "Comune di Calenzano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.calenzano.fi.it/it/eventi/luci-d-inverno-2026-737512",
+   "dominio": "comune.calenzano.fi.it",
+   "nome": "Comune di Calenzano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.calenzano.fi.it/it/eventi/luci-d-inverno-2026-737512-737513",
+   "dominio": "comune.calenzano.fi.it",
+   "nome": "Comune di Calenzano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.calenzano.fi.it/it/eventi/luci-d-inverno-2026-737512-737513-737514",
+   "dominio": "comune.calenzano.fi.it",
+   "nome": "Comune di Calenzano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.calenzano.fi.it/it/eventi/luci-d-inverno-2026-737515",
+   "dominio": "comune.calenzano.fi.it",
+   "nome": "Comune di Calenzano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.calenzano.fi.it/it/eventi/luci-d-inverno-2026-737516",
+   "dominio": "comune.calenzano.fi.it",
+   "nome": "Comune di Calenzano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.calenzano.fi.it/it/eventi/luci-d-inverno-2026-737518",
+   "dominio": "comune.calenzano.fi.it",
+   "nome": "Comune di Calenzano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.calenzano.fi.it/it/eventi/mercato-con-gli-ambulanti-di-forte-dei-marmi",
    "dominio": "comune.calenzano.fi.it",
    "nome": "Comune di Calenzano",
@@ -63709,6 +64765,22 @@
     "FI"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.calenzano.fi.it/it/events",
+   "dominio": "comune.calenzano.fi.it",
+   "nome": "Comune di Calenzano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 5,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-29",
    "titolo": ""
   },
   {
@@ -64092,6 +65164,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.caltanissetta.it/it/eventi/natura-mirante-la-nativita-raccontata-tra-le-edicole-735763",
+   "dominio": "comune.caltanissetta.it",
+   "nome": "Comune di Caltanissetta",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "CL"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.caltanissetta.it/it/eventi/oltre-le-luci-estemporanea-di-pittura",
    "dominio": "comune.caltanissetta.it",
    "nome": "Comune di Caltanissetta",
@@ -64185,6 +65273,22 @@
     "CL"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.caltanissetta.it/it/eventi/presepe-vivente-15-edizione-695405-695406-735292-735298",
+   "dominio": "comune.caltanissetta.it",
+   "nome": "Comune di Caltanissetta",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "CL"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -66548,6 +67652,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.capannori.lu.it/vivere-il-comune/eventi/mostra-intrecci-natalizi-storie-di-presepi-biglietti-e-decori",
+   "dominio": "comune.capannori.lu.it",
+   "nome": "Comune di Capannori",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "LU"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.capannori.lu.it/vivere-il-comune/eventi/natale-sul-ghiaccio-in-piazza-aldo-moro-3",
    "dominio": "comune.capannori.lu.it",
    "nome": "Comune di Capannori",
@@ -68852,6 +69972,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.cascina.pi.it/it/eventi/arno-a-60-anni-dall-alluvione-tra-storie-e-prospettive-1966-2026",
+   "dominio": "comune.cascina.pi.it",
+   "nome": "Comune di Cascina",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.cascina.pi.it/it/eventi/arte-dentro-e-fuori-le-mura-visite-guidate-30-dicembre-2026",
+   "dominio": "comune.cascina.pi.it",
+   "nome": "Comune di Cascina",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.cascina.pi.it/it/eventi/libri-in-liberta-dentro-le-storie-24-novembre-2026-ore-18-libro-di",
    "dominio": "comune.cascina.pi.it",
    "nome": "Comune di Cascina",
@@ -71044,6 +72196,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.castellanza.va.it/vivere-il-comune/eventi/dettaglio-evento/Concerto-del-Coro-Divertimento-Vocale",
+   "dominio": "comune.castellanza.va.it",
+   "nome": "Comune di Castellanza",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "VA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.castellanza.va.it/vivere-il-comune/eventi/dettaglio-evento/Concerto-di-Natale-prove",
    "dominio": "comune.castellanza.va.it",
    "nome": "Comune di Castellanza",
@@ -71073,6 +72241,22 @@
     "VA"
    ],
    "consultata": "2026-12-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.castellanza.va.it/vivere-il-comune/eventi/dettaglio-evento/Discesa-dal-campanile-delle-befane-del-CAI",
+   "dominio": "comune.castellanza.va.it",
+   "nome": "Comune di Castellanza",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "VA"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -72729,14 +73913,14 @@
    "nome": "Comune di Castenaso",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 18,
+   "eventi": 27,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "BO"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -74096,6 +75280,54 @@
    "titolo": ""
   },
   {
+   "url": "https://comune.cento.fe.it/it/eventi/quello-che-conta-a-casumaro-la-mostra-fotografica-di-daniele-zippo-738561",
+   "dominio": "comune.cento.fe.it",
+   "nome": "Comune di Cento",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://comune.cento.fe.it/it/eventi/quello-che-conta-a-casumaro-la-mostra-fotografica-di-daniele-zippo-738561-738563",
+   "dominio": "comune.cento.fe.it",
+   "nome": "Comune di Cento",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://comune.cento.fe.it/it/eventi/quello-che-conta-a-casumaro-la-mostra-fotografica-di-daniele-zippo-738561-738563-738564",
+   "dominio": "comune.cento.fe.it",
+   "nome": "Comune di Cento",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.cento.fe.it/it/eventi",
    "dominio": "comune.cento.fe.it",
    "nome": "Comune di Cento - Eventi",
@@ -74701,6 +75933,22 @@
     "FE"
    ],
    "consultata": "2026-11-12",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.cento.fe.it/it/eventi/quello-che-conta-a-casumaro-la-mostra-fotografica-di-daniele-zippo-738561",
+   "dominio": "comune.cento.fe.it",
+   "nome": "Comune di Cento",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FE"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -77456,6 +78704,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.chivasso.to.it/it/eventi/stagione-teatrale-2026-2027-2519423-2519427-2519428-2519432-2519433-2519434-2519435",
+   "dominio": "comune.chivasso.to.it",
+   "nome": "Comune di Chivasso",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.chivasso.to.it/it/eventi/storie-di-animagici-e-mostricini-settimana-nati-per-leggere",
    "dominio": "comune.chivasso.to.it",
    "nome": "Comune di Chivasso",
@@ -77808,6 +79072,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.ciampino.roma.it/it/eventi/domeniche-a-piedi-24-gennaio-2027",
+   "dominio": "comune.ciampino.roma.it",
+   "nome": "Comune di Ciampino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.ciampino.roma.it/it/eventi/donna-in-salute",
    "dominio": "comune.ciampino.roma.it",
    "nome": "Comune di Ciampino",
@@ -77965,6 +79245,38 @@
     "RM"
    ],
    "consultata": "2026-11-30",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.ciampino.roma.it/it/eventi/i-martedi-della-pro-loco-6-ottobre-2026-2519039-2519041-2519042-2519043-2519044-2519046-2519047-2519048-2519049",
+   "dominio": "comune.ciampino.roma.it",
+   "nome": "Comune di Ciampino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.ciampino.roma.it/it/eventi/i-martedi-della-pro-loco-6-ottobre-2026-2519039-2519041-2519042-2519043-2519044-2519046-2519047-2519048-2519049-2519050",
+   "dominio": "comune.ciampino.roma.it",
+   "nome": "Comune di Ciampino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -78160,6 +79472,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.ciampino.roma.it/it/eventi/prima-edizione-befanando-2027",
+   "dominio": "comune.ciampino.roma.it",
+   "nome": "Comune di Ciampino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.ciampino.roma.it/it/eventi/prima-edizione-befanando-2027-2520930",
+   "dominio": "comune.ciampino.roma.it",
+   "nome": "Comune di Ciampino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.ciampino.roma.it/it/eventi/proteggiti",
    "dominio": "comune.ciampino.roma.it",
    "nome": "Comune di Ciampino",
@@ -78325,14 +79669,14 @@
    "nome": "Comune di Cinisello Balsamo - Eventi",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 25,
+   "eventi": 28,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MI"
    ],
-   "consultata": "2026-12-26",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -83333,14 +84677,14 @@
    "nome": "Comune di Cremona",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 2,
+   "eventi": 3,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "CR"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -91336,6 +92680,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.gattico-veruno.no.it/it-it/vivere-il-comune/eventi/il-filo-d-argento-festa-di-apertura-134455-1-8f60a397bc14458e7f3f8390b296444d",
+   "dominio": "comune.gattico-veruno.no.it",
+   "nome": "Comune di Gattico-Veruno",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "NO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.gattico-veruno.no.it/it-it/vivere-il-comune/eventi/non-tutti-gli-uomini-mostra-fotografica-per-l-eliminazione-della-violenza-sulle-donne-133370-1-e7899a5f70d765cd6d3828d40f79f29d",
    "dominio": "comune.gattico-veruno.no.it",
    "nome": "Comune di Gattico-Veruno",
@@ -92157,14 +93517,14 @@
    "nome": "Comune di Giussano - Eventi",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 10,
+   "eventi": 11,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MB"
    ],
-   "consultata": "2026-11-05",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -98381,14 +99741,14 @@
    "nome": "Comune di Lana/Lana",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 3,
+   "eventi": 5,
    "regioni": [
     "Trentino-Alto Adige"
    ],
    "province": [
     "BZ"
    ],
-   "consultata": "2026-12-26",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -99941,6 +101301,22 @@
     "LC"
    ],
    "consultata": "2026-12-06",
+   "titolo": ""
+  },
+  {
+   "url": "https://comune.legnano.mi.it/eventi/3688679/28-novembre-scatta-missione-natale",
+   "dominio": "comune.legnano.mi.it",
+   "nome": "Comune di Legnano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -102056,6 +103432,70 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.luino.va.it/eventi/3708566/sabato-22-novembre-ore-17-00-biblioteca-civica",
+   "dominio": "comune.luino.va.it",
+   "nome": "Comune di Luino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "VA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.luino.va.it/eventi/3708567/sabato-22-novembre-ore-17-00-biblioteca-civica",
+   "dominio": "comune.luino.va.it",
+   "nome": "Comune di Luino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "VA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.luino.va.it/eventi/3708568/sabato-24-gennaio-2026-biblioteca-civica-letture",
+   "dominio": "comune.luino.va.it",
+   "nome": "Comune di Luino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "VA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.luino.va.it/eventi/3708570/sabato-22-novembre-ore-17-00-biblioteca-civica",
+   "dominio": "comune.luino.va.it",
+   "nome": "Comune di Luino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "VA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.lumezzane.bs.it/it/eventi/9-memorial-caterina-polotti",
    "dominio": "comune.lumezzane.bs.it",
    "nome": "Comune di Lumezzane",
@@ -103832,6 +105272,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.mantova.it/it/eventi/gruppo-di-lettura-quelli-del-baratta-14-18-anni",
+   "dominio": "comune.mantova.it",
+   "nome": "Comune di Mantova",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MN"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.mantova.it/it/eventi/gruppo-di-lettura-quelli-del-baratta-14-18-anni-19-novembre",
    "dominio": "comune.mantova.it",
    "nome": "Comune di Mantova",
@@ -104037,6 +105493,22 @@
     "MN"
    ],
    "consultata": "2026-11-25",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.mantova.it/it/eventi/il-salotto-vittoriano-e-il-rito-dellafternoon-tea-30-gennaio",
+   "dominio": "comune.mantova.it",
+   "nome": "Comune di Mantova",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MN"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -106688,6 +108160,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.mazaradelvallo.tp.it/it/eventi/natale-a-borgo-blu",
+   "dominio": "comune.mazaradelvallo.tp.it",
+   "nome": "Comune di Mazara del Vallo",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "TP"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.mazaradelvallo.tp.it/it/eventi/scopertura-monumento-in-memoria-di-salvino-catania",
    "dominio": "comune.mazaradelvallo.tp.it",
    "nome": "Comune di Mazara del Vallo",
@@ -108469,14 +109957,14 @@
    "nome": "Comune di Melzo",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 12,
+   "eventi": 16,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MI"
    ],
-   "consultata": "2026-11-28",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -108608,6 +110096,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.melzo.mi.it/it/eventi/la-filosofia-comica-di-toto-mostra-in-biblioteca",
+   "dominio": "comune.melzo.mi.it",
+   "nome": "Comune di Melzo",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-29",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.melzo.mi.it/it/eventi/laboratorio-di-acquerello-in-biblioteca",
+   "dominio": "comune.melzo.mi.it",
+   "nome": "Comune di Melzo",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.melzo.mi.it/it/eventi/melzo-e-natale-2026",
    "dominio": "comune.melzo.mi.it",
    "nome": "Comune di Melzo",
@@ -108637,6 +110157,22 @@
     "MI"
    ],
    "consultata": "2026-12-06",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.melzo.mi.it/it/eventi/melzo-e-natale-2026-736410",
+   "dominio": "comune.melzo.mi.it",
+   "nome": "Comune di Melzo",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -111248,6 +112784,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/centro-invernale",
+   "dominio": "comune.montecchio-maggiore.vi.it",
+   "nome": "Comune di Montecchio Maggiore",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/cinema-san-pietro-725646",
    "dominio": "comune.montecchio-maggiore.vi.it",
    "nome": "Comune di Montecchio Maggiore",
@@ -111309,6 +112861,22 @@
     "VI"
    ],
    "consultata": "2026-12-03",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/cinema-san-pietro-725653-725658",
+   "dominio": "comune.montecchio-maggiore.vi.it",
+   "nome": "Comune di Montecchio Maggiore",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -111392,6 +112960,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/domeniche-a-teatro-2026-737904",
+   "dominio": "comune.montecchio-maggiore.vi.it",
+   "nome": "Comune di Montecchio Maggiore",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/endas-kombat-day-733615",
    "dominio": "comune.montecchio-maggiore.vi.it",
    "nome": "Comune di Montecchio Maggiore",
@@ -111469,6 +113053,22 @@
     "VI"
    ],
    "consultata": "2026-11-20",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/inaugurazione-del-teatro-sant-antonio",
+   "dominio": "comune.montecchio-maggiore.vi.it",
+   "nome": "Comune di Montecchio Maggiore",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -111840,6 +113440,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/stagione-teatrale-2027",
+   "dominio": "comune.montecchio-maggiore.vi.it",
+   "nome": "Comune di Montecchio Maggiore",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/stagione-teatrale-2027-737597",
+   "dominio": "comune.montecchio-maggiore.vi.it",
+   "nome": "Comune di Montecchio Maggiore",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/stivalaccio-teatro-in-la-mandragola",
    "dominio": "comune.montecchio-maggiore.vi.it",
    "nome": "Comune di Montecchio Maggiore",
@@ -111917,6 +113549,22 @@
     "VI"
    ],
    "consultata": "2026-11-09",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.montecchio-maggiore.vi.it/it/eventi/valdimolino-e-i-suoi-presepi-736015",
+   "dominio": "comune.montecchio-maggiore.vi.it",
+   "nome": "Comune di Montecchio Maggiore",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -112912,6 +114560,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.monza.it/it/categorie-eventi/334458",
+   "dominio": "comune.monza.it",
+   "nome": "Comune di Monza",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MB"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.monza.it/it/categorie-eventi/79791",
    "dominio": "comune.monza.it",
    "nome": "Comune di Monza",
@@ -113405,6 +115069,22 @@
     "MB"
    ],
    "consultata": "2026-11-22",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.monza.it/it/eventi/insieme-a-natale-2026-i-luoghi-2520507",
+   "dominio": "comune.monza.it",
+   "nome": "Comune di Monza",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MB"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -117137,14 +118817,30 @@
    "nome": "Comune di Novara",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 3,
+   "eventi": 6,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "NO"
    ],
-   "consultata": "2026-11-21",
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.novara.it/vivere-comune/eventi?f%5B0%5D=quando%3Atoday",
+   "dominio": "comune.novara.it",
+   "nome": "Comune di Novara",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "NO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -119025,14 +120721,14 @@
    "nome": "Comune di Ozzano dell'Emilia",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 9,
+   "eventi": 10,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "BO"
    ],
-   "consultata": "2026-12-06",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -119049,6 +120745,22 @@
     "BO"
    ],
    "consultata": "2026-12-01",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.ozzano.bo.it/it-it/vivere-il-comune/eventi/resilienze-l-arte-di-ri-esistere-dei-commercianti-di-ozzano-in-mostra-134505-1-b27d7b6e457c67a5a68db91ea5166cd4",
+   "dominio": "comune.ozzano.bo.it",
+   "nome": "Comune di Ozzano dell'Emilia",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -122221,14 +123933,14 @@
    "nome": "Città di Peschiera Borromeo",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 8,
+   "eventi": 13,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "MI"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -124141,14 +125853,14 @@
    "nome": "Comune di Pianezza",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 5,
+   "eventi": 7,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "TO"
    ],
-   "consultata": "2026-11-25",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -124181,6 +125893,38 @@
     "TO"
    ],
    "consultata": "2026-12-23",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi/gli-appuntamenti-di-rete-donna-incontro-di-meditazione-con-tiziana-sola-131835-1-3ab843a3b24b194d009486d1730e7bac",
+   "dominio": "comune.pianezza.to.it",
+   "nome": "Comune di Pianezza",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.pianezza.to.it/it-it/vivere-il-comune/eventi/mamme-in-cammino-130366-1-3fb38a4e90125609516119224e2c16f1",
+   "dominio": "comune.pianezza.to.it",
+   "nome": "Comune di Pianezza",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -124725,6 +126469,22 @@
     "NA"
    ],
    "consultata": "2026-12-03",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.pianodisorrento.na.it/it/eventi/trio-happy-melody",
+   "dominio": "comune.pianodisorrento.na.it",
+   "nome": "Comune di Piano di Sorrento",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "NA"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -127368,6 +129128,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.pontedera.pi.it/vivere-il-comune/eventi/natale-in-biblioragazzi-con-hansel-e-gretel",
+   "dominio": "comune.pontedera.pi.it",
+   "nome": "Comune di Pontedera",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.pontedera.pi.it/vivere-il-comune/eventi/natale-in-opera-2026-2027-pontedera-si-accende",
    "dominio": "comune.pontedera.pi.it",
    "nome": "Comune di Pontedera",
@@ -129944,6 +131720,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.ragusa.it/it/eventi/presepe-vivente-ragusa",
+   "dominio": "comune.ragusa.it",
+   "nome": "Comune di Ragusa",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "RG"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.ragusa.it/it/eventi/stagione-teatro-donnafugata-2026-2027-soprani-tutti-buttani",
    "dominio": "comune.ragusa.it",
    "nome": "Comune di Ragusa",
@@ -131405,14 +133197,14 @@
    "nome": "Comune di Riccione",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 10,
+   "eventi": 15,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "RN"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -133521,6 +135313,22 @@
     "TV"
    ],
    "consultata": "2026-11-26",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.roncade.tv.it/it/eventi/letture-animate-con-gli-amici-di-elmer-695983-731543-735331-738686",
+   "dominio": "comune.roncade.tv.it",
+   "nome": "Comune di Roncade",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "TV"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -137300,6 +139108,54 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.sanremo.im.it/it/eventi/intrattenimento-musicale-con-il-duo-beat-less-2520889",
+   "dominio": "comune.sanremo.im.it",
+   "nome": "Comune di Sanremo",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "IM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.sanremo.im.it/it/eventi/intrattenimento-musicale-con-il-trio-fuoricorso",
+   "dominio": "comune.sanremo.im.it",
+   "nome": "Comune di Sanremo",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "IM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.sanremo.im.it/it/eventi/intrattenimento-musicale-itinerante-con-gerlando-tortorici-2520888",
+   "dominio": "comune.sanremo.im.it",
+   "nome": "Comune di Sanremo",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "IM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.sanremo.im.it/it/eventi/ix-sanremo-marathon",
    "dominio": "comune.sanremo.im.it",
    "nome": "Comune di Sanremo",
@@ -137489,6 +139345,22 @@
     "IM"
    ],
    "consultata": "2026-11-20",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.sanremo.im.it/it/eventi/spettacolo-musicale-associazione-viva-armea",
+   "dominio": "comune.sanremo.im.it",
+   "nome": "Comune di Sanremo",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "IM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -138817,6 +140689,22 @@
     "SV"
    ],
    "consultata": "2026-11-21",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.savona.it/it/eventi/polo-musicale-savonese-stagione-2026",
+   "dominio": "comune.savona.it",
+   "nome": "Comune di Savona",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "SV"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -141060,6 +142948,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.settimo-torinese.to.it/it/eventi/diario-di-un-trapezista",
+   "dominio": "comune.settimo-torinese.to.it",
+   "nome": "Comune di Settimo Torinese",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.settimo-torinese.to.it/it/eventi/disobeyed-the-unburied-antigone",
    "dominio": "comune.settimo-torinese.to.it",
    "nome": "Comune di Settimo Torinese",
@@ -141105,6 +143009,22 @@
     "TO"
    ],
    "consultata": "2026-11-15",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.settimo-torinese.to.it/it/eventi/franco-neri-live-show",
+   "dominio": "comune.settimo-torinese.to.it",
+   "nome": "Comune di Settimo Torinese",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -143044,6 +144964,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.comune.spoleto.pg.it/it/eventi/capodanno-a-spoleto",
+   "dominio": "comune.spoleto.pg.it",
+   "nome": "Comune di Spoleto",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Umbria"
+   ],
+   "province": [
+    "PG"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.comune.spoleto.pg.it/it/eventi/contrasti",
    "dominio": "comune.spoleto.pg.it",
    "nome": "Comune di Spoleto",
@@ -143153,6 +145089,22 @@
     "PG"
    ],
    "consultata": "2026-12-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.spoleto.pg.it/it/eventi/una-scia-di-note-natalizie",
+   "dominio": "comune.spoleto.pg.it",
+   "nome": "Comune di Spoleto",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Umbria"
+   ],
+   "province": [
+    "PG"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -144665,14 +146617,14 @@
    "nome": "Comune di Trebisacce",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 4,
+   "eventi": 6,
    "regioni": [
     "Calabria"
    ],
    "province": [
     "CS"
    ],
-   "consultata": "2026-12-25",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -146321,6 +148273,22 @@
     "AL"
    ],
    "consultata": "2026-11-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.comune.valenza.al.it/it-it/vivere-il-comune/eventi/non-ho-tempo-ma-leggo-134209-1-f0f5edfe95b324f263339a1fce923c39",
+   "dominio": "comune.valenza.al.it",
+   "nome": "Comune di Valenza",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "AL"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -148873,14 +150841,14 @@
    "nome": "Comune di Vigevano",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 2,
+   "eventi": 3,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "PV"
    ],
-   "consultata": "2026-11-11",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -155068,14 +157036,14 @@
    "nome": "Calendario del Comune di Bologna (culturabologna.it)",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 117,
+   "eventi": 121,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "BO"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-29",
    "titolo": ""
   },
   {
@@ -155340,14 +157308,14 @@
    "nome": "Cuneo Cultura",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 81,
+   "eventi": 82,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "CN"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -155911,6 +157879,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.dizona.it/roma/palombara-sabina",
+   "dominio": "dizona.it",
+   "nome": "Ricerca web: Palombara Sabina",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.donizettiopera.org/it",
    "dominio": "donizettiopera.org",
    "nome": "Donizetti Opera Festival - Calendario",
@@ -156135,6 +158119,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.elbaeventi.it/it/eventi/2027/01/17/sette-a-tebe-20475",
+   "dominio": "elbaeventi.it",
+   "nome": "Ricerca web: Portoferraio",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "LI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.elbaeventi.it/it/eventi/2027/04/02/ti-ho-sposato-per-allegria-20479",
+   "dominio": "elbaeventi.it",
+   "nome": "Ricerca web: Portoferraio",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "LI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.elegancecafe.it/concerti-jazz-stasera-a-roma/concerto-jazz-roma-3-gennaio-2027-thelonious-monk",
    "dominio": "elegancecafe.it",
    "nome": "Ricerca «eventi Roma gennaio 2027 facebook instagram s»",
@@ -156196,6 +158212,22 @@
     "MI"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.elfo.org/spettacoli/2026-2027/in-riva-al-mare-under30.htm",
+   "dominio": "elfo.org",
+   "nome": "Teatro Elfo Puccini",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -156604,6 +158636,22 @@
     "PN"
    ],
    "consultata": "2026-11-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.estateromana.com/spettacoli",
+   "dominio": "estateromana.com",
+   "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -159387,7 +161435,7 @@
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-22",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -159531,7 +161579,7 @@
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-22",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -160171,7 +162219,7 @@
    "province": [
     "MI"
    ],
-   "consultata": "2026-12-22",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -160331,7 +162379,7 @@
    "province": [
     "MI"
    ],
-   "consultata": "2026-12-22",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -160444,6 +162492,22 @@
     "RM"
    ],
    "consultata": "2026-12-22",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.eventbrite.it/e/innovazione-in-distretto-nuovo-appuntamento-a-solofra-tickets-2005500002494?aff=ebdssbcategorybrowse",
+   "dominio": "eventbrite.it",
+   "nome": "Ricerca web: Solofra",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "AV"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -161679,6 +163743,22 @@
    "titolo": ""
   },
   {
+   "url": "https://eventi-italiani.it/eventi/eventi-vari/natale-a-minturno-scauri",
+   "dominio": "eventi-italiani.it",
+   "nome": "Ricerca «festival feste Minturno Scauri gennaio 2027 p»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://eventi-italiani.it/eventi/eventi-vari/natale-vetrallese-a-vetralla-2026",
    "dominio": "eventi-italiani.it",
    "nome": "Ricerca web: Vetralla",
@@ -161739,7 +163819,7 @@
    "province": [
     "LT"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -161775,6 +163855,38 @@
    "titolo": ""
   },
   {
+   "url": "https://eventi-italiani.it/eventi/teatro/stagione-teatrale-teatro-comunale-ballarin-lendinara",
+   "dominio": "eventi-italiani.it",
+   "nome": "Ricerca web: Lendinara",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "RO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://eventi-italiani.it/eventi/teatro/stagione-teatrale-teatro-comunale-mario-scarpetta-sala-consilina",
+   "dominio": "eventi-italiani.it",
+   "nome": "Ricerca web: Sala Consilina",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "SA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://eventi-italiani.it/eventi/teatro/stagione-teatrale-teatro-lendi-santarpino",
    "dominio": "eventi-italiani.it",
    "nome": "Ricerca web: Sant'Arpino",
@@ -161788,6 +163900,22 @@
     "CE"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://eventi-italiani.it/eventi/teatro/stagione-teatrale-teatro-miotto-spilimbergo",
+   "dominio": "eventi-italiani.it",
+   "nome": "Ricerca web: Spilimbergo",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "PN"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -161895,6 +164023,38 @@
    "titolo": ""
   },
   {
+   "url": "https://eventi.comune.torino.it/calendario/il-gusto-della-storia-torino-e-il-cibo-nellarchivio-della-citta",
+   "dominio": "eventi.comune.torino.it",
+   "nome": "Città di Torino – mostre",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://eventi.comune.torino.it/calendario/letizia-battaglia-lopera-1970-2020",
+   "dominio": "eventi.comune.torino.it",
+   "nome": "Città di Torino – mostre",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://eventi.comune.torino.it/calendario/mostre-caveau-giovanni-termini",
    "dominio": "eventi.comune.torino.it",
    "nome": "Città di Torino – eventi",
@@ -161945,17 +164105,17 @@
   {
    "url": "https://eventi.comune.torino.it/mostre-in-corso",
    "dominio": "eventi.comune.torino.it",
-   "nome": "Città di Torino – eventi",
+   "nome": "Città di Torino – mostre",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 4,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -161980,14 +164140,14 @@
    "nome": "Città di Torino – oggi",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 8,
+   "eventi": 10,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -162263,6 +164423,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.eventiesagre.it/cerca/cat/sez/mesi/Veneto/RO/Lendinara/rilib",
+   "dominio": "eventiesagre.it",
+   "nome": "Ricerca web: Lendinara",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "RO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://eventimilano.it/event/a-christmas-carol-musical-milano-teatro-carcano-2026",
    "dominio": "eventimilano.it",
    "nome": "Eventi Milano",
@@ -162308,6 +164484,22 @@
     "MI"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.eventimilano.it/teatro-milano-gennaio",
+   "dominio": "eventimilano.it",
+   "nome": "Ricerca «festival feste Milano gennaio 2027 programma»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -162495,6 +164687,22 @@
    "titolo": ""
   },
   {
+   "url": "https://eventiok.it/eventi/loreto-splende-natale-loreto",
+   "dominio": "eventiok.it",
+   "nome": "Ricerca web: Loreto",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://eventiok.it/eventi/natale-a-fano",
    "dominio": "eventiok.it",
    "nome": "Ricerca web: Fano",
@@ -162559,6 +164767,22 @@
    "titolo": ""
   },
   {
+   "url": "https://eventiok.it/eventi/stagione-del-teatro-auditorium-le-fornaci-terranuova-bracciolini",
+   "dominio": "eventiok.it",
+   "nome": "Ricerca web: Terranuova Bracciolini",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "AR"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://eventiok.it/eventi/stagione-teatrale-del-teatro-poliziano-montepulciano",
    "dominio": "eventiok.it",
    "nome": "Ricerca web: Montepulciano",
@@ -162572,6 +164796,22 @@
     "SI"
    ],
    "consultata": "2026-12-26",
+   "titolo": ""
+  },
+  {
+   "url": "https://eventiok.it/eventi/stagione-teatro-comunale-loreto",
+   "dominio": "eventiok.it",
+   "nome": "Ricerca web: Loreto",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Marche"
+   ],
+   "province": [
+    "AN"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -162775,6 +165015,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.exibart.com/evento-arte/giu-ngo-lab-mederi-la-conserva-cura",
+   "dominio": "exibart.com",
+   "nome": "Ricerca «mostre in corso Torino gennaio 2027 museo fin»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.exibart.com/mostre-torino/page/2",
    "dominio": "exibart.com",
    "nome": "Ricerca «mostre in corso Torino gennaio 2027 museo fin»",
@@ -162804,6 +165060,22 @@
     "MO"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://experience-app.com/eventi/lazio/latina/formia",
+   "dominio": "experience-app.com",
+   "nome": "Ricerca «festival feste Formia gennaio 2027 programma»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -163371,6 +165643,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.facebook.com/ComunediCellole2020/posts/pfbid02McYXSw3Z34yUfFvNSFV621VcEPxbPVr6wg7H663xiFSxkXjSBYAk7DFxLNcbZYeWl",
+   "dominio": "facebook.com",
+   "nome": "Facebook: comunedicellole2020",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "CE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.facebook.com/ComunediCellole2020/posts/pfbid02mUzTgykHWKqMjLHxESjHhH1QaS8gyvY2sYUbPZaqEeY7xrGSYeW37XyMLiDhneQQl",
    "dominio": "facebook.com",
    "nome": "Facebook: comunedicellole2020",
@@ -163387,6 +165675,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.facebook.com/ComunediCellole2020/posts/pfbid02VrmvkR2eNJY2JJh23rhR61PazcZQPsRjrhQA5yR8JaV8MoAHBcJAfd2wL9i1pUedl",
+   "dominio": "facebook.com",
+   "nome": "Facebook: comunedicellole2020",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "CE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.facebook.com/ComunediCellole2020/posts/pfbid0VGFs7ezuoacdpsNbuGfWjM23BbQM6KGiUQvxWZUSmxVzwQCuwGFk6Aq6FRqkGExYl",
    "dominio": "facebook.com",
    "nome": "Facebook: comunedicellole2020",
@@ -163400,6 +165704,22 @@
     "CE"
    ],
    "consultata": "2026-12-12",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.facebook.com/ComunediCeprano/posts/pfbid02454LqktZh9wm5jsE8kFiHGxAKPbRAwKYoBQoY52kRycF2AcDMgvk1jhR337PCt9l",
+   "dominio": "facebook.com",
+   "nome": "Facebook: comunediceprano",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "FR"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -163709,6 +166029,38 @@
    "province": [],
    "consultata": "2026-11-03",
    "titolo": "Eventi Formia-Itri-Gaeta-Fondi-Minturno-Terracina-Sperlonga | Facebook"
+  },
+  {
+   "url": "https://www.facebook.com/IlComunediRoccasecca/posts/pfbid022qB1yKZeYvGfBj6iT8kpQjC81Z89ENDwf5hEeC1TPNnFoFMb1MpuHXLem1xcqrSRl",
+   "dominio": "facebook.com",
+   "nome": "Facebook: ilcomunediroccasecca",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "FR"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.facebook.com/IlComunediRoccasecca/posts/pfbid07GoQ3QF4AesANnWQsLKhCD8DuhfoMBPSHd6uVyx1gcpJS2Bif4iBRrVm5vXvZuwXl",
+   "dominio": "facebook.com",
+   "nome": "Facebook: ilcomunediroccasecca",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "FR"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
   },
   {
    "url": "https://www.facebook.com/LuminariediGaeta",
@@ -166448,14 +168800,14 @@
    "nome": "Fondazione Teatro Petruzzelli",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 46,
+   "eventi": 47,
    "regioni": [
     "Puglia"
    ],
    "province": [
     "BA"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": "Fondazione Teatro Petruzzelli BARI"
   },
   {
@@ -166920,6 +169272,38 @@
     "TS"
    ],
    "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://fotonerd.it/mostra-richard-avedon-roma-2026-2027",
+   "dominio": "fotonerd.it",
+   "nome": "FotoNerd",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://fpct.it/pechino-parigi-torino-il-1-gennaio-il-concerto-di-capodanno-al-teatro-regio",
+   "dominio": "fpct.it",
+   "nome": "Fondazione per la Cultura Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -167659,6 +170043,22 @@
    "titolo": ""
   },
   {
+   "url": "https://fuoriporta.app/feste/presepe-vivente-a-gaeta-2027",
+   "dominio": "fuoriporta.app",
+   "nome": "Ricerca «eventi Gaeta weekend venerdì 1 sabato 2 domen»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://fuoriporta.app/feste/presepe-vivente-di-monterone-forio-2026",
    "dominio": "fuoriporta.app",
    "nome": "Ricerca web: Forio",
@@ -167716,6 +170116,22 @@
     "TS"
    ],
    "consultata": "2026-12-21",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.gaeta.it/formia-open-day-al-vitruvio-pollione-12-incontri-fino-al-20-gennaio",
+   "dominio": "gaeta.it",
+   "nome": "Ricerca «eventi per bambini e famiglie Formia venerdì »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -167805,6 +170221,38 @@
    "province": [],
    "consultata": "2026-11-03",
    "titolo": "Mostre e iniziative a Torino: in corso, oggi e calendario 2026 | Gallerie d'Italia Torino"
+  },
+  {
+   "url": "https://gallerieditalia.com/it/torino/mostre-e-iniziative/mostre/2026/10/01/luca-campigotto-wandering-europe-in-mostra-a-torino",
+   "dominio": "gallerieditalia.com",
+   "nome": "Gallerie d'Italia Torino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://gallerieditalia.com/it/torino/mostre-e-iniziative/mostre/2026/10/22/anastasia-samoylova-harbor-mostra-a-torino",
+   "dominio": "gallerieditalia.com",
+   "nome": "Gallerie d'Italia Torino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
   },
   {
    "url": "https://www.gallerieditalia.com/it/torino/mostre-e-iniziative",
@@ -168291,14 +170739,14 @@
    "nome": "Fondazione Teatro Goldoni",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 32,
+   "eventi": 37,
    "regioni": [
     "Toscana"
    ],
    "province": [
     "LI"
    ],
-   "consultata": "2026-11-27",
+   "consultata": "2026-12-28",
    "titolo": "Programma - Fondazione Teatro Goldoni"
   },
   {
@@ -168315,6 +170763,22 @@
     "LI"
    ],
    "consultata": "2026-11-20",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.goldoniteatro.it/spettacoli/?ts=eventi",
+   "dominio": "goldoniteatro.it",
+   "nome": "Fondazione Teatro Goldoni",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "LI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -168446,6 +170910,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.guidaroma.com/cosa-fare/metadietro-spettacolo-teatro-vascello-roma",
+   "dominio": "guidaroma.com",
+   "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.guidaroma.com/cosa-fare/re-mare-spettacolo-teatro-belli-roma",
+   "dominio": "guidaroma.com",
+   "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.guidaroma.com/cosa-fare/spettacoli-teatro-eliseo-roma",
    "dominio": "guidaroma.com",
    "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
@@ -168474,7 +170970,7 @@
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -168554,6 +171050,38 @@
    "titolo": "Eventi a Torino: Novembre 2026"
   },
   {
+   "url": "https://www.guidatorino.com/eventi-torino/boschetto-natale-torino-2026",
+   "dominio": "guidatorino.com",
+   "nome": "Guida Torino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.guidatorino.com/eventi-torino/frankenstein-reborn-torino-2026",
+   "dominio": "guidatorino.com",
+   "nome": "Guida Torino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.guidatorino.com/eventi-torino/natale-in-giostra-torino-2026",
    "dominio": "guidatorino.com",
    "nome": "Ricerca «eventi per bambini e famiglie Torino domenica»",
@@ -168567,6 +171095,22 @@
     "TO"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.guidatorino.com/eventi-torino/nel-blu-torino-teatro-2026",
+   "dominio": "guidatorino.com",
+   "nome": "Guida Torino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -168586,6 +171130,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.guidatorino.com/eventi-torino/t-rex-contro-t-rex-al-cinema-massimo-rassegna-2026",
+   "dominio": "guidatorino.com",
+   "nome": "Guida Torino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.guidatorino.com/eventi/torino/cinema",
+   "dominio": "guidatorino.com",
+   "nome": "Guida Torino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.guidatorino.com/eventi/torino/concerti",
    "dominio": "guidatorino.com",
    "nome": "Ricerca «concerti Torino dicembre 2026 gennaio 2027 da»",
@@ -168598,7 +171174,7 @@
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -168847,6 +171423,22 @@
     "BR"
    ],
    "consultata": "2026-12-26",
+   "titolo": ""
+  },
+  {
+   "url": "https://ilborghista.it/events/cascata-di-vino-2026-3-edizione-proloco-citta-di-liri",
+   "dominio": "ilborghista.it",
+   "nome": "Ricerca web: Isola del Liri",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "FR"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -171719,6 +174311,22 @@
     "MI"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://initalia.virgilio.it/sagre-feste-roma-gennaio-2027-137402",
+   "dominio": "initalia.virgilio.it",
+   "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -203332,6 +205940,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/p/DhapRKKCDbj",
+   "dominio": "instagram.com",
+   "nome": "Bronson Club",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "RA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/p/DhaQdUmo3iY",
    "dominio": "instagram.com",
    "nome": "@comunesantacrocecamerina",
@@ -206057,7 +208681,7 @@
    "nome": "@sestrilevante_comune",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 2,
+   "eventi": 1,
    "regioni": [
     "Liguria"
    ],
@@ -207593,14 +210217,14 @@
    "nome": "@comune.formia.lt.it",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 5,
+   "eventi": 3,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "LT"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-22",
    "titolo": ""
   },
   {
@@ -208969,14 +211593,14 @@
    "nome": "@comune_di_verona",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 2,
+   "eventi": 1,
    "regioni": [
     "Veneto"
    ],
    "province": [
     "VR"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-23",
    "titolo": ""
   },
   {
@@ -210913,6 +213537,22 @@
     "VI"
    ],
    "consultata": "2026-12-26",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.instagram.com/p/DhXzm3uIQNY",
+   "dominio": "instagram.com",
+   "nome": "Menoventi 2.0",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -213676,6 +216316,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.instagram.com/reel/Dhau1lbByka",
+   "dominio": "instagram.com",
+   "nome": "Menoventi 2.0",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.instagram.com/reel/DhAxQ_oj_99",
    "dominio": "instagram.com",
    "nome": "@comunedisienaofficial",
@@ -214348,6 +217004,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.ivg.it/2026/12/cimenti-invernali-ecco-tutti-gli-appuntamenti-nel-savonese",
+   "dominio": "ivg.it",
+   "nome": "Ricerca web: Finale Ligure",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "SV"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.jambase.com/concerts/it/~/concerts-in-cusano-milanino",
    "dominio": "jambase.com",
    "nome": "Ricerca web: Cusano Milanino",
@@ -214413,14 +217085,14 @@
    "nome": "Comune di Jesolo",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 26,
+   "eventi": 28,
    "regioni": [
     "Veneto"
    ],
    "province": [
     "VE"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -216191,6 +218863,54 @@
     "MI"
    ],
    "consultata": "2026-12-07",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.latinaoggi.eu/news/eventi/324993/natale-a-formia-francesco-cicchella-in-piazza-a-capodanno-tutti-gli-eventi-fino-al-10-gennaio.html",
+   "dominio": "latinaoggi.eu",
+   "nome": "Ricerca «cosa fare a Formia oggi domani eventi venerdì»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.latinaquotidiano.it/formia-kids-winter-2026-2027-calendario-eventi",
+   "dominio": "latinaquotidiano.it",
+   "nome": "Ricerca «cosa fare a Formia oggi domani eventi venerdì»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.latinaquotidiano.it/natale-a-formia-il-calendario-degli-eventi-organizzati-dal-comune",
+   "dominio": "latinaquotidiano.it",
+   "nome": "Ricerca «cosa fare a Formia oggi domani eventi venerdì»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -218882,6 +221602,22 @@
    "titolo": ""
   },
   {
+   "url": "https://lombardia.piazzainfesta.it/morbegno/capodanno-2027-190106",
+   "dominio": "lombardia.piazzainfesta.it",
+   "nome": "Ricerca web: Morbegno",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "SO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://lombardia.piazzainfesta.it/rezzato/abba-dancing-queen-and-much-more-195131",
    "dominio": "lombardia.piazzainfesta.it",
    "nome": "Ricerca web: Rezzato",
@@ -219711,6 +222447,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.lsdi.it/9404/ops-a-roma-calendario-degli-spettacoli-fino-al-9-gennaio-2027",
+   "dominio": "lsdi.it",
+   "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://lucerabynight.it/artecultura-aps-un-anno-di-eventi-tra-musica-e-solidarieta",
    "dominio": "lucerabynight.it",
    "nome": "LuceraByNight",
@@ -219773,17 +222525,17 @@
   {
    "url": "https://www.luminariegaeta.it/eventi",
    "dominio": "luminariegaeta.it",
-   "nome": "Favole di Luce Gaeta",
+   "nome": "Luminarie di Gaeta – Favole di Luce",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 1,
+   "eventi": 3,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "LT"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -220967,6 +223719,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.milanopocket.it/eventi-milano/storie-del-cielo-milano-2026",
+   "dominio": "milanopocket.it",
+   "nome": "Ricerca «cosa fare a Milano oggi domani eventi venerdì»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.milanopocket.it/eventi/milano/mostre",
    "dominio": "milanopocket.it",
    "nome": "Ricerca «mostre in corso Milano gennaio 2027 museo fin»",
@@ -220999,6 +223767,86 @@
    "titolo": ""
   },
   {
+   "url": "https://www.milanotoday.it/eventi/capodanno-mercato-centrale.html",
+   "dominio": "milanotoday.it",
+   "nome": "MilanoToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.milanotoday.it/eventi/mostra-dali-palazzo-reale.html",
+   "dominio": "milanotoday.it",
+   "nome": "MilanoToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.milanotoday.it/eventi/mostra-martin-spazio-varesina.html",
+   "dominio": "milanotoday.it",
+   "nome": "MilanoToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.milanotoday.it/eventi/natale-villa-necchi-campiglio.html",
+   "dominio": "milanotoday.it",
+   "nome": "MilanoToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.milanotoday.it/eventi/palazzo-marino-mostra-natale-mattia-preti.html",
+   "dominio": "milanotoday.it",
+   "nome": "MilanoToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.milanotoday.it/eventi/sagra-valtellinese-4-dicembre-garbagnate-milanese.html",
    "dominio": "milanotoday.it",
    "nome": "MilanoToday - Sagra valtellinese a Garbagnate Milanese",
@@ -221012,6 +223860,22 @@
     "MI"
    ],
    "consultata": "2026-11-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.milanotoday.it/eventi/spettacolo-capodanno-gioele-dix-carcano.html",
+   "dominio": "milanotoday.it",
+   "nome": "MilanoToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -221934,14 +224798,14 @@
    "nome": "Musei in Comune Roma – eventi",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 5,
+   "eventi": 15,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -223627,6 +226491,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.oggiroma.it/eventi/attivita/fori-imperiali-apre-la-biblioteca-occidentale-del-foro-di-traiano/95219",
+   "dominio": "oggiroma.it",
+   "nome": "Oggi Roma",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.oggiroma.it/eventi/bambini",
    "dominio": "oggiroma.it",
    "nome": "Oggi Roma",
@@ -223640,6 +226520,22 @@
     "RM"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.oggiroma.it/eventi/bambini-e-famiglie/a-spasso-con-gli-imperatori/96170",
+   "dominio": "oggiroma.it",
+   "nome": "Oggi Roma",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -223835,6 +226731,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.oggiroma.it/eventi/spettacoli/charlotte-e-theodore/96177",
+   "dominio": "oggiroma.it",
+   "nome": "Oggi Roma",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.oggiroma.it/eventi/spettacoli/la-sparanoia/96180",
    "dominio": "oggiroma.it",
    "nome": "Oggi Roma",
@@ -223848,6 +226760,22 @@
     "RM"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.oggiroma.it/eventi/spettacoli/le-favole-di-esopo/96178",
+   "dominio": "oggiroma.it",
+   "nome": "Oggi Roma",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -224423,6 +227351,38 @@
    "titolo": ""
   },
   {
+   "url": "https://ozanews.it/eventi/comune/taurisano",
+   "dominio": "ozanews.it",
+   "nome": "Ricerca web: Taurisano",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Puglia"
+   ],
+   "province": [
+    "LE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://ozanews.it/eventi/comune/ugento",
+   "dominio": "ozanews.it",
+   "nome": "Ricerca web: Ugento",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Puglia"
+   ],
+   "province": [
+    "LE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.padova24ore.it/teatro-a-monselice-scene-este-2026",
    "dominio": "padova24ore.it",
    "nome": "Padova24Ore - Teatro a Monselice",
@@ -224811,7 +227771,7 @@
    "url": "https://www.palazzoesposizioniroma.it/",
    "dominio": "palazzoesposizioniroma.it",
    "nome": "Palazzo Esposizioni Roma",
-   "tipo": "organizzatore",
+   "tipo": "ufficiale",
    "esito": "letta",
    "eventi": 8,
    "regioni": [
@@ -224820,7 +227780,39 @@
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.palazzoesposizioniroma.it/mostra/bruno-aller-ritratti-per-un-corteo-inattuale-a-roma",
+   "dominio": "palazzoesposizioniroma.it",
+   "nome": "Palazzo Esposizioni Roma",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.palazzoesposizioniroma.it/mostra/richard-avedon-in-the-american-west-1979-1984",
+   "dominio": "palazzoesposizioniroma.it",
+   "nome": "Palazzo Esposizioni Roma",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -226007,6 +228999,38 @@
    "titolo": ""
   },
   {
+   "url": "https://portaleventi.it/evento/atmosfera-di-natale-a-san-pietro-in-casale",
+   "dominio": "portaleventi.it",
+   "nome": "Ricerca web: San Pietro in Casale",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "BO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://portaleventi.it/evento/e-natale-a-spilamberto",
+   "dominio": "portaleventi.it",
+   "nome": "Ricerca web: Spilamberto",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "MO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://portaleventi.it/evento/eventi-natale-a-nerviano",
    "dominio": "portaleventi.it",
    "nome": "Ricerca web: Nerviano",
@@ -226116,6 +229140,22 @@
     "LU"
    ],
    "consultata": "2026-12-21",
+   "titolo": ""
+  },
+  {
+   "url": "https://portaleventi.it/evento/magico-natale-a-maniago",
+   "dominio": "portaleventi.it",
+   "nome": "Ricerca web: Maniago",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "PN"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -226291,7 +229331,7 @@
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -228055,6 +231095,22 @@
    "titolo": "Pro Loco Telesia"
   },
   {
+   "url": "https://promaniago.it/magico-natale-a-maniago-2026",
+   "dominio": "promaniago.it",
+   "nome": "Ricerca web: Maniago",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "PN"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.provincia.le.it/san-martino-in-piazza-a-palazzo-adorno-la-presentazione-della-sagra-culturale-in-programma-a-monteroni-di-lecce",
    "dominio": "provincia.le.it",
    "nome": "Provincia di Lecce",
@@ -229307,6 +232363,38 @@
    "titolo": ""
   },
   {
+   "url": "https://retearezzo.it/",
+   "dominio": "retearezzo.it",
+   "nome": "Ricerca web: Terranuova Bracciolini",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "AR"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://retearezzo.it/terranuova-bracciolini-in-festa.html",
+   "dominio": "retearezzo.it",
+   "nome": "Ricerca web: Terranuova Bracciolini",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "AR"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.rietilife.com/2026/12/16/xmas-pitoni-tour-due-appuntamenti-musicali-per-il-natale-a-rieti-ingresso-gratuito",
    "dominio": "rietilife.com",
    "nome": "Ricerca web: Rieti",
@@ -229531,6 +232619,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.rivarolocanavese.it/it-it/vivere-il-comune/eventi/storico",
+   "dominio": "rivarolocanavese.it",
+   "nome": "Comune di Rivarolo Canavese",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.rivarolocanavese.it/it-it/vivere-il-comune/eventi/vive-francesco-arte-antica-e-contemporanea-per-gli-800-anni-di-san-francesco-134246-1-bc1c12ab1cfef3584250079221c80647",
    "dominio": "rivarolocanavese.it",
    "nome": "Comune di Rivarolo Canavese",
@@ -229576,6 +232680,38 @@
     "TO"
    ],
    "consultata": "2026-12-24",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.rivarolocanavese.it/it-it/vivere-il-comune/eventi/vive-francesco-arte-antica-e-contemporanea-per-gli-800-anni-di-san-francesco-134249-1-30eeedb4df34491a59d2e35d4c96af13",
+   "dominio": "rivarolocanavese.it",
+   "nome": "Comune di Rivarolo Canavese",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.rivarolocanavese.it/it-it/vivere-il-comune/eventi/vive-francesco-arte-antica-e-contemporanea-per-gli-800-anni-di-san-francesco-134250-1-36e06760debd6868b96aa45c21f9f919",
+   "dominio": "rivarolocanavese.it",
+   "nome": "Comune di Rivarolo Canavese",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -229828,6 +232964,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.romapop.it/eventi-a-roma-del-weekend-18-19-20-dicembre-2026-la-nostra-raccolta-completa",
+   "dominio": "romapop.it",
+   "nome": "Ricerca «concerti Roma dicembre 2026 gennaio 2027 date»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.romapop.it/eventi-a-roma-del-weekend-25-26-27-dicembre-2026-la-nostra-raccolta-completa",
    "dominio": "romapop.it",
    "nome": "Ricerca «concerti Roma dicembre 2026 gennaio 2027 date»",
@@ -229844,6 +232996,54 @@
    "titolo": ""
   },
   {
+   "url": "https://www.romapop.it/eventi-roma-gennaio",
+   "dominio": "romapop.it",
+   "nome": "Ricerca «mostre in corso Roma gennaio 2027 museo fino »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romapop.it/eventi-roma/andy-warhol-forever-love-2026",
+   "dominio": "romapop.it",
+   "nome": "Ricerca «mostre in corso Roma gennaio 2027 museo fino »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romapop.it/eventi-roma/aqva-catastrofe-e-meraviglia-2026",
+   "dominio": "romapop.it",
+   "nome": "Ricerca «mostre in corso Roma gennaio 2027 museo fino »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.romapop.it/eventi-roma/roma-capodarte-2027",
    "dominio": "romapop.it",
    "nome": "Ricerca «eventi Roma weekend domenica 27 venerdì 1 sab»",
@@ -229857,6 +233057,38 @@
     "RM"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romapop.it/eventi-roma/saffo-2026",
+   "dominio": "romapop.it",
+   "nome": "Ricerca «mostre in corso Roma gennaio 2027 museo fino »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romapop.it/eventi-roma/sguardo-rovescio-2026",
+   "dominio": "romapop.it",
+   "nome": "Ricerca «mostre in corso Roma gennaio 2027 museo fino »",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -229892,19 +233124,67 @@
    "titolo": ""
   },
   {
-   "url": "https://www.romatoday.it/eventi",
-   "dominio": "romatoday.it",
-   "nome": "RomaToday – Eventi",
-   "tipo": "stampa",
+   "url": "https://www.romapop.it/eventi/roma/mostre",
+   "dominio": "romapop.it",
+   "nome": "Ricerca «mostre in corso Roma gennaio 2027 museo fino »",
+   "tipo": "aggregatore",
    "esito": "letta",
-   "eventi": 36,
+   "eventi": 4,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-03",
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/attualita/capodanno-roma-2027-trasporti-orari.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/eventi",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday – Eventi",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 40,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/eventi/abitare-ornella-omaggio-vanoni-29-dicembre-2026.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -229924,6 +233204,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.romatoday.it/eventi/amazing-wonders-roma-mostra-immersiva-forte-trionfale.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.romatoday.it/eventi/capodanno-2027-mercato-centrale.html",
    "dominio": "romatoday.it",
    "nome": "RomaToday",
@@ -229937,6 +233233,54 @@
     "RM"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/eventi/capodanno-famiglie-ridikulus-teatro-marconi-31-dicembre-2026.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/eventi/capodanno-teatro-arcobaleno-sinfollia-donne-31-dicembre-2026.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/eventi/concerto-capodanno-tre-tenori-31-dicembre-2026.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -229956,6 +233300,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.romatoday.it/eventi/concerto-primo-anno-tre-tenori-1-gennaio-2027.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/eventi/coro-cattedrale-madeleine-concerto-sant-ignazio-loyola-4-gennaio-2027.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.romatoday.it/eventi/cultura/natale-auditorium-5-dicembre-2026-6-gennaio-2027.html",
    "dominio": "romatoday.it",
    "nome": "RomaToday",
@@ -229972,6 +233348,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.romatoday.it/eventi/dinosauri-in-carne-e-ossa-appia-joy-park.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/eventi/kandinsky-palazzo-bonaparte.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.romatoday.it/eventi/lumina-festa-sole-ostia-antica-3-gennaio-2027.html",
    "dominio": "romatoday.it",
    "nome": "RomaToday",
@@ -229985,6 +233393,22 @@
     "RM"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/eventi/musica-classica-accademia-filarmonica-europea-27-29-dicembre-2026.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -230068,6 +233492,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.romatoday.it/eventi/sophie-taricone-palazzo-merulana-cosa-successo-20-dicembre-31-gennaio-2027.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.romatoday.it/eventi/ti-racconto-una-storia-edoardo-leo-capodanno-auditorium-parco-della-musica-31-dicembre-2026.html",
    "dominio": "romatoday.it",
    "nome": "RomaToday",
@@ -230100,6 +233540,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.romatoday.it/eventi/vincent-tharpe-kenosis-auditorium-parco-musica-1-gennaio-2027.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.romatoday.it/eventi/weekend/26-27-dicembre-2026-roma-cosa-fare.html",
    "dominio": "romatoday.it",
    "nome": "Ricerca «cosa fare a Roma oggi domani eventi domenica »",
@@ -230113,6 +233569,22 @@
     "RM"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.romatoday.it/eventi/winter-art-chiostro-bramante-28-30-dicembre-2026.html",
+   "dominio": "romatoday.it",
+   "nome": "RomaToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -230177,6 +233649,22 @@
     "PT"
    ],
    "consultata": "2026-11-05",
+   "titolo": ""
+  },
+  {
+   "url": "https://rottadiulisse.it/capodanno-fondi",
+   "dominio": "rottadiulisse.it",
+   "nome": "La Rotta di Ulisse",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -230260,6 +233748,22 @@
    "titolo": ""
   },
   {
+   "url": "https://rottadiulisse.it/il-nemico-al-mio-fianco-formia",
+   "dominio": "rottadiulisse.it",
+   "nome": "Ricerca «teatro spettacoli Formia gennaio 2027 in scen»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://rottadiulisse.it/itri-d-inverno",
    "dominio": "rottadiulisse.it",
    "nome": "La Rotta di Ulisse (dalle locandine del Comune di Itri)",
@@ -230321,6 +233825,38 @@
     "LT"
    ],
    "consultata": "2026-12-13",
+   "titolo": ""
+  },
+  {
+   "url": "https://rottadiulisse.it/senza-sipario-2026-2027-teatro-formia",
+   "dominio": "rottadiulisse.it",
+   "nome": "Ricerca «teatro spettacoli Formia gennaio 2027 in scen»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://rottadiulisse.it/ultimo-nastro-di-mr-krapp-formia",
+   "dominio": "rottadiulisse.it",
+   "nome": "Ricerca «teatro spettacoli Formia gennaio 2027 in scen»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -230472,6 +234008,38 @@
    "titolo": "Sagre in provincia di Teramo 2026: 4 eventi in programma | Sagr.it"
   },
   {
+   "url": "https://sagramap.com/evento/abitare-il-natale-mostra-diffusa-dei-presepi-stezzano",
+   "dominio": "sagramap.com",
+   "nome": "Ricerca web: Stezzano",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "BG"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://sagramap.com/evento/appenninia-wine-festival-scarperia-e-san-piero",
+   "dominio": "sagramap.com",
+   "nome": "Ricerca web: Scarperia e San Piero",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://sagramap.com/evento/carnevale-di-belpasso",
    "dominio": "sagramap.com",
    "nome": "Ricerca web: Belpasso",
@@ -230485,6 +234053,22 @@
     "CT"
    ],
    "consultata": "2026-12-23",
+   "titolo": ""
+  },
+  {
+   "url": "https://sagramap.com/evento/casette-di-natale-di-fontanafredda",
+   "dominio": "sagramap.com",
+   "nome": "Ricerca web: Fontanafredda",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "PN"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -230660,6 +234244,54 @@
    "titolo": ""
   },
   {
+   "url": "https://sagramap.com/evento/presepi-dal-mondo-ad-avigliana",
+   "dominio": "sagramap.com",
+   "nome": "Ricerca web: Avigliana",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 6,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://sagramap.com/evento/tour-dei-presepi-di-codigoro",
+   "dominio": "sagramap.com",
+   "nome": "Ricerca web: Codigoro",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 4,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "FE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://sagramap.com/evento/villaggio-di-natale-a-bibione-san-michele-al-tagliamento",
+   "dominio": "sagramap.com",
+   "nome": "Ricerca web: San Michele al Tagliamento",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Veneto"
+   ],
+   "province": [
+    "VE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://sagramap.com/friuli-venezia-giulia/pordenone",
    "dominio": "sagramap.com",
    "nome": "SagraMap",
@@ -230793,6 +234425,54 @@
     "IS"
    ],
    "consultata": "2026-12-08",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.saimicadove.it/campania/avellino/solofra/concerti/franco-ricciardi-pop-medina-solofra",
+   "dominio": "saimicadove.it",
+   "nome": "Ricerca web: Solofra",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "AV"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.saimicadove.it/lombardia/milano/trezzo-sull-adda/concerti/80s-never-die",
+   "dominio": "saimicadove.it",
+   "nome": "Ricerca web: Trezzo sull'Adda",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.saimicadove.it/toscana/firenze/scarperia-e-san-piero/sport/mugello-gran-premio-d-italia-2027",
+   "dominio": "saimicadove.it",
+   "nome": "Ricerca web: Scarperia e San Piero",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -232336,6 +236016,38 @@
    "titolo": ""
   },
   {
+   "url": "https://scopriformia.it/evento/formia-si-accende-natale-2026-programma-eventi",
+   "dominio": "scopriformia.it",
+   "nome": "Scopri Formia",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://scopriformia.it/evento/kr70m16-naufragosenzanome-di-saverio-la-ruina-a-formia-30-gennaio",
+   "dominio": "scopriformia.it",
+   "nome": "Ricerca «eventi Formia weekend domenica 27 venerdì 1 s»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://scoprigaeta.it/capodanno-a-gaeta",
    "dominio": "scoprigaeta.it",
    "nome": "Scopri Gaeta",
@@ -232373,14 +236085,14 @@
    "nome": "Scopri Gaeta",
    "tipo": "stampa",
    "esito": "letta",
-   "eventi": 11,
+   "eventi": 12,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "LT"
    ],
-   "consultata": "2026-12-26",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -232416,6 +236128,22 @@
    "titolo": ""
   },
   {
+   "url": "https://scoprigaeta.it/evento/gospel-choir-capodanno-gaeta-1-gennaio-2027",
+   "dominio": "scoprigaeta.it",
+   "nome": "Ricerca «eventi gratuiti Gaeta venerdì 1 sabato 2 dome»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://scoprigaeta.it/evento/ibiza-live-time-capodanno-gaeta-31-dicembre-2026",
    "dominio": "scoprigaeta.it",
    "nome": "Scopri Gaeta",
@@ -232448,6 +236176,38 @@
    "titolo": ""
   },
   {
+   "url": "https://scoprigaeta.it/evento/tuffo-nel-nuovo-anno-serapo-gaeta-1-gennaio-2027",
+   "dominio": "scoprigaeta.it",
+   "nome": "Ricerca «eventi gratuiti Gaeta venerdì 1 sabato 2 dome»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://scopriminturno.it/",
+   "dominio": "scopriminturno.it",
+   "nome": "Ricerca «eventi Minturno Scauri weekend venerdì 1 saba»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://scopriminturno.it/evento/palle-di-natale-a-minturno-giornata-di-sport-28-dicembre",
    "dominio": "scopriminturno.it",
    "nome": "Scopri Minturno",
@@ -232473,6 +236233,38 @@
    "regioni": [],
    "province": [],
    "consultata": "2026-11-04",
+   "titolo": ""
+  },
+  {
+   "url": "https://scoprisperlonga.it/natale-a-sperlonga",
+   "dominio": "scoprisperlonga.it",
+   "nome": "Scopri Sperlonga",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://secretroma.com/bach-in-space-roma-concerto-pianoforte",
+   "dominio": "secretroma.com",
+   "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -232731,6 +236523,22 @@
    "province": [],
    "consultata": "2026-11-03",
    "titolo": "Eventi in Sicilia a Novembre 2026: cosa fare | SiciliaSpettacoli.it"
+  },
+  {
+   "url": "https://www.siciliaspettacoli.it/evento/christmas-soul-lidia-schillaci-canta-a-valderice",
+   "dominio": "siciliaspettacoli.it",
+   "nome": "Ricerca web: Valderice",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Sicilia"
+   ],
+   "province": [
+    "TP"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
   },
   {
    "url": "https://www.siciliaspettacoli.it/evento/jam-at-spasimo-due-sere-di-jazz-allo-spasimo-di-palermo",
@@ -233041,6 +236849,22 @@
    ],
    "consultata": "2026-11-03",
    "titolo": "Quando l'autunno chiama, il Friuli-Venezia Giulia fa festa"
+  },
+  {
+   "url": "https://siviaggia.it/notizie/sagre-feste-lombardia-gennaio-2027/612752",
+   "dominio": "siviaggia.it",
+   "nome": "Ricerca «festival feste Milano gennaio 2027 programma»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
   },
   {
    "url": "https://siviaggia.it/notizie/sagre-feste-puglia-novembre-2026/606020",
@@ -233762,6 +237586,22 @@
    "titolo": ""
   },
   {
+   "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/02/CittaComune-Speciale-Natale-2026.pdf",
+   "dominio": "static-www.comune.napoli.it",
+   "nome": "Comune di Napoli – Speciale Natale 2026",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Campania"
+   ],
+   "province": [
+    "NA"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://statoquotidiano.it/05/12/2026/natale-a-vieste-un-mese-di-eventi/1371026",
    "dominio": "statoquotidiano.it",
    "nome": "StatoQuotidiano (dal Comune di Vieste)",
@@ -234158,6 +237998,22 @@
    "titolo": "I Mercatini Originali Alto Adige"
   },
   {
+   "url": "https://www.svdonline.it/186267/finale-l-gli-eventi-dal-28-dicembre-2026-al-3-gennaio-2027",
+   "dominio": "svdonline.it",
+   "nome": "Ricerca web: Finale Ligure",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Liguria"
+   ],
+   "province": [
+    "SV"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://t.me/comunediminturnocomunicazioni/1847",
    "dominio": "t.me",
    "nome": "Comune di Minturno (canale Telegram)",
@@ -234363,14 +238219,14 @@
    "nome": "Fondazione Teatri Piacenza",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 21,
+   "eventi": 22,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "PC"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -234403,6 +238259,22 @@
     "PC"
    ],
    "consultata": "2026-11-09",
+   "titolo": ""
+  },
+  {
+   "url": "https://teatripiacenza.it/evento/prima-di-andare-in-scena-la-cenerentola",
+   "dominio": "teatripiacenza.it",
+   "nome": "Fondazione Teatri Piacenza",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Emilia-Romagna"
+   ],
+   "province": [
+    "PC"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -234654,6 +238526,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.teatroalfieritorino.it/a-casa-tutti-bene",
+   "dominio": "teatroalfieritorino.it",
+   "nome": "Teatro Alfieri Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.teatroalfieritorino.it/e-fuori-nevica",
    "dominio": "teatroalfieritorino.it",
    "nome": "Teatro Alfieri Torino",
@@ -234683,6 +238571,134 @@
     "TO"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatroalfieritorino.it/il-babysitter-3",
+   "dominio": "teatroalfieritorino.it",
+   "nome": "Teatro Alfieri Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatroalfieritorino.it/la-vedova-allegra",
+   "dominio": "teatroalfieritorino.it",
+   "nome": "Teatro Alfieri Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatroalfieritorino.it/ladolescenza-non-e-una-malattia",
+   "dominio": "teatroalfieritorino.it",
+   "nome": "Teatro Alfieri Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatroalfieritorino.it/le-donne-non-fanno-ridere",
+   "dominio": "teatroalfieritorino.it",
+   "nome": "Teatro Alfieri Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatroalfieritorino.it/lucio-il-musical",
+   "dominio": "teatroalfieritorino.it",
+   "nome": "Teatro Alfieri Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatroalfieritorino.it/pino-e-gli-i-a-nticorpi",
+   "dominio": "teatroalfieritorino.it",
+   "nome": "Teatro Alfieri Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatroalfieritorino.it/queen-at-the-opera-2",
+   "dominio": "teatroalfieritorino.it",
+   "nome": "Teatro Alfieri Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatroalfieritorino.it/rocky-the-musical-3",
+   "dominio": "teatroalfieritorino.it",
+   "nome": "Teatro Alfieri Torino",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -235094,6 +239110,22 @@
    "titolo": ""
   },
   {
+   "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/raffaella-il-musical",
+   "dominio": "teatrobrancaccio.it",
+   "nome": "Teatro Brancaccio",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/viaggio-al-centro-della-fisica-lo-spettacolo-della-conoscenza",
    "dominio": "teatrobrancaccio.it",
    "nome": "Teatro Brancaccio",
@@ -235154,7 +239186,7 @@
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -235939,14 +239971,14 @@
    "nome": "Teatro Grande di Brescia",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 48,
+   "eventi": 49,
    "regioni": [
     "Lombardia"
    ],
    "province": [
     "BS"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -236494,6 +240526,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.teatromanzoni.it/eventi/all-you-need-is-love",
+   "dominio": "teatromanzoni.it",
+   "nome": "Teatro Manzoni Milano",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.teatromanzoni.it/eventi/altro-di-me",
    "dominio": "teatromanzoni.it",
    "nome": "Teatro Manzoni Milano",
@@ -236638,6 +240686,38 @@
    "titolo": ""
   },
   {
+   "url": "https://www.teatromanzoni.it/eventi/intelligenza-artigianale",
+   "dominio": "teatromanzoni.it",
+   "nome": "Teatro Manzoni Milano",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatromanzoni.it/eventi/jukebox-letterario-divina-commedia",
+   "dominio": "teatromanzoni.it",
+   "nome": "Teatro Manzoni Milano",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.teatromanzoni.it/eventi/la-carica-del-101",
    "dominio": "teatromanzoni.it",
    "nome": "Teatro Manzoni Milano",
@@ -236750,6 +240830,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.teatromanzoni.it/eventi/sounds-of-legends",
+   "dominio": "teatromanzoni.it",
+   "nome": "Teatro Manzoni Milano",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.teatromanzoni.it/eventi/strenger-tings",
    "dominio": "teatromanzoni.it",
    "nome": "Teatro Manzoni Milano",
@@ -236819,14 +240915,14 @@
    "nome": "Teatro Manzoni",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 47,
+   "eventi": 49,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -236862,6 +240958,38 @@
    "titolo": ""
   },
   {
+   "url": "https://teatromanzoniroma.it/programma/dolori-bianchi-dolori-neri",
+   "dominio": "teatromanzoniroma.it",
+   "nome": "Teatro Manzoni",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://teatromanzoniroma.it/programma/fiore-di-cactus",
+   "dominio": "teatromanzoniroma.it",
+   "nome": "Teatro Manzoni",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://teatromanzoniroma.it/programma/il-gufo-e-la-gattina-2",
    "dominio": "teatromanzoniroma.it",
    "nome": "Teatro Manzoni",
@@ -236878,7 +241006,7 @@
    "titolo": ""
   },
   {
-   "url": "https://teatromanzoniroma.it/programma/sugo-finto-2",
+   "url": "https://teatromanzoniroma.it/programma/sogno-di-una-notte-di-mezza-estate-in-lingua-inglese",
    "dominio": "teatromanzoniroma.it",
    "nome": "Teatro Manzoni",
    "tipo": "ufficiale",
@@ -236890,7 +241018,23 @@
    "province": [
     "RM"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://teatromanzoniroma.it/programma/sugo-finto-2",
+   "dominio": "teatromanzoniroma.it",
+   "nome": "Teatro Manzoni",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -237202,6 +241346,38 @@
    "titolo": ""
   },
   {
+   "url": "https://teatronazionale.it/produzione/aggiungi-un-posto-a-tavola-4",
+   "dominio": "teatronazionale.it",
+   "nome": "Teatro Nazionale Milano",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://teatronazionale.it/produzione/il-piccolo-principe",
+   "dominio": "teatronazionale.it",
+   "nome": "Teatro Nazionale – scheda dello spettacolo",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lombardia"
+   ],
+   "province": [
+    "MI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://teatronazionale.it/stagione-2026-2027",
    "dominio": "teatronazionale.it",
    "nome": "Teatro Nazionale Milano",
@@ -237214,7 +241390,7 @@
    "province": [
     "MI"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -237230,7 +241406,7 @@
    "province": [
     "RM"
    ],
-   "consultata": "2026-11-24",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -237330,19 +241506,51 @@
    "titolo": ""
   },
   {
-   "url": "https://www.teatropetrolini.it/spettacoli",
+   "url": "https://www.teatropetrolini.it/event/un-triangolo-quadrato",
    "dominio": "teatropetrolini.it",
-   "nome": "Teatro Petrolini - Prossimi spettacoli",
+   "nome": "Teatro Petrolini",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 12,
+   "eventi": 1,
    "regioni": [
     "Lazio"
    ],
    "province": [
     "RM"
    ],
-   "consultata": "2026-11-28",
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatropetrolini.it/event/una-coppia-e-scoppiata",
+   "dominio": "teatropetrolini.it",
+   "nome": "Teatro Petrolini",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatropetrolini.it/spettacoli",
+   "dominio": "teatropetrolini.it",
+   "nome": "Teatro Petrolini - Prossimi spettacoli",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 15,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -237503,6 +241711,22 @@
     "TO"
    ],
    "consultata": "2026-12-27",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.teatroregio.torino.it/opera-e-balletto-2026-2027/edgar",
+   "dominio": "teatroregio.torino.it",
+   "nome": "Teatro Regio Torino",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -238172,14 +242396,14 @@
    "nome": "Teatro Trianon Viviani",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 54,
+   "eventi": 57,
    "regioni": [
     "Campania"
    ],
    "province": [
     "NA"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -238434,6 +242658,22 @@
     "FG"
    ],
    "consultata": "2026-11-29",
+   "titolo": ""
+  },
+  {
+   "url": "https://telegolfo.com/fondi-capodanno-31-dicembre-2026-voglio-tornare-negli-anni-90",
+   "dominio": "telegolfo.com",
+   "nome": "Telegolfo",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "LT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -238854,6 +243094,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.ticketle.it/rome?page=2",
+   "dominio": "ticketle.it",
+   "nome": "Ricerca «concerti Roma dicembre 2026 gennaio 2027 date»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Lazio"
+   ],
+   "province": [
+    "RM"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.ticketle.it/rome/january",
    "dominio": "ticketle.it",
    "nome": "Ricerca «concerti Roma dicembre 2026 gennaio 2027 date»",
@@ -239206,6 +243462,22 @@
    "titolo": ""
   },
   {
+   "url": "https://torinoclick.it/cultura/capodanno-della-citta-di-torino-dalla-grande-festa-allinalpi-arena-alla-musica-classica-del-teatro-regio",
+   "dominio": "torinoclick.it",
+   "nome": "TorinoClick (Città di Torino)",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://torinoggi.it/2026/12/01/leggi-notizia/argomenti/cultura-e-spettacoli-7/articolo/ultimi-giorni-del-44tff-apre-casa-fiaf-cosa-fare-fino-a-domenica-6-dicembre.html",
    "dominio": "torinoggi.it",
    "nome": "Torinoggi",
@@ -239298,7 +243570,7 @@
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -239355,14 +243627,62 @@
    "nome": "TorinoToday – Eventi",
    "tipo": "stampa",
    "esito": "letta",
-   "eventi": 12,
+   "eventi": 13,
    "regioni": [
     "Piemonte"
    ],
    "province": [
     "TO"
    ],
-   "consultata": "2026-11-29",
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.torinotoday.it/eventi/natale-fantasy-mufant-2026-letteratura-arte-mercatino.html",
+   "dominio": "torinotoday.it",
+   "nome": "TorinoToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.torinotoday.it/eventi/tema/capodanno",
+   "dominio": "torinotoday.it",
+   "nome": "TorinoToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.torinotoday.it/eventi/tema/natale",
+   "dominio": "torinotoday.it",
+   "nome": "TorinoToday",
+   "tipo": "stampa",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -239651,6 +243971,38 @@
     "FI"
    ],
    "consultata": "2026-12-22",
+   "titolo": ""
+  },
+  {
+   "url": "https://toscana.piazzainfesta.it/scarperia-e-san-piero/alle-origini-di-una-leggenda-giovanni-delle-bande-nere-e-il-mugello-96366",
+   "dominio": "toscana.piazzainfesta.it",
+   "nome": "Ricerca web: Scarperia e San Piero",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "FI"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://toscana.piazzainfesta.it/vecchiano",
+   "dominio": "toscana.piazzainfesta.it",
+   "nome": "Ricerca web: Vecchiano",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PI"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -240218,6 +244570,22 @@
    "titolo": ""
   },
   {
+   "url": "https://trullo-rosy.it/guide/natale-a-cisternino",
+   "dominio": "trullo-rosy.it",
+   "nome": "Ricerca web: Cisternino",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 3,
+   "regioni": [
+    "Puglia"
+   ],
+   "province": [
+    "BR"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://turismo.comune.palermo.it/palermo-welcome-accade-a-palermo-dettaglio.php?id=2117",
    "dominio": "turismo.comune.palermo.it",
    "nome": "Portale del Turismo - Comune di Palermo",
@@ -240619,14 +244987,14 @@
    "nome": "Turismo Cervia",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 2,
+   "eventi": 13,
    "regioni": [
     "Emilia-Romagna"
    ],
    "province": [
     "RA"
    ],
-   "consultata": "2026-11-28",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -241243,7 +245611,7 @@
    "province": [
     "TO"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -241260,6 +245628,22 @@
     "TO"
    ],
    "consultata": "2026-11-06",
+   "titolo": ""
+  },
+  {
+   "url": "https://turismotorino.org/it/visita/eventi/visite-guidate/welcome-tour-la-tua-prima-volta-a-torino",
+   "dominio": "turismotorino.org",
+   "nome": "Ricerca «cosa fare a Torino oggi domani eventi venerdì»",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 2,
+   "regioni": [
+    "Piemonte"
+   ],
+   "province": [
+    "TO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -243443,7 +247827,7 @@
    "province": [
     "MI"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -243459,7 +247843,7 @@
    "province": [
     "MI"
    ],
-   "consultata": "2026-12-27",
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -243572,6 +247956,22 @@
     "BO"
    ],
    "consultata": "2026-12-21",
+   "titolo": ""
+  },
+  {
+   "url": "https://vintagery.it/mercatini/di-tutto-un-po-ronchi-dei-legionari",
+   "dominio": "vintagery.it",
+   "nome": "Ricerca web: Ronchi dei Legionari",
+   "tipo": "aggregatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Friuli-Venezia Giulia"
+   ],
+   "province": [
+    "GO"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -245604,14 +250004,78 @@
    "nome": "Visit Città Sant'Angelo",
    "tipo": "organizzatore",
    "esito": "letta",
-   "eventi": 8,
+   "eventi": 11,
    "regioni": [
     "Abruzzo"
    ],
    "province": [
     "PE"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://visitcittasantangelo.it/evento/citta-santangelo-music-festival-2026-2027-2",
+   "dominio": "visitcittasantangelo.it",
+   "nome": "Visit Città Sant'Angelo",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "PE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://visitcittasantangelo.it/evento/citta-santangelo-music-festival-2026-2027-3",
+   "dominio": "visitcittasantangelo.it",
+   "nome": "Visit Città Sant'Angelo",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "PE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://visitcittasantangelo.it/evento/citta-santangelo-music-festival-2026-2027-4",
+   "dominio": "visitcittasantangelo.it",
+   "nome": "Visit Città Sant'Angelo",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "PE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://visitcittasantangelo.it/evento/conversazioni-musicali-4",
+   "dominio": "visitcittasantangelo.it",
+   "nome": "Visit Città Sant'Angelo",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "PE"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -245663,6 +250127,22 @@
    "titolo": ""
   },
   {
+   "url": "https://visitcittasantangelo.it/evento/il-grande-presepe-vivente",
+   "dominio": "visitcittasantangelo.it",
+   "nome": "Visit Città Sant'Angelo",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "PE"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://visitcittasantangelo.it/evento/intervista-a-ndirucce",
    "dominio": "visitcittasantangelo.it",
    "nome": "Visit Città Sant'Angelo",
@@ -245676,6 +250156,22 @@
     "PE"
    ],
    "consultata": "2026-11-26",
+   "titolo": ""
+  },
+  {
+   "url": "https://visitcittasantangelo.it/evento/la-casa-per-tutti-non-solo-a-natale-11",
+   "dominio": "visitcittasantangelo.it",
+   "nome": "Visit Città Sant'Angelo",
+   "tipo": "organizzatore",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Abruzzo"
+   ],
+   "province": [
+    "PE"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -246705,14 +251201,14 @@
    "nome": "Visit Pistoia",
    "tipo": "ufficiale",
    "esito": "letta",
-   "eventi": 18,
+   "eventi": 25,
    "regioni": [
     "Toscana"
    ],
    "province": [
     "PT"
    ],
-   "consultata": "2026-12-05",
+   "consultata": "2026-12-28",
    "titolo": "Eventi - Visit Pistoia"
   },
   {
@@ -246732,6 +251228,22 @@
    "titolo": ""
   },
   {
+   "url": "https://www.visitpistoia.eu/evento/acque-fragili-sguardi-su-un-clima-che-cambia",
+   "dominio": "visitpistoia.eu",
+   "nome": "Visit Pistoia",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
    "url": "https://www.visitpistoia.eu/evento/ashtanga-yoga-con-marco-biagini",
    "dominio": "visitpistoia.eu",
    "nome": "Visit Pistoia",
@@ -246745,6 +251257,22 @@
     "PT"
    ],
    "consultata": "2026-11-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.visitpistoia.eu/evento/capodanno-a-pistoia-2027",
+   "dominio": "visitpistoia.eu",
+   "nome": "Visit Pistoia",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -246777,6 +251305,38 @@
     "PT"
    ],
    "consultata": "2026-11-20",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.visitpistoia.eu/evento/disinnescat%c9%99-lo-sguardo-delle-nuove-generazioni-sulla-montagna-pistoiese",
+   "dominio": "visitpistoia.eu",
+   "nome": "Visit Pistoia",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PT"
+   ],
+   "consultata": "2026-12-28",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.visitpistoia.eu/evento/domenicalmuseo-ai-musei-civici-2027",
+   "dominio": "visitpistoia.eu",
+   "nome": "Visit Pistoia",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -246889,6 +251449,22 @@
     "PT"
    ],
    "consultata": "2026-11-10",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.visitpistoia.eu/evento/il-natale-che-non-ce-di-silvano-dorsi",
+   "dominio": "visitpistoia.eu",
+   "nome": "Visit Pistoia",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
@@ -247129,6 +251705,22 @@
     "PT"
    ],
    "consultata": "2026-11-18",
+   "titolo": ""
+  },
+  {
+   "url": "https://www.visitpistoia.eu/evento/pompieropoli-il-capodanno-dei-bambini-2027",
+   "dominio": "visitpistoia.eu",
+   "nome": "Visit Pistoia",
+   "tipo": "ufficiale",
+   "esito": "letta",
+   "eventi": 1,
+   "regioni": [
+    "Toscana"
+   ],
+   "province": [
+    "PT"
+   ],
+   "consultata": "2026-12-28",
    "titolo": ""
   },
   {
