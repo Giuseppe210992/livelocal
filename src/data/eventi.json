@@ -852831,5 +852831,467 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-d-inverno-noale",
+    "titolo": "Concerto d'inverno",
+    "categoria": "concerto",
+    "inizio": "2027-01-10T18:00",
+    "fine": null,
+    "luogo": "Moniego",
+    "indirizzo": "Noale",
+    "cap": null,
+    "comune": "027026",
+    "frazione": null,
+    "lat": 45.55365,
+    "lon": 12.0678,
+    "coordinateApprossimate": true,
+    "descrizione": "L'ultima data della stagione invernale di concerti del Corpo Filarmonico della Città di Noale. L'appuntamento è a Moniego, con inizio alle ore 18.00. Il concerto chiude la stagione concertistica invernale dell'ensemble filarmonico noalese. Evento aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Corpo Filarmonico della Città di Noale",
+    "fonti": [
+      {
+        "nome": "@fotografandonoale",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhfHuVGFQSG",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "piroea-paroea-il-tradizionale-falo-propiziatorio-noale",
+    "titolo": "Piroea Paroea – Il tradizionale falò propiziatorio",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T16:00",
+    "fine": null,
+    "luogo": "Giardino Canonica Cappelletta",
+    "indirizzo": "Noale",
+    "cap": null,
+    "comune": "027026",
+    "frazione": null,
+    "lat": 45.55365,
+    "lon": 12.0678,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale falò propiziatorio a Cappelletta, tra folklore, allegria e magia. L'evento apre con gli Sbandieratori della Contrada del Drago, seguito dalla partenza dall'Oratorio con i Re Magi e la Befana, la premiazione dei Presepi e il falò propiziatorio per salutare le feste. In caso di maltempo è rinviato al 9 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Parrocchia Cappelletta",
+    "fonti": [
+      {
+        "nome": "@fotografandonoale",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhfFx1HlLbB",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "les-echos-du-chemin-de-fer-140-anni-di-ferrovia-in-valle-d-aosta-bard",
+    "titolo": "Les Échos du Chemin de Fer. 140 anni di ferrovia in Valle d'Aosta",
+    "categoria": "mostra",
+    "inizio": "2026-12-23",
+    "fine": "2027-01-06",
+    "luogo": "Saletta del Corpo di Guardia – Scuderie, Forte di Bard",
+    "indirizzo": "Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata ai 140 anni di ferrovia in Valle d'Aosta, con fotografie d'epoca, cimeli storici e modelli ferroviari. Realizzata in collaborazione con l'Associazione Museo Ferroviario Valdostano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Forte di Bard",
+    "fonti": [
+      {
+        "nome": "@forte_di_bard",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSQZqpDZ3V",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-comedy-wildlife-quando-la-natura-fa-sorridere-bard",
+    "titolo": "The Comedy Wildlife. Quando la natura fa sorridere",
+    "categoria": "mostra",
+    "inizio": "2026-11-28",
+    "fine": "2027-03-07",
+    "luogo": "Opera Mortai, Forte di Bard",
+    "indirizzo": "Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di 79 fotografie di fauna selvatica con uno spirito umoristico, che mostra animali in situazioni comiche per parlare di natura con il sorriso. Allestita nell'Opera Mortai del Forte di Bard.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@forte_di_bard",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNGyoGjcio",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quincy-blue-choir-i-grandi-classici-della-musica-gospel-bard",
+    "titolo": "Quincy Blue Choir | I grandi classici della musica gospel",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T16:00",
+    "fine": null,
+    "luogo": "Forte di Bard",
+    "indirizzo": "Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Il gruppo Quincy Blue Choir porta al Forte di Bard i grandi classici della musica gospel in un pomeriggio di festa. L'esibizione si svolge nell'ambito del programma natalizio della fortezza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Forte di Bard",
+    "fonti": [
+      {
+        "nome": "@forte_di_bard",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhKiCoIDe2B",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visite-guidate-al-forte-di-bard-nelle-feste-bard",
+    "titolo": "Visite guidate al Forte di Bard nelle feste",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-26",
+    "fine": "2027-01-06",
+    "luogo": "Forte di Bard",
+    "indirizzo": "Bard",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Programma di visite guidate che si rafforza durante le feste: tour storico del Forte, visita alla mostra Michelangelo e alla mostra Michael Yamashita, condotte da guide specializzate. Ogni visita ha durata e tariffa differenti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Forte di Bard",
+    "fonti": [
+      {
+        "nome": "@forte_di_bard",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhH9PHqiYtj",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "porte-aperte-al-contemporaneo-torino",
+    "titolo": "Porte Aperte al Contemporaneo",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-29",
+    "fine": "2027-01-06",
+    "luogo": "GAM – Galleria Civica d'Arte Moderna e Contemporanea",
+    "indirizzo": "via Baltea 3",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Settimana di iniziative gratuite durante le chiusure per le ferie. Il programma della GAM comprende visite guidate, laboratori e workshop. Iniziativa promossa da AMACI con il sostegno del Ministero della Cultura, nell'ambito del Dipartimento per le Attività Culturali.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMACI – Associazione dei Musei d'Arte Contemporanea Italiani",
+    "fonti": [
+      {
+        "nome": "@gamtorino",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhfa5s4jjLQ",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "percorso-guidato-alla-mostra-nell-oltretempo-giuseppe-caccavale-torino",
+    "titolo": "Percorso guidato alla mostra Nell'Oltretempo Giuseppe Caccavale",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-29T10:00",
+    "fine": null,
+    "luogo": "Quinta Risonanza, GAM",
+    "indirizzo": "via Baltea 3",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla mostra-installazione di Giuseppe Caccavale, che interviene nella Quinta Risonanza con gessi e dipinti del paesaggio montano torinese. L'artista utilizza pigmenti, grafite e la tecnica dello spolvero per trasferire il disegno. Il progetto nasce dall'esplorazione dei depositi del museo insieme alle curatrici.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "GAM",
+    "fonti": [
+      {
+        "nome": "@gamtorino",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhfa5s4jjLQ",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-ocean-race-2027-imperia",
+    "titolo": "The Ocean Race 2027",
+    "categoria": "sport",
+    "inizio": "2027-06-11",
+    "fine": "2027-06-18",
+    "luogo": "Porto Maurizio",
+    "indirizzo": "Imperia",
+    "cap": null,
+    "comune": "008031",
+    "frazione": null,
+    "lat": 43.89913,
+    "lon": 8.00407,
+    "coordinateApprossimate": true,
+    "descrizione": "Sesta tappa di The Ocean Race, una delle competizioni veliche oceaniche più prestigiose al mondo. I velisti, provenienti da Cascais (Portogallo), approderanno a Porto Maurizio prima di ripartire verso il Mediterraneo orientale. Per otto giorni la città sarà punto di incontro per equipaggi, appassionati di vela e visitatori internazionali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@imperiacity",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhVA8t2tA1Q",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nicola-piovani-note-a-margine-cagliari",
+    "titolo": "Nicola Piovani - Note a margine",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T21:00",
+    "fine": null,
+    "luogo": "Teatro Massimo",
+    "indirizzo": "Cagliari",
+    "cap": null,
+    "comune": "118006",
+    "frazione": null,
+    "lat": 39.22448,
+    "lon": 9.08817,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale del compositore e pianista Nicola Piovani al Teatro Massimo di Cagliari, in programma il 30 dicembre 2026 alle 21:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@lazzarettocagliari",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhShiRCgfjM",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bang-village-2027-cagliari",
+    "titolo": "Bang Village 2027",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:00",
+    "fine": "2027-01-01T05:00",
+    "luogo": "Fiera Internazionale della Sardegna",
+    "indirizzo": "Via Armando Diaz, 22",
+    "cap": null,
+    "comune": "118006",
+    "frazione": null,
+    "lat": 39.22448,
+    "lon": 9.08817,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival musicale indoor con tre stage dedicati a musica dance, pop, disco, techno e latina. Comprende aree food e zone relax. Riservato ai maggiori di 16 anni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@lazzarettocagliari",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhaP7MMj9Ig",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "grazia-deledda-e-giuseppe-biasi-la-verita-essenziale-nuoro",
+    "titolo": "Grazia Deledda e Giuseppe Biasi. La verità essenziale",
+    "categoria": "mostra",
+    "inizio": "2026-12-10",
+    "fine": "2027-03-07",
+    "luogo": "Isola di MAN",
+    "indirizzo": "Nuoro",
+    "cap": null,
+    "comune": "114027",
+    "frazione": null,
+    "lat": 40.33944,
+    "lon": 9.29952,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata al dialogo tra la scrittrice Grazia Deledda e il pittore Giuseppe Biasi, nel centenario del Premio Nobel della prima. Il percorso include due recenti acquisizioni del MAN, Messa di notte e Processione a Ollolai, un ritratto di Deledda di Plinio Nomellini, la lettera autografa di Biasi e, per la prima volta, il diario dell'artista da cui è tratto il titolo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "MAN",
+    "fonti": [
+      {
+        "nome": "@man_museo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DguhLOWFUqQ",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dj-set-di-calidad-con-altrntv-nepi",
+    "titolo": "DJ set di Calidad con ALTRNTV",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T19:00",
+    "fine": null,
+    "luogo": "Caffetteria Dami",
+    "indirizzo": "Via Enrico Galvaligi 10",
+    "cap": null,
+    "comune": "056039",
+    "frazione": null,
+    "lat": 42.22306,
+    "lon": 12.33127,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica con il DJ set di Calidad, artista dalle radici venezuelane che unisce salsa, reggaeton e hip hop. Il progetto ALTRNTV, realizzato nell'ambito della Biennale MArteLive Plus, porta la consolle alla Caffetteria Dami di Nepi per una serata di ballo e ascolto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biennale MArteLive Plus",
+    "fonti": [
+      {
+        "nome": "@martelive__",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhfboZ7xiYX",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-festa-di-san-paolo-a-palazzolo-acreide-galbiate",
+    "titolo": "La festa di san Paolo a Palazzolo Acreide",
+    "categoria": "mostra",
+    "inizio": "2026-11-15",
+    "fine": "2027-04-11",
+    "luogo": "MEAB",
+    "indirizzo": "Galbiate",
+    "cap": null,
+    "comune": "097036",
+    "frazione": null,
+    "lat": 45.81229,
+    "lon": 9.37571,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra fotografica ed etnografica nata da una ricerca sul campo (2017-2026) nella città siciliana di Palazzolo Acreide, che ospita la Casa-Museo fondata da Antonino Uccello. L'esposizione esplora i segni, i gesti e la devozione di una delle feste più intense del Mediterraneo, accompagnata dal documentario omonimo. All'inaugurazione intervengono l'etnologo Rosario Acquaviva, il fotografo Giorgio Pennati e il direttore del MEAB Massimo Pirovano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Rosario Acquaviva e Giorgio Pennati",
+    "fonti": [
+      {
+        "nome": "@meab_museo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dfh9_6zgC6m",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
