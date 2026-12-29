@@ -4,7 +4,7 @@
   "https://www.comune.peschieraborromeo.mi.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 9,
-   "esito": "ok: 9 proposti, 9 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "19a2cae0f1409fed",
    "letta": "2026-12-29"
@@ -12,7 +12,7 @@
   "https://www.comune.piacenza.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 8,
-   "esito": "ok: 15 proposti, 8 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "4cad77b0f6aad284",
    "letta": "2026-12-29"
@@ -20,7 +20,7 @@
   "https://visitpiacenza.it/events/natale-a-piacenza/": {
    "ultima": "2026-12-29",
    "eventi": 2,
-   "esito": "ok: 6 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "fe91b5a600fd78da",
    "letta": "2026-12-29"
@@ -34,7 +34,7 @@
   "https://www.culturabologna.it/agenda": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "692d518379039113",
    "letta": "2026-12-29"
@@ -42,7 +42,7 @@
   "https://www.comune.pianodisorrento.na.it/": {
    "ultima": "2026-12-29",
    "eventi": 3,
-   "esito": "ok: 6 proposti, 3 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "f3aef7e5455bda22",
    "letta": "2026-12-29"
@@ -50,7 +50,7 @@
   "https://teatrostabile.umbria.it/calendario": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "81450d36274ec16e",
    "letta": "2026-12-29"
@@ -64,7 +64,7 @@
   "https://www.teatrotrianon.org/programmazione": {
    "ultima": "2026-12-29",
    "eventi": 13,
-   "esito": "ok: 14 proposti, 13 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "fbc10aaf45255cf5",
    "letta": "2026-12-29"
@@ -90,7 +90,7 @@
   "https://www.teatrosancarlo.it/spettacoli": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "444efda22abdc9f9",
    "letta": "2026-12-29"
@@ -104,7 +104,7 @@
   "https://www.comune.monza.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 15 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "998c3c510c0e7774",
    "letta": "2026-12-29"
@@ -118,7 +118,7 @@
   "https://teatripiacenza.it/calendario/": {
    "ultima": "2026-12-29",
    "eventi": 14,
-   "esito": "ok: 14 proposti, 14 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "f22ae2553690f50f",
    "letta": "2026-12-29"
@@ -132,7 +132,7 @@
   "https://acqualagna.com/programma": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "6601572ed9d700cc",
    "letta": "2026-12-29"
@@ -146,17 +146,17 @@
   "https://teatrogrande.it/it/calendario": {
    "ultima": "2026-12-29",
    "eventi": 23,
-   "esito": "ok: 23 proposti, 23 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "769212317e61bfc4",
    "letta": "2026-12-29"
   },
   "https://www.cuneocultura.it/eventi": {
    "ultima": "2026-12-29",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "eventi": 4,
+   "esito": "ok: 4 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "15e0ef8c7afac713",
+   "hash": "1973d80d46198ec2",
    "letta": "2026-12-29"
   },
   "https://www.in-lombardia.it/evento": {
@@ -168,7 +168,7 @@
   "https://www.comune.montecchio-maggiore.vi.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 2,
-   "esito": "ok: 4 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "8e14e15dfff0707b",
    "letta": "2026-12-29"
@@ -176,7 +176,7 @@
   "https://www.fierasanmartinochieri.it/programma": {
    "ultima": "2026-12-29",
    "eventi": 12,
-   "esito": "ok: 13 proposti, 12 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "652359c2c8d6cd9f",
    "letta": "2026-12-29"
@@ -184,7 +184,7 @@
   "https://romajazzfestival.it/programma": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "c583bc8028aae43d",
    "letta": "2026-12-29"
@@ -192,7 +192,7 @@
   "https://www.comune.noviligure.al.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "d420d00ffb0e84d8",
    "letta": "2026-12-29"
@@ -206,7 +206,7 @@
   "https://teatromanzoniroma.it/programma": {
    "ultima": "2026-12-29",
    "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "2c8b803714b7068c",
    "letta": "2026-12-29"
@@ -214,7 +214,7 @@
   "https://www.teatropetrolini.it/spettacoli": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 9 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "48f0d3adb181707b",
    "letta": "2026-12-29"
@@ -222,7 +222,7 @@
   "https://www.fondazionepetruzzelli.it/category/eventi": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "96d89dc4751f0715",
    "letta": "2026-12-29"
@@ -230,7 +230,7 @@
   "https://www.comune.giussano.mb.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 13,
-   "esito": "ok: 15 proposti, 13 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "4b09d5428d4970d4",
    "letta": "2026-12-29"
@@ -238,7 +238,7 @@
   "https://romaeuropa.net/programma": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "8bd6e8226070e7b8",
    "letta": "2026-12-29"
@@ -252,7 +252,7 @@
   "https://www.teatrolafenice.it/en/whats-on": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "a9f727dd9009c726",
    "letta": "2026-12-29"
@@ -260,7 +260,7 @@
   "https://comune.gorgonzola.mi.it/vivere-il-comune/evento": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "aa37ada9a415b921",
    "letta": "2026-12-29"
@@ -274,7 +274,7 @@
   "https://www.auditorium.com/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 23,
-   "esito": "ok: 23 proposti, 23 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "1816e0a077160c85",
    "letta": "2026-12-29"
@@ -288,7 +288,7 @@
   "https://novara.circololettori.it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 9,
-   "esito": "ok: 10 proposti, 9 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "bd7e6b73dd4dd95b",
    "letta": "2026-12-29"
@@ -296,7 +296,7 @@
   "https://www.turismo.comunecervia.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 10,
-   "esito": "ok: 13 proposti, 10 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "ec6d87c8a7959993",
    "letta": "2026-12-29"
@@ -304,7 +304,7 @@
   "https://www.comune.martinengo.bg.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 4,
-   "esito": "ok: 7 proposti, 4 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "91788bca5270712c",
    "letta": "2026-12-29"
@@ -318,7 +318,7 @@
   "https://comune.cesate.mi.it/vivere-il-comune/evento": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "86801ef463f414b4",
    "letta": "2026-12-29"
@@ -326,7 +326,7 @@
   "https://www.auditoriumalbignasego.it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "fd393e48701b8eeb",
    "letta": "2026-12-29"
@@ -334,7 +334,7 @@
   "https://www.liricocagliari.it/evento": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "03775865dc7a89ba",
    "letta": "2026-12-29"
@@ -342,7 +342,7 @@
   "https://www.teatroguglielmi.it/spettacoli": {
    "ultima": "2026-12-29",
    "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "425e6027e092e2ae",
    "letta": "2026-12-29"
@@ -368,7 +368,7 @@
   "https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 3 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "0d8c176ee81a29e8",
    "letta": "2026-12-29"
@@ -376,7 +376,7 @@
   "https://www.comune.capannori.lu.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-29",
    "eventi": 1,
-   "esito": "ok: 9 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "54cef979c0578662",
    "letta": "2026-12-29"
@@ -384,7 +384,7 @@
   "https://www.comune.ancona.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 5,
-   "esito": "ok: 14 proposti, 5 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "715901cac5e3e819",
    "letta": "2026-12-29"
@@ -404,7 +404,7 @@
   "https://www.comune.cento.fe.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 1,
-   "esito": "ok: 5 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "6aacdeffc4863e35",
    "letta": "2026-12-29"
@@ -412,7 +412,7 @@
   "https://www.prolococolleferro.it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 3,
-   "esito": "ok: 4 proposti, 3 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "eefbf42b71e877a9",
    "letta": "2026-12-29"
@@ -422,7 +422,7 @@
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "a47564aee1315f29",
+   "hash": "add61a9f9dd91c7e",
    "letta": "2026-12-29"
   },
   "https://turismo.comune.terni.it/eventi": {
@@ -434,7 +434,7 @@
   "https://www.comune.melzo.mi.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 3,
-   "esito": "ok: 12 proposti, 3 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "cf5e4876d89dd2a7",
    "letta": "2026-12-29"
@@ -448,7 +448,7 @@
   "https://www.goldoniteatro.it/spettacoli": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "4fcbd5be09f6a01c",
    "letta": "2026-12-29"
@@ -456,7 +456,7 @@
   "https://visitcittasantangelo.it/evento": {
    "ultima": "2026-12-29",
    "eventi": 3,
-   "esito": "ok: 8 proposti, 3 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "18bcde165436fb63",
    "letta": "2026-12-29"
@@ -470,17 +470,17 @@
   "https://www.bruneck.com/it/scoprire/eventi": {
    "ultima": "2026-12-29",
    "eventi": 5,
-   "esito": "ok: 10 proposti, 5 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "c5256987c7677dd1",
    "letta": "2026-12-29"
   },
   "https://www.visitpistoia.eu/eventi": {
    "ultima": "2026-12-29",
-   "eventi": 9,
-   "esito": "ok: 9 proposti, 9 superano il controllo",
+   "eventi": 6,
+   "esito": "ok: 9 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "91729bd5aee353cf",
+   "hash": "8e426e83128a78e1",
    "letta": "2026-12-29"
   },
   "https://www.comune.badiapolesine.ro.it/eventi": {
@@ -492,17 +492,17 @@
   "https://www.comune.albino.bg.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 1,
-   "esito": "ok: 6 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "749370adb54729da",
    "letta": "2026-12-29"
   },
   "https://www.comune.asola.mn.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "ok: 5 proposti, 0 superano il controllo",
+   "eventi": 1,
+   "esito": "ok: 6 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "9742618fdc422f49",
+   "hash": "18352777f140d7cc",
    "letta": "2026-12-29"
   },
   "https://www.comune.cosenza.it/it/eventi": {
@@ -513,16 +513,16 @@
   },
   "https://www.comune.erba.co.it/it/eventi": {
    "ultima": "2026-12-29",
-   "eventi": 7,
-   "esito": "ok: 7 proposti, 7 superano il controllo",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "e2070afdc591e78b",
+   "hash": "4f5b7ac57bf5aac0",
    "letta": "2026-12-29"
   },
   "https://www.comune.gerenzano.va.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "daaa6b3b736556ba",
    "letta": "2026-12-29"
@@ -530,17 +530,17 @@
   "https://www.comune.calenzano.fi.it/it/events": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 4 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "cb188ffb70452423",
    "letta": "2026-12-29"
   },
   "https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 2 proposti, 1 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "5aa27722ed27476a",
+   "hash": "8da8a1de0f3f3657",
    "letta": "2026-12-29"
   },
   "https://www.comune.marsala.tp.it/it/events": {
@@ -552,7 +552,7 @@
   "https://www.comune.pesaro.pu.it/novita-in-comune/eventi": {
    "ultima": "2026-12-29",
    "eventi": 9,
-   "esito": "ok: 9 proposti, 9 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "baa20424264382d1",
    "letta": "2026-12-29"
@@ -560,7 +560,7 @@
   "https://www.comune.cassanodadda.mi.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 1,
-   "esito": "ok: 2 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "4dab3e33a2c594f2",
    "letta": "2026-12-29"
@@ -568,7 +568,7 @@
   "https://saisonculturellevda.it/spettacoli": {
    "ultima": "2026-12-29",
    "eventi": 2,
-   "esito": "ok: 4 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "78889828a13e2223",
    "letta": "2026-12-29"
@@ -576,7 +576,7 @@
   "https://www.teatroalfieriasti.it/events": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 7 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "0346baefaebd7a95",
    "letta": "2026-12-29"
@@ -590,7 +590,7 @@
   "https://www.visitbertinoro.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 5,
-   "esito": "ok: 14 proposti, 5 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "a8b32760141cd827",
    "letta": "2026-12-29"
@@ -598,7 +598,7 @@
   "https://www.comune.adro.bs.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "020b205de5161486",
    "letta": "2026-12-29"
@@ -606,7 +606,7 @@
   "https://www.comune.caravaggio.bg.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "204cb24d876028df",
    "letta": "2026-12-29"
@@ -620,7 +620,7 @@
   "https://teatrobiondo.it/calendario": {
    "ultima": "2026-12-29",
    "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "38771bff622767ca",
    "letta": "2026-12-29"
@@ -628,7 +628,7 @@
   "https://www.comune.bernareggio.mb.it/it/events": {
    "ultima": "2026-12-29",
    "eventi": 4,
-   "esito": "ok: 16 proposti, 4 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "4c85dbb374613867",
    "letta": "2026-12-29"
@@ -636,7 +636,7 @@
   "https://www.comune.chieri.to.it/it/eventi": {
    "ultima": "2026-12-29",
    "eventi": 16,
-   "esito": "ok: 16 proposti, 16 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "aa28fe57185ec9f3",
    "letta": "2026-12-29"
@@ -661,10 +661,10 @@
   },
   "https://www.comune.castellarano.re.it/it/eventi": {
    "ultima": "2026-12-29",
-   "eventi": 8,
-   "esito": "ok: 11 proposti, 8 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 14 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "789223461e0617f9",
+   "hash": "cf1590625fc09ecc",
    "letta": "2026-12-29"
   },
   "https://www.laives-leifers.it/it/laives/info-servizi/eventi": {
