@@ -843894,5 +843894,170 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "curiosita-a-magenta-magenta-16-01",
+    "titolo": "Curiosità a Magenta",
+    "categoria": "mercatino",
+    "inizio": "2027-01-16T08:00",
+    "fine": "2027-12-18T19:00",
+    "luogo": "Piazza Liberazione",
+    "indirizzo": "Piazza Liberazione, Magenta",
+    "cap": null,
+    "comune": "015130",
+    "frazione": null,
+    "lat": 45.45328,
+    "lon": 8.86243,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di antiquariato, collezionismo, artigianato e hobbistica organizzato dall'Associazione Mercatini e Curiosità con il patrocinio del Comune di Magenta. Si tiene ogni primo e terzo sabato del mese, escluse le date di luglio e agosto, con alcune edizioni speciali. Aperto a tutti, ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Mercatini e Curiosità",
+    "fonti": [
+      {
+        "nome": "Comune di Magenta",
+        "tipo": "ufficiale",
+        "url": "https://comune.magenta.mi.it/vivere-il-comune/evento/curiosita-a-magenta-2027",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stimmung-montoro",
+    "titolo": "Stimmung",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-30",
+    "luogo": "PiMAC – Pinacoteca d'Arte Contemporanea della Città di Montoro",
+    "indirizzo": "Via Magg. V. Citro, frazione San Bartolomeo",
+    "cap": null,
+    "comune": "064121",
+    "frazione": null,
+    "lat": 40.82433,
+    "lon": 14.78662,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di quindici opere contemporanee donate da Elisa Morrone e Massimo Bignardi, esposte alla Pinacoteca di Montoro nell'ambito della rassegna Montoro/Contemporanea. I lavori di Barisani, Carotenuto, Casciello, De Palma, La Pietra, Marano, Marrocco, Pagano, Risi, Ruotolo, Salvatore, Tricarico e Willburger sono messi in dialogo con altri della collezione privata. Curata da Eliana Petrizzi con direzione di Gerardo Fiore, con supporto di Valsoia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione culturale Contemporaneamente APS",
+    "fonti": [
+      {
+        "nome": "Comune di Montoro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.montoro.av.it/it/eventi/stimmung",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "eduardo-de-crescenzo-anfiteatro-degli-scavi-pompei",
+    "titolo": "Eduardo De Crescenzo – Anfiteatro degli Scavi",
+    "categoria": "concerto",
+    "inizio": "2027-06-17T21:00",
+    "fine": "2027-06-17T23:30",
+    "luogo": "Anfiteatro degli Scavi",
+    "indirizzo": "Pompei",
+    "cap": null,
+    "comune": "063058",
+    "frazione": null,
+    "lat": 40.74816,
+    "lon": 14.49619,
+    "coordinateApprossimate": true,
+    "descrizione": "Il cantautore e musicista napoletano si esibirà nell'ambito della rassegna BOP - Beats of Pompeii 2027: Essenze Jazz, in un concerto che intreccia canzone d'autore, jazz, blues e suggestioni mediterranee. L'appuntamento è parte di una serie di due date (17 giugno e 2 luglio). Biglietti disponibili su Ticketone.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pompei",
+        "tipo": "ufficiale",
+        "url": "https://pompeiisites.org/event/eduardo-de-crescenzo-anfiteatro-degli-scavi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alice-canta-battiato-anfiteatro-degli-scavi-pompei",
+    "titolo": "Alice canta Battiato – Anfiteatro degli Scavi",
+    "categoria": "concerto",
+    "inizio": "2027-06-19T21:00",
+    "fine": "2027-06-19T23:30",
+    "luogo": "Anfiteatro degli Scavi",
+    "indirizzo": "Pompei",
+    "cap": null,
+    "comune": "063058",
+    "frazione": null,
+    "lat": 40.74816,
+    "lon": 14.49619,
+    "coordinateApprossimate": true,
+    "descrizione": "Alice si esibirà con il progetto \"Eri con me – Alice canta Battiato\", accompagnata da I Solisti Aquilani e Carlo Guaitoli. La presale è attiva dal 9 dicembre, mentre la general sale partirà il 14 dicembre su Ticketone e Ticketmaster.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pompei",
+        "tipo": "ufficiale",
+        "url": "https://pompeiisites.org/event/alice-canta-battiato-anfiteatro-degli-scavi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "storie-sotto-l-albero-seriate-29-12",
+    "titolo": "Storie sotto l'albero",
+    "categoria": "bambini",
+    "inizio": "2026-12-29T10:30",
+    "fine": null,
+    "luogo": "Biblioteca Comunale Giacinto Gambirasio",
+    "indirizzo": "Via Italia 58, Seriate BG",
+    "cap": null,
+    "comune": "016198",
+    "frazione": null,
+    "lat": 45.67222,
+    "lon": 9.73267,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per bambini dai 6 ai 10 anni. Costruiremo un libro pop-up con un animale volante che esce dal libro. Tutto il materiale è fornito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Seriate",
+        "tipo": "ufficiale",
+        "url": "https://comune.seriate.bg.it/vivere-il-comune/eventi/storie-sotto-lalbero-2",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
