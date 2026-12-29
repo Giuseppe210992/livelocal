@@ -43,7 +43,8 @@ const vicino = (c, lat, lon, gradi = 0.3) => Number.isFinite(lat) && Number.isFi
 
 // ---------- testo ----------
 const ENT = { amp: '&', lt: '', gt: '', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', ldquo: '“', rdquo: '”', ndash: '–', mdash: '—', egrave: 'è', eacute: 'é', agrave: 'à', ograve: 'ò', ugrave: 'ù', igrave: 'ì', hellip: '…' };
-export const pulito = (s) => String(s ?? '').replace(/<[^>]*>/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&([a-z]+);/gi, (m, n) => ENT[n.toLowerCase()] ?? ' ')
+// Nei dati della Lombardia apostrofi e trattini arrivano come «¿»: si rimettono al loro posto.
+export const pulito = (s) => String(s ?? '').replace(/(\p{L})¿/gu, "$1'").replace(/\s¿\s/g, ' - ').replace(/<[^>]*>/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(+n)).replace(/&([a-z]+);/gi, (m, n) => ENT[n.toLowerCase()] ?? ' ')
   .replace(/[<>\u0000-\u001f]/g, ' ').replace(/https?:\/\/\S+|www\.\S+|\S+@\S+/gi, ' ').replace(/\s+/g, ' ').trim();
 /** «PIAZZA DE GASPERI» → «Piazza De Gasperi» (solo se tutto maiuscolo). */
 export function titolato(s) {
@@ -101,7 +102,9 @@ export function descrizione(e) {
   const piu = e.fine && e.fine.slice(0, 10) !== e.inizio.slice(0, 10);
   const ora = e.inizio.slice(11), fineOra = !piu && e.fine ? e.fine.slice(11) : '';
   const quando = piu ? `${dal(e.inizio)} ${al(e.fine)}` : `${primo(esteso(e.inizio))}${ora ? (fineOra ? `, dalle ${ora} alle ${fineOra}` : `, ore ${ora}`) : ''}`;
-  const frasi = [`${e.tipoTesto ?? NOMI_CAT[e.categoria] ?? 'Evento'} a ${c}, ${quando}: «${e.titolo}»${e.edizione ? `, ${e.edizione}ª edizione` : ''}.`];
+  // Il titolo va per primo: il riassunto per i motori di ricerca si ferma a 155 caratteri e senza titolo due eventi dello stesso giorno e paese risultano uguali.
+  const tipo = e.tipoTesto ?? NOMI_CAT[e.categoria] ?? 'Evento';
+  const frasi = [`«${e.titolo}»${e.edizione ? `, ${e.edizione}ª edizione` : ''}: ${tipo.charAt(0).toLowerCase()}${tipo.slice(1)} a ${c}, ${quando}.`];
   frasi.push(`Dove: ${e.luogo}${e.indirizzo && norm(e.indirizzo) !== norm(e.luogo) && !norm(e.luogo).includes(norm(e.indirizzo)) ? `, ${e.indirizzo}` : ''}.`);
   if (e.organizzatore) frasi.push(`Organizza: ${e.organizzatore}.`);
   for (const f of e.extra ?? []) frasi.push(f);

@@ -753,8 +753,10 @@ export function postAttuale(testo, dataPost = '') {
   if (date.some((d) => d?.giorno === false)) return false; // «martedì 6 gennaio» quando il 6 è mercoledì: è un altro anno
   if (date.some((d) => d?.anno || d?.giorno)) return true;
   if (anni.length) return anni.every((a) => a >= annoOggi) && anni.some((a) => a > annoOggi || Number(OGGI.slice(5, 7)) < 11);
-  const eta = dataPost.match(/^(\d+) (hour|day|week)s? ago/i); // «3 days ago»
-  return !!eta && (eta[2].toLowerCase() !== 'week' || Number(eta[1]) <= 4);
+  // L'età del post arriva in tre forme: «3 days ago», «19 ore fa», oppure la data ISO.
+  if (/^20\d\d-\d\d-\d\d/.test(dataPost)) return (oggi - Date.parse(dataPost.slice(0, 10))) / 864e5 <= 30;
+  const eta = dataPost.match(/^(\d+) (minut|hour|day|week|or[ae]|giorn|settiman)/i);
+  return !!eta && (!/^(week|settiman)/i.test(eta[2]) || Number(eta[1]) <= 4);
 }
 // Ricerca «per data» (29/12/2026): la domanda «Comune mercoledì 6 gennaio 2027 festa piazza ore» limitata ai post delle ultime due settimane
 // restituisce quasi solo post ufficiali con data, ora e posto, di tutta Italia: rende molto più della ricerca comune per comune.

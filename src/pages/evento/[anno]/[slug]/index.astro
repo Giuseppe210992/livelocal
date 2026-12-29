@@ -16,10 +16,19 @@ import { SITO, href, urlAssoluto } from '../../../../lib/sito';
 import { linkGoogleCalendar } from '../../../../lib/ics';
 
 export function getStaticPaths() {
-  return eventi.map((e) => ({ params: { anno: String(e.anno), slug: e.slug }, props: { e } }));
+  // Il riassunto per i motori di ricerca dev'essere diverso in ogni pagina: se due eventi hanno le prime righe uguali si mette davanti il titolo, poi il posto.
+  const usati = new Set<string>();
+  return eventi.map((e) => {
+    const quando = `${maiuscola(quandoEsteso(e.inizio, e.fine))} a ${localita(e)}`;
+    const prove = [`${quando}. ${e.descrizione}`, `${e.titolo}. ${quando}. ${e.descrizione}`, `${e.luogo}, ${quando}: ${e.titolo}`].map((t) => riassunto(t));
+    let sommario = prove.find((t) => !usati.has(t));
+    for (let n = 2; !sommario; n++) if (!usati.has(`${n}. ${prove[0]}`)) sommario = `${n}. ${prove[0]}`;
+    usati.add(sommario);
+    return { params: { anno: String(e.anno), slug: e.slug }, props: { e, sommario } };
+  });
 }
 
-const { e } = Astro.props as { e: Evento };
+const { e, sommario } = Astro.props as { e: Evento; sommario: string };
 const voci = [...briciole(e.comuneDati, e.frazioneDati), { nome: e.titolo, percorso: e.percorso }];
 const quando = quandoEsteso(e.inizio, e.fine);
 const classeStato = e.etichettaStato?.toLowerCase().replace(/\s+/g, '-');
@@ -34,7 +43,7 @@ const titoloPagina = `${e.titolo} · ${dataCorta(e.inizio, e.fine)} | ${SITO.nom
 ---
 <Base
   titolo={titoloPagina}
-  descrizione={riassunto(`${maiuscola(quando)} a ${localita(e)}. ${e.descrizione}`)}
+  descrizione={sommario}
   percorso={e.percorso}
   noindex={!e.indicizzabile}
   tipoOg="article"
