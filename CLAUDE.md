@@ -31,6 +31,7 @@ Dati: `src/data/eventi.json` (circa 24.800 schede, circa 6.600 attive il 28/12).
 
 ## Cosa gira da solo
 GitHub Actions comandate dalla «Regia» (`docs/autonomia.md`): ricerche eventi e luoghi, pubblicazione, controllo online, rapporto serale.
+Dal 29/12: **dati aperti** di Regioni e Comuni e **post pubblici dall'indice dei motori di ricerca**, al posto della lettura diretta di Facebook, che la vieta (`docs/dati-aperti.md`).
 Le due vecchie ricerche programmate di Claude (`trig_01SxzEGSiVztXDa9yf9sCBXE`, `trig_019yZWr1NBF4CcwD4nWiAhwD`) sono spente dal 14/12.
 
 Attività programmate di Claude per i social (partono in sessioni nuove, non dipendono dalle conversazioni):
@@ -51,6 +52,7 @@ Video: 1080x1920, apertura con paese ed evento già al primo fotogramma, musica 
 - Bing Webmaster e Search Console verificati (codici in `src/data/impostazioni.json`, non toglierli).
 
 ## Aperto
+0. **Segreto `TINYFISH_API_KEY`** da aggiungere su GitHub (gratis, 3 minuti: `docs/dati-aperti.md`): accende la ricerca automatica degli eventi annunciati su Facebook. Poi decidere se spegnere Apify.
 1. Chiedere cinque consigli su Scauri (per una guida) e se ci sono serate nei locali il 28–30/12.
 2. Screenshot di TikTok «Controllo account».
 3. Chiave API di Bing condivisa in passato in chat: da rigenerare, se non già fatto.

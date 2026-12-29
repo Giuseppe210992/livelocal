@@ -34,6 +34,9 @@ jobs:
       - name: Cerca i profili Instagram nei siti dei Comuni (a gruppi di 700 Comuni)
         run: node scripts/scopri-da-siti.mjs
         continue-on-error: true
+      - name: Prova su Instagram i nomi delle pagine Facebook degli enti (nessuna richiesta a Facebook)
+        run: node scripts/candidati-da-facebook.mjs
+        continue-on-error: true
       - name: Leggi i post nuovi
         run: node scripts/controlla-instagram.mjs
         env:

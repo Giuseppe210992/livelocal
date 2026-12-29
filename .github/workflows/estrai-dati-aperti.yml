@@ -1,0 +1,85 @@
+# Giro dei dati aperti: eventi che Regioni, Province e Comuni pubblicano con licenza CC0 o CC BY (docs/dati-aperti.md).
+# Niente IA, niente chiavi, niente costi. Rispetta robots.txt dei siti dei Comuni e va piano (una richiesta alla volta per sito).
+# Impostazioni: ATTIVO=false ferma tutto; ORE_DATI_APERTI (predefinito 12); SITI_DATI_APERTI = quanti siti di Comuni provare per giro (predefinito 2500).
+# Quando parte: lo decide la Regia (regia.yml + scripts/regia.mjs).
+name: Estrai eventi dai dati aperti
+
+on:
+  workflow_dispatch:
+    inputs:
+      prova:
+        description: 'Solo prova: mostra cosa troverebbe, senza salvare'
+        type: boolean
+        default: true
+      siti:
+        description: 'Quanti siti di Comuni provare in questo giro'
+        default: '300'
+
+permissions:
+  contents: write
+  actions: write   # per richiamare la Regia
+
+concurrency:
+  group: estrai-eventi
+  queue: max   # i giri aspettano in fila: nessuno viene cancellato da un altro
+
+jobs:
+  dati-aperti:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Leggi i dati aperti
+        env:
+          SITI: ${{ inputs.siti || vars.SITI_DATI_APERTI || '2500' }}
+          PROVA: ${{ inputs.prova && '1' || '' }}
+          TZ: Europe/Rome
+        run: |
+          set -o pipefail
+          node scripts/estrai-dati-aperti.mjs --siti "$SITI" ${PROVA:+--prova} | tee giro.txt
+      - name: Controlla che il sito si costruisca
+        if: ${{ !inputs.prova }}
+        run: npm run build
+        env:
+          TZ: Europe/Rome
+          SENZA_IMMAGINI: '1'   # qui il sito si costruisce solo per controllarlo
+      - name: Salva
+        if: ${{ !inputs.prova }}
+        run: |
+          git config user.name "livelocal-bot"
+          git config user.email "livelocal-bot@users.noreply.github.com"
+          git add src/data/eventi.json ricerca
+          if git diff --cached --quiet; then echo "Niente da salvare."; exit 0; fi
+          git commit -m "Eventi dai dati aperti (Regioni e Comuni): $(date +%F-%H%M)"
+          for i in 1 2 3 4; do
+            if ! git pull --rebase origin main; then
+              if node scripts/risolvi-conflitto-eventi.mjs; then
+                git add src/data/eventi.json ricerca
+                GIT_EDITOR=true git rebase --continue || { git rebase --abort; sleep $((i * 5)); continue; }
+              else
+                git rebase --abort; sleep $((i * 5)); continue
+              fi
+            fi
+            git push origin HEAD:main && exit 0
+            sleep $((i * 5))
+          done
+          echo '::error::Salvataggio non riuscito dopo 4 tentativi: gli eventi di questo giro si rileggono al prossimo.'; exit 1
+      - name: Riepilogo
+        if: ${{ always() }}
+        run: |
+          echo '### Giro dei dati aperti' >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          grep -v "^  ok" giro.txt | tail -90 >> "$GITHUB_STEP_SUMMARY" 2>/dev/null || echo "nessun resoconto" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+      # GitHub non sveglia da sola la Regia quando finisce un giro avviato da lei: la si richiama qui, anche se il giro è fallito.
+      - name: Richiama la Regia
+        if: ${{ always() }}
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run regia.yml --repo "$GITHUB_REPOSITORY" --ref main -f da="$GITHUB_RUN_ID"

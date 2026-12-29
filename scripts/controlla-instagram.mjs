@@ -85,6 +85,7 @@ const novita = { link: 0, controllati: 0, candidatiNuovi: 0, accettati: 0, scart
 
 const normalizza = (n) => n.toLowerCase().replace(/\.+$/, '');
 
+let estesiVisti = false; // Meta li ha già accettati in questo lancio: un errore 100 vuol dire «profilo assente», non serve riprovare (metà chiamate)
 let campiEstesi = true; // se Meta non li accetta, si passa ai campi base per tutto il lancio
 
 /** Una chiamata a Business Discovery. Restituisce {dati} oppure {errore: codice}. */
@@ -104,6 +105,7 @@ async function leggi(nome, conInfo) {
       return { errore: 'rete' };
     }
     if (!r.error) {
+      if (usaEstesi) estesiVisti = true;
       if (!usaEstesi && campiEstesi && provatoEstesi) {
         campiEstesi = false; // con i campi estesi dava errore e con quelli base no: Meta non li accetta
         console.log('Meta non accetta i campi con gli indirizzi delle immagini: per questo lancio uso solo quelli base.');
@@ -111,7 +113,7 @@ async function leggi(nome, conInfo) {
       return { dati: r.business_discovery ?? {} };
     }
     // Errore 100 con i campi estesi: forse Meta non li accetta, oppure l'account non esiste. Riprova subito con i campi base.
-    if (r.error.code === 100 && usaEstesi) {
+    if (r.error.code === 100 && usaEstesi && !estesiVisti) {
       provatoEstesi = true;
       continue;
     }

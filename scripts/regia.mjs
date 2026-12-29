@@ -6,7 +6,7 @@
 // Si sveglia (vedi .github/workflows/regia.yml) ogni 10 minuti quando GitHub lo concede, e ogni volta che un altro flusso finisce.
 //
 // Impostazioni (variabili del repository, modificabili dalla chat): ATTIVO, ORE_LOCALI, ORE_COMUNI, ORE_FONTI, ORE_PORTALI, ORE_BIGLIETTI,
-// ORE_BIGLIETTERIE, ORE_LUOGHI, ORE_FACEBOOK, ORE_CITTA, più «quanti per giro». ATTIVO=false ferma le ricerche ma non la pubblicazione del sito.
+// ORE_BIGLIETTERIE, ORE_LUOGHI, ORE_FACEBOOK, ORE_CITTA, ORE_DATI_APERTI, ORE_SOCIAL, ORE_INSTAGRAM, più «quanti per giro». ATTIVO=false ferma le ricerche ma non la pubblicazione del sito.
 // Prova senza avviare niente:  REGIA_PROVA=1 GITHUB_TOKEN=… GITHUB_REPOSITORY=Giuseppe210992/livelocal node scripts/regia.mjs
 
 const REPO = process.env.GITHUB_REPOSITORY || 'Giuseppe210992/livelocal';
@@ -26,11 +26,16 @@ const GIRI = [
   { nome: 'fonti', file: 'estrai-eventi.yml', ore: v('ORE_FONTI', 8), inputs: { prova: 'false', max: v('FONTI_PER_GIRO', '60') } },
   { nome: 'luoghi', file: 'estrai-luoghi.yml', ore: v('ORE_LUOGHI', 8), inputs: { prova: 'false', quanti: v('LUOGHI_PER_GIRO', '60') } },
   { nome: 'biglietterie', file: 'estrai-biglietterie.yml', ore: v('ORE_BIGLIETTERIE', 12), inputs: { prova: 'false', comuni: v('COMUNI_BIGLIETTERIE', '40') } },
+  // Dati aperti di Regioni e Comuni (docs/dati-aperti.md): senza IA e senza costi, circa 700 eventi al primo giro.
+  { nome: 'dati aperti', file: 'estrai-dati-aperti.yml', ore: v('ORE_DATI_APERTI', 12), inputs: { prova: 'false', siti: v('SITI_DATI_APERTI', '2500') } },
+  // Post pubblici di Facebook e Instagram dall'indice dei motori di ricerca (senza aprire Facebook). Senza il segreto TINYFISH_API_KEY finisce subito.
+  { nome: 'social', file: 'estrai-social.yml', ore: v('ORE_SOCIAL', 8), inputs: { prova: 'false', comuni: v('COMUNI_SOCIAL_PER_GIRO', '70') } },
   { nome: 'facebook', file: 'leggi-facebook.yml', ore: v('ORE_FACEBOOK', 24), inputs: { pagine: v('FB_PAGINE', '8') } },
 ];
 // Giri fuori dalla coda delle ricerche (non scrivono in eventi.json).
 const LIBERI = [
   { nome: 'geocodifica', file: 'geocodifica.yml', ore: 6, inputs: { prova: 'false' } },
+  { nome: 'instagram', file: 'controlla-instagram.yml', ore: v('ORE_INSTAGRAM', 2), inputs: {} }, // il suo orario (ogni ora) GitHub lo salta quasi sempre: 1 volta in 9 ore il 29/12/2026
 ];
 const IN_CODA = 2;                 // al massimo un giro in corso e uno pronto a seguirlo
 const MINUTI_TRA_PUBBLICAZIONI = 25;

@@ -712,6 +712,88 @@ async function cercaWeb(query, max = 10) {
   }
   return { errore: 'ricerca non raggiungibile', risultati: [] };
 }
+// ---- Post pubblici di Facebook e Instagram dall'INDICE dei motori di ricerca (TinyFish Search: gratis fino a 500 ricerche l'ora, senza carta) ----
+// Facebook vieta la raccolta automatica delle sue pagine, quindi NON le si apre: si usa solo il breve testo che i motori di ricerca, autorizzati,
+// mostrano a tutti (titolo e poche righe). Basta spesso per sapere cosa, quando e dove; il collegamento al post resta come fonte.
+const TINYFISH_KEY = process.env.TINYFISH_API_KEY || '';
+const TINYFISH_BASE = process.env.TINYFISH_BASE || 'https://api.search.tinyfish.ai';
+let prossimaSocial = 0; // 30 ricerche al minuto al massimo: una ogni 2,2 secondi
+async function cercaSocial(query, { giorni = 0, pagina = 0 } = {}) {
+  for (let tentativo = 1; tentativo <= 3; tentativo++) {
+    const attesa = Math.max(0, prossimaSocial - Date.now());
+    prossimaSocial = Math.max(Date.now(), prossimaSocial) + (process.env.TINYFISH_BASE ? 0 : 2200);
+    if (attesa) await pausa(attesa);
+    try {
+      const u = new URL(TINYFISH_BASE);
+      u.search = new URLSearchParams({ query, include_domains: 'facebook.com,instagram.com', location: 'IT', language: 'it', ...(giorni ? { recency_minutes: String(giorni * 1440) } : {}), ...(pagina ? { page: String(pagina) } : {}) });
+      const r = await fetch(u, { headers: { 'X-API-Key': TINYFISH_KEY }, signal: AbortSignal.timeout(45000) });
+      if (r.status === 429 || r.status >= 500) { if (tentativo === 3) return { errore: `HTTP ${r.status}`, limite: r.status === 429, risultati: [] }; await pausa(20000 * tentativo); continue; }
+      if (!r.ok) return { errore: `HTTP ${r.status}`, fermo: r.status === 401 || r.status === 402 || r.status === 403, risultati: [] };
+      return { risultati: ((await r.json()).results ?? []).map((x) => ({ titolo: String(x.title ?? ''), url: String(x.url ?? ''), testo: String(x.snippet ?? ''), data: String(x.date ?? '') })).filter((x) => /^https?:\/\//.test(x.url)) };
+    } catch (e) { if (tentativo === 3) return { errore: String(e.message ?? e).slice(0, 60), risultati: [] }; await pausa(5000); }
+  }
+  return { errore: 'ricerca non raggiungibile', risultati: [] };
+}
+/** L'indice mostra anche post di anni passati («6 gennaio» del 2025). Si tiene un testo solo se la data è di sicuro dei prossimi mesi:
+ *  c'è l'anno scritto e giusto, oppure giorno della settimana e data combaciano con il calendario che viene, oppure il post è di poche settimane fa. */
+export function postAttuale(testo, dataPost = '') {
+  const t = testo.normalize('NFKC').toLowerCase();
+  const oggi = Date.parse(OGGI + 'T12:00:00Z'), fino = oggi + 200 * 864e5;
+  const anni = [...t.matchAll(/\b(20[12]\d)\b/g)].map((m) => Number(m[1]));
+  const annoOggi = Number(OGGI.slice(0, 4));
+  const date = [...t.matchAll(new RegExp(`(?:(lun|mar|mer|gio|ven|sab|dom)[a-zìi']*\\.?\\s+)?(\\d{1,2})[°º]?\\s+(${MESI.join('|')})(?:\\s+(20\\d\\d))?`, 'g'))].map((m) => {
+    const mese = MESI.indexOf(m[3]) + 1, gg = String(m[2]).padStart(2, '0');
+    for (const a of m[4] ? [Number(m[4])] : [annoOggi, annoOggi + 1]) {
+      const ms = Date.parse(`${a}-${String(mese).padStart(2, '0')}-${gg}T12:00:00Z`);
+      if (ms >= oggi && ms <= fino) return { anno: !!m[4], giorno: m[1] ? ['dom', 'lun', 'mar', 'mer', 'gio', 'ven', 'sab'][new Date(ms).getUTCDay()] === m[1] : null };
+    }
+    return null;
+  });
+  if (!date.some(Boolean)) return false; // nessuna data futura nel testo
+  if (date.some((d) => d?.giorno === false)) return false; // «martedì 6 gennaio» quando il 6 è mercoledì: è un altro anno
+  if (date.some((d) => d?.anno || d?.giorno)) return true;
+  if (anni.length) return anni.every((a) => a >= annoOggi) && anni.some((a) => a > annoOggi || Number(OGGI.slice(5, 7)) < 11);
+  const eta = dataPost.match(/^(\d+) (hour|day|week)s? ago/i); // «3 days ago»
+  return !!eta && (eta[2].toLowerCase() !== 'week' || Number(eta[1]) <= 4);
+}
+// Ricerca «per data» (29/12/2026): la domanda «Comune mercoledì 6 gennaio 2027 festa piazza ore» limitata ai post delle ultime due settimane
+// restituisce quasi solo post ufficiali con data, ora e posto, di tutta Italia: rende molto più della ricerca comune per comune.
+const fileSocialLetti = 'ricerca/social-letti.json'; // impronte dei post già letti (non gli indirizzi), per non rileggerli: si dimenticano dopo 30 giorni
+const TEMI_SOCIAL = ['Comune festa piazza', 'Pro Loco festa piazza', 'Città di concerto', 'concerto chiesa ingresso libero', 'spettacolo teatro comunale', 'Comune biblioteca bambini', 'Comune mostra inaugurazione', 'evento serata musica dal vivo'];
+const impronta = (u) => createHash('sha1').update(u).digest('hex').slice(0, 12);
+async function preparaSocialPerData(maxQuery) {
+  const letti = existsSync(fileSocialLetti) ? JSON.parse(readFileSync(fileSocialLetti, 'utf8')) : {};
+  for (const [k, d] of Object.entries(letti)) if ((Date.now() - Date.parse(d)) / 864e5 > 30) delete letti[k];
+  const domande = [];
+  for (let d = 0; d < 14; d++) {
+    const iso = new Date(Date.now() + d * 864e5).toLocaleDateString('sv-SE', { timeZone: 'Europe/Rome' });
+    const w = new Date(iso + 'T12:00:00Z').getUTCDay(), quando = `${GIORNI_IT[w]} ${Number(iso.slice(8))} ${MESI[Number(iso.slice(5, 7)) - 1]} ${iso.slice(0, 4)}`;
+    // Fine settimana e feste: tre pagine di risultati; gli altri giorni una.
+    const pagine = w === 0 || w >= 5 || /-(01-01|01-05|01-06|04-25|05-01|06-02|08-15|10-31|11-01|12-08|12-24|12-25|12-26|12-31)$/.test(iso) ? 3 : 1;
+    for (let p = 0; p < pagine; p++) for (const t of TEMI_SOCIAL) domande.push({ q: `${t} ${quando} ore`, p, iso, ordine: p * 100 + d });
+  }
+  domande.sort((a, b) => a.ordine - b.ordine); // prima la prima pagina di tutti i giorni, poi le altre
+  const perGiorno = new Map(); let fatte = 0, scartati = 0;
+  for (const x of domande) {
+    if (fatte >= maxQuery) break;
+    fatte++;
+    const r = await cercaSocial(x.q, { giorni: 14, pagina: x.p });
+    if (r.errore) { console.log(`  «${x.q}»: ${r.errore}`); if (r.fermo || r.limite) break; continue; }
+    for (const y of r.risultati) {
+      const url = normUrl(y.url), k = impronta(url), testo = `${y.titolo}\n${y.testo}`.normalize('NFKC').trim();
+      if (letti[k] || urlNote.has(url) || /\/(login|dialog|sharer|marketplace|watch)\b/.test(url)) continue;
+      if (testo.length < 60 || !postAttuale(testo, y.data)) { scartati++; continue; }
+      letti[k] = OGGI;
+      (perGiorno.get(x.iso) ?? perGiorno.set(x.iso, []).get(x.iso)).push({ url, testo: testo.slice(0, 900) });
+    }
+  }
+  const hint = `Le pagine qui sotto sono brevi estratti di post pubblici (Comuni, Pro Loco, teatri, associazioni) trovati da un motore di ricerca: ognuna parla di un paese diverso d'Italia. Per ogni evento il comune deve essere scritto nel testo o nel nome della pagina («Comune di Argenta», «Città di Legnano», «Pro Loco Brinzio»): scrivi comune e sigla della provincia solo se sei certo di quale comune italiano si tratta, altrimenti salta l'evento. Il luogo (piazza, teatro, chiesa, sala, parco) deve essere scritto nel testo. Usa solo i fatti dell'estratto: se è tagliato a metà, non completare con la fantasia. Salta gite organizzate, viaggi in pullman, cenoni e offerte di locali. Se il post è di una persona privata lascia "organizzatore" vuoto e non copiare nomi, telefoni, email.`;
+  const out = [];
+  for (const [iso, pagine] of [...perGiorno].sort()) for (let i = 0; i < pagine.length; i += 10) out.push({ nome: `Social del ${iso} (${i / 10 + 1})`, url: `social:${iso}:${i / 10}`, tipo: 'organizzatore', dettagli: false, senzaStato: true, hint, pagineDirette: pagine.slice(i, i + 10) });
+  if (!prova) writeFileSync(fileSocialLetti, JSON.stringify(letti) + '\n');
+  console.log(`Social per data: ${fatte} ricerche, ${out.reduce((n, f) => n + f.pagineDirette.length, 0)} post nuovi con una data dei prossimi mesi, ${scartati} scartati.`);
+  return { out, fatte };
+}
 async function preparaRicerca(quanti) {
   const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
   const siglaDi = new Map(territorio.province.map((p) => [p.codiceIstat, p.sigla]));
@@ -719,14 +801,21 @@ async function preparaRicerca(quanti) {
   const solo = opz('--solo') ? new Set(opz('--solo').split(',')) : null; // per le prove: codici ISTAT separati da virgola
   const giorniDa = (d) => (Date.now() - new Date(d || '2000-01-01').getTime()) / 86400000;
   const dovuto = (c) => solo ? solo.has(c.codiceIstat) : (modalitaBiglietti && (abitanti[c.codiceIstat] ?? 0) < 10000) ? false : !statoRicerca[c.codiceIstat] || giorniDa(statoRicerca[c.codiceIstat].ultima) >= 3;
-  const coda = territorio.comuni.filter(dovuto)
-    .sort((a, b) => Number(!!statoRicerca[a.codiceIstat]) - Number(!!statoRicerca[b.codiceIstat]) || (abitanti[b.codiceIstat] ?? 0) - (abitanti[a.codiceIstat] ?? 0)).slice(0, quanti);
+  // Con la ricerca sui social si torna più spesso dove succede di più: ogni 3 giorni nelle città, ogni 6 nei comuni medi, ogni 20 nei piccoli.
+  const ogni = (c) => { const n = abitanti[c.codiceIstat] ?? 0; return n >= 30000 ? 3 : n >= 5000 ? 6 : 20; };
+  const urgenza = (c) => Math.min(giorniDa(statoRicerca[c.codiceIstat]?.ultima), 60) / ogni(c);
+  const coda = (TINYFISH_KEY && !modalitaBiglietti && !solo ? territorio.comuni.filter((c) => urgenza(c) >= 1).sort((a, b) => urgenza(b) - urgenza(a) || (abitanti[b.codiceIstat] ?? 0) - (abitanti[a.codiceIstat] ?? 0)) : territorio.comuni.filter(dovuto)
+    .sort((a, b) => Number(!!statoRicerca[a.codiceIstat]) - Number(!!statoRicerca[b.codiceIstat]) || (abitanti[b.codiceIstat] ?? 0) - (abitanti[a.codiceIstat] ?? 0))).slice(0, quanti);
   const gg = giorniProssimi();
   const mese = MESI[Number(OGGI.slice(5, 7)) - 1];
   const dataTesto = gg.length ? `${gg.map((x) => `${GIORNI_IT[x.w]} ${x.g}`).join(', ')} ${MESI[gg[0].m - 1]} ${gg[0].a}` : `${mese} ${OGGI.slice(0, 4)}`;
   const out = [];
-  let nQuery = 0;
+  let nQuery = 0, socialFermo = false, scartatiSocial = 0;
   const MAX_QUERY = Number(process.env.RICERCA_MAX_QUERY ?? 60);
+  if (TINYFISH_KEY && !modalitaBiglietti && !solo) { // prima la ricerca per data (due terzi delle domande), poi i singoli comuni
+    const s = await preparaSocialPerData(Math.floor(MAX_QUERY * 2 / 3));
+    out.push(...s.out); nQuery = s.fatte;
+  }
   for (const c of coda) {
     if (nQuery >= MAX_QUERY) break;
     const sigla = siglaDi.get(c.provincia) ?? '';
@@ -735,7 +824,23 @@ async function preparaRicerca(quanti) {
     const domande = modalitaBiglietti
       ? [`eventi biglietti ${c.nome} ${sigla} ${dataTesto} eventbrite ticketone vivaticket`, `${c.nome} concerto spettacolo teatro biglietti ${mese} ${OGGI.slice(0, 4)} acquista`]
       : [`eventi serate musica dal vivo ${c.nome} ${sigla} ${dataTesto}`, `${c.nome} evento serata locale pub ${mese} ${OGGI.slice(0, 4)} facebook instagram`];
-    for (const q of domande) {
+    if (TINYFISH_KEY && !modalitaBiglietti) {
+      const m = Number(OGGI.slice(5, 7)) - 1, avanti = Number(OGGI.slice(8)) >= 20 ? 1 : 0; // dal 20 del mese si guarda già a quello dopo
+      const quando = `${MESI[(m + avanti) % 12]} ${Number(OGGI.slice(0, 4)) + (m + avanti > 11 ? 1 : 0)}`;
+      for (const q of [`${c.nome} ${sigla} evento ${quando} piazza ore`, `Pro Loco Comune di ${c.nome} ${quando} programma festa concerto`]) {
+        if (socialFermo) break;
+        nQuery++;
+        const r = await cercaSocial(q);
+        if (r.errore) { console.log(`  ricerca social «${q.slice(0, 50)}…»: ${r.errore}`); if (r.fermo || r.limite) { socialFermo = true; console.log(r.limite ? '  Limite gratuito raggiunto: si riprende al prossimo giro.' : '  Chiave TINYFISH_API_KEY non accettata.'); } continue; }
+        for (const x of r.risultati) {
+          const url = normUrl(x.url), testo = `${x.titolo}\n${x.testo}`.normalize('NFKC').trim();
+          if (pagine.has(url) || urlNote.has(url) || /\/(login|dialog|marketplace|watch)\b/.test(url)) continue;
+          if (testo.length < 50 || !` ${norm(testo)} `.includes(nomeNorm) || !postAttuale(testo, x.data)) { scartatiSocial++; continue; }
+          pagine.set(url, { url, testo: `${testo.slice(0, 900)}${x.data ? `\n[pubblicato: ${x.data}]` : ''}` });
+        }
+      }
+      if (socialFermo && !pagine.size) break; // comune non letto: resta in coda
+    } else for (const q of domande) {
       nQuery++;
       const r = await cercaWeb(q);
       if (r.errore) { console.log(`  ricerca «${q.slice(0, 50)}…»: ${r.errore}`); if (/401|403|raggiungibile/.test(r.errore)) return out; continue; }
@@ -753,7 +858,7 @@ async function preparaRicerca(quanti) {
     const hint = `Le pagine qui sotto sono risultati di una ricerca web (post e eventi pubblici di Facebook e Instagram, anche di persone private che annunciano un evento aperto a tutti, siti di locali, giornali) sul comune di ${c.nome} (${sigla}). Scrivi SOLO gli eventi che si svolgono a ${c.nome} (o in una sua frazione): comune: ${c.nome}, provincia: ${sigla}; se il luogo è in un altro comune, salta l'evento. La data può essere scritta senza anno («sabato 21 novembre»): l'anno è quello più vicino a oggi nel futuro. Scrivi un evento per ogni serata o appuntamento distinto; ignora menù, offerte, promozioni senza una data, feste private, eventi su invito, eventi passati e pagine che sono solo la presentazione di un locale. fonte_url è l'indirizzo della pagina da cui hai letto la data. Se il post è di una persona privata: scrivi solo i dati dell'evento, lascia "organizzatore" vuoto (a meno che sia il nome di un locale, associazione o ente) e non copiare nomi di persone, telefoni, email né commenti.`;
     out.push({ nome: `Ricerca web: ${c.nome}`, url: `ricerca:${c.codiceIstat}`, tipo: 'aggregatore', dettagli: false, codiceRicerca: c.codiceIstat, comuneNome: c.nome, hint, pagineDirette: [...pagine.values()].slice(0, modalitaBiglietti ? 7 : 14) });
   }
-  console.log(`Ricerca web: ${coda.length} comuni, ${nQuery} ricerche, ${out.length} comuni con pagine utili.`);
+  console.log(`Ricerca web: ${coda.length} comuni, ${nQuery} ricerche, ${out.length} comuni con pagine utili.${TINYFISH_KEY && !modalitaBiglietti ? ` Post scartati perché vecchi, senza data o di altri paesi: ${scartatiSocial}.` : ''}`);
   return out;
 }
 
@@ -1097,7 +1202,7 @@ async function lavora(fonteOriginale) {
       statoCitta.citta[fonte.codiceCitta] = { data: OGGI, letture: prec.letture + 1, eventi: prec.eventi + nuovi.length };
       if (!fonte.domanda) statoCitta.fonti[fonte.url] = riga.esito.startsWith('ok') || riga.esito === 'invariata' ? { ...riga, falliti: 0, hash: hashNuovo ?? fonte.hash } : { ...riga, falliti: (statoCitta.fonti[fonte.url]?.falliti ?? 0) + 1 };
     }
-    if (!fonte.codiceComune && !fonte.codiceLocale && !fonte.codiceRicerca && !fonte.codicePortale && !fonte.codiceCitta) stato.fonti[fonte.url] = riga;
+    if (!fonte.codiceComune && !fonte.codiceLocale && !fonte.codiceRicerca && !fonte.codicePortale && !fonte.codiceCitta && !fonte.senzaStato) stato.fonti[fonte.url] = riga;
     if (fonte.codiceComune) {
       const letto = riga.esito.startsWith('ok');
       if (riga.esito === 'invariata') progresso.fatti[fonte.codiceComune] = { ...(progresso.fatti[fonte.codiceComune] ?? { esito: 'nessun-evento', eventi: 0 }), data: OGGI };
