@@ -952053,5 +952053,38 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "trenino-di-natale-enna",
+    "titolo": "Trenino di Natale",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-18",
+    "fine": "2027-01-06",
+    "luogo": "Rotonda di Piazza Europa",
+    "indirizzo": "Enna",
+    "cap": null,
+    "comune": "086009",
+    "frazione": null,
+    "lat": 37.51765,
+    "lon": 14.29013,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento a Enna, Rotonda di Piazza Europa: il programma completo è sulla pagina della fonte.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Enna",
+    "fonti": [
+      {
+        "nome": "@comunediennaofficial",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhFxrm3l9Cm",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
