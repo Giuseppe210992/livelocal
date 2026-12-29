@@ -5,7 +5,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 
-export const NON_EVENTO = /guida completa|^comunicato stampa|^conferenza stampa|^parcheggi|consiglio (comunale|provinciale|metropolitano)|^abbonament|^(avviso|bando|ordinanza|allerta|graduatoria|manifestazione di interesse|gift card|buono regalo)\b|chiusura (degli )?uffici|^calendario eventi( \d{4})?$|corso di formazione insegnanti|raccolta differenziata/i;
+export const NON_EVENTO = /guida completa|^comunicato stampa|^conferenza stampa|^parcheggi|consiglio (comunale|provinciale|metropolitano)|^abbonament|^(avviso|bando|ordinanza|allerta|graduatoria|manifestazione di interesse|gift card|buono regalo)\b|chiusura (degli |della |delle )?(uffici|biblioteca|biblioteche|museo|scuole|strade)|^orari[o]? (di |delle |degli |festiv|apertura)|^calendario eventi( \d{4})?$|corso di formazione insegnanti|raccolta differenziata/i;
 
 // Corsi a lezioni, menù, orari di un locale e serate per guardare la partita al pub: non sono eventi a cui andare un giorno preciso (27/12/2026).
 export const NON_EVENTO_BIS = /^men[uù] |^mostr[ae] (presso|di palazzo)\b|^(tutti gli|gli) eventi\b|tutti gli eventi$|^musei aperti\b|^spettacoli musicali e dal vivo$|^corso (di|ci|base|per|d')\b|\baperto dalle\b|^champions night\b|avvio laboratorio|^laboratorio settimanale/i;

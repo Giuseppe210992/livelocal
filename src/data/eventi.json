@@ -893602,24 +893602,24 @@
     "inizio": "2027-01-10T17:30",
     "fine": null,
     "luogo": "Teatro Metropolitan",
-    "indirizzo": "Catania",
+    "indirizzo": "Via Sant'Euplio 21",
     "cap": null,
     "comune": "087015",
     "frazione": null,
     "lat": 37.44224,
     "lon": 15.03593,
     "coordinateApprossimate": true,
-    "descrizione": "La musica barocca si accende di vibrazioni nuove al Teatro Metropolitan di Catania.",
+    "descrizione": "Musiche di Vivaldi e Händel con l'Orchestra Nazionale Barocca dei Conservatori italiani, al Teatro Metropolitan di Catania. Il concerto fa parte della stagione di recital 2026/27 del Teatro Massimo Bellini.",
     "prezzo": {
       "tipo": "non-indicato"
     },
     "prenotazione": null,
-    "organizzatore": null,
+    "organizzatore": "Teatro Massimo Bellini",
     "fonti": [
       {
-        "nome": "Teatro Metropolitan Catania (Facebook)",
-        "tipo": "organizzatore",
-        "url": "https://www.facebook.com/giovanni.cultrera.7/posts/4214323752037928",
+        "nome": "Teatro Massimo Bellini, programma 2026/27",
+        "tipo": "ufficiale",
+        "url": "https://www.teatromassimobellini.it/media/2026/10/programma_stagioni20262027-1.pdf",
         "consultata": "2026-12-29"
       }
     ],

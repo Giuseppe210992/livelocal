@@ -48,6 +48,8 @@ const slugEsistenti = new Set(eventi.map((e) => e.slug));
 // Indirizzi di schede già unite a un'altra: non si ricreano (altrimenti il doppione tornerebbe a ogni rilettura della stessa pagina).
 const schedeUnite = existsSync('src/data/reindirizzamenti.json') ? JSON.parse(readFileSync('src/data/reindirizzamenti.json', 'utf8')) : {};
 import { stessoEvento, stessoPeriodo } from './doppioni.mjs';
+import { profiloPersonale } from './profili.mjs';
+const abitanti = existsSync('ricerca/comuni-abitanti.json') ? JSON.parse(readFileSync('ricerca/comuni-abitanti.json', 'utf8')) : {};
 const perComune = new Map(); // comune → eventi di più giorni non finiti (stessa mostra riletta con un'altra data)
 for (const e of eventi) if (e.fine) (perComune.get(e.comune) ?? perComune.set(e.comune, []).get(e.comune)).push(e);
 const perGiorno = new Map(); // comune|giorno → eventi già presenti (per riconoscere i doppioni anche con titoli diversi)
@@ -144,6 +146,7 @@ lettura: for (const c of lette) {
 
   let { inizio, fine } = sistemaOrari(convertiData(c.inizio), vuoto(c.fine) ? null : convertiData(c.fine)); // «00:00» = ora non indicata
   if (inizio && fine === inizio) { fine = null; c.fine = ''; } // «11:30–11:30»: la fine non era scritta
+  if (!fine && !vuoto(c.fine) && convertiData(c.fine)?.endsWith('T23:59')) c.fine = ''; // «23:59» vuol dire «fine non indicata»: non è un errore
   // Ora solo in uno dei due: stesso giorno → si tiene l'inizio; più giorni → si tengono le date senza ora.
   if (inizio && fine && (inizio.length === 10) !== (fine.length === 10)) {
     if (inizio.slice(0, 10) === fine.slice(0, 10)) { if (inizio.length === 10) inizio = fine; fine = null; c.fine = ''; }
@@ -176,6 +179,8 @@ lettura: for (const c of lette) {
 
   const url = c.fonte_url;
   if (!/^https?:\/\/\S+$/.test(url)) err.push('fonte_url non valido');
+  if (profiloPersonale(url)) err.push('la fonte è il profilo Facebook di una persona');
+  if (/^(piazza|teatro|chiesa|biblioteca|centro|sede|palestra|sala|parco|via)$/i.test(c.luogo.trim()) && (abitanti[comune?.codiceIstat] ?? 0) > 10000) err.push('luogo troppo generico per una città');
   if (escluse.has(url.replace(/\/$/, ''))) err.push('pagina esclusa (ricerca/pagine-escluse.json)');
   if (inizio && articoloVecchio(url, inizio)) err.push('l\'articolo è di oltre 10 mesi prima: probabile programma dell\'anno scorso');
   const tipo = tipoFonte(url, c.fonte_tipo);
