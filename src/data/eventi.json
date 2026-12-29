@@ -863589,5 +863589,137 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ricordati-circo-contemporaneo-roma",
+    "titolo": "Ricordati (Circo Contemporaneo)",
+    "categoria": "teatro",
+    "inizio": "2026-12-29T20:00",
+    "fine": null,
+    "luogo": "Auditorium Parco della Musica Ennio Morricone",
+    "indirizzo": "Viale Pietro de Coubertin, 10",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di circo contemporaneo nell'ambito della rassegna 'OPS!'.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "p-funking-band-roma",
+    "titolo": "P-Funking Band",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T19:00",
+    "fine": null,
+    "luogo": "Auditorium Parco della Musica Ennio Morricone",
+    "indirizzo": "Viale Pietro de Coubertin, 10",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Performance jazz della P-Funking Band, che fonde funk, disco, hip hop, soul e jazz in una parata musicale con coreografie e un repertorio che include brani originali e classici rivisitati. Evento gratuito in cavea, con un tocco natalizio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/event/p-funking-band-2",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-auditorium-2026-2027-max-gazze-replica-roma",
+    "titolo": "Natale Auditorium 2026/2027 (Max Gazzè – replica)",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T20:00",
+    "fine": null,
+    "luogo": "Auditorium Parco della Musica Ennio Morricone",
+    "indirizzo": "Viale Pietro de Coubertin, 10",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto pop/rock di Max Gazzè nell'ambito della rassegna 'Natale Auditorium 2026/2027'. Lo spettacolo si svolge nella Sala Petrassi e propone un repertorio di brani dell'artista.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-gaza-2-0-bernareggio",
+    "titolo": "Natale a Gaza 2.0",
+    "categoria": "mostra",
+    "inizio": "2026-12-21",
+    "fine": "2027-02-21",
+    "luogo": "Cultura",
+    "indirizzo": "Via S. Pertini, 46",
+    "cap": null,
+    "comune": "108007",
+    "frazione": null,
+    "lat": 45.64959,
+    "lon": 9.40276,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra \"Natale a Gaza 2.0\" organizzata dall'Associazione Politeama, che esplora il tema del Natale in Gaza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Politeama",
+    "fonti": [
+      {
+        "nome": "Comune di Bernareggio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bernareggio.mb.it/it/events",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
