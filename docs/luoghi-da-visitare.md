@@ -67,3 +67,9 @@ Musei, aree archeologiche, castelli e palazzi aperti al pubblico, con orari e co
 - Ora, finché la mappa è lontana (sotto zoom 8), ogni zona ancora da caricare è un **cerchio con il numero dei luoghi** (viola = paesi europei, blu = regioni italiane; nella vista dell'Europa le regioni italiane sono un solo cerchio «Italia»). Si tocca il cerchio e la mappa si porta sulla zona e ne carica i luoghi. Pulsanti **«Italia»** e **«Europa»** sopra la mappa per cambiare vista.
 - Una zona si carica anche quando la si inquadra tutta (zoom 5-7, centro della mappa dentro la zona e zona che riempie la vista). Tutti i luoghi di OpenStreetMap (Italia, 20 regioni) e di Wikidata (Europa, 42 paesi) sono arrivati: 28.169 + 27.425 luoghi grezzi.
 - Collaudo con i dati veri: tocco sul cerchio Francia → 3.973 luoghi in più (7.325 sulla mappa); apertura diretta con `?zona=de|es|gb|gr|at|ch` corretta; ricerca «louvre» trova Louvre-Lens.
+
+## Schede scritte a mano o da Claude (30/12/2026)
+
+- `node scripts/importa-luoghi.mjs [--prova] [--aggiorna] file.txt`: importa blocchi «chiave: valore» (nome, tipo, comune, provincia, indirizzo, descrizione, orari, biglietto, prenotazione, avviso, sito, fonte_url, fonte_nome, lat, lon). Rifiuta schede senza orari, con telefoni, email o indirizzi web nei testi, con fonte non ufficiale; salta i luoghi già presenti; prende coordinate e codice da Wikidata quando il luogo è nell'elenco.
+- Serve per i luoghi famosi, che la lettura automatica non riesce ad aprire (Colosseo, Uffizi…). Le schede così inserite hanno `inseritoDa: "consegna"` e il robot non le tocca: orari e prezzi vanno ricontrollati a mano, almeno a ogni cambio di stagione.
+
