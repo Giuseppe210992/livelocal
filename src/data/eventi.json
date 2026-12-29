@@ -947332,5 +947332,237 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-sinfonico-corale-con-beethoven-bari",
+    "titolo": "Concerto sinfonico corale con Beethoven",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T19:00",
+    "fine": "2027-01-03T22:00",
+    "luogo": "Teatro Petruzzelli",
+    "indirizzo": "Via Giuseppe Capruzzi, 140, Bari",
+    "cap": null,
+    "comune": "072006",
+    "frazione": null,
+    "lat": 41.10302,
+    "lon": 16.84576,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto sinfonico corale che include il Concerto per pianoforte e orchestra n. 1 in do maggiore di Beethoven, la Sinfonia n. 1 in do maggiore e una Fantasia per pianoforte, soli, coro e orchestra. L’evento è diretto da Giulio Cilona e vede la partecipazione di Benedetto Lupo al pianoforte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Petruzzelli",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Petruzzelli",
+        "tipo": "ufficiale",
+        "url": "https://www.fondazionepetruzzelli.it/eventi/concerto-sinfonico-corale-3-gennaio",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-auditorium-2026-2027-colonne-sonore-mamma-ho-perso-l-aereo-roma",
+    "titolo": "Natale Auditorium 2026/2027 – Colonne sonore: Mamma ho perso l'aereo!",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T16:00",
+    "fine": "2027-01-06T20:30",
+    "luogo": "Auditorium Parco della Musica Ennio Morricone",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di concerti dedicati alle colonne sonore, con due appuntamenti di *Mamma ho perso l'aereo!* in concerto il 29 dicembre (ore 16:00 e 20:30). La rassegna si svolge fino al 6 gennaio 2027, offrendo esperienze musicali legate ai film cult. Eventi pensati per famiglie e appassionati di cinema e musica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-a-casumaro-del-romanzo-burattinai-di-grazia-scanavini-cento",
+    "titolo": "Presentazione a Casumaro del romanzo 'Burattinai' di Grazia Scanavini",
+    "categoria": "conferenza",
+    "inizio": "2027-01-02T17:00",
+    "fine": "2027-01-02T19:00",
+    "luogo": "Biblioteca Ileana Ardizzoni di Casumaro",
+    "indirizzo": "Via Donatori di Sangue, 1, 44042 Casumaro FE, Italia",
+    "cap": null,
+    "comune": "038004",
+    "frazione": null,
+    "lat": 44.77595,
+    "lon": 11.30798,
+    "coordinateApprossimate": true,
+    "descrizione": "L'autrice Grazia Scanavini presenterà il suo romanzo che racconta la prima indagine delle Lavandaie contro i femminicidi. A dialogare con l’autrice sarà Paola Bergamini, mentre le letture di alcuni brani del romanzo saranno affidate a Roberta Baruffaldi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cento",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cento.fe.it/it/eventi/presentazione-del-romanzo-burattinai-di-grazia-scanavini-2-descriz-739219",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tombola-di-fine-anno-a-colleferro-colleferro",
+    "titolo": "Tombola di fine anno a Colleferro",
+    "categoria": "sagra",
+    "inizio": "2026-12-29T16:30",
+    "fine": "2026-12-29T18:30",
+    "luogo": "Sala Aldo Ripari, ex Konver",
+    "indirizzo": "Piazzale Berlinguer, 00034 Colleferro RM, Italia",
+    "cap": null,
+    "comune": "058034",
+    "frazione": null,
+    "lat": 41.73704,
+    "lon": 12.99022,
+    "coordinateApprossimate": true,
+    "descrizione": "L’UNITRE Colleferro, con il patrocinio del Comune di Colleferro, organizza un pomeriggio di festa, socialità e solidarietà, aperto a tutta la cittadinanza. In programma 6 premi, compreso il tombolino. Due cartelle al costo di 5 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "UNITRE Colleferro",
+    "fonti": [
+      {
+        "nome": "Pro Loco Città di Colleferro, agenda eventi",
+        "tipo": "organizzatore",
+        "url": "https://www.prolococolleferro.it/event-details/tombola-di-fine-anno-a-colleferro",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "open-stage-night-colleferro",
+    "titolo": "Open Stage Night",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T19:00",
+    "fine": "2026-12-29T22:00",
+    "luogo": "Mercato Coperto",
+    "indirizzo": "Via Leonardo da Vinci, 9, 00034 Colleferro RM, Italia",
+    "cap": null,
+    "comune": "058034",
+    "frazione": null,
+    "lat": 41.73704,
+    "lon": 12.99022,
+    "coordinateApprossimate": true,
+    "descrizione": "Domani sera si torna sul palco per l’ultimo open stage del 2026! Un’ultima occasione dell’anno per condividere musica, parole e ascolto dal vivo, chiudere insieme questi mesi e salutare il nuovo anno che arriva. Per l’occasione ci sarà anche qualche sorpresa a tema natalizio… quindi portate gli strumenti, la voce e la voglia di stare insieme.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Pro Loco Città di Colleferro, agenda eventi",
+        "tipo": "organizzatore",
+        "url": "https://www.prolococolleferro.it/event-details/open-stage-night",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatini-dell-artigiano-animazione-colleferro",
+    "titolo": "Mercatini dell’Artigiano-Animazione",
+    "categoria": "mercatino",
+    "inizio": "2027-01-03T09:00",
+    "fine": "2027-01-03T20:00",
+    "luogo": "Mercato Coperto",
+    "indirizzo": "Via Leonardo da Vinci, 9, 00034 Colleferro RM, Italia",
+    "cap": null,
+    "comune": "058034",
+    "frazione": null,
+    "lat": 41.73704,
+    "lon": 12.99022,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 3 gennaio - dalle 9:00 alle 20:00 - i Mercatini dell’Artigiano si spostano eccezionalmente al Mercato Coperto. Vi aspettiamo, insieme all’animazione per i più piccoli firmata Piper Animation, per vivere nel migliore dei modi gli ultimi giorni delle Festività.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Pro Loco Città di Colleferro, agenda eventi",
+        "tipo": "organizzatore",
+        "url": "https://www.prolococolleferro.it/event-details/mercatini-dellartigiano-animazione",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "arte-montefeltro-pesaro",
+    "titolo": "Arte Montefeltro",
+    "categoria": "mostra",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-16",
+    "luogo": "Galleria Rossini",
+    "indirizzo": "Pesaro",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Progetto culturale alla scoperta del territorio straordinario del Montefeltro con l'esposizione di cinque artisti e cinque eventi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pesaro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pesaro.pu.it/novita-in-comune/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
