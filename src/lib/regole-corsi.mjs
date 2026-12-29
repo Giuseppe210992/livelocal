@@ -6,7 +6,7 @@ const MATERIE = 'yoga|pilates|ginnastica|meditazione|pittura|disegno|acquerello|
 // Vie, sfilate e modi di dire: «Corso Italia», «corso mascherato», «lavori in corso».
 const NON_CORSO = /\bcorso (vittorio|umberto|garibaldi|italia|roma|cavour|mazzini|matteotti|europa|trieste|trento|venezia|francia|principe|regina|re|san|santa|della repubblica|repubblica|buenos|sempione|magenta|libertà|marconi|dante|mascherat|fiorit|dei (carri|fiori)|di (carnevale|gala))|\bin corso\b|corpo di ballo/i;
 // Formazione di mestiere e obbligatoria: qui interessano i corsi aperti a tutti.
-const DI_MESTIERE = /\b(rspp|rls|haccp|ecm|muletto|patentin\w*|abilitant\w*|crediti formativi|concors[oi] pubblic\w*|dress code|business|manager\w*|start ?up|marketing|e-?commerce)\b|formazione (insegnanti|docenti|obbligatoria|professionale|intensiv\w*)|sicurezza sul lavoro|formazione insegnanti|corso di formazione/i;
+const DI_MESTIERE = /\b(rspp|rls|haccp|ecm|muletto|patentin\w*|abilitant\w*|crediti formativi|concors[oi] pubblic\w*|dress code|business|manager\w*|start ?up|marketing|e-?commerce)\b|formazione (insegnanti|docenti|obbligatoria|professionale|intensiv\w*)|sicurezza sul lavoro|formazione insegnanti|corso di formazione|\b(insegnant[ei]|istruttor[ei]|teacher training)\b/i;
 // Cure non riconosciute e gruppi spirituali: il sito non li promuove. Titoli in un'altra lingua: rivolti a turisti stranieri.
 const FUORI = /\b(pranoterap\w*|reiki|gnosi|guarigion\w*|costellazioni familiari|channeling|theta ?healing|medicina tradizionale|risveglio|trabajo|deut?sch|français)\b/i;
 const BENESSERE = /\b(yoga|pilates|kundalini|tai ?chi|qi ?gong)\b/i;
@@ -20,7 +20,11 @@ const giorniTra = (a, b) => (Date.parse(String(b).slice(0, 10)) - Date.parse(Str
 export function tipoCorso({ titolo, descrizione = '', categoria = '', inizio = '', fine = '' }) {
   const t = String(titolo ?? '').normalize('NFKC'), d = String(descrizione ?? '').normalize('NFKC');
   if (!t || DI_MESTIERE.test(t) || FUORI.test(t)) return null;
-  if (categoria === 'corso') return 'corso';
+  // Detto «corso» da un modello o da una fonte: il titolo deve comunque parlare di un corso o di una materia (29/12/2026: mostre e feste di Natale finite tra i corsi).
+  if (categoria === 'corso') {
+    if (/^(mostra|concerto|spettacolo|presentazione|festa|saggio|giochi)\b|\bnatale\b/i.test(t.trim())) return null;
+    return /\b(cors[oi]|laborator\w*|workshop|lezion\w*|masterclass|introduzione|principianti|incontri)\b/i.test(t) || TEMI_CORSI.some((x) => x.re.test(t)) ? 'corso' : null;
+  }
   const lungo = !!fine && giorniTra(inizio, fine) >= 6;
   if (/^(mostra|concerto|spettacolo|presentazione|open day|festa|saggio)\b/i.test(t.trim())) return null;
   if (BENESSERE.test(t) && !VACANZA.test(t)) return 'corso';
@@ -49,7 +53,7 @@ export const TEMI_CORSI = [
   { slug: 'foto-video', nome: 'Foto e video', cerca: 'fotografia video', re: /\b(fotografi\w*|foto|videomak\w*|video|cinema\w*|reel|montaggio)\b/i },
   { slug: 'cucina', nome: 'Cucina e gusto', cerca: 'cucina pasticceria', re: /\b(cucin\w*|pasticc\w*|panificazion\w*|pane|pizz\w*|vino|vini|sommelier|degustazion\w*|birr\w*|biscott\w*|dolci|pasta fresca|lievitati)\b/i },
   { slug: 'lingue', nome: 'Lingue', cerca: 'inglese spagnolo lingua', re: /\b(ingles\w*|english|spagnol\w*|frances\w*|tedesc\w*|italiano per stranieri|lingu[ae]|arabo|cinese|giapponese|russo|portoghese|lis|esperanto|dialett\w*)\b/i },
-  { slug: 'digitale', nome: 'Computer e digitale', cerca: 'computer smartphone digitale', re: /\b(digital\w*|computer|informatic\w*|smartphone|tablet|coding|programmazion\w*|robotic\w*|excel|spid|intelligenza artificiale|stampa 3d|internet|podcast)\b/i },
+  { slug: 'digitale', nome: 'Computer e digitale', cerca: 'computer smartphone digitale', re: /\b(digital\w*|tecnologi\w*|computer|pc|coder\w*|scratch|informatic\w*|smartphone|tablet|coding|programmazion\w*|robotic\w*|excel|spid|intelligenza artificiale|stampa 3d|internet|podcast)\b/i },
   { slug: 'natura', nome: 'Natura e orto', cerca: 'orto giardinaggio potatura', re: /\b(ort[oi]|giardin\w*|potatur\w*|innest\w*|apicoltur\w*|api|erbe|erboris\w*|fungh\w*|botanic\w*|compost\w*|escursionis\w*|astronomi\w*|birdwatching|agricoltur\w*|agroforestry|natura)\b/i },
   { slug: 'sport', nome: 'Sport e giochi', cerca: 'scacchi difesa personale nordic walking', re: /\b(scacch\w*|burraco|giochi da tavolo|difesa personale|autodifesa|nuoto|acquagym|arrampicat\w*|tennis|padel|sci|vela|canoa|kayak|scherma|judo|karate|nordic walking|running|corsa|pattinaggio|arti marziali|tiro con l'arco|zumba|fitness)\b/i },
   { slug: 'cultura', nome: 'Cultura e crescita', cerca: 'università della terza età storia dell\'arte', re: /\b(storia|filosofi\w*|arte|psicolog\w*|universit\w*|genitor\w*|educazion\w*|primo soccorso|disostruzione|blsd?|volontari\w*|terza et\w*|archeologi\w*|scienz\w*|memoria|comunicazione)\b/i },

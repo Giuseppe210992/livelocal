@@ -179,6 +179,15 @@ lettura: for (const c of lette) {
 
   const url = c.fonte_url;
   if (!/^https?:\/\/\S+$/.test(url)) err.push('fonte_url non valido');
+  if (corso && /^(aula|villa|sede|sala|palestra|aule|online)$/i.test(c.luogo.trim())) err.push('luogo troppo generico');
+  // «Cogoleto» come luogo di un evento a Genova: è un altro comune, quindi quello scritto è sbagliato.
+  const altroComune = comune && comuniPerNome.get(`${norm(c.luogo)}|${(province.get(comune.provincia)?.sigla ?? '').toLowerCase()}`);
+  if (altroComune && altroComune !== comune) err.push('il luogo è un altro comune');
+  // «venerdì 19 gennaio» nella descrizione quando il 19 è martedì: il testo parla di un altro anno.
+  if (inizio) {
+    const m = c.descrizione.toLowerCase().match(new RegExp(`\\b(domenica|luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato) (\\d{1,2})[°º]? (${['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'][Number(inizio.slice(5, 7)) - 1]})`));
+    if (m && Number(m[2]) === Number(inizio.slice(8, 10)) && ['dom', 'lun', 'mar', 'mer', 'gio', 'ven', 'sab'][new Date(inizio.slice(0, 10) + 'T12:00:00Z').getUTCDay()] !== m[1].slice(0, 3)) err.push('il giorno della settimana nella descrizione non coincide con la data');
+  }
   if (profiloPersonale(url)) err.push('la fonte è il profilo Facebook di una persona');
   if (/^(piazza|teatro|chiesa|biblioteca|centro|sede|palestra|sala|parco|via)$/i.test(c.luogo.trim()) && (abitanti[comune?.codiceIstat] ?? 0) > 10000) err.push('luogo troppo generico per una città');
   if (escluse.has(url.replace(/\/$/, ''))) err.push('pagina esclusa (ricerca/pagine-escluse.json)');

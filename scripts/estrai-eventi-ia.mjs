@@ -1416,6 +1416,10 @@ async function lavora(fonteOriginale) {
     }
     let buoni = 0;
     const scivolate = dateScivolate(trovati.filter((e) => !/\.pdf$/i.test(String(e.fonte_url))), (u) => mappa.get(normUrl(u))); // i PDF hanno già controllaPdf
+    // Stessa descrizione (tolto il titolo) per corsi di pagine diverse: il modello ha copiato quella di un'altra scuola (29/12/2026). Non si sa di chi sia davvero, quindi si scartano tutti.
+    const corpo = (e) => norm(String(e.descrizione ?? '').replace(String(e.titolo ?? ''), '')).replace(/[^a-z0-9]+/g, ' ').trim();
+    const pagineDelCorpo = new Map();
+    for (const e of fonte.corsi ? trovati : []) { const k = corpo(e); if (k.length > 30) (pagineDelCorpo.get(k) ?? pagineDelCorpo.set(k, new Set()).get(k)).add(normUrl(String(e.fonte_url ?? ''))); }
     for (const e of trovati) {
       if (fonte.locale) { e.luogo = fonte.locale.nome; e.comune = fonte.locale.comune; e.provincia = fonte.locale.sigla; e.organizzatore = fonte.locale.nome; }
       // Prezzo e organizzatore solo se la pagina li scrive davvero (controllo a campione del 6/12/2026: «gratuito» dedotto e organizzatore preso da un'email).
@@ -1448,6 +1452,7 @@ async function lavora(fonteOriginale) {
         if (/^(finale \w+|evento (al|allo|alla|presso|spazio) .*|spettacolo teatrale|spettacoli (al|allo) .*|apertura straordinaria|cantata)$/i.test(ti)) motivi.push('titolo generico');
         if (/^(uno? |una |grande )?(spettacolo|concerto|evento|serata( pubblica)?|festa|mostra( visitabile)?|incontro|appuntamento|laboratorio|corso|musica( dal vivo)?|inaugurazione( mostra)?|concerto natalizio|proiezione|lettura)$/i.test(ti)) motivi.push('titolo generico');
       }
+      if ((pagineDelCorpo.get(corpo(e))?.size ?? 0) > 1) motivi.push('descrizione uguale a quella di un\'altra pagina');
       if (scivolate.has(e)) motivi.push('nella pagina quella data è di un altro evento');
       if (fonte.pdf && /\.pdf$/i.test(String(e.fonte_url)) && !motivi.length) motivi.push(...controllaPdf(e, mappa.get(normUrl(e.fonte_url)) ?? '', web.map((x) => x.testo).join('\n')));
       // Audit del 17/12/2026: un account Instagram abbinato per nome al locale sbagliato (La Birreria di Faenza finita a Forlì). Se il post scrive una sigla di provincia diversa da quella del locale, si scarta.
