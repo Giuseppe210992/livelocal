@@ -21,6 +21,7 @@ const vuoto = (v) => !v || /^(-|n\/?d|non indicat[oa]|nessun[oa]?)$/i.test(Strin
 const parole = (s, comune) => norm(s).split(' ').filter((w) => w.length > 1 && !GENERICI.has(w) && !norm(comune).split(' ').includes(w));
 const stesso = (a, b, comune) => { // stesso luogo: nome uguale, oppure stesse parole che lo distinguono
   if (norm(a) === norm(b)) return true;
+  if (/\bmuse[oi]\b/.test(norm(a)) !== /\bmuse[oi]\b/.test(norm(b)) && Math.min(parole(a, comune).length, parole(b, comune).length) < 2) return false; // «Duomo di Milano» non è «Museo del Duomo»
   const x = parole(a, comune), y = parole(b, comune);
   if (!x.length || !y.length) return false;
   const corto = x.length < y.length ? x : y, lungo = new Set(corto === x ? y : x);
@@ -28,7 +29,7 @@ const stesso = (a, b, comune) => { // stesso luogo: nome uguale, oppure stesse p
 };
 
 const FILE = 'src/data/luoghi-da-visitare.json';
-const grezzo = readFileSync(FILE, 'utf8'), archivio = JSON.parse(grezzo);
+const archivio = JSON.parse(readFileSync(FILE, 'utf8'));
 const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
 const sigla = new Map(territorio.province.map((p) => [p.codiceIstat, p.sigla.toLowerCase()]));
 const comuni = new Map(territorio.comuni.map((c) => [`${norm(c.nome)}|${sigla.get(c.provincia)}`, c]));
@@ -78,4 +79,8 @@ for (const f of file) for (const blocco of readFileSync(f, 'utf8').replace(/\r/g
 }
 if (scarti.length) console.log(scarti.join('\n'));
 console.log(`${ok} luoghi nuovi, ${agg} aggiornati, ${scarti.length} saltati${prova ? ' (prova: niente scritto)' : ''}.`);
-if (!prova && (ok || agg)) writeFileSync(FILE, JSON.stringify(archivio, null, /^\{\n (?! )/.test(grezzo) ? 1 : /^\{\n  /.test(grezzo) ? 2 : 0) + (grezzo.endsWith('\n') ? '\n' : ''));
+// Stesso formato del robot dei luoghi (una scheda per riga): le modifiche restano leggibili.
+if (!prova && (ok || agg)) {
+  const lista = [...archivio.luoghi].sort((a, b) => a.slug.localeCompare(b.slug));
+  writeFileSync(FILE, `{"_nota":${JSON.stringify(archivio._nota ?? '')},"luoghi":[\n${lista.map((l) => JSON.stringify(l)).join(',\n')}\n]}\n`);
+}

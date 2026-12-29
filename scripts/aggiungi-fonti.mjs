@@ -17,7 +17,7 @@ for (const f of args.filter((a) => !a.startsWith('--'))) for (const riga of read
   if (escluse.has(k)) { scarti.push(`esclusa: ${url}`); continue; }
   if (note.has(k)) { scarti.push(`già presente: ${url}`); continue; }
   note.add(k); ok++;
-  dati.fonti.push({ url, nome: nome.slice(0, 80), tipo: /ufficiale/i.test(tipo ?? '') ? 'ufficiale' : 'organizzatore', dettagli: /dettagli\s*=\s*s[iì]/.test(opz), ...(/pdf\s*=\s*s[iì]/.test(opz) ? { pdf: true } : {}) });
+  dati.fonti.push({ url, nome: nome.slice(0, 80), tipo: ['ufficiale', 'organizzatore', 'stampa', 'aggregatore'].find((t) => new RegExp(t, 'i').test(tipo ?? '')) ?? 'organizzatore', dettagli: /dettagli\s*=\s*s[iì]/.test(opz), ...(/pdf\s*=\s*s[iì]/.test(opz) ? { pdf: true } : {}) });
 }
 if (scarti.length) console.log(scarti.map((s) => '  ' + s).join('\n'));
 console.log(`${ok} fonti nuove, ${scarti.length} saltate, in tutto ${dati.fonti.length}${prova ? ' (prova: niente scritto)' : ''}.`);
