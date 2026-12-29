@@ -852500,5 +852500,336 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "abitario-bologna-29-12",
+    "titolo": "Abitario",
+    "categoria": "teatro",
+    "inizio": "2026-12-29",
+    "fine": null,
+    "luogo": "Padiglione Esprit Nouveau",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Nuova creazione site-specific curata da Teatrino Giullare. L'evento si inserisce nel contesto del progetto Fatale fatato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatrino Giullare",
+    "fonti": [
+      {
+        "nome": "Calendario del Comune di Bologna (culturabologna.it)",
+        "tipo": "ufficiale",
+        "url": "https://www.culturabologna.it/agenda",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "enzo-avitabile-peppe-servillo-duet-napoli",
+    "titolo": "Enzo Avitabile & Peppe Servillo Duet",
+    "categoria": "concerto",
+    "inizio": "2027-03-19",
+    "fine": null,
+    "luogo": "Teatro Trianon Viviani, Napoli",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Il duo Enzo Avitabile e Peppe Servillo si esibirà in concerto al Teatro Trianon Viviani di Napoli il 19 marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Trianon Viviani",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrotrianon.org/programmazione",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "insieme-a-natale-2026-iniziative-in-biblioteca-e-nei-punti-biblio-monza",
+    "titolo": "Insieme a Natale 2026 - Iniziative in Biblioteca e nei Punti Biblio",
+    "categoria": "concerto",
+    "inizio": "2026-12-01",
+    "fine": "2026-12-30",
+    "luogo": "Biblioteca e Punti Biblio",
+    "indirizzo": "Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Un Natale da leggere. Festival con iniziative in biblioteca e nei punti biblio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "modi-di-dire-donna-monza-05-12",
+    "titolo": "Modi di dire Donna",
+    "categoria": "mostra",
+    "inizio": "2026-12-05",
+    "fine": "2027-03-14",
+    "luogo": "Spazio Modi di dire Donna",
+    "indirizzo": "Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra sul femminile tra linguaggio e immagini. Esplorazione del femminile.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gran-concerto-di-capodanno-note-senza-confini-novi-ligure",
+    "titolo": "Gran Concerto di Capodanno – Note senza confini",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T21:00",
+    "fine": "2027-01-01T23:00",
+    "luogo": "Teatro Romualdo Marenco",
+    "indirizzo": "Via Nicolò Girardengo, 48, 15067 Novi Ligure AL",
+    "cap": null,
+    "comune": "006114",
+    "frazione": null,
+    "lat": 44.76516,
+    "lon": 8.79525,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Capodanno con l'Orchestra Classica di Alessandria diretta da Sol Chin e la violinista Maristella Patuzzi. Il programma, intitolato «Note senza confini», è aperto a tutto il pubblico.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 35
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Novi Ligure",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noviligure.al.it/it/eventi/orchestra-classica-di-alessandria-il-cinema-italiano-2512729-2521489",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-sotto-l-albero-eventi-gratuiti-in-cavea-roma-29-12",
+    "titolo": "Natale sotto l’Albero – Eventi gratuiti in cavea",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T19:00",
+    "fine": null,
+    "luogo": "Cavea",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gratuito di P-Funking Band nel quadro della rassegna Natale sotto l’Albero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "roma-gospel-festival-2026-roma-30-12",
+    "titolo": "Roma Gospel Festival 2026",
+    "categoria": "concerto",
+    "inizio": "2026-12-30T20:00",
+    "fine": null,
+    "luogo": "Sala Sinopoli",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Roma Gospel Festival 2026 con Emmanuel Pi Djob Feelin’s 9.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Musica per Roma",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ancona-che-brilla-2026-ancona-04-01",
+    "titolo": "Ancona Che Brilla 2026",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-04T10:00",
+    "fine": null,
+    "luogo": "Ancona",
+    "indirizzo": "Ancona",
+    "cap": null,
+    "comune": "042002",
+    "frazione": null,
+    "lat": 43.57276,
+    "lon": 13.49201,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia di Ancona Che Brilla 2026 a Ancona. Ancona, Ancona: 4 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ancona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ancona.it/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-ad-agliana-2026-concerto-corpo-musicale-unisono-agliana",
+    "titolo": "Natale ad Agliana 2026 – Concerto Corpo Musicale Unisono",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T21:00",
+    "fine": "2027-01-05T22:30",
+    "luogo": "Teatro Il Moderno",
+    "indirizzo": "Agliana",
+    "cap": null,
+    "comune": "047002",
+    "frazione": null,
+    "lat": 43.89586,
+    "lon": 11.00087,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Corpo Musicale Unisono con la partecipazione degli alunni della Scuola Don Milani di Spedalino. Un evento musicale che conclude le festività natalizie ad Agliana con un programma classico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitpistoia.eu/evento/natale-ad-agliana-2026",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-ad-agliana-2026-arrivo-della-befana-agliana",
+    "titolo": "Natale ad Agliana 2026 – Arrivo della Befana",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T15:00",
+    "fine": "2027-01-06T17:00",
+    "luogo": "Piazzetta della Misericordia",
+    "indirizzo": "Agliana",
+    "cap": null,
+    "comune": "047002",
+    "frazione": null,
+    "lat": 43.89586,
+    "lon": 11.00087,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro con la Befana presso la sede della Misericordia, dove i bambini potranno incontrare la simpatica vecchietta e ricevere dolci. Un evento tradizionale che conclude le festività natalizie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Misericordia di Agliana",
+    "fonti": [
+      {
+        "nome": "Visit Pistoia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitpistoia.eu/evento/natale-ad-agliana-2026",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
