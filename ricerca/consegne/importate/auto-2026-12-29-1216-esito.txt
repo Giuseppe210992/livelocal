@@ -1,0 +1,29 @@
+Consegna auto-2026-12-29-1216.txt: 28 eventi letti, 12 validi, 16 scartati.
+  ok   2027-02-11 organ Lingotto Musica OFF
+  ok   2027-02-18 organ Lingotto Musica OFF
+  ok   2027-02-25 organ Lingotto Musica OFF
+  ok   2027-01-21 organ Cinelandia – La terra dove circolano le idee
+  ok   2026-12-29 organ Archeojazz con Boomerang Orkestra
+  ok   2026-12-29 organ Visita al Cantiere dell'Insula Occidentalis
+  ok   2027-01-05 organ Visita al Cantiere dell'Insula Occidentalis
+  ok   2027-01-12 organ Visita al Cantiere dell'Insula Occidentalis
+  ok   2027-01-06 organ Laboratorio creativo per bambini
+  ok   2027-01-06 organ Parata delle Befane su bici strane
+  ok   2026-12-29 organ Concerto di Natale del SanteMo Group
+  ok   2026-12-31 organ Festa di Capodanno 2027
+  KO   Presepe artigianale della Pieve di Sant’Andrea a Doccia → comune non trovato: Doccia (FI)
+  KO   Presepe vivente → comune non trovato: Santa Brigida (FI); doppione di un evento già presente (stesso titolo e data)
+  KO   Aperitivo in Giallo → già finito
+  KO   Babbo Run → fine non valida: 2026-12-19 17:00 (approssimativo); già finito
+  KO   APE IN ROSA → categoria non valida: aperitivo; già finito
+  KO   Mercato di Natale in Piazza → già finito
+  KO   PertyXmas → già finito
+  KO   Accensione Luci di Natale → già finito
+  KO   Natale all’ombra della Torre → già finito
+  KO   Concerto di raccoglimento e solidarietà → descrizione con parole attaccate (testo rovinato)
+  KO   Santa’s Christmas Parade → fine non valida: 2026-12-29 16:00 (inizio parata); doppione di un evento già presente (stesso titolo e data); doppione di «Santa's Christmas Parade» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Santa’s Christmas Parade - Grande Elfo e Cigni Luminosi → fine non valida: 2026-12-29 (parata continua); doppione di «Santa's Christmas Parade» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Speranza e presagio. Luca Antonio Busati in mostra → doppione di un evento già presente (stesso titolo e data); doppione di «Speranza e presagio. Luca Antonio Busati in mostra» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   -3 al Capodanno IN GRANDE di Sestri Levante → doppione di «Capodanno a Sestri Levante» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Gran Concerto di Capodanno → doppione di un evento già presente (stesso titolo e data); doppione di «Gran Concerto di Capodanno al Teatro Carlo Felice» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Il lago dei cigni → doppione di un evento già presente (stesso titolo e data); doppione di ««Il lago dei cigni» al Teatro Carlo Felice (8-10 gennaio)» (stesso comune, giorno e luogo, titolo molto simile)
