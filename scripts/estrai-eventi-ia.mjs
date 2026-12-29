@@ -880,14 +880,16 @@ async function preparaCorsi(quanti) {
   }
   // 2) Per città: prima quelle scelte, poi le altre a rotazione dalla più grande. Ogni città ogni 14 giorni (7 quelle scelte).
   const scelte = new Set(existsSync('src/data/citta-scelte.json') ? JSON.parse(readFileSync('src/data/citta-scelte.json', 'utf8')).citta.map((c) => c.codice) : []);
+  // Paesi vicini al Golfo da cercare a fondo SOLO per i corsi (Castelforte, Fondi, Itri): non stanno in citta-scelte.json, che decide anche che cosa si propone a Google.
+  const vicini = new Set(['059004', '059007', '059010']);
   const solo = opz('--solo') ? new Set(opz('--solo').split(',')) : null;
-  const coda = territorio.comuni.filter((c) => solo ? solo.has(c.codiceIstat) : ((abitanti[c.codiceIstat] ?? 0) >= 10000 || scelte.has(c.codiceIstat)) && giorniDa(st.comuni[c.codiceIstat]) >= (scelte.has(c.codiceIstat) ? 7 : 14))
-    .sort((a, b) => Number(scelte.has(b.codiceIstat)) - Number(scelte.has(a.codiceIstat)) || Number(!!st.comuni[a.codiceIstat]) - Number(!!st.comuni[b.codiceIstat]) || (abitanti[b.codiceIstat] ?? 0) - (abitanti[a.codiceIstat] ?? 0)).slice(0, quanti);
+  const coda = territorio.comuni.filter((c) => solo ? solo.has(c.codiceIstat) : ((abitanti[c.codiceIstat] ?? 0) >= 10000 || scelte.has(c.codiceIstat) || vicini.has(c.codiceIstat)) && giorniDa(st.comuni[c.codiceIstat]) >= (scelte.has(c.codiceIstat) || vicini.has(c.codiceIstat) ? 7 : 14))
+    .sort((a, b) => Number(scelte.has(b.codiceIstat) || vicini.has(b.codiceIstat)) - Number(scelte.has(a.codiceIstat) || vicini.has(a.codiceIstat)) || Number(!!st.comuni[a.codiceIstat]) - Number(!!st.comuni[b.codiceIstat]) || (abitanti[b.codiceIstat] ?? 0) - (abitanti[a.codiceIstat] ?? 0)).slice(0, quanti);
   for (const c of coda) {
     if (fermo || fatte >= MAX) break;
     const sigla = siglaDi.get(c.provincia) ?? '';
     // Nei paesi scelti (Golfo) i corsi sono quasi tutti di associazioni e durano la stagione intera: una domanda per tema, con l'anno, anche sulle frazioni («Scauri»).
-    const paese = scelte.has(c.codiceIstat) && (abitanti[c.codiceIstat] ?? 0) < 60000, posti = [c.nome, ...(paese ? (frazioni[c.codiceIstat] ?? []).slice(0, 2) : [])];
+    const paese = (scelte.has(c.codiceIstat) && (abitanti[c.codiceIstat] ?? 0) < 60000) || vicini.has(c.codiceIstat), posti = [c.nome, ...(paese ? (frazioni[c.codiceIstat] ?? []).slice(0, 2) : [])];
     const perTema = paese ? TEMI_CORSI.flatMap((t, i) => [[`${posti[i % posti.length]} corso ${t.cerca} ${stagione}`, { giorni: 150 }], ...(i % 3 === 0 ? [[`${posti.join(' ')} ${sigla} corsi ${t.cerca} ${stagione} associazione orari`, { domini: '' }]] : [])]) : [];
     const pagine = new Map(), nomi = posti.map(norm), MAX_APERTE = paese ? 14 : 6;
     let aperte = 0;

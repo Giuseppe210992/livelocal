@@ -16,7 +16,7 @@ Scritto il 29/12/2026 (richiesta di Giuseppe: «una sezione a parte con corsi gr
 ## Da dove arrivano
 
 1. **Dagli stessi giri degli eventi** (Comuni, Instagram degli enti, dati aperti, portali): se una pagina annuncia un corso, `scripts/importa-consegna.mjs` lo mette nell'elenco dei corsi. Prima veniva scartato.
-2. **Dalla ricerca dedicata** `estrai-corsi.yml`, una volta al giorno (`ORE_CORSI`): per tema in tutta Italia e per 40 città a giro (`COMUNI_CORSI_PER_GIRO`), dai 10.000 abitanti in su, ogni 14 giorni (7 per le città scelte). Nei paesi scelti del Golfo fa una domanda per ogni tema, con la stagione, anche su Scauri e Marina di Minturno. Cerca con TinyFish (gratuito, segreto `TINYFISH_API_KEY`), legge con FreeLLMAPI. Apre le pagine solo se il loro robots.txt lo consente; Facebook e Instagram non si aprono mai.
+2. **Dalla ricerca dedicata** `estrai-corsi.yml`, una volta al giorno (`ORE_CORSI`): per tema in tutta Italia e per 40 città a giro (`COMUNI_CORSI_PER_GIRO`), dai 10.000 abitanti in su, ogni 14 giorni (7 per le città scelte). Nei paesi scelti del Golfo fa una domanda per ogni tema, con la stagione, anche su Scauri e Marina di Minturno. Dal 30/12 lo stesso vale per Itri, Fondi e Castelforte (elenco `vicini` nello script: non stanno in `citta-scelte.json`, che decide anche che cosa si propone a Google). Cerca con TinyFish (gratuito, segreto `TINYFISH_API_KEY`), legge con FreeLLMAPI. Apre le pagine solo se il loro robots.txt lo consente; Facebook e Instagram non si aprono mai.
 
 Le regole che riconoscono un corso e il suo tema sono in `src/lib/regole-corsi.mjs`, usate sia dal sito sia dalla raccolta.
 
