@@ -1,0 +1,11 @@
+Consegna auto-2026-12-29-2152.txt: 10 eventi letti, 1 validi, 9 scartati.
+  ok   2026-12-31 organ Capodanno a Rivalta
+  KO   Concerto di Capodanno 2027 → doppione di un evento già presente (stesso titolo e data)
+  KO   Capodanno 2027 → doppione di un evento già presente (stesso titolo e data)
+  KO   Concerto di Natale → già finito; doppione di un evento già presente (stesso titolo e data); doppione di «Concerto di Natale del Gruppo Corale Schola Cantorum» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Accendiamo la Stella di Rocca di Papa → già finito
+  KO   Giornata dell'Unità Nazionale e delle Forze Armate → già finito; doppione di un evento già presente (stesso titolo e data)
+  KO   Spettacolo teatrale Barbablù 2.0 → già finito
+  KO   San Silvestro in piazza Garibaldi → comune non trovato: Castellana Grotte (TA)
+  KO   I Migliori Anni – Festa dell'Anziano → comune non trovato: Castellana Grotte (TA)
+  KO   Bibliotombola → comune non trovato: Castellana Grotte (TA)
