@@ -858059,5 +858059,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-29",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luci-d-inverno-2026-calenzano-29-12",
+    "titolo": "Luci d'Inverno 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-29",
+    "fine": "2027-01-06",
+    "luogo": "CiviCa",
+    "indirizzo": "Piazza Vittorio Veneto 12",
+    "cap": null,
+    "comune": "048005",
+    "frazione": null,
+    "lat": 43.90118,
+    "lon": 11.19418,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival di Natale con spettacoli, concerti e attività per bambini. Dal 29 dicembre 2026 al 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Calenzano",
+    "fonti": [
+      {
+        "nome": "Comune di Calenzano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calenzano.fi.it/it/events",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "domenica-in-scena-2027-caravaggio",
+    "titolo": "Domenica in scena 2027",
+    "categoria": "teatro",
+    "inizio": "2027-01-10",
+    "fine": "2027-03-14",
+    "luogo": "Caravaggio",
+    "indirizzo": "Caravaggio",
+    "cap": null,
+    "comune": "016053",
+    "frazione": null,
+    "lat": 45.49218,
+    "lon": 9.65342,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione culturale con spettacoli teatrali per bambini e famiglie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Caravaggio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.caravaggio.bg.it/it/eventi",
+        "consultata": "2026-12-29"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-29",
+    "inseritoDa": "consegna"
   }
 ]
