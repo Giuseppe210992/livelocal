@@ -2,7 +2,7 @@
  "_nota": "Generato da scripts/estrai-eventi-ia.mjs: ultimo giro per ogni fonte.",
  "fonti": {
   "https://www.comune.peschieraborromeo.mi.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 9,
    "esito": "invariata",
    "falliti": 0,
@@ -10,7 +10,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.piacenza.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 8,
    "esito": "invariata",
    "falliti": 0,
@@ -18,7 +18,7 @@
    "letta": "2026-12-29"
   },
   "https://visitpiacenza.it/events/natale-a-piacenza/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 2,
    "esito": "invariata",
    "falliti": 0,
@@ -32,23 +32,23 @@
    "falliti": 6
   },
   "https://www.culturabologna.it/agenda": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "invariata",
+   "ultima": "2026-12-30",
+   "eventi": 14,
+   "esito": "ok: 15 proposti, 14 superano il controllo",
    "falliti": 0,
-   "hash": "692d518379039113",
-   "letta": "2026-12-29"
+   "hash": "16cc63be64de2357",
+   "letta": "2026-12-30"
   },
   "https://www.comune.pianodisorrento.na.it/": {
-   "ultima": "2026-12-29",
-   "eventi": 3,
-   "esito": "invariata",
+   "ultima": "2026-12-30",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "f3aef7e5455bda22",
-   "letta": "2026-12-29"
+   "hash": "b912db7fb2b694c0",
+   "letta": "2026-12-30"
   },
   "https://teatrostabile.umbria.it/calendario": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -62,7 +62,7 @@
    "falliti": 6
   },
   "https://www.teatrotrianon.org/programmazione": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 13,
    "esito": "invariata",
    "falliti": 0,
@@ -88,7 +88,7 @@
    "falliti": 6
   },
   "https://www.teatrosancarlo.it/spettacoli": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -102,7 +102,7 @@
    "falliti": 6
   },
   "https://www.comune.monza.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -116,7 +116,7 @@
    "falliti": 6
   },
   "https://teatripiacenza.it/calendario/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 14,
    "esito": "invariata",
    "falliti": 0,
@@ -130,7 +130,7 @@
    "falliti": 6
   },
   "https://acqualagna.com/programma": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -144,7 +144,7 @@
    "falliti": 6
   },
   "https://teatrogrande.it/it/calendario": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 23,
    "esito": "invariata",
    "falliti": 0,
@@ -152,9 +152,9 @@
    "letta": "2026-12-29"
   },
   "https://www.cuneocultura.it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "15e0ef8c7afac713",
    "letta": "2026-12-29"
@@ -166,7 +166,7 @@
    "falliti": 6
   },
   "https://www.comune.montecchio-maggiore.vi.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 2,
    "esito": "invariata",
    "falliti": 0,
@@ -174,7 +174,7 @@
    "letta": "2026-12-29"
   },
   "https://www.fierasanmartinochieri.it/programma": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 12,
    "esito": "invariata",
    "falliti": 0,
@@ -182,7 +182,7 @@
    "letta": "2026-12-29"
   },
   "https://romajazzfestival.it/programma": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -190,7 +190,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.noviligure.al.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -204,7 +204,7 @@
    "falliti": 6
   },
   "https://teatromanzoniroma.it/programma": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 2,
    "esito": "invariata",
    "falliti": 0,
@@ -212,7 +212,7 @@
    "letta": "2026-12-29"
   },
   "https://www.teatropetrolini.it/spettacoli": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -220,15 +220,15 @@
    "letta": "2026-12-29"
   },
   "https://www.fondazionepetruzzelli.it/category/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "d8f584e91d892e4a",
    "letta": "2026-12-29"
   },
   "https://www.comune.giussano.mb.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 13,
    "esito": "invariata",
    "falliti": 0,
@@ -236,7 +236,7 @@
    "letta": "2026-12-29"
   },
   "https://romaeuropa.net/programma": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -250,7 +250,7 @@
    "falliti": 6
   },
   "https://www.teatrolafenice.it/en/whats-on": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -258,9 +258,9 @@
    "letta": "2026-12-29"
   },
   "https://comune.gorgonzola.mi.it/vivere-il-comune/evento": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "bed19986f29abe3a",
    "letta": "2026-12-29"
@@ -272,7 +272,7 @@
    "falliti": 6
   },
   "https://www.auditorium.com/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 23,
    "esito": "invariata",
    "falliti": 0,
@@ -286,7 +286,7 @@
    "falliti": 3
   },
   "https://novara.circololettori.it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 9,
    "esito": "invariata",
    "falliti": 0,
@@ -294,7 +294,7 @@
    "letta": "2026-12-29"
   },
   "https://www.turismo.comunecervia.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 10,
    "esito": "invariata",
    "falliti": 0,
@@ -302,7 +302,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.martinengo.bg.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 4,
    "esito": "invariata",
    "falliti": 0,
@@ -316,7 +316,7 @@
    "falliti": 6
   },
   "https://comune.cesate.mi.it/vivere-il-comune/evento": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -324,7 +324,7 @@
    "letta": "2026-12-29"
   },
   "https://www.auditoriumalbignasego.it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -332,7 +332,7 @@
    "letta": "2026-12-29"
   },
   "https://www.liricocagliari.it/evento": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -340,7 +340,7 @@
    "letta": "2026-12-29"
   },
   "https://www.teatroguglielmi.it/spettacoli": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 15,
    "esito": "invariata",
    "falliti": 0,
@@ -366,15 +366,15 @@
    "falliti": 6
   },
   "https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "invariata",
+   "ultima": "2026-12-30",
+   "eventi": 1,
+   "esito": "ok: 3 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "0d8c176ee81a29e8",
-   "letta": "2026-12-29"
+   "hash": "265b43902d9157d0",
+   "letta": "2026-12-30"
   },
   "https://www.comune.capannori.lu.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 1,
    "esito": "invariata",
    "falliti": 0,
@@ -382,7 +382,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.ancona.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 5,
    "esito": "invariata",
    "falliti": 0,
@@ -402,7 +402,7 @@
    "falliti": 6
   },
   "https://www.comune.cento.fe.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 1,
    "esito": "invariata",
    "falliti": 0,
@@ -410,15 +410,15 @@
    "letta": "2026-12-29"
   },
   "https://www.prolococolleferro.it/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "5ec9e795070ce12c",
-   "letta": "2026-12-29"
+   "hash": "419dd6071954c974",
+   "letta": "2026-12-30"
   },
   "https://www.teatrosociale.it/spettacoli": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -432,7 +432,7 @@
    "falliti": 3
   },
   "https://www.comune.melzo.mi.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 3,
    "esito": "invariata",
    "falliti": 0,
@@ -446,7 +446,7 @@
    "falliti": 4
   },
   "https://www.goldoniteatro.it/spettacoli": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -454,7 +454,7 @@
    "letta": "2026-12-29"
   },
   "https://visitcittasantangelo.it/evento": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 3,
    "esito": "invariata",
    "falliti": 0,
@@ -468,20 +468,20 @@
    "falliti": 6
   },
   "https://www.bruneck.com/it/scoprire/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 6,
-   "esito": "ok: 12 proposti, 6 superano il controllo",
+   "ultima": "2026-12-30",
+   "eventi": 3,
+   "esito": "ok: 6 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "c9ee5988f506efd0",
-   "letta": "2026-12-29"
+   "hash": "a725e4da18ccbdb1",
+   "letta": "2026-12-30"
   },
   "https://www.visitpistoia.eu/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 6,
-   "esito": "invariata",
+   "ultima": "2026-12-30",
+   "eventi": 14,
+   "esito": "ok: 15 proposti, 14 superano il controllo",
    "falliti": 0,
-   "hash": "8e426e83128a78e1",
-   "letta": "2026-12-29"
+   "hash": "801d1fcb99516489",
+   "letta": "2026-12-30"
   },
   "https://www.comune.badiapolesine.ro.it/eventi": {
    "ultima": "2026-12-21",
@@ -490,7 +490,7 @@
    "falliti": 4
   },
   "https://www.comune.albino.bg.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 1,
    "esito": "invariata",
    "falliti": 0,
@@ -498,7 +498,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.asola.mn.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 1,
    "esito": "invariata",
    "falliti": 0,
@@ -512,7 +512,7 @@
    "falliti": 6
   },
   "https://www.comune.erba.co.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 6,
    "esito": "invariata",
    "falliti": 0,
@@ -520,7 +520,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.gerenzano.va.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 1,
    "esito": "invariata",
    "falliti": 0,
@@ -528,7 +528,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.calenzano.fi.it/it/events": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -536,7 +536,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -550,15 +550,15 @@
    "falliti": 3
   },
   "https://www.comune.pesaro.pu.it/novita-in-comune/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 9,
-   "esito": "invariata",
+   "ultima": "2026-12-30",
+   "eventi": 6,
+   "esito": "ok: 10 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "baa20424264382d1",
-   "letta": "2026-12-29"
+   "hash": "7e7ca5331335dda1",
+   "letta": "2026-12-30"
   },
   "https://www.comune.cassanodadda.mi.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 1,
    "esito": "invariata",
    "falliti": 0,
@@ -566,15 +566,15 @@
    "letta": "2026-12-29"
   },
   "https://saisonculturellevda.it/spettacoli": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 2,
-   "esito": "invariata",
+   "esito": "ok: 4 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "78889828a13e2223",
-   "letta": "2026-12-29"
+   "hash": "41ae33bab4c5be5f",
+   "letta": "2026-12-30"
   },
   "https://www.teatroalfieriasti.it/events": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -588,7 +588,7 @@
    "falliti": 6
   },
   "https://www.visitbertinoro.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 5,
    "esito": "invariata",
    "falliti": 0,
@@ -596,7 +596,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.adro.bs.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -604,7 +604,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.caravaggio.bg.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -618,7 +618,7 @@
    "falliti": 6
   },
   "https://teatrobiondo.it/calendario": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 8,
    "esito": "invariata",
    "falliti": 0,
@@ -626,7 +626,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.bernareggio.mb.it/it/events": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 4,
    "esito": "invariata",
    "falliti": 0,
@@ -634,7 +634,7 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.chieri.to.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 16,
    "esito": "invariata",
    "falliti": 0,
@@ -660,7 +660,7 @@
    "falliti": 3
   },
   "https://www.comune.castellarano.re.it/it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
