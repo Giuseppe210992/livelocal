@@ -8032,5 +8032,705 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-informatica-per-over-65-san-giovanni-teatino",
+    "titolo": "Corso di informatica per over 65",
+    "tema": "digitale",
+    "inizio": "2027-01-12",
+    "fine": null,
+    "luogo": "Arci Papacqua",
+    "indirizzo": "San Giovanni Teatino",
+    "comune": "069081",
+    "descrizione": "Corso di informatica per over 65 dedicato all'uso dello smartphone. Otto lezioni gratuite per gli over 60.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Arci Papacqua",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi: Computer e digitale (1)",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhdUlCkRjhD",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "circoli-di-conversazione-in-lingua-terni",
+    "titolo": "Circoli di conversazione in lingua",
+    "tema": "lingue",
+    "inizio": "2026-09-01",
+    "fine": null,
+    "luogo": "Cine-fonoteca",
+    "indirizzo": "Terni",
+    "comune": "055032",
+    "descrizione": "Incontri mensili di conversazione in lingua per esercitare l'inglese, il francese e il tedesco. Aperto a tutti, non è un corso di lingua formale. Le lezioni si tengono in sala Cine-fonoteca a Terni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": "2026/2027",
+    "quando": null,
+    "organizzatore": "Biblioteca Comunale di Terni",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Terni",
+        "tipo": "aggregatore",
+        "url": "https://bct.comune.terni.it/",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-da-sommelier-terni",
+    "titolo": "Corso da Sommelier",
+    "tema": "cucina",
+    "inizio": "2027-03-09T20:30",
+    "fine": null,
+    "luogo": "Hotel Garden",
+    "indirizzo": "Viale Bramante 4, 05100 Terni",
+    "comune": "055032",
+    "descrizione": "Corso di sommelier per principianti e appassionati. Le lezioni si svolgono in aula del Hotel Garden a Terni, dalle 20:30 alle 22:30. Il corso prevede 11 incontri con degustazioni guidate e teoria del vino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Assosommelier",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Terni",
+        "tipo": "aggregatore",
+        "url": "https://www.instagram.com/p/DhFc97aiEla",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "letture-vagabonde-per-bambini-0-6-anni-minturno",
+    "titolo": "Letture Vagabonde per bambini 0-6 anni",
+    "tema": "scrittura",
+    "inizio": "2027-09-29T17:00",
+    "fine": null,
+    "luogo": "Giardini Biblioteca comunale L. Raus",
+    "indirizzo": "Minturno",
+    "comune": "059014",
+    "descrizione": "Incontro di lettura per bambini dai 0 ai 6 anni, organizzato dai volontari di Nati per Leggere. L'appuntamento si terrà il 29 settembre alle 17 nei giardini della Biblioteca comunale L. Raus di Minturno. L'iniziativa mira a promuovere la lettura fin dalla prima infanzia, coinvolgendo famiglie e bambini in un contesto ludico e creativo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Comune di Minturno (promozione), Nati per Leggere (organizzazione)",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Minturno",
+        "tipo": "aggregatore",
+        "url": "https://telegolfo.com/minturno-letture-vagabonde-appuntamenti-estivi-per-bambini",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "letture-vagabonde-per-bambini-3-6-anni-minturno",
+    "titolo": "Letture Vagabonde per bambini 3-6 anni",
+    "tema": "scrittura",
+    "inizio": "2027-07-31T18:00",
+    "fine": null,
+    "luogo": "Libreria Rallegramente",
+    "indirizzo": "Scauri",
+    "comune": "059014",
+    "descrizione": "Incontro di lettura per bambini dai 3 ai 6 anni, organizzato dai volontari di Nati per Leggere. L'appuntamento si terrà il 31 luglio alle 18 presso la Libreria Rallegramente di Scauri. L'iniziativa si inserisce nel progetto di promozione della lettura per l'infanzia, con l'obiettivo di coinvolgere famiglie e bambini in un contesto ludico e creativo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Comune di Minturno (promozione), Nati per Leggere (organizzazione)",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Minturno",
+        "tipo": "aggregatore",
+        "url": "https://telegolfo.com/minturno-letture-vagabonde-appuntamenti-estivi-per-bambini",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-yoga-vinyasa-piacenza",
+    "titolo": "Corso di Yoga Vinyasa",
+    "tema": "benessere",
+    "inizio": "2027-02-01",
+    "fine": null,
+    "luogo": "Casa Atma",
+    "indirizzo": "Stradone Farnese 14",
+    "comune": "033032",
+    "descrizione": "Corso di Yoga Vinyasa per tutti i livelli. Lezioni ogni lunedì, mercoledì e venerdì alle 8:45, 13:00 e 17:30. Un yoga dinamico che unisce movimento, respiro e consapevolezza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Piacenza",
+        "tipo": "aggregatore",
+        "url": "https://malokahealing.com/",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-budokon-yoga-piacenza",
+    "titolo": "Corso di Budokon Yoga",
+    "tema": "benessere",
+    "inizio": "2027-02-01",
+    "fine": null,
+    "luogo": "Casa Atma",
+    "indirizzo": "Stradone Farnese 14",
+    "comune": "033032",
+    "descrizione": "Corso di Budokon Yoga per tutti i livelli. Lezioni ogni giovedì alle 19:00 e ogni sabato alle 10:00. Un yoga dinamico che unisce movimento, respiro e consapevolezza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Piacenza",
+        "tipo": "aggregatore",
+        "url": "https://malokahealing.com/",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-pranic-healing-piacenza",
+    "titolo": "Corso di Pranic Healing",
+    "tema": "altro",
+    "inizio": "2027-02-01",
+    "fine": null,
+    "luogo": "Casa Atma",
+    "indirizzo": "Stradone Farnese 14",
+    "comune": "033032",
+    "descrizione": "Sessioni di Pranic Healing per trattamento energetico avanzato con il prana. Include aromaterapia pranica, cristallo-terapia e pranic feng shui. Lezioni ogni lunedì, martedì, mercoledì e venerdì.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Piacenza",
+        "tipo": "aggregatore",
+        "url": "https://malokahealing.com/",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-coaching-piacenza",
+    "titolo": "Corso di Coaching",
+    "tema": "altro",
+    "inizio": "2027-02-01",
+    "fine": null,
+    "luogo": "Casa Atma",
+    "indirizzo": "Stradone Farnese 14",
+    "comune": "033032",
+    "descrizione": "Corso di Coaching di vita, leadership, spirituale e sistemico. Accompagnamento nella crescita personale e nella connessione con il proprio Sé. Lezioni ogni lunedì, martedì, mercoledì e venerdì.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Piacenza",
+        "tipo": "aggregatore",
+        "url": "https://malokahealing.com/",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-meditazione-piacenza",
+    "titolo": "Corso di Meditazione",
+    "tema": "benessere",
+    "inizio": "2027-02-01",
+    "fine": null,
+    "luogo": "Casa Atma",
+    "indirizzo": "Stradone Farnese 14",
+    "comune": "033032",
+    "descrizione": "Corso di Meditazione ogni giovedì alle 20:00. Incontri AIPH. Da febbraio 2027, nella nuova sede, apre il corso di Meditazione dei Cuori Gemelli per i tesserati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Piacenza",
+        "tipo": "aggregatore",
+        "url": "https://malokahealing.com/",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-asana-lab-piacenza",
+    "titolo": "Corso di Asana Lab",
+    "tema": "benessere",
+    "inizio": "2027-02-01",
+    "fine": null,
+    "luogo": "Casa Atma",
+    "indirizzo": "Stradone Farnese 14",
+    "comune": "033032",
+    "descrizione": "Corso di Asana Lab ogni martedì alle 19:00. Lezioni per tutti i livelli. Un yoga dinamico che unisce movimento, respiro e consapevolezza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Piacenza",
+        "tipo": "aggregatore",
+        "url": "https://malokahealing.com/",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-volontariato-croce-bianca-piacenza-piacenza",
+    "titolo": "Corso di volontariato Croce Bianca Piacenza",
+    "tema": "cultura",
+    "inizio": "2027-01-18T20:30",
+    "fine": null,
+    "luogo": "Croce Bianca Piacenza",
+    "indirizzo": "Piacenza",
+    "comune": "033032",
+    "descrizione": "Corso gratuito per diventare volontari della Croce Bianca Piacenza. Il corso è rivolto a chi ha 16 o 17 anni.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Croce Bianca Piacenza",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Piacenza",
+        "tipo": "aggregatore",
+        "url": "https://www.instagram.com/reel/DhDtKBhI6xp",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-yoga-per-adulti-yoga-dolce-cesena",
+    "titolo": "Corso di Yoga per adulti (Yoga dolce)",
+    "tema": "benessere",
+    "inizio": "2026-09-01",
+    "fine": null,
+    "luogo": "LA LA LAB Spazio creativo",
+    "indirizzo": "Piazza Anna Magnani 69, Cesena (FC)",
+    "comune": "040007",
+    "descrizione": "Corso di yoga dolce rivolto a adulti, aperto a tutti senza limiti di età. Si svolge il mercoledì dalle 19:30 alle 20:30, con l'obiettivo di migliorare flessibilità, lubrificare articolazioni e ridurre rigidità muscolare attraverso movimenti graduali e respirazione calma. L'insegnante è Daniela Guidi, certificata. Il corso è organizzato dall'Associazione Sanamente Aps, affiliata al CSI Cesena.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": "2026/2027",
+    "quando": null,
+    "organizzatore": "CSI - Centro Sportivo Italiano Comitato di Cesena",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Cesena",
+        "tipo": "aggregatore",
+        "url": "https://www.csicesena.it/categorie03.asp?id=10515",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-cucito-e-rammendo-creativo-lucca",
+    "titolo": "Corso di cucito e rammendo creativo",
+    "tema": "artigianato",
+    "inizio": "2027-01-15",
+    "fine": "2027-03-05",
+    "luogo": "Centro Civico Pontetetto",
+    "indirizzo": "Via del Giardino, 286h, 55100 Lucca",
+    "comune": "046017",
+    "descrizione": "Corso gratuito di cucito e rammendo creativo rivolto a persone interessate ad usare la macchina da cucire. Il corso si svolgerà in 8 lezioni dal 15 gennaio al 5 marzo 2027, ogni venerdì pomeriggio dalle 14:00 alle 18:00.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Zefiro",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Lucca",
+        "tipo": "aggregatore",
+        "url": "https://luccagiovane.it/in-out-laboratori-di-cucito-gratuiti",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-inglese-per-tutti-lucca",
+    "titolo": "Corso di inglese per tutti",
+    "tema": "lingue",
+    "inizio": "2027-02-05",
+    "fine": "2027-03-12",
+    "luogo": "Consorzio Mestieri Toscana",
+    "indirizzo": "via Don Sirio Politi 43",
+    "comune": "046017",
+    "descrizione": "Corso di inglese aperto a tutti che si terrà a Lucca presso il Consorzio Mestieri Toscana. Il corso prevede lezioni dal 5 febbraio al 12 marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Lucca",
+        "tipo": "aggregatore",
+        "url": "https://www.facebook.com/toscanaeventinews/posts/bibliocare-da-febbraio-202a-lucca-un-corso-per-imparare-linglese-imparare-lingle/1896514635812323",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-yoga-base-como",
+    "titolo": "Corso di Yoga base",
+    "tema": "benessere",
+    "inizio": "2027-01-13",
+    "fine": "2027-03-10",
+    "luogo": "Istituto Don Guanella-Sala Primo piano, via Tommaso Grossi, 18",
+    "indirizzo": "Como",
+    "comune": "013075",
+    "descrizione": "Un corso di 8 incontri per ritrovare armonia tra corpo e mente con Hatha Yoga. Si impara a risvegliare il corpo con posture accessibili, liberare la mente dal stress e sviluppare presenza e vitalità. È rivolto a principianti e chi desidera approfondire una pratica consapevole. Richiesto tappetino e abbigliamento comodo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 79
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Il Tempo Ritrovato",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Como",
+        "tipo": "aggregatore",
+        "url": "https://iltemporitrovato.org/corso/yoga-base/como",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-salsa-e-bachata-livello-0-guidonia-montecelio",
+    "titolo": "Corso di Salsa e Bachata livello 0",
+    "tema": "ballo",
+    "inizio": "2027-01-12T21:30",
+    "fine": null,
+    "luogo": "Emozione Danza",
+    "indirizzo": "Villanova di Guidonia",
+    "comune": "058047",
+    "descrizione": "Corso base di Salsa e Bachata aperto a tutti, anche senza esperienza o partner. Le lezioni si tengono ogni martedì alle 21:30, con partenza fissata per il 12 gennaio 2027. L'obiettivo è imparare i passi fondamentali in un ambiente accogliente e divertente, con insegnanti certificati che seguono il ritmo di apprendimento di ciascuno.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 35
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Emozione Danza",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Guidonia Montecelio",
+        "tipo": "aggregatore",
+        "url": "https://emozionedanzaroma.it/",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-teatro-per-ragazzi-evolution-treviso",
+    "titolo": "Corso di teatro per ragazzi – Evolution",
+    "tema": "teatro",
+    "inizio": "2027-01-11",
+    "fine": null,
+    "luogo": "Streben Teatro APS",
+    "indirizzo": "Treviso",
+    "comune": "026086",
+    "descrizione": "Laboratorio teatrale gratuito rivolto a ragazzi, aperto a tutti coloro che desiderano avvicinarsi al teatro. Il corso si svolge in più lezioni, con un programma che include esercizi di recitazione, improvvisazione e lavoro di gruppo. Le iscrizioni sono gestite da Streben Teatro APS.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Streben Teatro APS",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Treviso",
+        "tipo": "aggregatore",
+        "url": "https://www.trevisotoday.it/eventi/tipo/corsi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-teatro-per-adulti-livello-base-arte-della-recitazione-treviso",
+    "titolo": "Corso di teatro per adulti (livello base) 'Arte della recitazione'",
+    "tema": "teatro",
+    "inizio": "2027-01-11",
+    "fine": "2027-05-31",
+    "luogo": "Teatro Cordimunda",
+    "indirizzo": "Treviso",
+    "comune": "026086",
+    "descrizione": "Corso di teatro base rivolto a adulti, aperto a tutti i principianti. Il corso si svolge in più lezioni settimanali, con un programma che include esercizi di recitazione, improvvisazione e analisi dei testi teatrali. Le iscrizioni sono gestite dal Teatro Cordimunda.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Teatro Cordimunda",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Treviso",
+        "tipo": "aggregatore",
+        "url": "https://www.trevisotoday.it/eventi/tipo/corsi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-mindfulness-base-treviso",
+    "titolo": "Corso di mindfulness base",
+    "tema": "benessere",
+    "inizio": "2027-01-13",
+    "fine": null,
+    "luogo": "Business Hub - Sala Doge",
+    "indirizzo": "Treviso",
+    "comune": "026086",
+    "descrizione": "Corso di mindfulness composto da 5 incontri di 1 ora e 30 minuti ciascuno, il mercoledì dalle 20:00 alle 21:30. Il corso è rivolto a tutti e si focalizza sullo sviluppo della consapevolezza, la riduzione dello stress e il miglioramento della gestione delle emozioni. Il costo è di 89 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 89
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Il Tempo Ritrovato",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Treviso",
+        "tipo": "aggregatore",
+        "url": "https://iltemporitrovato.org/corso/mindfulness-base/treviso?event=19009",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-yoga-hatha-flow-treviso",
+    "titolo": "Corso di yoga Hatha Flow",
+    "tema": "benessere",
+    "inizio": "2026-09-01",
+    "fine": null,
+    "luogo": "Adriano Panatta Racquet Club",
+    "indirizzo": "Treviso",
+    "comune": "026086",
+    "descrizione": "Corso di yoga Hatha Flow, adatto a tutti i livelli, che si concentra sullo sviluppo della flessibilità, dell'equilibrio e della consapevolezza corporea. Le lezioni si tengono ogni lunedì in due turni serali. È richiesta iscrizione annuale o abbonamento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": "2026/2027",
+    "quando": "ogni lunedì, 18:00–18:55 e 19:00–19:55",
+    "organizzatore": "Adriano Panatta Racquet Club",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Treviso",
+        "tipo": "aggregatore",
+        "url": "https://www.adrianopanattaracquetclub.it/corso/corso-yoga-treviso",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-afro-dance-treviso",
+    "titolo": "Corso di afro dance",
+    "tema": "altro",
+    "inizio": "2026-09-01",
+    "fine": null,
+    "luogo": "Puppets Family Dance Academy",
+    "indirizzo": "Via San Cassiano 27, Quinto di Treviso (TV)",
+    "comune": "026086",
+    "descrizione": "Corso di afro dance aperto a tutti, sia principianti che ballerini esperti. Il corso si svolge in 10 incontri di 1 ora e 30 minuti, con cadenza bimestrale. La quota di partecipazione è di 220 euro e comprende tutte le lezioni.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 220
+    },
+    "stagione": "2026/2027",
+    "quando": "ogni 2 venerdì, 19:00–20:30",
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Treviso",
+        "tipo": "aggregatore",
+        "url": "https://puppetsfamily.net/iscrizione-corso-afro",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-ballo-o-teatro-casoria",
+    "titolo": "Corso di ballo o teatro",
+    "tema": "ballo",
+    "inizio": "2027-01-25",
+    "fine": null,
+    "luogo": "Via Vittorio Emanuele, 53",
+    "indirizzo": "Via Vittorio Emanuele, 53",
+    "comune": "063023",
+    "descrizione": "Corso aperto a tutti con inizio il 25 gennaio 2027. Le lezioni si svolgeranno presso Via Vittorio Emanuele 53 a Casoria. Le iscrizioni sono già aperte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Casoria",
+        "tipo": "aggregatore",
+        "url": "https://www.instagram.com/reel/DhNR9pFH1Ce",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-camminata-metabolica-corigliano-rossano",
+    "titolo": "Corso di camminata metabolica",
+    "tema": "benessere",
+    "inizio": "2027-02-06",
+    "fine": null,
+    "luogo": "Centro Sport e Fitness",
+    "indirizzo": "Corigliano-Rossano",
+    "comune": "078157",
+    "descrizione": "Corso di camminata metabolica rivolto a tutti, con focus su esercizi per migliorare il benessere fisico e la salute. La prima lezione è gratuita.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Corigliano-Rossano",
+        "tipo": "aggregatore",
+        "url": "https://www.instagram.com/reel/Dhfw0KMqfF8",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
