@@ -8732,5 +8732,35 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-hatha-yoga-sabina-balducci-biella",
+    "titolo": "Corso di Hatha Yoga – Sabina Balducci",
+    "tema": "benessere",
+    "inizio": "2026-09-25T19:45",
+    "fine": "2027-04-16T20:45",
+    "luogo": "Accademia di Yoga",
+    "indirizzo": "Via Guglielmo Marconi, 36 - 13900 Biella (BI) - Italia",
+    "comune": "096004",
+    "descrizione": "Corso di Hatha Yoga ogni mercoledì e venerdì dalle 19:45 alle 20:45, basato su posizioni, respirazione e meditazione per liberare la mente e il corpo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Biella",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corso-di-hatha-yoga-sabina-balducci-biella-bi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
