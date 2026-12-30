@@ -7858,5 +7858,34 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-del-tempo-libero-presso-centro-ricreativo-parco-g-matteotti-cusano-milanino",
+    "titolo": "Corsi del tempo libero presso Centro ricreativo Parco G. Matteotti",
+    "tema": "benessere",
+    "inizio": "2026-09-01",
+    "fine": "2027-06-30",
+    "luogo": "Centro ricreativo Parco G. Matteotti",
+    "indirizzo": "Via Marconi - Viale Matteotti",
+    "comune": "015098",
+    "descrizione": "L'Associazione I Tigli propone una serie di corsi per il tempo libero, tra cui filosofia, ballo di gruppo, corsi di computer, disegno, inglese, scacchi, ginnastica e yoga. Le attività sono pensate per la cittadinanza e si svolgono presso il centro ricreativo del parco, offrendo opportunità di apprendimento e socializzazione in un ambiente inclusivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Associazione I Tigli",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cusano Milanino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cusano-milanino.mi.it/agenda",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]

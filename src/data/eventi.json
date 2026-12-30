@@ -1083084,5 +1083084,1161 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cammini-divini-serra-san-bruno",
+    "titolo": "Cammini DiVini",
+    "categoria": "mercatino",
+    "inizio": "2026-12-28",
+    "fine": "2026-12-30",
+    "luogo": "Palazzo Chimirri e le piazze del centro",
+    "indirizzo": "Serra San Bruno",
+    "cap": null,
+    "comune": "102037",
+    "frazione": null,
+    "lat": 38.55701,
+    "lon": 16.3219,
+    "coordinateApprossimate": true,
+    "descrizione": "Una tre giorni di appuntamenti tra degustazioni gratuite, concerti, spettacoli e una singolare competizione culinaria dedicata alla cicerata. Tra gli ospiti Cosimo Papandrea, Carmine Faraco e Giuseppe Garibaldi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Serra San Bruno",
+    "fonti": [
+      {
+        "nome": "Il Vibonese",
+        "tipo": "stampa",
+        "url": "https://www.ilvibonese.it/eventi/vino-musica-popolare-e-una-sfida-ai-fornelli-a-colpi-di-cicerata-a-serra-prende-il-via-la-tre-giorni-di-cammini-divini-xtqbgr4h",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "legarti-ulassai",
+    "titolo": "Legarti",
+    "categoria": "mostra",
+    "inizio": "2026-10-17",
+    "fine": "2027-01-10",
+    "luogo": "CaMuC - Casa Museo Cannas",
+    "indirizzo": "Ulassai",
+    "cap": null,
+    "comune": "116019",
+    "frazione": null,
+    "lat": 39.7303,
+    "lon": 9.47621,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra collettiva promossa dalla Fondazione Stazione dell'Arte, con opere di tredici artisti internazionali. La mostra è il risultato di residenze artistiche che hanno coinvolto il territorio e la comunità di Ulassai.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Stazione dell'Arte",
+    "fonti": [
+      {
+        "nome": "Sardegna Turismo",
+        "tipo": "ufficiale",
+        "url": "https://www.sardegnaturismo.it/it/eventi/legarti",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-grotta-domusnovas",
+    "titolo": "Natale in Grotta",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-30",
+    "fine": "2027-01-10",
+    "luogo": "Grotta di San Giovanni",
+    "indirizzo": "Domusnovas",
+    "cap": null,
+    "comune": "119005",
+    "frazione": null,
+    "lat": 39.36484,
+    "lon": 8.62157,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita alla grotta con proiezioni di videomapping che trasformano la cavità in un viaggio immersivo tra natura e fantasia. Inclusi presepe e scenari incantati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Consorzio Natura Viva Sardegna",
+    "fonti": [
+      {
+        "nome": "Sardegna Turismo",
+        "tipo": "ufficiale",
+        "url": "https://www.sardegnaturismo.it/it/eventi/natale-grotta",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sassari-destinazione-natale-sassari",
+    "titolo": "Sassari Destinazione Natale",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-01",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Italia",
+    "indirizzo": "Sassari",
+    "cap": null,
+    "comune": "112050",
+    "frazione": null,
+    "lat": 40.74467,
+    "lon": 8.36425,
+    "coordinateApprossimate": true,
+    "descrizione": "Cartellone di eventi natalizi con concerti, laboratori, teatro, mostre e intrattenimento per grandi e piccoli. Il 31 dicembre, esibizione di Zucchero e Salmo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Sassari",
+    "fonti": [
+      {
+        "nome": "Sardegna Turismo",
+        "tipo": "ufficiale",
+        "url": "https://www.sardegnaturismo.it/it/eventi/sassari-destinazione-natale",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natalisola-la-maddalena-la-maddalena",
+    "titolo": "Natalisola - La Maddalena",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-01",
+    "fine": "2027-01-10",
+    "luogo": "Centro storico",
+    "indirizzo": "La Maddalena",
+    "cap": null,
+    "comune": "113012",
+    "frazione": null,
+    "lat": 41.22715,
+    "lon": 9.42115,
+    "coordinateApprossimate": true,
+    "descrizione": "Programma natalizio con accensione dell'albero, laboratori, concerti, mercatini e pista di pattinaggio. Il 28 dicembre, show di DJ.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di La Maddalena",
+    "fonti": [
+      {
+        "nome": "Sardegna Turismo",
+        "tipo": "ufficiale",
+        "url": "https://www.sardegnaturismo.it/it/eventi/natalisola-la-maddalena",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-presepe-di-s-agostino-salerno",
+    "titolo": "Il Presepe di S. Agostino",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-06",
+    "fine": "2027-01-24",
+    "luogo": "Sala S. Antonio de' Nobili",
+    "indirizzo": "via Duomo 5, Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Presepe di S. Agostino, meta imperdibile nella magica atmosfera del Natale, in via Duomo 5.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "d-artemisia-e-d-altre-donne-pittrici-e-modelle-del-barocco-europeo-salerno",
+    "titolo": "D’Artemisia e d’altre donne. Pittrici e modelle del Barocco europeo",
+    "categoria": "mostra",
+    "inizio": "2026-11-24",
+    "fine": "2027-02-28",
+    "luogo": "Complesso San Michele",
+    "indirizzo": "via San Michele 10, Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "D’Artemisia e d’altre donne. Pittrici e modelle del Barocco europeo: dal 24 novembre 2026 al 28 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "meravigliosa-iv-edizione-salerno",
+    "titolo": "MeraviglioSA – IV edizione",
+    "categoria": "mercatino",
+    "inizio": "2026-12-04",
+    "fine": "2027-01-10",
+    "luogo": "Piazza Sant'Agostino",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "MeraviglioSA – la città del Natale: l’iniziativa organizzata da CNA (Confederazione Nazionale dell’Artigianato) giunge alla sua quarta edizione, dal 4.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "caravaggio-san-matteo-e-l-angelo-salerno",
+    "titolo": "Caravaggio. San Matteo e l’Angelo",
+    "categoria": "mostra",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-06",
+    "luogo": "Arco Catalano",
+    "indirizzo": "via Mercanti 67, Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Caravaggio. San Matteo e l’Angelo. Capolavoro scomparso e ricostruito. Un’emozione da vivere: dal 5 dicembre al 6 gennaio presso l’Arco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-arbostella-xix-stagione-teatrale-comica-salerno",
+    "titolo": "Teatro Arbostella – XIX Stagione Teatrale Comica",
+    "categoria": "teatro",
+    "inizio": "2026-10-03",
+    "fine": "2027-05-09",
+    "luogo": "Teatro Arbostella",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentata la XIX stagione del Teatro Arbostella “Gino Esposito” di Salerno: dieci spettacoli in abbonamento, da ottobre a maggio, con.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-santa-margherita-stagione-teatrale-2026-2027-salerno",
+    "titolo": "Teatro Santa Margherita – Stagione Teatrale 2026/2027",
+    "categoria": "teatro",
+    "inizio": "2026-10-03",
+    "fine": "2027-05-09",
+    "luogo": "Teatro S. Margherita laboratorio",
+    "indirizzo": "via F. D'Allora, Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro laboratorio Santa Margherita – Stagione Teatrale 2026/2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-nuovo-stagione-teatrale-2026-2027-salerno",
+    "titolo": "Teatro Nuovo – Stagione Teatrale 2026/2027",
+    "categoria": "teatro",
+    "inizio": "2026-10-17",
+    "fine": "2027-04-04",
+    "luogo": "Teatro Nuovo",
+    "indirizzo": "via Valerio Laspro 10, Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentata la Stagione Teatrale 2026/2027 del Teatro Nuovo, dal 17 ottobre 2026 al 4 aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "c-era-una-volta-xv-edizione-salerno",
+    "titolo": "C’era una volta – XV edizione",
+    "categoria": "teatro",
+    "inizio": "2026-10-18",
+    "fine": "2027-04-11",
+    "luogo": "Teatro delle Arti",
+    "indirizzo": "via G. Grimaldi 7, Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "La Compagnia delle Arti di Salerno presenta la quindicesima edizione di “C’era una Volta”, la rassegna che al Teatro Delle.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "musica-d-artista-2026-salerno",
+    "titolo": "Musica d’Artista 2026",
+    "categoria": "concerto",
+    "inizio": "2026-10-24",
+    "fine": "2027-01-01",
+    "luogo": "Teatro Municipale Giuseppe Verdi",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Torna anche quest’anno la rassegna “Musica d’Artista”, un vero e proprio trionfo di musica d’eccellenza che accompagna il magico periodo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-pasolini-stagione-di-prosa-2026-2027-salerno",
+    "titolo": "Teatro Pasolini – Stagione di Prosa 2026-2027",
+    "categoria": "teatro",
+    "inizio": "2026-11-03",
+    "fine": "2027-03-10",
+    "luogo": "Sala Pasolini",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Lunedì 15 giugno è stata presentata la Stagione 2026/2027 del Teatro Municipale Giuseppe Verdi e del Teatro Pier Paolo Pasolini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "versus-2026-2027-salerno",
+    "titolo": "Versus 2026-2027",
+    "categoria": "teatro",
+    "inizio": "2026-11-28",
+    "fine": "2027-04-24",
+    "luogo": "Teatro delle Arti",
+    "indirizzo": "via G. Grimaldi 7, Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Il sipario del Teatro delle Arti di Salerno presenta la seconda edizione di “Versus”.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-verdi-stagione-di-prosa-2026-2027-salerno",
+    "titolo": "Teatro Verdi – Stagione di Prosa 2026-2027",
+    "categoria": "teatro",
+    "inizio": "2026-12-03",
+    "fine": "2027-03-26",
+    "luogo": "Teatro Municipale Giuseppe Verdi",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Municipale Giuseppe Verdi, Salerno, 03/12. Lunedì 15 giugno è stata presentata la Stagione 2026/2027 del Teatro Municipale Giuseppe Verdi e del Teatro Pier Paolo Pasolini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "artisti-luci-musicisti-e-attori-a-porte-aperte-salerno",
+    "titolo": "Artisti & Luci – Musicisti e attori a porte aperte",
+    "categoria": "teatro",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Piccolo Teatro Porta Catena",
+    "indirizzo": "Via Portacatena, Salerno, SA, Italia",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Artisti & Luci – Musicisti e attori a porte aperte: dall’8 dicembre 2026 al 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rassegna-d-arte-contemporanea-seconda-nave-salerno",
+    "titolo": "Rassegna d’Arte Contemporanea Seconda Nave",
+    "categoria": "mostra",
+    "inizio": "2026-12-11",
+    "fine": "2027-06-11",
+    "luogo": "Lamina Studio",
+    "indirizzo": "Via Porto 20-22, Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna d’Arte Contemporanea Seconda Nave: dall’11 dicembre 2026 all’11 giugno 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "armonie-di-pace-rassegna-musicale-nelle-chiese-del-centro-storico-di-s-salerno",
+    "titolo": "Armonie di Pace – Rassegna musicale nelle chiese del centro storico di Salerno",
+    "categoria": "concerto",
+    "inizio": "2026-12-11",
+    "fine": "2027-06-15",
+    "luogo": "Salerno",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Armonie di Pace – Rassegna musicale nelle chiese del cento storico di Salerno: da dicembre 2026 a giugno 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Salerno Cultura",
+        "tipo": "ufficiale",
+        "url": "https://cultura.comune.salerno.it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "montagnalibri-da-trento-al-forte-di-bard-bard",
+    "titolo": "MontagnaLibri da Trento al Forte di Bard",
+    "categoria": "mostra",
+    "inizio": "2026-12-12T10:00",
+    "fine": "2027-01-17T19:00",
+    "luogo": "Museo delle Alpi",
+    "indirizzo": "Forte di Bard, Bard (AO)",
+    "cap": null,
+    "comune": "007009",
+    "frazione": null,
+    "lat": 45.61658,
+    "lon": 7.74847,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di libri dedicati alla montagna, all’avventura e alle culture alpine, organizzata in collaborazione con il Trento Film Festival. Esposti volumi recenti su temi come esplorazione, natura e cambiamento climatico. L’accesso è incluso nel biglietto di ingresso al Museo delle Alpi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Trento Film Festival e Associazione Forte di Bard",
+    "fonti": [
+      {
+        "nome": "Forte di Bard",
+        "tipo": "ufficiale",
+        "url": "https://www.fortedibard.it/evento/montagnalibri-da-trento-al-forte-di-bard",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-2027-armonie-senza-tempo-brescia",
+    "titolo": "Concerto di Capodanno 2027: Armonie senza tempo",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:00",
+    "fine": "2027-01-01T19:00",
+    "luogo": "Auditorium San Barnaba",
+    "indirizzo": "Piazza Arturo Benedetti Michelangeli, 1, Brescia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di capodanno con arie da opere celebri, operette, musiche da film e brani pop. Protagonisti sono artisti come Yuko Boverio, Jessica Pantarotto, Michael Zeni e altri. I biglietti costano 15 euro più 2 euro di prevendita.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 17
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Arnaldo da Brescia",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/concerto-di-capodanno-2027",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rassegna-musicale-i-sabati-del-santuario-cusano-milanino",
+    "titolo": "Rassegna musicale «I Sabati del Santuario»",
+    "categoria": "concerto",
+    "inizio": "2026-09-19",
+    "fine": "2027-04-24",
+    "luogo": "Santuario Madonna della Cintura",
+    "indirizzo": "Piazza XXV Aprile",
+    "cap": null,
+    "comune": "015098",
+    "frazione": null,
+    "lat": 45.55264,
+    "lon": 9.18469,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna musicale con concerti di pianoforte organizzata dalla Comunità Pastorale Madonna della Cintura. Ogni sabato, il pianista Ivano Palma propone un repertorio che spazia da classici a brani contemporanei, offrendo un momento di intrattenimento e riflessione musicale. L'evento è aperto a tutti e si svolge in un contesto suggestivo, all'interno del santuario.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comunità Pastorale Madonna della Cintura",
+    "fonti": [
+      {
+        "nome": "Comune di Cusano Milanino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cusano-milanino.mi.it/agenda",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-con-la-proloco-san-terenzo-lerici",
+    "titolo": "Natale con la Proloco San Terenzo",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-13",
+    "fine": "2027-01-03",
+    "luogo": "San Terenzo",
+    "indirizzo": "Lerici",
+    "cap": null,
+    "comune": "011016",
+    "frazione": null,
+    "lat": 44.079,
+    "lon": 9.92535,
+    "coordinateApprossimate": true,
+    "descrizione": "Eventi natalizi a San Terenzo con laboratori per bambini, spettacoli itineranti e mercatini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Lerici Coast (sito turistico ufficiale del Comune di Lerici)",
+        "tipo": "ufficiale",
+        "url": "https://lericicoast.it/evento/appuntamenti-natalizi-con-la-proloco-san-terenzo",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-natale-in-uno-dei-borghi-piu-belli-d-italia-con-la-u-s-tellaro-lerici",
+    "titolo": "Il Natale in uno dei Borghi più Belli d’Italia… con la U.S. Tellaro",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-13",
+    "fine": "2027-01-06",
+    "luogo": "Tellaro",
+    "indirizzo": "Lerici",
+    "cap": null,
+    "comune": "011016",
+    "frazione": null,
+    "lat": 44.079,
+    "lon": 9.92535,
+    "coordinateApprossimate": true,
+    "descrizione": "Eventi natalizi a Tellaro con spettacoli, laboratori e concerti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Lerici Coast (sito turistico ufficiale del Comune di Lerici)",
+        "tipo": "ufficiale",
+        "url": "https://lericicoast.it/evento/il-natale-in-uno-dei-borghi-piu-belli-ditalia-con-la-u-s-tellaro",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "epifania-grande-festa-a-san-terenzo-e-consegna-calze-in-tutti-i-borghi-lerici",
+    "titolo": "Epifania: Grande Festa a San Terenzo e Consegna Calze in Tutti i Borghi",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T08:00",
+    "fine": "2027-01-06T17:00",
+    "luogo": "San Terenzo - PIazza Brusacà",
+    "indirizzo": "Piazza Brusacà, San Terenza di Lerici, Italia",
+    "cap": null,
+    "comune": "011016",
+    "frazione": null,
+    "lat": 44.079,
+    "lon": 9.92535,
+    "coordinateApprossimate": true,
+    "descrizione": "Consegna delle calze e spettacolo in Piazza Brusacà a San Terenzo per l'Epifania.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Lerici Coast (sito turistico ufficiale del Comune di Lerici)",
+        "tipo": "ufficiale",
+        "url": "https://lericicoast.it/evento/epifania-grande-festa-a-san-terenzo-e-consegna-calze-in-tutti-i-borghi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "baveno-da-vivere-iniziative-fino-alla-primavera-2027-baveno",
+    "titolo": "Baveno da Vivere: iniziative fino alla primavera 2027",
+    "categoria": "mostra",
+    "inizio": "2026-09-30",
+    "fine": "2027-02-28",
+    "luogo": "Città di Baveno",
+    "indirizzo": "Baveno",
+    "cap": null,
+    "comune": "103008",
+    "frazione": null,
+    "lat": 45.91572,
+    "lon": 8.49352,
+    "coordinateApprossimate": true,
+    "descrizione": "Una rassegna di iniziative per far vivere la cittadina anche durante il periodo autunnale e invernale, con un calendario fino alla primavera 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Il Lago Maggiore",
+        "tipo": "ufficiale",
+        "url": "https://www.illagomaggiore.it/eventi/baveno-da-vivere-iniziative-fino-alla-primavera-2027",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-al-sacro-monte-di-varese-varese",
+    "titolo": "Natale al Sacro Monte di Varese",
+    "categoria": "mostra",
+    "inizio": "2026-12-02",
+    "fine": "2027-01-10",
+    "luogo": "Sacro Monte di Varese",
+    "indirizzo": "Varese",
+    "cap": null,
+    "comune": "012133",
+    "frazione": null,
+    "lat": 45.8243,
+    "lon": 8.81294,
+    "coordinateApprossimate": true,
+    "descrizione": "Durante il periodo natalizio, il Sacro Monte di Varese si anima con un ricco programma di iniziative dedicate all’arte, alla musica, alla cultura e alla spiritualità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Il Lago Maggiore",
+        "tipo": "ufficiale",
+        "url": "https://www.illagomaggiore.it/eventi/natale-al-sacro-monte-di-varese",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "orta-san-giulio-capodanno-2027-orta-san-giulio",
+    "titolo": "Orta San Giulio – Capodanno 2027",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Piazza Mario Motta",
+    "indirizzo": "Orta San Giulio",
+    "cap": null,
+    "comune": "003112",
+    "frazione": null,
+    "lat": 45.78989,
+    "lon": 8.41531,
+    "coordinateApprossimate": true,
+    "descrizione": "Giovedì 31 dicembre 2026 a Orta San Giulio si festeggia il nuovo anno in Piazza Mario Motta, tra musica, luci e l’atmosfera del lago.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Il Lago Maggiore",
+        "tipo": "ufficiale",
+        "url": "https://www.illagomaggiore.it/eventi/orta-san-giulio-capodanno-2027",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "maria-nadotti-presenta-trauma-infinito-a-salerno-salerno",
+    "titolo": "Maria Nadotti presenta \"Trauma infinito\" a Salerno",
+    "categoria": "conferenza",
+    "inizio": "2027-01-14T18:30",
+    "fine": null,
+    "luogo": "Libreria Feltrinelli",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Maria Nadotti presenta il libro \"Trauma infinito\", che esplora la vita e i traumi delle donne palestinesi. L'evento si terrà alla Libreria Feltrinelli di Salerno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Feltrinelli Editore",
+        "tipo": "organizzatore",
+        "url": "https://www.feltrinellieditore.it/appuntamenti/2026/12/21/maria-nadotti-presenta-trauma-infinito-a-salerno",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "vincenzo-calia-e-giuseppe-oddo-presentano-lampi-sull-eni-a-torino-torino",
+    "titolo": "Vincenzo Calia e Giuseppe Oddo presentano \"Lampi sull'Eni\" a Torino",
+    "categoria": "conferenza",
+    "inizio": "2027-01-14T18:00",
+    "fine": null,
+    "luogo": "Circolo dei Lettori",
+    "indirizzo": "Via Bogino 9",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Vincenzo Calia e Giuseppe Oddo presentano il libro \"Lampi sull'Eni\", che indaga sulla morte di Enrico Mattei. L'evento si terrà al Circolo dei Lettori di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Feltrinelli Editore",
+        "tipo": "organizzatore",
+        "url": "https://www.feltrinellieditore.it/appuntamenti/2026/12/18/vincenzo-calia-e-giuseppe-oddo-presentano-lampi-sulleni-a-torino",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "guido-vitiello-presenta-l-affaire-tortora-a-bologna-bologna",
+    "titolo": "Guido Vitiello presenta \"L'affaire Tortora\" a Bologna",
+    "categoria": "conferenza",
+    "inizio": "2027-01-14T18:00",
+    "fine": null,
+    "luogo": "Sala Borsa",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "L'evento si terrà alla Sala Borsa di Bologna. Sala Borsa, Bologna: 14 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Feltrinelli Editore",
+        "tipo": "organizzatore",
+        "url": "https://www.feltrinellieditore.it/appuntamenti/2026/12/17/guido-vitiello-presenta-laffaire-tortora-a-bologna",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alla-ricerca-della-felicita-incontro-con-umberto-galimberti-ad-argenta-argenta",
+    "titolo": "\"Alla ricerca della felicità\". Incontro con Umberto Galimberti ad Argenta",
+    "categoria": "conferenza",
+    "inizio": "2027-01-14T21:00",
+    "fine": null,
+    "luogo": "Teatro dei Fluttuanti",
+    "indirizzo": "Argenta",
+    "cap": null,
+    "comune": "038001",
+    "frazione": null,
+    "lat": 44.62222,
+    "lon": 11.88894,
+    "coordinateApprossimate": true,
+    "descrizione": "Umberto Galimberti discute il tema della felicità. L'evento si terrà al Teatro dei Fluttuanti di Argenta.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Feltrinelli Editore",
+        "tipo": "organizzatore",
+        "url": "https://www.feltrinellieditore.it/appuntamenti/2026/12/17/alla-ricerca-della-felicita-incontro-con-umberto-galimberti-ad-argenta",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "incontro-con-lorenza-gentile-al-teatro-corvetto-milano",
+    "titolo": "Incontro con Lorenza Gentile al Teatro Corvetto",
+    "categoria": "conferenza",
+    "inizio": "2027-01-14T20:30",
+    "fine": null,
+    "luogo": "Teatro Corvetto",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Lorenza Gentile presenta il suo libro \"La volta giusta\", che racconta la storia di Lucilla e i suoi tentativi di trovare l'amore. L'evento si terrà al Teatro Corvetto di Milano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Feltrinelli Editore",
+        "tipo": "organizzatore",
+        "url": "https://www.feltrinellieditore.it/appuntamenti/2026/12/16/incontro-con-lorenza-gentile-al-teatro-corvetto",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aurora-tamigio-presenta-otto-ragazze-a-gallarate-gallarate",
+    "titolo": "Aurora Tamigio presenta \"Otto ragazze\" a Gallarate",
+    "categoria": "conferenza",
+    "inizio": "2027-01-15T18:00",
+    "fine": null,
+    "luogo": "Libreria Biblos Mondadori",
+    "indirizzo": "Gallarate",
+    "cap": null,
+    "comune": "012070",
+    "frazione": null,
+    "lat": 45.66305,
+    "lon": 8.7929,
+    "coordinateApprossimate": true,
+    "descrizione": "Aurora Tamigio presenta il suo libro \"Otto ragazze\", che racconta la storia di Argenta e la sua esperienza in una casa di co-residenza. L'evento si terrà alla Libreria Biblos Mondadori di Gallarate.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Feltrinelli Editore",
+        "tipo": "organizzatore",
+        "url": "https://www.feltrinellieditore.it/appuntamenti/2026/12/16/aurora-tamigio-presenta-otto-ragazze-a-gallarate",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
