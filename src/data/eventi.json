@@ -1098425,5 +1098425,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "incontro-su-sicurezza-e-furti-orsago",
+    "titolo": "Incontro su sicurezza e furti",
+    "categoria": "conferenza",
+    "inizio": "2026-12-30T17:30",
+    "fine": null,
+    "luogo": "Sala Possamai",
+    "indirizzo": "Orsago",
+    "cap": null,
+    "comune": "026053",
+    "frazione": null,
+    "lat": 45.92083,
+    "lon": 12.4439,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro aperto a tutta la cittadinanza per parlare di sicurezza e furti. Si terrà nella Sala Possamai a Orsago.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunediorsago",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhfi8mtMLA6",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "panevin-orsago",
+    "titolo": "Panevin",
+    "categoria": "sagra",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Località Bavaroi",
+    "indirizzo": "Orsago",
+    "cap": null,
+    "comune": "026053",
+    "frazione": null,
+    "lat": 45.92083,
+    "lon": 12.4439,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizione invernale del Panevin organizzata dal Comitato Festeggiamenti Bavaroi nella località Bavaroi di Orsago. Tutta la cittadinanza è invitata a partecipare.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comitato Festeggiamenti Bavaroi",
+    "fonti": [
+      {
+        "nome": "@comunediorsago",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhCl8HfD3Js",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
