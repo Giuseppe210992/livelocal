@@ -48,6 +48,7 @@ const leggiJson = (f, vuoto) => (existsSync(f) ? JSON.parse(readFileSync(f, 'utf
 const archivio = leggiJson(FILE_LUOGHI, { _nota: '', luoghi: [] });
 const stato = leggiJson(FILE_STATO, {});
 const territorio = JSON.parse(readFileSync('src/data/territorio.json', 'utf8'));
+const rimandi = leggiJson('src/data/reindirizzamenti.json', {}); // schede doppie unite: non vanno ricreate
 const comuneDi = new Map(territorio.comuni.map((c) => [c.codiceIstat, c]));
 const siglaDi = new Map(territorio.province.map((p) => [p.codiceIstat, p.sigla]));
 const perSlug = new Map(archivio.luoghi.map((l) => [l.slug, l]));
@@ -223,9 +224,11 @@ async function lavora(c) {
   const comune = c.comune ? cm : risolviComune(c, L);
   if (!comune) { registra('scartato', { hash, motivo: 'comune non riconosciuto' }); resoconto.push(`  KO   ${L.nome} → comune non riconosciuto`); return; }
   const nome = String(c.nome ?? L.nome).replace(/\s+/g, ' ').trim().slice(0, 120);
-  const esistente = perNome.get(chiaveNome(nome, comune.codiceIstat));
+  // Stesso luogo con un altro nome («Uffizi» e il nome lungo di Wikidata): vale il codice Wikidata della scheda già presente.
+  const esistente = perNome.get(chiaveNome(nome, comune.codiceIstat)) ?? (c.id ? archivio.luoghi.find((l) => l.origine === c.id) : undefined);
   if (esistente && esistente.inseritoDa !== 'automatico') { registra('ok', { hash }); resoconto.push(`  =    ${nome}: già presente (scheda manuale)`); return; }
   let slug = esistente?.slug ?? slugify(`${nome}-${comune.slug}`).slice(0, 90).replace(/-+$/, '');
+  if (!esistente && `/luoghi/${slug}/` in rimandi) { registra('ok', { hash }); resoconto.push(`  =    ${nome}: scheda doppia già unita`); return; }
   if (!esistente && perSlug.has(slug)) slug = `${slug}-${slugify(c.id).slice(-6)}`;
   const tipo = TIPI.includes(L.tipo) ? L.tipo : (c.classe === 'Castello' ? 'Castello' : c.classe === 'Area archeologica' ? 'Area archeologica' : c.classe === 'Palazzo' ? 'Palazzo e villa' : c.classe === 'Chiesa e cattedrale' ? 'Chiesa e abbazia' : 'Museo');
   const campo = (v) => String(v ?? '').replace(/\s+/g, ' ').trim();
