@@ -1089098,5 +1089098,533 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rogo-del-vecchione-castenaso",
+    "titolo": "Rogo del Vecchione",
+    "categoria": "sagra",
+    "inizio": "2026-12-31T23:00",
+    "fine": null,
+    "luogo": "piazza Zapelloni",
+    "indirizzo": "Castenaso",
+    "cap": null,
+    "comune": "037021",
+    "frazione": null,
+    "lat": 44.51133,
+    "lon": 11.46534,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 31 dicembre torna a Castenaso l’appuntamento con il Rogo del Vecchione, per festeggiare insieme l’arrivo del nuovo anno. La serata si svolgerà in piazza Zapelloni, dove sarà acceso il...",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Castenaso",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alla-scoperta-dei-nuovi-quartieri-di-ancona-ancona",
+    "titolo": "Alla scoperta dei nuovi quartieri di Ancona",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T09:30",
+    "fine": "2027-01-03T13:00",
+    "luogo": "Istituto \"Galileo Galilei\"",
+    "indirizzo": "Ancona",
+    "cap": null,
+    "comune": "042002",
+    "frazione": null,
+    "lat": 43.57276,
+    "lon": 13.49201,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione alla scoperta della nuova Ciclopedonale di Ancona, con panorami e paesaggi sorprendenti, e piante messe a dimora nel bando C.L.I.M.A. del Comune di Ancona.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Naturalistico \"Il Pungitopo\"",
+    "fonti": [
+      {
+        "nome": "Comune di Ancona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ancona.it/it/eventi/alla-scoperta-dei-nuovi-quartieri-di-ancona",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "happyfania-2027-il-talento-dei-livorno",
+    "titolo": "Happyfania 2027 – Il Talento dei...",
+    "categoria": "concerto",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'Happyfania 2027 – Il Talento dei...'. Teatro Goldoni, Livorno: 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dolce-sinfonia-di-paradiso-livorno",
+    "titolo": "Dolce Sinfonia di Paradiso",
+    "categoria": "concerto",
+    "inizio": "2027-01-14",
+    "fine": null,
+    "luogo": "La Goldonetta",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'Dolce Sinfonia di Paradiso'. La Goldonetta, Livorno: 14 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-forza-della-tradizione-il-segno-del-futuro-livorno",
+    "titolo": "La forza della tradizione, il segno del futuro",
+    "categoria": "concerto",
+    "inizio": "2027-02-15",
+    "fine": null,
+    "luogo": "La Goldonetta",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'La forza della tradizione, il segno del futuro'. La Goldonetta, Livorno: 15 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-passato-che-vive-livorno",
+    "titolo": "Il passato che vive",
+    "categoria": "concerto",
+    "inizio": "2027-03-01",
+    "fine": null,
+    "luogo": "La Goldonetta",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'Il passato che vive'. La Goldonetta, Livorno: 1 marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "beatrice-donna-beata-livorno",
+    "titolo": "Beatrice Donna Beata",
+    "categoria": "concerto",
+    "inizio": "2027-03-06",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'Beatrice Donna Beata'. Teatro Goldoni, Livorno: 6 marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dipingendo-bach-livorno",
+    "titolo": "Dipingendo Bach",
+    "categoria": "concerto",
+    "inizio": "2027-03-10",
+    "fine": null,
+    "luogo": "La Goldonetta",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'Dipingendo Bach'. La Goldonetta, Livorno: 10 marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "folk-tunes-livorno",
+    "titolo": "Folk Tunes",
+    "categoria": "concerto",
+    "inizio": "2027-03-25",
+    "fine": null,
+    "luogo": "La Goldonetta",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'Folk Tunes'. La Goldonetta, Livorno: 25 marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sentimenti-il-cinema-incontra-il-jazz-livorno",
+    "titolo": "Sentimenti: il cinema incontra il jazz",
+    "categoria": "concerto",
+    "inizio": "2027-04-14",
+    "fine": null,
+    "luogo": "La Goldonetta",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'Sentimenti: il cinema incontra il jazz'. La Goldonetta, Livorno: 14 aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quasi-una-fantasia-livorno",
+    "titolo": "...quasi una fantasia",
+    "categoria": "concerto",
+    "inizio": "2027-04-26",
+    "fine": null,
+    "luogo": "La Goldonetta",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto '...quasi una fantasia'. La Goldonetta, Livorno: 26 aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "c-est-chic-2027-livorno",
+    "titolo": "C'est Chic 2027",
+    "categoria": "concerto",
+    "inizio": "2027-04-24",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'C'est Chic 2027'. Teatro Goldoni, Livorno: 24 aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "omaggio-a-morricone-livorno",
+    "titolo": "Omaggio a Morricone",
+    "categoria": "concerto",
+    "inizio": "2027-04-21",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'Omaggio a Morricone'. Teatro Goldoni, Livorno: 21 aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ah-bene-il-mare-livorno",
+    "titolo": "Ah bene il mare",
+    "categoria": "concerto",
+    "inizio": "2027-05-27",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via C. Goldoni, 83 – 57125 – Livorno",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto 'Ah bene il mare'. Teatro Goldoni, Livorno: 27 maggio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Goldoni",
+    "fonti": [
+      {
+        "nome": "Fondazione Teatro Goldoni",
+        "tipo": "organizzatore",
+        "url": "https://www.goldoniteatro.it/spettacoli",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-all-interno-della-rassegna-musicale-e-organistica-natalizia-albino",
+    "titolo": "Concerto all'interno della Rassegna Musicale e Organistica Natalizia",
+    "categoria": "concerto",
+    "inizio": "2027-01-09",
+    "fine": null,
+    "luogo": "Piazza Libertà",
+    "indirizzo": "Piazza Libertà, 1",
+    "cap": null,
+    "comune": "016004",
+    "frazione": null,
+    "lat": 45.75835,
+    "lon": 9.82223,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell'Ensemble Strumentale \"I Fiati di Milano\" all'interno della Rassegna Musicale e Organistica Natalizia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazioni",
+    "fonti": [
+      {
+        "nome": "Comune di Albino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.albino.bg.it/it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gruppo-di-lettura-storico-chi-legge-albino",
+    "titolo": "Gruppo di lettura - Storico Chi Legge",
+    "categoria": "conferenza",
+    "inizio": "2027-01-13",
+    "fine": null,
+    "luogo": "Biblioteca Comunale",
+    "indirizzo": "Piazza Libertà, 1",
+    "cap": null,
+    "comune": "016004",
+    "frazione": null,
+    "lat": 45.75835,
+    "lon": 9.82223,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro \"Come nasce una dittatura: L'Italia del delitto Matteotti\".",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gruppo di lettura - Storico Chi Legge",
+    "fonti": [
+      {
+        "nome": "Comune di Albino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.albino.bg.it/it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
