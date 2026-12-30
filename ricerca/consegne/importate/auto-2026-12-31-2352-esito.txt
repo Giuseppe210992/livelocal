@@ -1,0 +1,5 @@
+Consegna auto-2026-12-31-2352.txt: 4 eventi letti, 3 validi, 1 scartati.
+  ok   2027-01-03 organ Concerto di premiazione borsa di studio Angelina Pintaudi
+  ok   2027-01-01 organ Serata danzante con i De Colores Band
+  ok   2027-01-05 organ Caccia al tesoro Avis
+  KO   Concerto di fine anno → già finito; doppione di un evento già presente (stesso titolo e data)
