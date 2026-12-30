@@ -7363,5 +7363,181 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-teatro-livello-base-dalmine",
+    "titolo": "Corso di Teatro - livello base",
+    "tema": "teatro",
+    "inizio": "2027-01-20T20:30",
+    "fine": "2027-02-17T22:30",
+    "luogo": "Sala Corsi",
+    "indirizzo": "Via J.F. Kennedy, 5",
+    "comune": "016091",
+    "descrizione": "Corso di teatro di livello base tenuto da Gabriele Penner del Teatro d'Acqua Dolce, previsto in 5 incontri il mercoledì sera dalle 20:30 alle 22:30 (20-27 gennaio, 3-10-17 febbraio). Rivolto ad adulti. La quota di partecipazione è di 60 euro da versare al docente; le iscrizioni aprono il 30 dicembre.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 60
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "La Piccola Accademia del Tempo Libero",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Dalmine",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.dalmine.bg.it/it/eventi/corso-di-teatro-livello-base",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-carrara-uno-scrigno-d-arte-dalmine",
+    "titolo": "La Carrara uno scrigno d'arte",
+    "tema": "cultura",
+    "inizio": "2027-01-27T15:00",
+    "fine": "2027-03-03T16:30",
+    "luogo": "Biblioteca Civica Rita Levi Montalcini",
+    "indirizzo": "Piazza Matteotti, 6",
+    "comune": "016091",
+    "descrizione": "Corso di 6 incontri il mercoledì pomeriggio (15:00-16:30) a cura di Elisabetta Cassanelli, dedicato alla storia dell'Accademia Carrara: dal conte Carrara e i collezionisti ai pittori del '400, '500, '600 e '700, fino ai pittori usciti dall'Accademia. Rivolto ad adulti, quota 60 euro. Iscrizioni dal 6 gennaio.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 60
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "La Piccola Accademia del Tempo Libero",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Dalmine",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.dalmine.bg.it/it/eventi/la-carrara-uno-scrigno-d-arte",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "qi-gong-l-arte-di-armonizzare-l-energia-vitale-ferrara",
+    "titolo": "QI GONG: L'arte di armonizzare l'energia vitale",
+    "tema": "benessere",
+    "inizio": "2027-01-30",
+    "fine": null,
+    "luogo": "Biblioteca Bassani",
+    "indirizzo": "Ferrara",
+    "comune": "038008",
+    "descrizione": "Sessione di pratica QI GONG dedicata alla prevenzione e al mantenimento della salute secondo la Medicina Tradizionale Cinese, intesa come benessere, vitalità e longevità. L'incontro si svolge presso la biblioteca Bassani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ferrara",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ferrara.it/vivere-il-comune/tutti-gli-eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apportata-di-mano-identita-digitale-lainate",
+    "titolo": "APPortata di mano: Identità Digitale",
+    "tema": "digitale",
+    "inizio": "2027-02-19T14:30",
+    "fine": null,
+    "luogo": "L'Ariston Urban Center",
+    "indirizzo": "Largo Vittorio Veneto 17-21",
+    "comune": "015116",
+    "descrizione": "Incontro formativo su come gestire la propria identità online e la privacy. Il corso fa parte del ciclo 'APPortata di mano' e richiede la prenotazione obbligatoria per partecipare.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Biblioteca di Lainate",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Lainate",
+        "tipo": "ufficiale",
+        "url": "https://comune.lainate.mi.it/vivere-il-comune/evento/apportata-di-mano",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "diventa-arbitro-corso-gratuito-aia-treviglio-treviglio",
+    "titolo": "Diventa arbitro – Corso gratuito AIA Treviglio",
+    "tema": "altro",
+    "inizio": "2027-01-14T09:00",
+    "fine": null,
+    "luogo": "Centro Sportivo A. Mazza",
+    "indirizzo": "Via Ai Malgari",
+    "comune": "016219",
+    "descrizione": "Corso gratuito dell'AIA Treviglio rivolto a ragazzi e ragazze dai 14 ai 40 anni che vogliono avvicinarsi al ruolo di arbitro di calcio. Si svolge nella giornata di giovedì 14 gennaio. Chi completa il percorso riceve la divisa ufficiale e un rimborso per ogni partita arbitrata, con diritto all'ingresso gratuito negli stadi italiani.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "AIA Treviglio",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Treviglio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.treviglio.bg.it/it/eventi/diventa-arbitro-corso-gratuito-aia-treviglio",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-arabo-standard-vimercate",
+    "titolo": "Corsi di arabo standard",
+    "tema": "lingue",
+    "inizio": "2026-10-19",
+    "fine": "2027-06-30",
+    "luogo": "Piazza Roma",
+    "indirizzo": "Piazza Roma, 20871 Vimercate MB",
+    "comune": "108050",
+    "descrizione": "Corso di arabo standard a Vimercate, a cura di ACLI, aperto a tutti gli adulti. Offre livelli base, intermedio e avanzato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "ACLI",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Vimercate",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.vimercate.mb.it/it/eventi/corsi-di-arabo-standard-729108",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
