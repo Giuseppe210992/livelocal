@@ -1476,22 +1476,28 @@
    "falliti": 6
   },
   "https://palazzoareseborromeo.it/evento": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 6,
-   "esito": "ok: 12 proposti, 6 superano il controllo",
-   "falliti": 0
+   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "ad7ba6adfec240ee",
+   "letta": "2026-12-30"
   },
   "https://prolocobotticino.it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "099f8ce8a56dbca5",
+   "letta": "2026-12-30"
   },
   "https://prolocoaversa.it/evento": {
-   "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 3,
+   "esito": "ok: 7 proposti, 3 superano il controllo",
+   "falliti": 0,
+   "hash": "c5e8e9c07ed670cd",
+   "letta": "2026-12-30"
   },
   "https://www.spaziomosaico.it/evento": {
    "ultima": "2026-12-25",
@@ -1506,16 +1512,20 @@
    "falliti": 3
   },
   "https://www.teatromassimobellini.it/eventi": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 7,
    "esito": "ok: 7 proposti, 7 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "2250f38a3439203b",
+   "letta": "2026-12-30"
   },
   "https://www.teatrodannunziolatina.it/programmazione": {
-   "ultima": "2026-12-29",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 21,
+   "esito": "ok: 21 proposti, 21 superano il controllo",
+   "falliti": 0,
+   "hash": "9bfbf90e70b144ef",
+   "letta": "2026-12-30"
   },
   "https://www.turismoroma.it/it/eventi": {
    "ultima": "2026-12-25",
@@ -1524,34 +1534,44 @@
    "falliti": 6
   },
   "https://www.scopri.gorizia.it/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 3,
-   "esito": "ok: 14 proposti, 3 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 7,
+   "esito": "ok: 14 proposti, 7 superano il controllo",
+   "falliti": 0,
+   "hash": "e5f542a7dafb6991",
+   "letta": "2026-12-30"
   },
   "https://www.ted.com/tedx/events": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
-   "esito": "ok: 5 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "ok: 10 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "8b6f87768666b20c",
+   "letta": "2026-12-30"
   },
   "https://unionetresinarosecchia.it/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 7,
-   "esito": "ok: 7 proposti, 7 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 1,
+   "esito": "ok: 8 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "b0f27d7c53d8f0e7",
+   "letta": "2026-12-30"
   },
   "https://valledaostaheritage.com/whats-on": {
-   "ultima": "2026-12-29",
-   "eventi": 7,
-   "esito": "ok: 7 proposti, 7 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 5,
+   "esito": "ok: 8 proposti, 5 superano il controllo",
+   "falliti": 0,
+   "hash": "8cdd29e6710023c6",
+   "letta": "2026-12-30"
   },
   "https://www.visitlmr.it/it/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 3 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "c8185c8f2573cea2",
+   "letta": "2026-12-30"
   },
   "https://www.visitlodi.it/it/evento": {
    "ultima": "2026-12-25",
@@ -1560,10 +1580,12 @@
    "falliti": 6
   },
   "https://www.visitbrescia.it/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 2,
-   "esito": "ok: 11 proposti, 2 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 9,
+   "esito": "ok: 9 proposti, 9 superano il controllo",
+   "falliti": 0,
+   "hash": "63d4a23dfae7051c",
+   "letta": "2026-12-30"
   },
   "https://www.visitpiemonte.com/en/events": {
    "ultima": "2026-12-25",
@@ -1572,34 +1594,44 @@
    "falliti": 6
   },
   "https://www.visitmuve.it/evento": {
-   "ultima": "2026-12-29",
-   "eventi": 3,
-   "esito": "ok: 10 proposti, 3 superano il controllo",
-   "falliti": 0
-  },
-  "https://visitcesenatico.it/vivi-cesenatico/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 2,
-   "esito": "ok: 4 proposti, 2 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.visittuscany.com/en/events": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "5619fc5b3297daa1",
+   "letta": "2026-12-30"
+  },
+  "https://visitcesenatico.it/vivi-cesenatico/eventi": {
+   "ultima": "2026-12-30",
+   "eventi": 2,
+   "esito": "ok: 3 proposti, 2 superano il controllo",
+   "falliti": 0,
+   "hash": "9473c3176d15cdcc",
+   "letta": "2026-12-30"
+  },
+  "https://www.visittuscany.com/en/events": {
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "2464b601bbdacac2",
+   "letta": "2026-12-30"
   },
   "https://www.visitrimini.com/en/events": {
-   "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 10 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 10 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "85446160ef30bef1",
+   "letta": "2026-12-30"
   },
   "https://www.visitrovereto.it/vivi/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 8,
-   "esito": "ok: 9 proposti, 8 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 11,
+   "esito": "ok: 14 proposti, 11 superano il controllo",
+   "falliti": 0,
+   "hash": "a629d9472c423dc9",
+   "letta": "2026-12-30"
   },
   "https://www.corriere.it/giochi/prima-o-dopo/?intcmp=fascia-giochi-hpcor": {
    "ultima": "2026-12-17",
@@ -1608,7 +1640,7 @@
    "falliti": 3
   },
   "https://t.me/s/comunediminturnocomunicazioni": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1620,16 +1652,20 @@
    "falliti": 3
   },
   "https://www.sora24.it/eventi": {
-   "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "845c8682af750a22",
+   "letta": "2026-12-30"
   },
   "https://www.gaeta.it/capodanno-2026-a-gaeta-programma-eventi-paolo-belli-e-luminarie-favole-di-luce": {
-   "ultima": "2026-12-29",
-   "eventi": 2,
-   "esito": "ok: 3 proposti, 2 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 2 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "319b0580231f49a5",
+   "letta": "2026-12-30"
   },
   "https://www.ilmattino.it/primopiano/esteri/francia_scontri_oggi_manifestazioni_diretta_oggi-9889729.html": {
    "ultima": "2026-12-17",
@@ -1638,10 +1674,12 @@
    "falliti": 3
   },
   "https://www.fsnews.it/it/eventi.html": {
-   "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "3724b97f8ac3c274",
+   "letta": "2026-12-30"
   },
   "https://www.gazzetta.it/turismo-sportivo/eventi/": {
    "ultima": "2026-12-17",
@@ -1656,16 +1694,20 @@
    "falliti": 3
   },
   "https://www.latinatoday.it/eventi/": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "ok: 6 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.ilsole24ore.com/art/l-agenda-lunedi-16-novembre-AJWUmIGC": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "453219334f5ff4bd",
+   "letta": "2026-12-30"
+  },
+  "https://www.ilsole24ore.com/art/l-agenda-lunedi-16-novembre-AJWUmIGC": {
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 3 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "d401ef8fb038a971",
+   "letta": "2026-12-30"
   },
   "https://www.liberta.it/eventi": {
    "ultima": "2026-12-30",
@@ -1682,16 +1724,20 @@
    "falliti": 3
   },
   "https://www.ilgazzettino.it/esteri/francia_scontri_oggi_manifestazioni_cosa_succede-9889732.html": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "ff79bec04a63a1ed",
+   "letta": "2026-12-30"
   },
   "https://qds.it/cultura/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "405cac458dc2e4cb",
+   "letta": "2026-12-30"
   },
   "https://www.ilfattoquotidiano.it/partecipa/": {
    "ultima": "2026-12-30",
@@ -1702,10 +1748,12 @@
    "letta": "2026-12-30"
   },
   "https://www.sbircialanotizia.it/articoli/2026/11/14/processo-stasiuk-sjk8e/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "c372f7cafa81495f",
+   "letta": "2026-12-30"
   },
   "https://umanitanova.org/events/": {
    "ultima": "2026-12-17",
@@ -1752,10 +1800,12 @@
    "letta": "2026-12-30"
   },
   "https://www.corrieredellascienza.it//category/eventi/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "114a3053a47099f9",
+   "letta": "2026-12-30"
   },
   "https://www.rinnovabili.it/eventi/": {
    "ultima": "2026-12-30",
@@ -1766,22 +1816,28 @@
    "letta": "2026-12-30"
   },
   "https://www.gazzettadimantova.it/media/eventi-athesis": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "aadb1b3b030502ec",
+   "letta": "2026-12-30"
   },
   "https://www.leggo.it/schede/13_novembre_2026_giuliacci_gravi_eventi_meteo_poche_ore_tregua_altri_10_giorni_pioggia_colpa_nuova_perturbazione-9888117.html": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "dd4f6ee798e6e09d",
+   "letta": "2026-12-30"
   },
   "https://www.unionesarda.it/news-sardegna/agenda": {
-   "ultima": "2026-12-29",
-   "eventi": 4,
-   "esito": "ok: 5 proposti, 4 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 2,
+   "esito": "ok: 5 proposti, 2 superano il controllo",
+   "falliti": 0,
+   "hash": "bec06ca6b95a47c1",
+   "letta": "2026-12-30"
   },
   "https://www.ilgiorno.it/cosa-fare": {
    "ultima": "2026-12-30",
@@ -1792,22 +1848,28 @@
    "letta": "2026-12-30"
   },
   "https://www.affaritaliani.it/cronache/scontri-alle-manifestazioni-stretta-della-polizia-perquisizioni-in-tutta-italia-oggi-allerta-cortei.html": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "74997d85964d339d",
+   "letta": "2026-12-30"
   },
   "https://www.ilcrotonese.it/eventi-correnti/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "a27370964eba480d",
+   "letta": "2026-12-30"
   },
   "https://www.giornaledibrescia.it/italia-e-estero/nuovo-sabato-di-manifestazioni-in-francia-schierati-70000-agenti-ofd3yruv": {
-   "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "3533b8eda5945378",
+   "letta": "2026-12-30"
   },
   "https://www.lacnews24.it/lacalabriavisione/eventi": {
    "ultima": "2026-12-30",
@@ -1818,10 +1880,12 @@
    "letta": "2026-12-30"
   },
   "https://www.prealpina.it/sezioni/1150/agenda": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "c79565ed6275e6f5",
+   "letta": "2026-12-30"
   },
   "https://www.ecodibergamo.it/eventi/": {
    "ultima": "2026-12-30",
@@ -1832,22 +1896,28 @@
    "letta": "2026-12-30"
   },
   "https://www.osservatoriobilancisostenibilita.it/agenda/": {
-   "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "57835b2cb89ce32d",
+   "letta": "2026-12-30"
   },
   "https://www.ildenaro.it/vedi-agenda/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "803a263d75235e93",
+   "letta": "2026-12-30"
   },
   "https://arabita.news/it/articolo/715/agenda-araba-ibrahim-maalouf-il-medfilm-festival-e-un-film-palestinese-a-roma": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "6b7b921868de08bd",
+   "letta": "2026-12-30"
   },
   "https://www.itiszuccante.edu.it/evento/": {
    "ultima": "2026-12-29",
@@ -2056,16 +2126,20 @@
    "falliti": 0
   },
   "https://www.milanotoday.it/eventi/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "9ce6c8e2e5e7e289",
+   "letta": "2026-12-30"
   },
   "https://www.napolitoday.it/eventi/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 12,
-   "esito": "ok: 12 proposti, 12 superano il controllo",
-   "falliti": 0
+   "esito": "ok: 14 proposti, 12 superano il controllo",
+   "falliti": 0,
+   "hash": "8f677b7f65086389",
+   "letta": "2026-12-30"
   },
   "https://indicatoreweb.it/category/eventi/": {
    "ultima": "2026-12-29",
@@ -2134,16 +2208,20 @@
    "falliti": 3
   },
   "https://reggiadicaserta.cultura.gov.it/iniziative/": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 8,
+   "esito": "ok: 8 proposti, 8 superano il controllo",
+   "falliti": 0,
+   "hash": "4f43a234b48e36c4",
+   "letta": "2026-12-30"
   },
   "https://www.salernotoday.it/eventi/": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "ok: 4 proposti, 0 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 4,
+   "esito": "ok: 12 proposti, 4 superano il controllo",
+   "falliti": 0,
+   "hash": "3c3506a6f34a51b2",
+   "letta": "2026-12-30"
   },
   "https://www.casertanews.it/eventi/": {
    "ultima": "2026-12-29",
@@ -2152,28 +2230,36 @@
    "falliti": 4
   },
   "https://www.romatoday.it/eventi/": {
-   "ultima": "2026-12-29",
-   "eventi": 9,
-   "esito": "ok: 9 proposti, 9 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "701d9f24ca269a6d",
+   "letta": "2026-12-30"
   },
   "https://www.torinotoday.it/eventi/": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.bolognatoday.it/eventi/": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.firenzetoday.it/eventi/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 15,
    "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "7d7fda5010e3b217",
+   "letta": "2026-12-30"
+  },
+  "https://www.bolognatoday.it/eventi/": {
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "aa1f3a03ab373a85",
+   "letta": "2026-12-30"
+  },
+  "https://www.firenzetoday.it/eventi/": {
+   "ultima": "2026-12-30",
+   "eventi": 5,
+   "esito": "ok: 7 proposti, 5 superano il controllo",
+   "falliti": 0,
+   "hash": "611f687448173315",
+   "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/natale-a-cassino-gli-eventi-da-non-perdere-fino-al-21-dicembre-108798-1-e950e9df8be1ae8639aaa66fee4d3c0a": {
    "ultima": "2026-12-06",
@@ -2182,16 +2268,20 @@
    "falliti": 0
   },
   "https://visitciociaria.com/eventi/natale-di-luce-in-abbazia-a-montecassino-dal-29-novembre-al-6-gennaio": {
-   "ultima": "2026-12-29",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
-   "falliti": 0
-  },
-  "https://campania.piazzainfesta.it/en/telese-terme": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "65218836a2da2670",
+   "letta": "2026-12-30"
+  },
+  "https://campania.piazzainfesta.it/en/telese-terme": {
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "b025908ccd83e2f1",
+   "letta": "2026-12-30"
   },
   "https://tuttocassino.it/": {
    "ultima": "2026-12-30",
@@ -2202,10 +2292,12 @@
    "letta": "2026-12-30"
   },
   "https://festivalinitalia.it/festival/magico-natale-telese-terme": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 6,
+   "esito": "ok: 10 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "b0c1dcb581505d3e",
+   "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi": {
    "ultima": "2026-12-30",
@@ -2216,34 +2308,44 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/natale-di-luce-a-montecassino-l-abbazia-si-accende-di-magia-tra-luminarie-musica-e-tradizioni-133388-1-49b7640b944b17b0967637a8d953c43d": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 1,
    "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "be8d860ac95e6f42",
+   "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/il-natale-a-cassino-e-magia-il-29-novembre-l-accensione-delle-luminarie-e-dell-albero-133792-1-711d3d837bed39ce8f01fdedb09c3230": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "47564411844667f8",
+   "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/la-musica-abita-qui-a-cassino-tre-appuntamenti-imperdibili-tra-concerti-magia-del-natale-e-133718-1-946e76864e1dcc6368fd2d3f1bb7f181": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 1,
+   "esito": "ok: 3 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "5836d30dbd672f75",
+   "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/io-frate-francesco-a-cassino-un-viaggio-straordinario-tra-fede-storia-e-spiritualita-a-800-133724-1-d06f9f81e9a743fd8c03a59c43490fc7": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "8c6c1466d353d257",
+   "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/l-arte-della-bella-scrittura-rivive-a-montecassino-tre-giorni-alla-scoperta-della-magia-della-133396-1-fb8e97d5c7061f968defe338c1b432f9": {
-   "ultima": "2026-12-29",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "9ae2bb55ba7b8fd1",
+   "letta": "2026-12-30"
   },
   "facebook:comunedibenevento": {
    "ultima": "2026-12-23",
@@ -2456,10 +2558,12 @@
    "falliti": 0
   },
   "https://corriereempolese.it/inaugurati-gli-eventi-di-empoli-citta-del-natale/": {
-   "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 2 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "36c045f9850b3bd9",
+   "letta": "2026-12-30"
   },
   "https://corrierepratese.it/vernio/cultura-ed-eventi/tanti-appuntamenti-nel-fine-settimana-a-vernio/": {
    "ultima": "2026-12-17",
@@ -2474,16 +2578,20 @@
    "falliti": 3
   },
   "https://www.blitzquotidiano.it/economia/cosi-gli-eventi-climatici-estremi-del-2026-spingeranno-ancora-i-prezzi-dei-generi-alimentari-3812933/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "f6d2cc066b9c51da",
+   "letta": "2026-12-30"
   },
   "https://www.open.online/2026/12/02/parma-capitale-europea-giovani-2027-evento-dicembre/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "5b0554cabf8a7413",
+   "letta": "2026-12-30"
   },
   "https://www.diredonna.it/categoria/nel-tempo-libero/eventi": {
    "ultima": "2026-12-17",
@@ -2492,10 +2600,12 @@
    "falliti": 3
   },
   "https://www.abruzzoweb.it/natale-a-pizzoli-eventi-allinsegna-della-solidarieta-con-musica-e-teatro/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "ok: 3 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "030158bc8cd86855",
+   "letta": "2026-12-30"
   },
   "https://www.corriereadriatico.it/schede/natale_eventi_festivita_marche_appuntamenti_2026_2027_cosa_ce_da_fare-9940993.html": {
    "ultima": "2026-12-18",
@@ -2504,10 +2614,12 @@
    "falliti": 3
   },
   "https://www.bresciaoggi.it/territorio-bresciano/brescia/brescia-si-prepara-a-una-giornata-di-tensione-due-manifestazioni-contrapposte-antifascisti-e-neofascisti-1.13210876": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "bf149ec414601d68",
+   "letta": "2026-12-30"
   },
   "https://gds.it/speciali/viaggi/2026/12/12/turismo-presentato-il-cartellone-degli-eventi-di-fine-anno-in-sardegna-a16e990e-7f16-406a-a31a-6e816900b3f8/": {
    "ultima": "2026-12-29",
@@ -2522,10 +2634,12 @@
    "falliti": 0
   },
   "https://www.ilpost.it/2026/12/13/manifestazioni-tel-aviv-nuovo-governo-gadi-eisenkot/?homepagePosition=17": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "383be9d91df12811",
+   "letta": "2026-12-30"
   },
   "https://streamingworldtv.it/category/_newspack_events/": {
    "ultima": "2026-12-29",
@@ -2744,16 +2858,20 @@
    "falliti": 0
   },
   "https://www.viviminturnoscauri.it/eventi_vms/la-magia-del-natale-la-gioia-di-stare-insieme/": {
-   "ultima": "2026-12-29",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.viviminturnoscauri.it/eventi/": {
-   "ultima": "2026-12-29",
+   "ultima": "2026-12-30",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "9bd1517096020319",
+   "letta": "2026-12-30"
+  },
+  "https://www.viviminturnoscauri.it/eventi/": {
+   "ultima": "2026-12-30",
+   "eventi": 0,
+   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "c6a26f72e81be0d3",
+   "letta": "2026-12-30"
   },
   "https://www.civediamoincalabria.it/eventi/teatro-cilea-di-reggio-calabria-spettacoli-2027-mese-per-mese": {
    "ultima": "2026-12-30",
