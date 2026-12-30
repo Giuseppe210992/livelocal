@@ -5069,5 +5069,63 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-lingua-italiana-per-stranieri-cambiago",
+    "titolo": "Corso di lingua italiana per stranieri",
+    "tema": "lingue",
+    "inizio": "2026-10-05T17:30",
+    "fine": "2027-06-07T19:00",
+    "luogo": "Biblioteca",
+    "indirizzo": "Via ai Campi 5, 20040 Cambiago MI",
+    "comune": "015044",
+    "descrizione": "Corso gratuito di lingua italiana con frequenza settimanale, destinato ad adulti domiciliati a Cambiago. Le lezioni sono tenute da volontari esperti e si svolgono alla Biblioteca comunale. Il percorso va da ottobre 2026 a giugno 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cambiago",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cambiago.mi.it/it/eventi/corso-di-lingua-italiana-per-stranieri",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-sull-utilizzo-dello-smartphone-bardolino",
+    "titolo": "Corso sull'utilizzo dello Smartphone",
+    "tema": "digitale",
+    "inizio": "2027-01-16T09:00",
+    "fine": null,
+    "luogo": "Sala Civica di Calmasino",
+    "indirizzo": "via Stazione 10",
+    "comune": "023006",
+    "descrizione": "Corso gratuito di cinque incontri rivolto agli over 65 per acquisire autonomia nell'uso dello smartphone. I temi includono rubrica, messaggi, WhatsApp, videochiamate, fotografia e sicurezza online. La partecipazione richiede preiscrizione telefonica.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Croce Rossa Italiana",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Bardolino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bardolino.vr.it/it/eventi/corso-sull-utilizzo-dello-smartphone",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
