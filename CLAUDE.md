@@ -1,4 +1,4 @@
-# LiveLocal — punto della situazione (aggiornato il 29/12/2026)
+# LiveLocal — punto della situazione (aggiornato il 30/12/2026)
 
 Questo file è l'unico punto di partenza: con il repository basta per continuare il lavoro senza le vecchie conversazioni.
 - Cronologia completa, decisioni e brief originale: `docs/storia-lavori.md` (leggerla quando serve il «perché» di una scelta).
@@ -12,7 +12,7 @@ Questo file è l'unico punto di partenza: con il repository basta per continuare
 ## Che cos'è
 Calendario gratuito degli eventi d'Italia, neutro rispetto al B&B («Un progetto promosso da Room & Relax Scauri» nel piè di pagina).
 Sito: https://livelocal.roomandrelax.it · repository `Giuseppe210992/livelocal` (pubblico) · Astro statico su GitHub Pages.
-Dati: `src/data/eventi.json` (circa 28.500 schede, circa 9.300 attive il 29/12).
+Dati: `src/data/eventi.json` (circa 31.000 schede, oltre 11.500 attive il 30/12).
 
 ## Regole che non si cambiano
 - Non inventare eventi; ogni evento ha la sua fonte; descrizioni con parole proprie.
@@ -33,6 +33,7 @@ Dati: `src/data/eventi.json` (circa 28.500 schede, circa 9.300 attive il 29/12).
 GitHub Actions comandate dalla «Regia» (`docs/autonomia.md`): ricerche eventi e luoghi, pubblicazione, controllo online, rapporto serale.
 Dal 29/12: **dati aperti** di Regioni e Comuni e **post pubblici dall'indice dei motori di ricerca**, al posto della lettura diretta di Facebook, che la vieta (`docs/dati-aperti.md`).
 **Corsi e laboratori** (`/corsi/`, `src/data/corsi.json`, `docs/corsi.md`): sezione a parte dal calendario, dal 29/12. La riempiono gli stessi giri degli eventi e `estrai-corsi.yml` una volta al giorno. Niente pagina per ogni corso, «noindex».
+**Consegne a mano o da agenti**: eventi e corsi con `scripts/importa-consegna.mjs`, luoghi con `scripts/importa-luoghi.mjs`, pagine-calendario con `scripts/aggiungi-fonti.mjs` (tutti con `--prova`). In `ricerca/consegne/attesa/` ci sono le feste con una sola fonte, da confermare prima di pubblicare. Zone ancora scoperte: `docs/storia-lavori.md`, voce del 30/12.
 Le due vecchie ricerche programmate di Claude (`trig_01SxzEGSiVztXDa9yf9sCBXE`, `trig_019yZWr1NBF4CcwD4nWiAhwD`) sono spente dal 14/12.
 
 Attività programmate di Claude per i social (partono in sessioni nuove, non dipendono dalle conversazioni):
