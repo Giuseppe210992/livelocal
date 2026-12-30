@@ -7129,5 +7129,64 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-italiano-per-cittadini-stranieri-camisano-vicentino",
+    "titolo": "Corso di italiano per cittadini stranieri",
+    "tema": "lingue",
+    "inizio": "2027-01-21",
+    "fine": "2027-05-20",
+    "luogo": "Piazza Umberto I, 23",
+    "indirizzo": "Piazza Umberto I, 23",
+    "comune": "024021",
+    "descrizione": "Corso di lingua italiano aperto ai cittadini stranieri, con due fasce orarie: martedì e giovedì dalle 8.45 alle 10.45 (con baby-sitting su richiesta per bambini fino a tre anni) e mercoledì dalle 18.45 alle 20.15, sabato dalle 15.00 alle 17.00. Il progetto coinvolge la Biblioteca Civica, la cooperativa sociale Pari Passo e gli Amici del Sermig Vicenza. Iscrizioni fino al 16 gennaio 2027, fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Amici del Sermig Vicenza",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@cittadicamisanovicentino",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhaJhq3tRyI",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "genitori-in-divenire-castel-maggiore",
+    "titolo": "Genitori in divenire",
+    "tema": "cultura",
+    "inizio": "2027-01-27T17:30",
+    "fine": "2027-02-24T19:30",
+    "luogo": "Sala Cutuli",
+    "indirizzo": "via Bondanello 41",
+    "comune": "037019",
+    "descrizione": "Percorso di tre incontri pomeridiani per genitori di neonati da 0 a 4 mesi, con contributi di psicologa, pediatra, ostetrica e pedagogista. I temi trattati riguardano il periodo post parto, le relazioni affettive e i primi mesi di cura e crescita. Lo spazio è pensato come momento di ascolto e condivisione tra famiglie del territorio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comune_castel_maggiore",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhe6nU4Dajp",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
