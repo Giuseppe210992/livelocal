@@ -2954,6 +2954,103 @@
    "nome": "Biblioteche comunali di Firenze, Piccingrilli",
    "tipo": "ufficiale",
    "dettagli": false
+  },
+  {
+   "url": "https://piazzapaese.it/",
+   "nome": "Piazzapaese",
+   "tipo": "aggregatore",
+   "dettagli": true
+  },
+  {
+   "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/fondi/",
+   "nome": "ATCL Lazio - Fondi",
+   "tipo": "organizzatore",
+   "dettagli": true
+  },
+  {
+   "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/gaeta/",
+   "nome": "ATCL Lazio - Gaeta",
+   "tipo": "organizzatore",
+   "dettagli": true
+  },
+  {
+   "url": "https://www.teatrodannunziolatina.it/programmazione/stagioni/stagione-teatrale-26-27/",
+   "nome": "Teatro Comunale D'Annunzio di Latina",
+   "tipo": "ufficiale",
+   "dettagli": false
+  },
+  {
+   "url": "https://modernolatina.it/",
+   "nome": "Teatro Moderno Latina",
+   "tipo": "ufficiale",
+   "dettagli": true
+  },
+  {
+   "url": "https://www.sottoscala9.com/",
+   "nome": "Sottoscala9",
+   "tipo": "organizzatore",
+   "dettagli": true
+  },
+  {
+   "url": "https://manzoni.18tickets.it/",
+   "nome": "Cinema Teatro Manzoni di Cassino",
+   "tipo": "ufficiale",
+   "dettagli": false
+  },
+  {
+   "url": "https://www.teatronazionalegenova.it/rassegne/cartellone-2026-27.htm",
+   "nome": "Teatro Nazionale di Genova, cartellone",
+   "tipo": "ufficiale",
+   "dettagli": true
+  },
+  {
+   "url": "https://www.carlofelice.it/",
+   "nome": "Teatro Carlo Felice, Genova",
+   "tipo": "ufficiale",
+   "dettagli": true
+  },
+  {
+   "url": "https://www.politeamagenovese.it/wp-content/uploads/2026/12/Programma-Stagione-26_27_AGG_29_12.pdf",
+   "nome": "Politeama Genovese, programma",
+   "tipo": "ufficiale",
+   "dettagli": false,
+   "pdf": true
+  },
+  {
+   "url": "https://teatrochiabrera.it/artistica-2026-27/",
+   "nome": "Teatro Chiabrera Savona, stagione artistica",
+   "tipo": "ufficiale",
+   "dettagli": true
+  },
+  {
+   "url": "https://teatrochiabrera.it/contemporanea-2026-27/",
+   "nome": "Teatro Chiabrera Savona, stagione contemporanea",
+   "tipo": "ufficiale",
+   "dettagli": true
+  },
+  {
+   "url": "https://www.comune.savona.it/it/eventi",
+   "nome": "Comune di Savona, eventi",
+   "tipo": "ufficiale",
+   "dettagli": true
+  },
+  {
+   "url": "https://molise.piazzainfesta.it/",
+   "nome": "Piazza in Festa Molise",
+   "tipo": "aggregatore",
+   "dettagli": true
+  },
+  {
+   "url": "https://umbria.piazzainfesta.it/",
+   "nome": "Piazza in Festa Umbria",
+   "tipo": "aggregatore",
+   "dettagli": true
+  },
+  {
+   "url": "https://liguria.piazzainfesta.it/",
+   "nome": "Piazza in Festa Liguria",
+   "tipo": "aggregatore",
+   "dettagli": true
   }
  ]
 }
