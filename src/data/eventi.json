@@ -1096541,5 +1096541,38 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-di-federico-porcelli-lomagna",
+    "titolo": "Concerto di Capodanno di Federico Porcelli",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T16:00",
+    "fine": null,
+    "luogo": "Sala della Comunità",
+    "indirizzo": "via don Carlo Colombo",
+    "cap": null,
+    "comune": "097044",
+    "frazione": null,
+    "lat": 45.67023,
+    "lon": 9.37004,
+    "coordinateApprossimate": true,
+    "descrizione": "Il pianista Federico Porcelli suonerà in un concerto di Capodanno presso la Sala della Comunità di Lomagna. L'evento è gratuito e aperto a tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Lomagna",
+    "fonti": [
+      {
+        "nome": "@comunedilomagna",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhcv3-bKRHX",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
