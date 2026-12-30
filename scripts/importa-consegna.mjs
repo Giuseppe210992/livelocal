@@ -70,6 +70,11 @@ for (const b of blocchi) {
   const campi = {};
   let ultima = null;
   for (const riga of b.split('\n')) {
+    if (/^\s*#/.test(riga)) { // commento; «# seconda fonte: https://…» si salva accanto alla prima
+      const u = riga.match(/seconda fonte\s*:\s*(https?:\/\/[^\s@]+)/i)?.[1];
+      if (u && !profiloPersonale(u)) campi.fonte2 = u;
+      continue;
+    }
     const m = riga.match(/^\s*([a-z_]+)\s*:\s*(.*)$/i);
     if (m && /^(titolo|categoria|comune|provincia|luogo|indirizzo|inizio|fine|descrizione|prezzo|organizzatore|prenotazione|fonte_url|fonte_nome|fonte_tipo|lat|lon|stagione|quando)$/i.test(m[1])) {
       ultima = m[1].toLowerCase();
@@ -281,7 +286,7 @@ lettura: for (const c of lette) {
     prezzo,
     prenotazione: vuoto(c.prenotazione) ? null : c.prenotazione.trim(),
     organizzatore: vuoto(c.organizzatore) ? null : c.organizzatore.trim(),
-    fonti: [{ nome: vuoto(c.fonte_nome) ? new URL(url).hostname.replace(/^www\./, '') : c.fonte_nome.trim(), tipo, url, consultata: OGGI }],
+    fonti: [{ nome: vuoto(c.fonte_nome) ? new URL(url).hostname.replace(/^www\./, '') : c.fonte_nome.trim(), tipo, url, consultata: OGGI }, ...(c.fonte2 && c.fonte2 !== url ? [{ nome: new URL(c.fonte2).hostname.replace(/^www\./, ''), tipo: tipoFonte(c.fonte2, 'stampa'), url: c.fonte2, consultata: OGGI }] : [])],
     stato: 'pubblicato',
     inizioPrecedente: null,
     inserito: OGGI,
