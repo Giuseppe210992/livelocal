@@ -7974,5 +7974,63 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-universita-della-libera-eta-follonica",
+    "titolo": "Corsi Università della Libera Età",
+    "tema": "cultura",
+    "inizio": "2026-10-05",
+    "fine": "2027-05-14",
+    "luogo": "Fonderia 1",
+    "indirizzo": "Follonica",
+    "comune": "053009",
+    "descrizione": "«Corsi Università della Libera Età»: corso a Follonica (GR), dal 5 ottobre 2026 al 14 maggio 2027. Dove: Fonderia 1. L'appuntamento è nel calendario pubblicato dal Comune di Follonica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Follonica",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.follonica.gr.it/Vivere-il-comune/Eventi/Corsi-Universita-della-Libera-Eta",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-chitarra-vallarsa",
+    "titolo": "Corso di chitarra",
+    "tema": "musica",
+    "inizio": "2026-11-21",
+    "fine": "2026-12-30",
+    "luogo": "Sede Biblioteca comunale",
+    "indirizzo": "Vallarsa",
+    "comune": "022210",
+    "descrizione": "«Corso di chitarra»: corso a Vallarsa (TN), dal 21 novembre 2026 al 30 dicembre 2026. Dove: Sede Biblioteca comunale. L'appuntamento è nel calendario pubblicato dal Comune di Vallarsa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Vallarsa",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.vallarsa.tn.it/Vivere-il-Comune/Eventi/Corso-di-chitarra",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
