@@ -1041429,5 +1041429,1166 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luci-sul-trasimeno-dj-set-by-fabrik-club-castiglione-del-lago",
+    "titolo": "Luci sul Trasimeno DJ SET by Fabrik Club",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:00",
+    "fine": null,
+    "luogo": "Tensostruttura area eventi del Poggio",
+    "indirizzo": "Castiglione del Lago",
+    "cap": null,
+    "comune": "054009",
+    "frazione": null,
+    "lat": 43.10495,
+    "lon": 12.01709,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa di Capodanno nell'ambito di Luci sul Trasimeno, con DJ set di Fabrik Club: Mirko Bano, Marco Bumbu Marconi, Matteo Marino e la partecipazione di Faustino Birikino. Musica, food, drink e brindisi di mezzanotte nella tensostruttura dell'area eventi del Poggio, zona di ingresso del Percorso dell'Albero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fabrik Club",
+    "fonti": [
+      {
+        "nome": "Comune di Castiglione del Lago",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.castiglione-del-lago.pg.it/it/eventi/luci-sul-trasimeno-dj-set-by-fabrik-club",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luci-sul-trasimeno-cerimonia-di-chiusura-castiglione-del-lago",
+    "titolo": "Luci sul Trasimeno - Cerimonia di chiusura",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Rocca Medievale",
+    "indirizzo": "Castiglione del Lago",
+    "cap": null,
+    "comune": "054009",
+    "frazione": null,
+    "lat": 43.10495,
+    "lon": 12.01709,
+    "coordinateApprossimate": true,
+    "descrizione": "Cerimonia di chiusura della settima edizione di Luci sul Trasimeno con lo spegnimento dell'albero di Natale costruito sulle acque del lago. Evento che conclude il percorso natalizio attivo dal 5 dicembre.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Eventi Cas",
+    "fonti": [
+      {
+        "nome": "Comune di Castiglione del Lago",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.castiglione-del-lago.pg.it/it/eventi/luci-sul-trasimeno-il-natale-delle-meraviglie-733589-733590-733592-733594-733595-733597-733599-733600-733601-733602-733603-733604-733605-733606-733607-733608-733609-733610-733611-733612-733624-733625-733626-733627-733628-733634",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-sottomarina-tanta-musica-e-sano-divertimento-per-celebrare-chioggia",
+    "titolo": "Capodanno a Sottomarina, tanta musica e sano divertimento per celebrare l'arrivo del 2027",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:50",
+    "fine": "2027-01-01T02:30",
+    "luogo": "Piazza Italia, Sottomarina",
+    "indirizzo": "Chioggia",
+    "cap": null,
+    "comune": "027008",
+    "frazione": null,
+    "lat": 45.21789,
+    "lon": 12.24645,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica e spettacolo per salutare il 2026 e accogliere il 2027. Sul palco si alternano i concerti di Made Time Machine, Mirko Righetto e Stardust Show, con la serata Balla 90/2000 e il conto alla rovescia presentato da Franco Nardo e Cinzia Ricceri. A mezzanotte spettacolo pirotecnico, seguito dalla musica di DJ On Fire fino alle 2.30. Ingresso gratuito, aperto a tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Chioggia, DMO Chioggia Tourism, HP Eventi",
+    "fonti": [
+      {
+        "nome": "Comune di Chioggia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.chioggia.ve.it/vivere-il-comune/eventi/capodanno-a-sottomarina-tanta-musica-e-sano-divertimento-per-celebrare-larrivo-del-2027",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "colazione-al-museo-tutto-esaurito-cortona",
+    "titolo": "Colazione al museo - Tutto esaurito",
+    "categoria": "mostra",
+    "inizio": "2027-01-01T10:00",
+    "fine": "2027-01-01T13:00",
+    "luogo": "Palazzo Casali",
+    "indirizzo": "Piazza Signorelli 9",
+    "cap": null,
+    "comune": "051017",
+    "frazione": null,
+    "lat": 43.26167,
+    "lon": 12.00004,
+    "coordinateApprossimate": true,
+    "descrizione": "XVIII edizione di Colazione al Museo. Evento che unisce cultura e cibo, con esposizione di reperti e set in bucchero. Biglietti esauriti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "MAEC",
+    "fonti": [
+      {
+        "nome": "Comune di Cortona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cortona.ar.it/vivere-il-comune/eventi/evento-culturale/colazione-al-museo-2027",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-vivente-cortona-01-01",
+    "titolo": "Presepe vivente",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Pietraia",
+    "indirizzo": "Cortona",
+    "cap": null,
+    "comune": "051017",
+    "frazione": null,
+    "lat": 43.26167,
+    "lon": 12.00004,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione della sacra tradizione del Presepe vivente. Appuntamento a Pietraia di Cortona per celebrare il nuovo anno con la comunità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cortona",
+    "fonti": [
+      {
+        "nome": "Comune di Cortona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cortona.ar.it/vivere-il-comune/eventi/eventi-sociali",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "speciale-severini-natale-al-museo-cortona",
+    "titolo": "Speciale Severini - Natale al Museo",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T11:00",
+    "fine": "2027-01-03T13:00",
+    "luogo": "Museo dell'Accademia Etrusca e della Città di Cortona",
+    "indirizzo": "Piazza Signorelli 9",
+    "cap": null,
+    "comune": "051017",
+    "frazione": null,
+    "lat": 43.26167,
+    "lon": 12.00004,
+    "coordinateApprossimate": true,
+    "descrizione": "Conduct tour guidato dagli esperti del MAEC. Include il biglietto d'ingresso al museo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "MAEC",
+    "fonti": [
+      {
+        "nome": "Comune di Cortona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cortona.ar.it/vivere-il-comune/eventi/evento-culturale/speciale-severini-natale-al-museo",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-via-lauretana-toscana-un-poco-alla-volta-cortona",
+    "titolo": "La Via Lauretana Toscana un poco alla volta",
+    "categoria": "sport",
+    "inizio": "2027-01-17T08:30",
+    "fine": "2027-01-17T17:00",
+    "luogo": "Ossaia",
+    "indirizzo": "Cortona",
+    "cap": null,
+    "comune": "051017",
+    "frazione": null,
+    "lat": 43.26167,
+    "lon": 12.00004,
+    "coordinateApprossimate": true,
+    "descrizione": "Camminata di circa 10 km sulla Via Lauretana in occasione della festa di Sant'Antonio. Include visita alla Villa Romana, aperitivo e processione con mezzi agricoli. Rientro con Santa Messa.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo ARCI",
+    "fonti": [
+      {
+        "nome": "Comune di Cortona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cortona.ar.it/vivere-il-comune/eventi/eventi-sociali/la-via-lauretana-toscana-un-poco-alla-volta",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "open-day-orientamento-istituto-signorelli-cortona-17-01",
+    "titolo": "Open day orientamento - Istituto Signorelli",
+    "categoria": "conferenza",
+    "inizio": "2027-01-17",
+    "fine": null,
+    "luogo": "Istituto Signorelli",
+    "indirizzo": "Cortona",
+    "cap": null,
+    "comune": "051017",
+    "frazione": null,
+    "lat": 43.26167,
+    "lon": 12.00004,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata informativa dedicata agli studenti per la scelta della scuola superiore. Incontri e presentazioni all'interno dell'Istituto Signorelli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Istituto Signorelli",
+    "fonti": [
+      {
+        "nome": "Comune di Cortona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cortona.ar.it/vivere-il-comune/eventi/evento-culturale/giornata-informativa",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-natale-brillante-valenza",
+    "titolo": "Un Natale Brillante",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-06",
+    "luogo": "Valenza",
+    "indirizzo": "Valenza",
+    "cap": null,
+    "comune": "006177",
+    "frazione": null,
+    "lat": 45.01881,
+    "lon": 8.62953,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario di eventi natalizi a Valenza che include musica, spettacoli, animazione e iniziative per i più piccoli, oltre a occasioni di incontro. La manifestazione accompagna la città dal periodo pre-natalizio fino all'Epifania con un programma variegato di appuntamenti aperti a tutta la comunità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Valenza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.valenza.al.it/it-it/vivere-il-comune/eventi/un-natale-brillante-134142-1-ed84781ce56e1554ef47468d3130c0ed",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bianco-oro-la-gipsoteca-del-gioiello-valenza",
+    "titolo": "Bianco Oro - La gipsoteca del gioiello",
+    "categoria": "mostra",
+    "inizio": "2027-01-04",
+    "fine": "2027-01-30",
+    "luogo": "Centro Espositivo dell'Arte Orafa Valenzana",
+    "indirizzo": "Valenza",
+    "cap": null,
+    "comune": "006177",
+    "frazione": null,
+    "lat": 45.01881,
+    "lon": 8.62953,
+    "coordinateApprossimate": true,
+    "descrizione": "Prolungamento della mostra della gipsoteca del gioiello al Centro Espositivo dell'Arte Orafa Valenzana, a cura dell'Associazione Amici del Museo dell'Arte Orafa Valenzana. L'esposizione prosegue con la collezione di calchi in gesso dedicata al mondo del gioiello orafe valenzano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Amici del Museo dell'Arte Orafa Valenzana",
+    "fonti": [
+      {
+        "nome": "Comune di Valenza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.valenza.al.it/it-it/vivere-il-comune/eventi/bianco-oro-la-gipsoteca-del-gioiello-134808-1-a8aa201e68a6b9e416a1d95b543bb1c2",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "convocazione-commissione-attivita-produttive-del-12-01-2027-civitavecchia",
+    "titolo": "Convocazione commissione Attività Produttive del 12/01/2027",
+    "categoria": "conferenza",
+    "inizio": "2027-01-12T08:30",
+    "fine": null,
+    "luogo": "Municipio",
+    "indirizzo": "Piazzale Pietro Guglielmotti, 7, 00053 Civitavecchia RM",
+    "cap": null,
+    "comune": "058032",
+    "frazione": null,
+    "lat": 42.11631,
+    "lon": 11.81069,
+    "coordinateApprossimate": true,
+    "descrizione": "Riunione della Commissione Attività Produttive, Turismo, Lavoro e Personale, con ordine del giorno che prevede comunicazioni del Presidente, approvazione dei verbali e discussione sulle problematiche degli operatori del terminal crocieristico e delle guide turistiche del Porto di Civitavecchia. Aperta alla cittadinanza e a tutti gli interessati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Civitavecchia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.civitavecchia.rm.it/it/eventi/convocazione-commissione-attivita-produttive-del-12-01-2027",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "convocazione-commissione-del-14-01-2027-civitavecchia",
+    "titolo": "Convocazione commissione del 14/01/2027",
+    "categoria": "conferenza",
+    "inizio": "2027-01-14T14:00",
+    "fine": null,
+    "luogo": "Municipio",
+    "indirizzo": "Piazzale Pietro Guglielmotti, 7, 00053 Civitavecchia RM",
+    "cap": null,
+    "comune": "058032",
+    "frazione": null,
+    "lat": 42.11631,
+    "lon": 11.81069,
+    "coordinateApprossimate": true,
+    "descrizione": "Riunione della Commissione Cultura e Pubblica Istruzione, con ordine del giorno che include comunicazioni del Presidente, approvazione dei verbali delle sedute precedenti e analisi della Convenzione con ATCL in scadenza. Aperta a tutti gli incaricati politici, alla cittadinanza ed ulteriori interessati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Civitavecchia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.civitavecchia.rm.it/it/eventi/convocazione-commissione-cultura-e-pubblica-istr-del-14-01-2027",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pomeriggi-letterari-2027-incontro-con-alice-basso-nova-milanese",
+    "titolo": "Pomeriggi Letterari 2027: incontro con Alice Basso",
+    "categoria": "conferenza",
+    "inizio": "2027-01-16T16:00",
+    "fine": "2027-01-16T18:00",
+    "luogo": "Centro di Cultura Villa Brivio",
+    "indirizzo": "Piazzetta Vertua Prinetti, 4",
+    "cap": null,
+    "comune": "108035",
+    "frazione": null,
+    "lat": 45.58895,
+    "lon": 9.19632,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro con la scrittrice Alice Basso, che presenta il suo ultimo romanzo 'Un invito a sorpresa per Atena Ferraris' (Garzanti, 2027). La protagonista torna in una vicenda che unisce un mistero sulla scomparsa di una donna a nuove amicizie e indagini. L'evento fa parte della rassegna mensile dedicata agli incontri con gli autori.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Nova Milanese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.novamilanese.mb.it/it/eventi/pomeriggi-letterari-2027-incontro-con-alice-basso",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gruppo-di-lettura-gli-ultimi-giorni-di-quiete-nova-milanese",
+    "titolo": "Gruppo di Lettura: Gli ultimi giorni di quiete",
+    "categoria": "conferenza",
+    "inizio": "2027-01-23T15:30",
+    "fine": "2027-01-23T18:00",
+    "luogo": "Biblioteca di Nova Milanese",
+    "indirizzo": "Piazzetta Vertua Prinetti, 4",
+    "cap": null,
+    "comune": "108035",
+    "frazione": null,
+    "lat": 45.58895,
+    "lon": 9.19632,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro del gruppo di lettura dedicato al romanzo 'Gli ultimi giorni di quiete' di Antonio Manzini. Si confrontano sul tema della giustizia e del perdono attraverso la storia di Nora, che incontra l'assassino di suo figlio. L'appuntamento è aperto a tutti, anche a chi non ha mai partecipato.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Nova Milanese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.novamilanese.mb.it/it/eventi/gruppo-di-lettura-gli-ultimi-giorni-di-quiete",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "custodire-l-umano-educazione-e-sfide-dell-era-digitale-nova-milanese",
+    "titolo": "Custodire l’umano: educazione e sfide dell’era digitale",
+    "categoria": "conferenza",
+    "inizio": "2027-01-29T21:00",
+    "fine": "2027-01-29T23:00",
+    "luogo": "Chiesa di Sant'Antonino Martire",
+    "indirizzo": "Via Giovanni Giussani",
+    "cap": null,
+    "comune": "108035",
+    "frazione": null,
+    "lat": 45.58895,
+    "lon": 9.19632,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro pubblico promosso dall'Associazione Felicita Merati sulla dignità della persona nell'era digitale. Intervengono don Alberto Frigerio e la prof.ssa Stefania Garassini, che analizzano le sfide educative e le opportunità delle tecnologie. Rivolto a famiglie, giovani ed educatori.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Felicita Merati",
+    "fonti": [
+      {
+        "nome": "Comune di Nova Milanese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.novamilanese.mb.it/it/eventi/custodire-lumano-educazione-e-sfide-dellera-digitale",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pomeriggi-letterari-2027-incontro-con-fabio-isman-nova-milanese",
+    "titolo": "Pomeriggi Letterari 2027: incontro con Fabio Isman",
+    "categoria": "conferenza",
+    "inizio": "2027-01-30T16:00",
+    "fine": "2027-01-30T18:00",
+    "luogo": "Centro di Cultura Villa Brivio",
+    "indirizzo": "Piazzetta Vertua Prinetti, 4",
+    "cap": null,
+    "comune": "108035",
+    "frazione": null,
+    "lat": 45.58895,
+    "lon": 9.19632,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro con l'autore Fabio Isman, che presenta 'L'arte razziata dai nazisti. Gli ultimi prigionieri di guerra' (Il Mulino, 2025). Il libro racconta la storia di circa centomila opere d'arte trafugate durante la Seconda guerra mondiale, le difficoltà del loro recupero e le vicende dei proprietari privati.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Nova Milanese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.novamilanese.mb.it/it/eventi/pomeriggi-letterari-2027-incontro-con-fabio-isman",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pomeriggi-letterari-2027-incontro-con-marco-erba-nova-milanese",
+    "titolo": "Pomeriggi Letterari 2027: incontro con Marco Erba",
+    "categoria": "conferenza",
+    "inizio": "2027-02-13T16:00",
+    "fine": "2027-02-13T18:00",
+    "luogo": "Centro di Cultura Villa Brivio",
+    "indirizzo": "Piazzetta Vertua Prinetti, 4",
+    "cap": null,
+    "comune": "108035",
+    "frazione": null,
+    "lat": 45.58895,
+    "lon": 9.19632,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro 'Quello che non hai sentito. 18 voci dal carcere' di Marco Erba (Ares, 2026). L'autore offre testimonianze dirette della realtà carceraria, coinvolgendo detenuti, agenti di polizia penitenziaria ed educatori per riflettere sulla giustizia e sul reinserimento sociale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Nova Milanese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.novamilanese.mb.it/it/eventi/pomeriggi-letterari-2027-incontro-con-marco-erba",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pomeriggi-letterari-2027-incontro-con-roberto-gagnor-nova-milanese",
+    "titolo": "Pomeriggi Letterari 2027: incontro con Roberto Gagnor",
+    "categoria": "conferenza",
+    "inizio": "2027-02-27T16:00",
+    "fine": "2027-02-27T18:00",
+    "luogo": "Centro di Cultura Villa Brivio",
+    "indirizzo": "Piazzetta Vertua Prinetti, 4",
+    "cap": null,
+    "comune": "108035",
+    "frazione": null,
+    "lat": 45.58895,
+    "lon": 9.19632,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro con il fumettista e sceneggiatore Roberto Gagnor per la presentazione del romanzo 'Giorgio Furia e il mare in vacanza' (HarperCollins, 2026). La storia segue un sicario professionista con una propria morale che torna in Liguria, affrontando vecchi amori e misteri.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Nova Milanese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.novamilanese.mb.it/it/eventi/pomeriggi-letterari-2027-incontro-con-roberto-gagnor",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pomeriggi-letterari-2027-incontro-con-lucia-todaro-nova-milanese",
+    "titolo": "Pomeriggi Letterari 2027: incontro con Lucia Todaro",
+    "categoria": "conferenza",
+    "inizio": "2027-03-13T16:00",
+    "fine": "2027-03-13T18:00",
+    "luogo": "Centro di Cultura Villa Brivio",
+    "indirizzo": "Piazzetta Vertua Prinetti, 4",
+    "cap": null,
+    "comune": "108035",
+    "frazione": null,
+    "lat": 45.58895,
+    "lon": 9.19632,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del libro 'Elogio dell’attenzione. Istruzioni per vivere senza rimpianti' di Lucia Todaro (Feltrinelli, 2026). L'autrice invita a riscoprire l'importanza di fermarsi per osservare la quotidianità, esplorando emozioni e relazioni spesso date per scontate.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Nova Milanese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.novamilanese.mb.it/it/eventi/pomeriggi-letterari-2027-incontro-con-lucia-todaro",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-sabato-in-biblioteca-villa-carcina-23-01",
+    "titolo": "Il Sabato in Biblioteca",
+    "categoria": "bambini",
+    "inizio": "2027-01-23T10:00",
+    "fine": "2027-01-23T12:00",
+    "luogo": "Biblioteca comunale Paolo da Caylina",
+    "indirizzo": "Via XX Settembre, 24",
+    "cap": null,
+    "comune": "017199",
+    "frazione": null,
+    "lat": 45.63624,
+    "lon": 10.1918,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura con laboratorio riservato a bambini dai 3 agli 8 anni, in programma alla Biblioteca comunale. L'attività è gratuita ma richiede iscrizione preventiva presso la Biblioteca.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Villa Carcina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.villacarcina.bs.it/it/eventi/per-i-bambini-ecco-la-primavera-2509568-2509569-2509570-2509571-2513084-2520600",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giornata-nazionale-della-memoria-e-del-sacrifico-degli-alpini-villa-carcina",
+    "titolo": "Giornata nazionale della memoria e del sacrifico degli Alpini",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-26T00:01",
+    "fine": null,
+    "luogo": "Municipio",
+    "indirizzo": "Via XX Settembre, 2",
+    "cap": null,
+    "comune": "017199",
+    "frazione": null,
+    "lat": 45.63624,
+    "lon": 10.1918,
+    "coordinateApprossimate": true,
+    "descrizione": "Commemorazione della Giornata nazionale istituita con legge n° 44 del 5 maggio 2022 per ricordare l'eroismo del Corpo d'armata alpino nella battaglia di Nikolajewka. Per celebrare la data, la statua antistante il Municipio sarà illuminata di verde per l'intera giornata.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Villa Carcina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.villacarcina.bs.it/it/eventi/giornata-nazionale-della-memoria-e-del-sacrifico-degli-alpini",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-di-capodanno-civitanova-marche-civitanova-marche",
+    "titolo": "Festa di Capodanno Civitanova Marche",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T19:00",
+    "fine": "2027-01-01T03:00",
+    "luogo": "Piazza XX Settembre",
+    "indirizzo": "Piazza XX Settembre 11",
+    "cap": null,
+    "comune": "043013",
+    "frazione": null,
+    "lat": 43.31338,
+    "lon": 13.68494,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa di Capodanno in Piazza XX Settembre con ospite speciale il dj Fargetta (GET FAR). L'evento, a ingresso gratuito, prevede musica e spettacolo dalle 19:00 fino alle 03:00 del 1° gennaio, con food truck per lo street food. Rivolto a ragazzi e gruppi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Civitanova Marche",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.civitanova.mc.it/vivere-il-comune/eventi/festa-di-capodanno-civitanova-marche-31-dicembre-2026",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "auguri-di-capodanno-alassio",
+    "titolo": "Auguri di Capodanno",
+    "categoria": "concerto",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Piazza S. Francesco",
+    "indirizzo": "Alassio",
+    "cap": null,
+    "comune": "009001",
+    "frazione": null,
+    "lat": 44.01793,
+    "lon": 8.16081,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto itinerante per le vie cittadine a cura del corpo bandistico Città di Alassio, con partenza da Piazza San Francesco. Saluto musicale al nuovo anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Corpo bandistico Città di Alassio",
+    "fonti": [
+      {
+        "nome": "Comune di Alassio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.alassio.sv.it/it-it/vivere-il-comune/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "vi-ricordiamo-mercoledi-30-dicembre-ad-aspra-arriva-mario-barnaba-bagheria",
+    "titolo": "VI RICORDIAMO MERCOLEDI' 30 DICEMBRE ad Aspra arriva Mario Barnaba",
+    "categoria": "concerto",
+    "inizio": "2026-12-30",
+    "fine": null,
+    "luogo": "Aspra",
+    "indirizzo": "Bagheria",
+    "cap": null,
+    "comune": "082006",
+    "frazione": null,
+    "lat": 38.07619,
+    "lon": 13.49711,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di magia, giocoleria e ironia con Mario Barnaba. L'evento prevede un contatto diretto con il pubblico durante la mattinata. Si tiene nella frazione di Aspra.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Bagheria",
+    "fonti": [
+      {
+        "nome": "Comune di Bagheria",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bagheria.pa.it/it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-venere-elettrica-bellaria-igea-marina-02-01",
+    "titolo": "La Venere Elettrica",
+    "categoria": "mostra",
+    "inizio": "2027-01-02T17:00",
+    "fine": "2027-01-02T19:00",
+    "luogo": "Cinema Teatro Astra",
+    "indirizzo": "Via Guidi Paolo, 77",
+    "cap": null,
+    "comune": "099001",
+    "frazione": null,
+    "lat": 44.1317,
+    "lon": 12.46353,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film francese diretto da Pierre Salvadori. La trama si ambienta a Parigi negli anni Venti e ruota attorno a una giocoliera e un pittore. Durata 122 minuti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Cinema Teatro Astra",
+    "fonti": [
+      {
+        "nome": "Comune di Bellaria-Igea Marina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bellaria-igea-marina.rn.it/it/eventi/il-rumore-delle-cose-nuove-737710-737712-738513-738522-739139",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "salute-bellaria-igea-marina",
+    "titolo": "Salute!",
+    "categoria": "mostra",
+    "inizio": "2027-01-03T17:00",
+    "fine": "2027-01-03T19:00",
+    "luogo": "Cinema Teatro Astra",
+    "indirizzo": "Via Guidi Paolo, 77",
+    "cap": null,
+    "comune": "099001",
+    "frazione": null,
+    "lat": 44.1317,
+    "lon": 12.46353,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film diretto da Riccardo Milani. Il film è interpretato da un ampio cast di attori italiani e si colloca nel genere commedia.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Cinema Teatro Astra",
+    "fonti": [
+      {
+        "nome": "Comune di Bellaria-Igea Marina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bellaria-igea-marina.rn.it/it/eventi/il-rumore-delle-cose-nuove-737710-737712-738513-738522-739037-739039-739141-739143",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-venere-elettrica-bellaria-igea-marina-03-01",
+    "titolo": "La Venere Elettrica",
+    "categoria": "mostra",
+    "inizio": "2027-01-03T21:00",
+    "fine": "2027-01-03T23:00",
+    "luogo": "Cinema Teatro Astra",
+    "indirizzo": "Via Guidi Paolo, 77",
+    "cap": null,
+    "comune": "099001",
+    "frazione": null,
+    "lat": 44.1317,
+    "lon": 12.46353,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione serale del film francese diretto da Pierre Salvadori. La pellicola si sviluppa in una serie di equivoci tra i protagonisti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Cinema Teatro Astra",
+    "fonti": [
+      {
+        "nome": "Comune di Bellaria-Igea Marina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bellaria-igea-marina.rn.it/it/eventi/il-rumore-delle-cose-nuove-737710-737712-738513-738522-739139-739145",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mo-ca-2026-pain-and-desire-brescia-30-12",
+    "titolo": "Mo.Ca 2026 – Pain and Desire",
+    "categoria": "mostra",
+    "inizio": "2026-12-30T15:00",
+    "fine": "2026-12-31T19:00",
+    "luogo": "MO.CA- Centro per le nuove culture",
+    "indirizzo": "Via Moretto, 78, 25121 Brescia BS, Italia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Prima mostra personale italiana di Laura Footes, composita da oltre 30 opere tra dipinti e sculture site specific. L'artista britannica indaga le relazioni tra corpo, dolore e ribellione. L'inaugurazione è prevista per il 30 dicembre, con apertura pomeridiana anche il giorno successivo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Mo.Ca",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/mo-ca-2026-pain-and-desire-2521639-2521786",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fondazione-dolci-domenico-lusetti-brescia-30-12",
+    "titolo": "Fondazione Dolci. Domenico Lusetti",
+    "categoria": "mostra",
+    "inizio": "2026-12-30T10:00",
+    "fine": "2027-01-03T19:00",
+    "luogo": "Fondazione Martino Dolci alla Cascina Aurora",
+    "indirizzo": "Via Raffaello 163/165 a San Polo",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "L'esposizione, parte della serie delle mostre dedicate agli artisti scomparsi, propone una riscoperta della sua ricerca plastica attraverso lavori celebri come 'Gallo' e 'Adolescente'.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Martino Dolci",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/fondazione-dolci-domenico-lusetti-2521638-2521772-2521785",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tesori-mostra-a-santa-giulia-brescia-29-12",
+    "titolo": "Tesori. Mostra a Santa Giulia",
+    "categoria": "mostra",
+    "inizio": "2026-12-29T10:00",
+    "fine": "2027-01-03T17:15",
+    "luogo": "Museo di Santa Giulia",
+    "indirizzo": "Via dei Musei, 81/b",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra conclusiva delle celebrazioni per il Bicentenario della scoperta della Vittoria Alata, che espone 100 opere solitamente non in vista. Il percorso copre dall'antico al contemporaneo, intrecciando reperti in bronzo e la storia dei musei bresciani. L'evento si suddivide in cinque sezioni dedicate a diversi ambiti museologici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Brescia",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/la-grande-saggezza-2517509-2517698-2517777-2517861-2520140-2520297-2521636-2521781",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ctb-lu-santo-jullare-francesco-brescia-31-12",
+    "titolo": "CTB. Lu santo Jullare Francesco",
+    "categoria": "teatro",
+    "inizio": "2026-12-31T22:30",
+    "fine": "2026-12-31T23:55",
+    "luogo": "Teatro Sociale",
+    "indirizzo": "Via Felice Cavallotti, 20",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Dario Fo e Franca Rame interpretato da Ugo Dighero, inserito nella stagione 2026/2027 del Centro Teatrale Bresciano. La pièce riprende le forme del grammelot per raccontare la vita di San Francesco come giullare di Dio. Al termine della recita è previsto un brindisi di fine anno insieme all'attore.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 11
+    },
+    "prenotazione": null,
+    "organizzatore": "Centro Teatrale Bresciano",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/ctb-lu-santo-jullare-francesco-2521799",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "buon-natale-brescia-2026-brescia-01-01",
+    "titolo": "Buon Natale Brescia 2026",
+    "categoria": "mostra",
+    "inizio": "2027-01-01T09:00",
+    "fine": "2027-01-01T23:55",
+    "luogo": "Centro città di Brescia",
+    "indirizzo": "Centro città",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario delle iniziative natalizie che include mostre di presepi, piste di ghiaccio e installazioni luminose. Tra gli appuntamenti del 1 gennaio, la mostra dei Presepi presso il Duomo Vecchio, la pista in Piazza Mercato e il Brixia Christmas Park in Piazza Tebaldo Brusato. Sono previste animazioni per bambini e famiglie in tutto il centro storico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Brescia",
+    "fonti": [
+      {
+        "nome": "Comune di Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brescia.it/it/eventi/buon-natale-brescia-2026-2520959-2520966-2521706-2521708-2521709-2521711-2521713-2521788-2521789",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-alla-mostra-i-brueghel-brugherio",
+    "titolo": "Visita guidata alla mostra I Brueghel",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-16T14:00",
+    "fine": null,
+    "luogo": "Palazzo Reale",
+    "indirizzo": "Piazza Duomo, 12, Milano",
+    "cap": null,
+    "comune": "108012",
+    "frazione": null,
+    "lat": 45.5527,
+    "lon": 9.30129,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata organizzata da ARCI Prima alla mostra I Brueghel allestita a Palazzo Reale. L'evento copre tre generazioni di pittori fiamminghi: Pieter Brueghel il Vecchio, Pieter Brueghel il Giovane e Jan Brueghel il Vecchio. Il ritrovo è alle ore 14:00 presso l'ingresso di Palazzo Reale.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": "ARCI Primavera APS di Brugherio",
+    "fonti": [
+      {
+        "nome": "Comune di Brugherio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brugherio.mb.it/it/eventi/visita-guidata-alla-mostra-i-brueghel-a-palazzo-reale-con-arci-prima",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-teatrale-i-tre-porcellini-brugherio",
+    "titolo": "Spettacolo teatrale: I tre porcellini",
+    "categoria": "teatro",
+    "inizio": "2027-01-24T16:00",
+    "fine": "2027-01-24T18:00",
+    "luogo": "Cinema Teatro San Giuseppe",
+    "indirizzo": "Via Italia, 76",
+    "cap": null,
+    "comune": "108012",
+    "frazione": null,
+    "lat": 45.5527,
+    "lon": 9.30129,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo della compagnia Carlo Colla & figli nell'ambito della rassegna Teatro delle famiglie. In programma la fiaba dei tre porcellini. L'iniziativa è aperta a bambini di ogni età e si svolge alla domenica pomeriggio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cinema Teatro San Giuseppe",
+    "fonti": [
+      {
+        "nome": "Comune di Brugherio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brugherio.mb.it/it/eventi/al-via-il-2-settembre-la-nuova-stagione-del-bresson-d-essai-725496-725497-725500-725505-725508-725509-728704-728709-728710-728713-728718-728719-728765",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-teatrale-galileo-oltre-le-stelle-brugherio",
+    "titolo": "Spettacolo teatrale: Galileo, oltre le stelle",
+    "categoria": "teatro",
+    "inizio": "2027-02-02T21:00",
+    "fine": "2027-02-02T23:30",
+    "luogo": "Cinema Teatro San Giuseppe",
+    "indirizzo": "Via Italia, 76",
+    "cap": null,
+    "comune": "108012",
+    "frazione": null,
+    "lat": 45.5527,
+    "lon": 9.30129,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Corrado d'Elia nell'ambito della stagione Fuori Pista. L'evento si intitola Galileo, oltre le stelle. Si tratta di una delle proposte della stagione teatrale 2026-2027 del San Giuseppe.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cinema Teatro San Giuseppe",
+    "fonti": [
+      {
+        "nome": "Comune di Brugherio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.brugherio.mb.it/it/eventi/46a-stagione-teatrale-del-san-giuseppe-725827-725830-725831",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
