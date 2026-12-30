@@ -1096574,5 +1096574,38 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-della-befana-a-cento-cento",
+    "titolo": "Festa della Befana a Cento",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T14:30",
+    "fine": "2027-01-06T19:30",
+    "luogo": "Piazza Guercino",
+    "indirizzo": "Piazza Guercino",
+    "cap": null,
+    "comune": "038004",
+    "frazione": null,
+    "lat": 44.77595,
+    "lon": 11.30798,
+    "coordinateApprossimate": true,
+    "descrizione": "Animazione, giochi e distribuzione delle calze in piazza Guercino dalle 14.30. Alle 18,45 spettacolo pirotecnico e rogo della Befana al piazzale Donatori Sangue e Organi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cento",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cento.fe.it/it/eventi",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
