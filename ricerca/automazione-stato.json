@@ -154,7 +154,7 @@
   "https://www.cuneocultura.it/eventi": {
    "ultima": "2026-12-30",
    "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "14bec9848b9fea2d",
    "letta": "2026-12-30"
@@ -184,7 +184,7 @@
   "https://romajazzfestival.it/programma": {
    "ultima": "2026-12-30",
    "eventi": 0,
-   "esito": "ok: 14 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "c583bc8028aae43d",
    "letta": "2026-12-30"
@@ -206,7 +206,7 @@
   "https://teatromanzoniroma.it/programma": {
    "ultima": "2026-12-30",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "2c8b803714b7068c",
    "letta": "2026-12-30"
@@ -214,7 +214,7 @@
   "https://www.teatropetrolini.it/spettacoli": {
    "ultima": "2026-12-30",
    "eventi": 0,
-   "esito": "ok: 9 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "48f0d3adb181707b",
    "letta": "2026-12-30"
@@ -260,9 +260,9 @@
   "https://comune.gorgonzola.mi.it/vivere-il-comune/evento": {
    "ultima": "2026-12-30",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "62de6397f9062dcf",
+   "hash": "076c1e4eeeb89d2b",
    "letta": "2026-12-30"
   },
   "https://comune.limbiate.mb.it/vivere-il-comune/evento": {
@@ -420,7 +420,7 @@
   "https://www.teatrosociale.it/spettacoli": {
    "ultima": "2026-12-30",
    "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "add61a9f9dd91c7e",
    "letta": "2026-12-30"
@@ -478,9 +478,9 @@
   "https://www.visitpistoia.eu/eventi": {
    "ultima": "2026-12-30",
    "eventi": 6,
-   "esito": "invariata",
+   "esito": "ok: 9 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "801d1fcb99516489",
+   "hash": "11ab7ee996e9a8f0",
    "letta": "2026-12-30"
   },
   "https://www.comune.badiapolesine.ro.it/eventi": {
@@ -499,10 +499,10 @@
   },
   "https://www.comune.asola.mn.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "invariata",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "9b47aef7deb14639",
+   "hash": "5a964b6834d56347",
    "letta": "2026-12-30"
   },
   "https://www.comune.cosenza.it/it/eventi": {
@@ -590,10 +590,8 @@
   "https://www.visitbertinoro.it/it/eventi": {
    "ultima": "2026-12-30",
    "eventi": 0,
-   "esito": "invariata",
-   "falliti": 0,
-   "hash": "61afc62fd937cc2a",
-   "letta": "2026-12-30"
+   "esito": "non letta: HTTP 403",
+   "falliti": 1
   },
   "https://www.comune.adro.bs.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-30",
@@ -620,7 +618,7 @@
   "https://teatrobiondo.it/calendario": {
    "ultima": "2026-12-30",
    "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "38771bff622767ca",
    "letta": "2026-12-30"
