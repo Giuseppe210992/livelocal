@@ -1088172,5 +1088172,500 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "oltremare-diano-marina",
+    "titolo": "Oltremare",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-09",
+    "luogo": "Palazzo del Parco",
+    "indirizzo": "Corso Garibaldi 60",
+    "cap": null,
+    "comune": "008027",
+    "frazione": null,
+    "lat": 43.90871,
+    "lon": 8.06954,
+    "coordinateApprossimate": true,
+    "descrizione": "La sala “R. Falchi” ospita una suggestiva mostra personale dell'artista Raffaele Rossi, focalizzata su un percorso espressivo tra materia, colore e immaginazione. L'esposizione è aperta al pubblico dal martedì al sabato per ammirare le opere contemporanee.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedianomarina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dguqo8elXwC",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-pinacoteca-g-campanini-pieve-di-cento",
+    "titolo": "Apertura straordinaria Pinacoteca \"G. Campanini\"",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-01T15:00",
+    "fine": "2027-01-01T20:00",
+    "luogo": "Biblioteca Pinacoteca \"Le Scuole",
+    "indirizzo": "Pieve di Cento",
+    "cap": null,
+    "comune": "037048",
+    "frazione": null,
+    "lat": 44.73369,
+    "lon": 11.32539,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura straordinaria della Pinacoteca \"G. Campanini\" durante il periodo festivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedipievedicento",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNVyuPl7E6",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-della-chiesa-dei-santi-rocco-e-sebastiano-pieve-di-cento",
+    "titolo": "Apertura straordinaria della Chiesa dei Santi Rocco e Sebastiano",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-06T10:00",
+    "fine": "2027-01-06T12:30",
+    "luogo": "Chiesa dei Santi Rocco e Sebastiano",
+    "indirizzo": "Pieve di Cento",
+    "cap": null,
+    "comune": "037048",
+    "frazione": null,
+    "lat": 44.73369,
+    "lon": 11.32539,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura straordinaria della Chiesa dei Santi Rocco e Sebastiano durante il periodo festivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedipievedicento",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNVyuPl7E6",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-pinacoteca-g-campanini-pieve-di-cento-06-01",
+    "titolo": "Apertura straordinaria Pinacoteca \"G. Campanini\"",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-06T15:00",
+    "fine": "2027-01-06T20:00",
+    "luogo": "Biblioteca Pinacoteca \"Le Scuole",
+    "indirizzo": "Pieve di Cento",
+    "cap": null,
+    "comune": "037048",
+    "frazione": null,
+    "lat": 44.73369,
+    "lon": 11.32539,
+    "coordinateApprossimate": true,
+    "descrizione": "Biblioteca Pinacoteca \"Le Scuole, Pieve di Cento, 06/01. Apertura straordinaria della Pinacoteca \"G. Campanini\" durante il periodo festivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedipievedicento",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNVyuPl7E6",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-napoli-2027-immaginari-mediterranei-napoli",
+    "titolo": "Capodanno a Napoli 2027 - Immaginari Mediterranei",
+    "categoria": "concerto",
+    "inizio": "2026-12-29T18:30",
+    "fine": "2027-01-01T02:00",
+    "luogo": "Casa della Musica 'Federico I'",
+    "indirizzo": "Complesso Palapartenope, Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Quattro giorni di musica e spettacoli gratuiti per salutare il 2026 e accogliere il nuovo anno. Eventi come concerti, contest musicali e feste dance in vari luoghi della città.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedinapoli",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhAddIpl2gh",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "segni-di-natale-ospitaletto",
+    "titolo": "Segni di Natale",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T11:00",
+    "fine": null,
+    "luogo": "Teatro Agorà",
+    "indirizzo": "Ospitaletto",
+    "cap": null,
+    "comune": "017127",
+    "frazione": null,
+    "lat": 45.55145,
+    "lon": 10.07495,
+    "coordinateApprossimate": true,
+    "descrizione": "Premiazioni del concorso 'I segni del Natale' con esibizione della Banda Giovanile di Ospitaletto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunediospitaletto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhhmWX-TbB2",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-a-patti-patti",
+    "titolo": "Presepe a Patti",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-25T18:00",
+    "fine": "2027-01-05T20:30",
+    "luogo": "Villa Comunale Umberto I",
+    "indirizzo": "Villa Comunale Umberto I",
+    "cap": null,
+    "comune": "083066",
+    "frazione": null,
+    "lat": 38.12388,
+    "lon": 14.99914,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita al presepe allestito nella Villa Comunale Umberto I, per immergersi nell’atmosfera natalizia. Evento aperto a tutti, con orario serale dalle 18:00 alle 20:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedipatti",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dg-SZM5N5mh",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "parco-giochi-gonfiabili-gratuito-8-dicembre-6-gennaio-patti",
+    "titolo": "Parco giochi gonfiabili gratuito (8 dicembre - 6 gennaio)",
+    "categoria": "bambini",
+    "inizio": "2026-12-08T17:30",
+    "fine": "2027-01-06T20:30",
+    "luogo": "Piazza Mario Sciacca",
+    "indirizzo": "Piazza Mario Sciacca",
+    "cap": null,
+    "comune": "083066",
+    "frazione": null,
+    "lat": 38.12388,
+    "lon": 14.99914,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione e apertura del parco giochi gonfiabili gratuito per bambini, aperto dalle 17:30 alle 19:00. L’inaugurazione include anche l’accensione dell’albero di Natale alle 19:00. Evento gratuito e aperto a tutta la famiglia.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunedipatti",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DgnF8BOOtHo",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ciacole-risade-e-storie-della-veronesita-pescantina",
+    "titolo": "Ciacole, risade e storie della veronesità",
+    "categoria": "teatro",
+    "inizio": "2026-12-30T21:00",
+    "fine": null,
+    "luogo": "Teatro Bianchi",
+    "indirizzo": "Pescantina",
+    "cap": null,
+    "comune": "023058",
+    "frazione": null,
+    "lat": 45.49065,
+    "lon": 10.86121,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale con Giovanni Vit protagonista, che racconta storie e tradizioni della provincia veronese. Una serata tra comicità e identità culturale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia teatrale La Graticcia",
+    "fonti": [
+      {
+        "nome": "@comunepescantina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhgR6INI1hG",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concertone-di-capodanno-ragusa",
+    "titolo": "Concertone di Capodanno",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T21:00",
+    "fine": null,
+    "luogo": "Piazza Libertà",
+    "indirizzo": "Ragusa",
+    "cap": null,
+    "comune": "088009",
+    "frazione": null,
+    "lat": 36.90686,
+    "lon": 14.66391,
+    "coordinateApprossimate": true,
+    "descrizione": "Il concertone di Capodanno si terrà in Piazza Libertà con il live di Dargen D'Amico. Dopo il DJ set di apertura affidato ad Andryax e il brindisi di mezzanotte per dare insieme il benvenuto al 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comuneragusaofficial",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhiOmsnhVpH",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-dell-orchestra-v-bellini-ragusa",
+    "titolo": "Concerto di Capodanno dell'Orchestra V. Bellini",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T18:00",
+    "fine": "2027-01-01T20:00",
+    "luogo": "Teatro Tenda",
+    "indirizzo": "Ragusa",
+    "cap": null,
+    "comune": "088009",
+    "frazione": null,
+    "lat": 36.90686,
+    "lon": 14.66391,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Teatro Tenda ospiterà il Concerto di Capodanno dell'Orchestra V. Bellini, diretta dal Maestro Umberto Terranova, con la partecipazione straordinaria di Mario Incudine e le voci del soprano Gonca Dogan e del tenore Filippo Micale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comuneragusaofficial",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhiOmsnhVpH",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "millewatt-ragusa",
+    "titolo": "MilleWatt",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T21:00",
+    "fine": null,
+    "luogo": "Piazza Libertà",
+    "indirizzo": "Ragusa",
+    "cap": null,
+    "comune": "088009",
+    "frazione": null,
+    "lat": 36.90686,
+    "lon": 14.66391,
+    "coordinateApprossimate": true,
+    "descrizione": "In Piazza Libertà i MilleWatt, tribute band degli 883 e di Max Pezzali, per una serata dedicata ai grandi successi anni '90, sull'onda dell’entusiasmo riacceso dalla serie TV.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comuneragusaofficial",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhiOmsnhVpH",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ibla-fest-ragusa",
+    "titolo": "Ibla Fest",
+    "categoria": "sagra",
+    "inizio": "2027-01-02T19:30",
+    "fine": null,
+    "luogo": "Ragusa Ibla",
+    "indirizzo": "Ragusa",
+    "cap": null,
+    "comune": "088009",
+    "frazione": null,
+    "lat": 36.90686,
+    "lon": 14.66391,
+    "coordinateApprossimate": true,
+    "descrizione": "A Ragusa Ibla, torna Ibla Fest, realizzato in collaborazione con il Centro Commerciale Naturale Antica Ibla: tra le vie del quartiere barocco artisti di strada, live band e djset.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comuneragusaofficial",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhiOmsnhVpH",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "juicy-ragusa",
+    "titolo": "Juicy",
+    "categoria": "sagra",
+    "inizio": "2027-01-02T22:00",
+    "fine": null,
+    "luogo": "Piazza Duca degli Abruzzi",
+    "indirizzo": "Ragusa",
+    "cap": null,
+    "comune": "088009",
+    "frazione": null,
+    "lat": 36.90686,
+    "lon": 14.66391,
+    "coordinateApprossimate": true,
+    "descrizione": "Piazza Duca degli Abruzzi a Marina di Ragusa ospiterà Juicy, l'appuntamento organizzato con la Pro Loco Mazzarelli e dedicato ai più giovani, per il quale saranno messi a disposizione anche bus navetta gratuiti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comuneragusaofficial",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhiOmsnhVpH",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-teatrale-tanti-auguri-a-te-impruneta",
+    "titolo": "Spettacolo teatrale Tanti Auguri a Te",
+    "categoria": "teatro",
+    "inizio": "2027-01-06T17:00",
+    "fine": null,
+    "luogo": "Circolo Arci Ferrone",
+    "indirizzo": "Via Chiantigiana 227",
+    "cap": null,
+    "comune": "048022",
+    "frazione": null,
+    "lat": 43.69714,
+    "lon": 11.24647,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale del Mago Gosti seguito da Evviva Evviva la Befana, in programma al Circolo Arci Ferrone per festeggiare insieme l'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@greveinchianticomune",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSkFojyJnJ",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
