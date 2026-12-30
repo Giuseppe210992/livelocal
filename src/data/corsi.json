@@ -7188,5 +7188,92 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "voce-e-corpo-corso-avanzato-1-livello-genova",
+    "titolo": "Voce e corpo, corso avanzato 1° livello",
+    "tema": "altro",
+    "inizio": "2027-01-13T17:00",
+    "fine": "2027-01-20T17:00",
+    "luogo": "Palazzo Ducale",
+    "indirizzo": "Piazza Matteotti 9",
+    "comune": "010025",
+    "descrizione": "Corso avanzato di \"operazione voce\", seconda edizione, a livello 1. Le lezioni si tengono a Palazzo Ducale con inizio alle 17:00, dal 13 al 20 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Palazzo Ducale di Genova",
+        "tipo": "ufficiale",
+        "url": "https://palazzoducale.genova.it/eventi/?type=in-programma",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-1-in-giardino-con-alberi-e-arbusti-torino",
+    "titolo": "Corso 1 In giardino con alberi e arbusti",
+    "tema": "natura",
+    "inizio": "2026-10-14",
+    "fine": "2027-03-24",
+    "luogo": "Giardino Palazzo Madama",
+    "indirizzo": "Piazza Castello, 10122 Torino",
+    "comune": "001272",
+    "descrizione": "Corso di botanica e giardinaggio urbano composto da otto incontri che si svolgono tra il Giardino Botanico Medievale di Palazzo Madama, i parchi cittadini e sessioni online. Il percorso approfondisce le caratteristiche di alberi e arbusti nell'ambiente urbano, combinando teoria e dimostrazioni pratiche per la scelta e coltivazione delle piante. La durata complessiva è di 12 ore.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Palazzo Madama",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Palazzo Madama Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzomadamatorino.it/it/evento/corso-botanica-1",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-2-il-giardino-fiorito-e-biodiverso-torino",
+    "titolo": "Corso 2 Il giardino fiorito e biodiverso",
+    "tema": "natura",
+    "inizio": "2026-10-21",
+    "fine": "2027-03-31",
+    "luogo": "Giardino Palazzo Madama",
+    "indirizzo": "Piazza Castello, 10122 Torino",
+    "comune": "001272",
+    "descrizione": "Corso di botanica e giardinaggio sostenibile che si articola in otto lezioni teoriche e pratiche. I partecipanti esplorano il mondo delle fioriture in un giardino biodiverso, partendo dal Giardino Botanico Medievale di Palazzo Madama e spostandosi nei parchi cittadini. Il corso mira a insegnare come ottenere fioriture continue durante l'anno curando piante, terreno e ambiente di crescita.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Palazzo Madama",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Palazzo Madama Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzomadamatorino.it/it/evento/corso-botanica-2-giardino-fiorito",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
