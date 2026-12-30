@@ -1089824,5 +1089824,39 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-domenica-dei-bambini-yes-land-novi-ligure",
+    "titolo": "La domenica dei bambini: Yes land!",
+    "categoria": "teatro",
+    "inizio": "2027-01-24T17:00",
+    "fine": "2027-01-24T18:30",
+    "luogo": "Teatro Romualdo Marenco",
+    "indirizzo": "Via Nicolò Girardengo, 48, 15067 Novi Ligure AL, Italia",
+    "cap": null,
+    "comune": "006114",
+    "frazione": null,
+    "lat": 44.76516,
+    "lon": 8.79525,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo per bambini, un viaggio nell'universo di Giulio, un performer che trasforma il caos in poesia.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Novi Ligure",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noviligure.al.it/it/eventi/stagione-teatrale-sior-todero-brontolon-2511728-2511739-2511742-2511744-2511751-2511753-2511755-2511759-2511851-2511852-2511854-2511855-2511870-2511890-2511891-2511892-2511893-2521497-2521962-2521963",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
