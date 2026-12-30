@@ -7275,5 +7275,93 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-scacchi-tecnico-base-dolo",
+    "titolo": "Corso di Scacchi Tecnico Base",
+    "tema": "sport",
+    "inizio": "2027-01-16T11:15",
+    "fine": null,
+    "luogo": "Sala Peppino Impasta, Barchessa di Villa Concina",
+    "indirizzo": "Dolo",
+    "comune": "027012",
+    "descrizione": "Corso di scacchi per principianti rivolto a ragazzi dagli 8 anni e adulti, tenuto da istruttori qualificati della Federazione Scacchistica Italiana e CONI. Dieci lezioni settimanali da 90 minuti con teoria e gioco libero, incluse nozioni per partecipare ai primi tornei come uso dell'orologio scacchistico e formulari delle mosse.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "ASD L'Isola degli Scacchi",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comune_di_dolo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhfnD5HhYcK",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-scacchi-tecnico-avanzato-dolo",
+    "titolo": "Corso di Scacchi Tecnico Avanzato",
+    "tema": "sport",
+    "inizio": "2027-01-16T09:30",
+    "fine": null,
+    "luogo": "Sala Peppino Impasta, Barchessa di Villa Concina",
+    "indirizzo": "Dolo",
+    "comune": "027012",
+    "descrizione": "Si approfondiscono strategie e tecniche avanzate fino a livelli agonistici. Riservato a chi ha già frequentato il tecnico base o è già esperto del gioco.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "ASD L'Isola degli Scacchi",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comune_di_dolo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhfnD5HhYcK",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-scacchi-sellero",
+    "titolo": "Corso di scacchi",
+    "tema": "sport",
+    "inizio": "2027-01-11T20:00",
+    "fine": "2027-02-08T21:30",
+    "luogo": "Centro anziani di Sellero",
+    "indirizzo": "Sellero",
+    "comune": "017176",
+    "descrizione": "Corso di scacchi in cinque lezioni, una per ogni lunedì sera, coordinato da un istruttore dell'Associazione Torre&Cavallo. Aperto a tutti senza limiti di età o di esperienza, con un massimo di 20 partecipanti. I corsi si svolgono presso il Centro anziani di Sellero.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 30
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Associazione culturale Smart",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comune_di_sellero",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhilyaNyWU2",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
