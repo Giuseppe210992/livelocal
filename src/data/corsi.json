@@ -7070,5 +7070,64 @@
     "stato": "pubblicato",
     "inserito": "2026-12-30",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-pittura-a-olio-seriate",
+    "titolo": "Corso di pittura a olio",
+    "tema": "pittura",
+    "inizio": "2027-01-12",
+    "fine": "2027-06-22",
+    "luogo": "Biblioteca Comunale Giacinto Gambirasio",
+    "indirizzo": "Via Italia 58, Seriate BG",
+    "comune": "016198",
+    "descrizione": "Percorso individuale di pittura a olio rivolto agli adulti, con incontri serali il martedì dalle 19:15 alle 21:15 e pomeridiani il mercoledì e giovedì dalle 14:30. Ogni allievo impara le tecniche della pittura a olio e sviluppa un percorso artistico personalizzato scelto insieme alla docente. Le iscrizioni sono aperte tutto l'anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Silvana Toffolini",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Seriate",
+        "tipo": "ufficiale",
+        "url": "https://comune.seriate.bg.it/vivere-il-comune/eventi/corso-di-pittura-a-olio-15",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "universita-popolare-anno-accademico-2026-2027-peschiera-del-garda",
+    "titolo": "Università Popolare – Anno Accademico 2026/2027",
+    "tema": "cultura",
+    "inizio": "2026-09-26T15:30",
+    "fine": "2027-04-28T18:30",
+    "luogo": "Centro Civico F. Gandini",
+    "indirizzo": "Via Suor Maria Laura Mainetti, 1",
+    "comune": "023059",
+    "descrizione": "Ciclo di incontri monografici a cadenza settimanale, ogni mercoledì alle 15.30, nella Sala Polivalente al primo piano del Centro Civico F. Gandini. Il programma è aperto a tutti con quota annuale di 30 euro. I posti sono limitati con precedenza per i residenti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 30
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Comune di Peschiera del Garda",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Peschiera del Garda",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.peschieradelgarda.vr.it/it/eventi/universita-popolare-anno-accademico-2026-2027",
+        "consultata": "2026-12-30"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-30",
+    "inseritoDa": "consegna"
   }
 ]
