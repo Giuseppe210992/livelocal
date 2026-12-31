@@ -8937,5 +8937,34 @@
     "stato": "pubblicato",
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "calendario-centro-per-famiglie-incontri-2027-ispra",
+    "titolo": "Calendario Centro per Famiglie: Incontri 2027",
+    "tema": "altro",
+    "inizio": "2027-01-23T10:00",
+    "fine": "2027-05-22T12:00",
+    "luogo": "Centro polivalente Via Madonnina del Grappa",
+    "indirizzo": "Via Madonnina del Grappa, 30",
+    "comune": "012084",
+    "descrizione": "Ciclo di cinque laboratori per famiglie con figli dai 6 agli 11 anni, organizzato in tre fasi: Sentire, Fare e Stare Insieme. Gli incontri, di sabato dalle 10 alle 12, spaziano da attività sensoriali a laboratori creativi e sociali. La partecipazione è gratuita ma richiede prenotazione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Centro per Famiglie di Ispra",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ispra",
+        "tipo": "ufficiale",
+        "url": "https://comune.ispra.va.it/vivere-il-comune/evento/calendario-centro-per-famiglie-incontri-di-gennaio",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
