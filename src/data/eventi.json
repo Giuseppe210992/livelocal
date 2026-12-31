@@ -1140780,5 +1140780,2844 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-de-nanu-capodanno-a-san-cassiano-badia-abtei",
+    "titolo": "Festa de Nanü - Capodanno a San Cassiano",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31T22:30",
+    "fine": null,
+    "luogo": "Str. Micurá de Rü",
+    "indirizzo": "Badia/Abtei",
+    "cap": null,
+    "comune": "021006",
+    "frazione": null,
+    "lat": 46.570801,
+    "lon": 11.9326,
+    "coordinateApprossimate": false,
+    "descrizione": "«Festa de Nanü - Capodanno a San Cassiano»: festa della tradizione a Badia (BZ), giovedì 31 dicembre 2026, ore 22:30. Dove: Str. Micurá de Rü. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://www.altabadia.org",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-primavera-della-banda-musicale-di-ega-nova-ponente-deutschnofen",
+    "titolo": "Concerto di primavera della banda musicale di Ega",
+    "categoria": "concerto",
+    "inizio": "2027-03-20T20:15",
+    "fine": "2027-03-20T21:30",
+    "luogo": "Centro 41",
+    "indirizzo": "Nova Ponente/Deutschnofen",
+    "cap": null,
+    "comune": "021059",
+    "frazione": null,
+    "lat": 46.409874,
+    "lon": 11.506205,
+    "coordinateApprossimate": false,
+    "descrizione": "«Concerto di primavera della banda musicale di Ega»: concerto a Nova Ponente (BZ), sabato 20 marzo 2027, dalle 20:15 alle 21:30. Dove: Centro 41. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://eggental.com/it/Val-d-Ega/Eventi-e-Esperienze",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-primavera-della-banda-musicale-di-nova-ponente-nova-ponente-deutschnofen",
+    "titolo": "Concerto di primavera della banda musicale di Nova Ponente",
+    "categoria": "concerto",
+    "inizio": "2027-04-10T20:30",
+    "fine": "2027-04-10T22:00",
+    "luogo": "via Schloss-Thurn-Straße 5",
+    "indirizzo": "Nova Ponente/Deutschnofen",
+    "cap": null,
+    "comune": "021059",
+    "frazione": null,
+    "lat": 46.414402,
+    "lon": 11.426146,
+    "coordinateApprossimate": false,
+    "descrizione": "«Concerto di primavera della banda musicale di Nova Ponente»: concerto a Nova Ponente (BZ), sabato 10 aprile 2027, dalle 20:30 alle 22:00. Dove: via Schloss-Thurn-Straße 5. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://eggental.com/it/Val-d-Ega/Eventi-e-Esperienze",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cinema-dune-3-silandro-schlanders",
+    "titolo": "Cinema \"Dune 3\"",
+    "categoria": "conferenza",
+    "inizio": "2027-01-09",
+    "fine": "2027-01-10",
+    "luogo": "Via Covelano 27/b",
+    "indirizzo": "Silandro/Schlanders",
+    "cap": null,
+    "comune": "021093",
+    "frazione": null,
+    "lat": 46.626701,
+    "lon": 10.7729,
+    "coordinateApprossimate": false,
+    "descrizione": "«Cinema \"Dune 3\"»: incontro a Silandro (BZ), dal 9 gennaio 2027 al 10 gennaio 2027. Dove: Via Covelano 27/b. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://www.kulturhaus.it",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cinema-no-good-men-silandro-schlanders",
+    "titolo": "Cinema \"No Good Men\"",
+    "categoria": "conferenza",
+    "inizio": "2027-01-02T19:30",
+    "fine": "2027-01-02T21:13",
+    "luogo": "Via Covelano 27/b",
+    "indirizzo": "Silandro/Schlanders",
+    "cap": null,
+    "comune": "021093",
+    "frazione": null,
+    "lat": 46.626701,
+    "lon": 10.7729,
+    "coordinateApprossimate": false,
+    "descrizione": "«Cinema \"No Good Men\"»: incontro a Silandro (BZ), sabato 2 gennaio 2027, dalle 19:30 alle 21:13. Dove: Via Covelano 27/b. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://www.kulturhaus.it",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-del-bergsteigerchor-dresden-e-del-vox-ensemble-terlano-scena-schenna",
+    "titolo": "Concerto del \"Bergsteigerchor Dresden\" e del Vox Ensemble Terlano",
+    "categoria": "concerto",
+    "inizio": "2027-05-28T20:30",
+    "fine": "2027-05-28T21:30",
+    "luogo": "vicolo Mühlen 3B",
+    "indirizzo": "Scena/Schenna",
+    "cap": null,
+    "comune": "021087",
+    "frazione": null,
+    "lat": 46.689091,
+    "lon": 11.187124,
+    "coordinateApprossimate": false,
+    "descrizione": "«Concerto del \"Bergsteigerchor Dresden\" e del Vox Ensemble Terlano»: concerto a Scena (BZ), venerdì 28 maggio 2027, dalle 20:30 alle 21:30. Dove: vicolo Mühlen 3B. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "http://www.schenna.com",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-estiva-della-banda-musicale-di-ega-nova-ponente-deutschnofen",
+    "titolo": "Festa Estiva della banda musicale di Ega",
+    "categoria": "concerto",
+    "inizio": "2027-07-17T19:00",
+    "fine": null,
+    "luogo": "Piazza centrale Ega",
+    "indirizzo": "Nova Ponente/Deutschnofen",
+    "cap": null,
+    "comune": "021059",
+    "frazione": null,
+    "lat": 46.409801,
+    "lon": 11.5045,
+    "coordinateApprossimate": false,
+    "descrizione": "«Festa Estiva della banda musicale di Ega»: concerto a Nova Ponente (BZ), sabato 17 luglio 2027, ore 19:00. Dove: Piazza centrale Ega. Si ripete in un'altra data. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://www.eggental.com/events",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alla-scoperta-dei-prodotti-locali-formazione-per-affittacamere-privati-aldino-aldein",
+    "titolo": "Alla scoperta dei prodotti locali – Formazione per affittacamere privati",
+    "categoria": "visita-guidata",
+    "inizio": "2027-02-19T09:00",
+    "fine": "2027-02-19T17:00",
+    "luogo": "Via Thal 10",
+    "indirizzo": "Aldino/Aldein",
+    "cap": null,
+    "comune": "021001",
+    "frazione": null,
+    "lat": 46.378239,
+    "lon": 11.357589,
+    "coordinateApprossimate": false,
+    "descrizione": "«Alla scoperta dei prodotti locali – Formazione per affittacamere privati»: visita a Aldino (BZ), venerdì 19 febbraio 2027, dalle 09:00 alle 17:00. Dove: Via Thal 10. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://www.kirnig.com/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-campestre-dei-vigili-del-fuoco-nova-ponente-deutschnofen",
+    "titolo": "Festa campestre dei Vigili del Fuoco",
+    "categoria": "sagra",
+    "inizio": "2027-07-10T19:30",
+    "fine": null,
+    "luogo": "Piazza festa campestre",
+    "indirizzo": "Nova Ponente/Deutschnofen",
+    "cap": null,
+    "comune": "021059",
+    "frazione": null,
+    "lat": 46.412498,
+    "lon": 11.4339,
+    "coordinateApprossimate": false,
+    "descrizione": "«Festa campestre dei Vigili del Fuoco»: festa a Nova Ponente (BZ), sabato 10 luglio 2027, ore 19:30. Dove: Piazza festa campestre. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://www.eggental.com/events",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-campestre-della-banda-musicale-di-nova-ponente-nova-ponente-deutschnofen",
+    "titolo": "Festa campestre della banda musicale di Nova Ponente",
+    "categoria": "concerto",
+    "inizio": "2027-08-07T19:00",
+    "fine": null,
+    "luogo": "Piazza festa campestre",
+    "indirizzo": "Nova Ponente/Deutschnofen",
+    "cap": null,
+    "comune": "021059",
+    "frazione": null,
+    "lat": 46.412899,
+    "lon": 11.4325,
+    "coordinateApprossimate": false,
+    "descrizione": "«Festa campestre della banda musicale di Nova Ponente»: concerto a Nova Ponente (BZ), sabato 7 agosto 2027, ore 19:00. Dove: Piazza festa campestre. Si ripete in un'altra data. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "http://www.mk-deutschnofen.com/index.php/contact",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-campestre-club-sportivo-nova-ponente-deutschnofen",
+    "titolo": "Festa campestre club sportivo",
+    "categoria": "sagra",
+    "inizio": "2027-07-10T11:30",
+    "fine": null,
+    "luogo": "Piazza festa campestre",
+    "indirizzo": "Nova Ponente/Deutschnofen",
+    "cap": null,
+    "comune": "021059",
+    "frazione": null,
+    "lat": 46.412899,
+    "lon": 11.4325,
+    "coordinateApprossimate": false,
+    "descrizione": "«Festa campestre club sportivo»: festa a Nova Ponente (BZ), sabato 10 luglio 2027, ore 11:30. Dove: Piazza festa campestre. Si ripete in un'altra data. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://www.eggental.com/events",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lettori-ribelli-pergine-valsugana",
+    "titolo": "Lettori Ribelli",
+    "categoria": "conferenza",
+    "inizio": "2027-01-09T16:00",
+    "fine": "2027-01-09T17:30",
+    "luogo": "Biblioteca sovracomunale di Pergine Valsugana e Valle del Fersina - Ibergamoa'bibliotek va Persn ont van Bersn",
+    "indirizzo": "Pergine Valsugana",
+    "cap": null,
+    "comune": "022139",
+    "frazione": null,
+    "lat": 46.062281,
+    "lon": 11.23945,
+    "coordinateApprossimate": false,
+    "descrizione": "«Lettori Ribelli»: incontro a Pergine Valsugana (TN), sabato 9 gennaio 2027, dalle 16:00 alle 17:30. Dove: Biblioteca sovracomunale di Pergine Valsugana e Valle del Fersina - Ibergamoa'bibliotek va Persn ont van Bersn. Organizza: Biblioteca. L'appuntamento è nel calendario pubblicato dal Comune di Pergine Valsugana.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca",
+    "fonti": [
+      {
+        "nome": "Comune di Pergine Valsugana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Lettori-Ribelli2",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "elias-nardi-project-pergine-valsugana",
+    "titolo": "Elias Nardi Project",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T18:30",
+    "fine": "2027-01-08T20:00",
+    "luogo": "Teatro Comunale di Pergine Valsugana, Piazza Garibaldi",
+    "indirizzo": "Pergine Valsugana",
+    "cap": null,
+    "comune": "022139",
+    "frazione": null,
+    "lat": 46.062129,
+    "lon": 11.239201,
+    "coordinateApprossimate": false,
+    "descrizione": "«Elias Nardi Project»: concerto a Pergine Valsugana (TN), venerdì 8 gennaio 2027, dalle 18:30 alle 20:00. Dove: Teatro Comunale di Pergine Valsugana, Piazza Garibaldi. L'appuntamento è nel calendario pubblicato dal Comune di Pergine Valsugana.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pergine Valsugana",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Elias-Nardi-Project",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pranzo-della-befana-manerbio",
+    "titolo": "Pranzo della befana",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T12:30",
+    "fine": "2027-01-06T14:00",
+    "luogo": "MAPO - Manerbio Polis",
+    "indirizzo": "Manerbio",
+    "cap": null,
+    "comune": "017103",
+    "frazione": null,
+    "lat": 45.351282,
+    "lon": 10.13624,
+    "coordinateApprossimate": false,
+    "descrizione": "«Pranzo della befana»: appuntamento per bambini e famiglie a Manerbio (BS), mercoledì 6 gennaio 2027, dalle 12:30 alle 14:00. Dove: MAPO - Manerbio Polis. L'appuntamento è nel calendario pubblicato dal Comune di Manerbio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Manerbio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.manerbio.bs.it/Vivere-il-comune/Eventi/Pranzo-della-befana",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-circense-cometa-novella",
+    "titolo": "Spettacolo circense \"Cometa\"",
+    "categoria": "teatro",
+    "inizio": "2027-01-06T16:30",
+    "fine": "2027-01-06T19:00",
+    "luogo": "Via Eusebio Chini 7",
+    "indirizzo": "Novella",
+    "cap": null,
+    "comune": "022253",
+    "frazione": null,
+    "lat": 46.419174,
+    "lon": 11.087716,
+    "coordinateApprossimate": false,
+    "descrizione": "«Spettacolo circense \"Cometa\"»: spettacolo a Novella (TN), mercoledì 6 gennaio 2027, dalle 16:30 alle 19:00. Dove: Via Eusebio Chini 7. L'appuntamento è nel calendario pubblicato dal Comune di Novella.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Novella",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.novella.tn.it/Vivere-il-Comune/Eventi/Spettacolo-circense-Cometa",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sinfonia-di-percussioni-novella",
+    "titolo": "Sinfonia di percussioni",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T20:30",
+    "fine": "2027-01-08T23:00",
+    "luogo": "San Maurizio, Via de la Sèra",
+    "indirizzo": "Novella",
+    "cap": null,
+    "comune": "022253",
+    "frazione": null,
+    "lat": 46.438929,
+    "lon": 11.053287,
+    "coordinateApprossimate": false,
+    "descrizione": "«Sinfonia di percussioni»: concerto a Novella (TN), venerdì 8 gennaio 2027, dalle 20:30 alle 23:00. Dove: San Maurizio, Via de la Sèra. L'appuntamento è nel calendario pubblicato dal Comune di Novella.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Novella",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.novella.tn.it/Vivere-il-Comune/Eventi/Sinfonia-di-percussioni",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-pietro-galassi-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · PIETRO GALASSI",
+    "categoria": "sagra",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-03",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · PIETRO GALASSI»: festa a Piazzola sul Brenta (PD), dal 2 gennaio 2027 al 3 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-pietro-galassi/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-francesca-mazzucato-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · FRANCESCA MAZZUCATO",
+    "categoria": "sagra",
+    "inizio": "2027-01-03T15:30",
+    "fine": "2027-01-03T19:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · FRANCESCA MAZZUCATO»: festa a Piazzola sul Brenta (PD), domenica 3 gennaio 2027, dalle 15:30 alle 19:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-francesca-mazzucato/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-rossella-ferrari-e-i-casanova-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · ROSSELLA FERRARI E I CASANOVA",
+    "categoria": "sagra",
+    "inizio": "2027-01-04",
+    "fine": "2027-01-05",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · ROSSELLA FERRARI E I CASANOVA»: festa a Piazzola sul Brenta (PD), dal 4 gennaio 2027 al 5 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-rossella-ferrari-e-i-casanova/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-sorriso-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · SORRISO",
+    "categoria": "sagra",
+    "inizio": "2027-01-05",
+    "fine": "2027-01-06",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · SORRISO»: festa a Piazzola sul Brenta (PD), dal 5 gennaio 2027 al 6 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-sorriso/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-della-befana-2027-piazzola-sul-brenta",
+    "titolo": "Festa della Befana · 2027",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T14:30",
+    "fine": "2027-01-06T16:30",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Festa della Befana · 2027»: appuntamento per bambini e famiglie a Piazzola sul Brenta (PD), mercoledì 6 gennaio 2027, dalle 14:30 alle 16:30. Dove: Piazza Paolo Camerini. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/festa-della-befana-%c2%b7-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-daniela-cavanna-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · DANIELA CAVANNA",
+    "categoria": "sagra",
+    "inizio": "2027-01-06T15:30",
+    "fine": "2027-01-06T19:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · DANIELA CAVANNA»: festa a Piazzola sul Brenta (PD), mercoledì 6 gennaio 2027, dalle 15:30 alle 19:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-daniela-cavanna/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-01-08T08:00",
+    "fine": "2027-01-08T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 8 gennaio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-01-08/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-marco-e-il-clan-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · MARCO E IL CLAN",
+    "categoria": "sagra",
+    "inizio": "2027-01-08",
+    "fine": "2027-01-09",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · MARCO E IL CLAN»: festa a Piazzola sul Brenta (PD), dall'8 gennaio 2027 al 9 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-marco-e-il-clan/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-anna-maria-allegretti-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · ANNA MARIA ALLEGRETTI",
+    "categoria": "sagra",
+    "inizio": "2027-01-09",
+    "fine": "2027-01-10",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · ANNA MARIA ALLEGRETTI»: festa a Piazzola sul Brenta (PD), dal 9 gennaio 2027 al 10 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-anna-maria-allegretti/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-graziano-cianni-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · GRAZIANO CIANNI",
+    "categoria": "sagra",
+    "inizio": "2027-01-10T15:30",
+    "fine": "2027-01-10T19:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · GRAZIANO CIANNI»: festa a Piazzola sul Brenta (PD), domenica 10 gennaio 2027, dalle 15:30 alle 19:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-graziano-cianni/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-sabia-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · SABIA",
+    "categoria": "sagra",
+    "inizio": "2027-01-14",
+    "fine": "2027-01-15",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · SABIA»: festa a Piazzola sul Brenta (PD), dal 14 gennaio 2027 al 15 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-sabia/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "magnifica-humanitas-papa-leone-xiv-piazzola-legge-e-incontra-2027-piazzola-sul-brenta",
+    "titolo": "Magnifica Humanitas Papa Leone XIV – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-01-14T21:00",
+    "fine": "2027-01-14T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Magnifica Humanitas Papa Leone XIV – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 14 gennaio 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/magnifica-humanitas-papa-leone-xiv-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-15-01",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-01-15T08:00",
+    "fine": "2027-01-15T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 15 gennaio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-01-15/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-marco-e-i-niagara-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · MARCO E I NIAGARA",
+    "categoria": "sagra",
+    "inizio": "2027-01-15",
+    "fine": "2027-01-16",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · MARCO E I NIAGARA»: festa a Piazzola sul Brenta (PD), dal 15 gennaio 2027 al 16 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-marco-e-i-niagara/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-manuel-martini-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · MANUEL MARTINI",
+    "categoria": "sagra",
+    "inizio": "2027-01-16",
+    "fine": "2027-01-17",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · MANUEL MARTINI»: festa a Piazzola sul Brenta (PD), dal 16 gennaio 2027 al 17 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-manuel-martini/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-omar-codazzi-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · OMAR CODAZZI",
+    "categoria": "sagra",
+    "inizio": "2027-01-17T15:30",
+    "fine": "2027-01-17T19:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · OMAR CODAZZI»: festa a Piazzola sul Brenta (PD), domenica 17 gennaio 2027, dalle 15:30 alle 19:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-omar-codazzi/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ossi-di-pesca-presentazione-del-libro-di-gianni-pallaro-piazzola-sul-brenta",
+    "titolo": "Ossi di pesca – Presentazione del libro di Gianni Pallaro",
+    "categoria": "conferenza",
+    "inizio": "2027-01-18T20:45",
+    "fine": null,
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Ossi di pesca – Presentazione del libro di Gianni Pallaro»: incontro a Piazzola sul Brenta (PD), lunedì 18 gennaio 2027, ore 20:45. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/ossi-di-pesca-gianni-pallaro/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-22-01",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-01-22T08:00",
+    "fine": "2027-01-22T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 22 gennaio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-01-22/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-igor-chimetto-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · IGOR CHIMETTO",
+    "categoria": "sagra",
+    "inizio": "2027-01-22",
+    "fine": "2027-01-23",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · IGOR CHIMETTO»: festa a Piazzola sul Brenta (PD), dal 22 gennaio 2027 al 23 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-igor-chimetto/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "verso-l-africa-i-settantacinque-anni-del-cuamm-undici-scrittori-raccon-piazzola-sul-brenta",
+    "titolo": "VERSO L’AFRICA. I settantacinque anni del Cuamm. Undici scrittori raccontano la solidarietà SERGIO FRIGO E FRANCESCO JORI – PIAZZOLA LEGGE E INCONTRA",
+    "categoria": "conferenza",
+    "inizio": "2027-01-22T21:00",
+    "fine": "2027-01-22T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«VERSO L’AFRICA. I settantacinque anni del Cuamm. Undici scrittori raccontano la solidarietà SERGIO FRIGO E FRANCESCO JORI – PIAZZOLA LEGGE E INCONTRA 2027»: incontro a Piazzola sul Brenta (PD), venerdì 22 gennaio 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/verso-lafrica-i-settantacinque-anni-del-cuamm-undici-scrittori-raccontano-la-solidarieta-sergio-frigo-e-francesco-jori-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-mattia-agostini-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · MATTIA AGOSTINI",
+    "categoria": "sagra",
+    "inizio": "2027-01-23",
+    "fine": "2027-01-24",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · MATTIA AGOSTINI»: festa a Piazzola sul Brenta (PD), dal 23 gennaio 2027 al 24 gennaio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-mattia-agostini/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "12-festa-d-inverno-a-piazzola-sul-brenta-elena-cammarone-piazzola-sul-brenta",
+    "titolo": "12ª Festa d’Inverno a Piazzola sul Brenta · ELENA CAMMARONE",
+    "categoria": "sagra",
+    "inizio": "2027-01-24T15:30",
+    "fine": "2027-01-24T19:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«12ª Festa d’Inverno a Piazzola sul Brenta · ELENA CAMMARONE»: festa a Piazzola sul Brenta (PD), domenica 24 gennaio 2027, dalle 15:30 alle 19:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/12a-festa-dinverno-a-piazzola-sul-brenta-%c2%b7-elena-cammarone/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "matteotti-raccontato-da-degasperi-luigi-sardi-piazzola-legge-e-incontr-piazzola-sul-brenta",
+    "titolo": "Matteotti raccontato da Degasperi Luigi sardi – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-01-28T21:00",
+    "fine": "2027-01-28T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Matteotti raccontato da Degasperi Luigi sardi – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 28 gennaio 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/matteotti-raccontato-da-degasperi-luigi-sardi-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-29-01",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-01-29T08:00",
+    "fine": "2027-01-29T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 29 gennaio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-01-29/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-cose-d-altri-tempi-gennaio-2027-piazzola-sul-brenta",
+    "titolo": "Mercatino dell’antiquariato cose d’altri tempi · gennaio 2027",
+    "categoria": "mercatino",
+    "inizio": "2027-01-31T08:00",
+    "fine": "2027-01-31T17:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercatino dell’antiquariato cose d’altri tempi · gennaio 2027»: mercatino o fiera a Piazzola sul Brenta (PD), domenica 31 gennaio 2027, dalle 08:00 alle 17:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercatino-dellantiquariato-cose-daltri-tempi-%c2%b7-gennaio-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-autorizzazione-all-eliminazione-delle-vite-non-piu-degne-di-essere-v-piazzola-sul-brenta",
+    "titolo": "L’Autorizzazione all’eliminazione delle vite non più Degne di essere Vissute. L’Aktion T4 prima, durante e dopo Lorenzo Bertani – Piazzola legge e inc",
+    "categoria": "conferenza",
+    "inizio": "2027-02-04T21:00",
+    "fine": "2027-02-04T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«L’Autorizzazione all’eliminazione delle vite non più Degne di essere Vissute. L’Aktion T4 prima, durante e dopo Lorenzo Bertani – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 4 febbraio 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/lautorizzazione-alleliminazione-delle-vite-non-piu-degne-di-essere-vissute-laktion-t4-prima-durante-e-dopo-lorenzo-bertani-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-05-02",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-02-05T08:00",
+    "fine": "2027-02-05T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 5 febbraio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-02-05/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-casa-di-adam-la-miglior-vita-possibile-stefano-vietina-piazzola-leg-piazzola-sul-brenta",
+    "titolo": "La Casa di Adam. La miglior vita possibile Stefano Vietina – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-02-11T21:00",
+    "fine": "2027-02-11T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«La Casa di Adam. La miglior vita possibile Stefano Vietina – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 11 febbraio 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/la-casa-di-adam-la-miglior-vita-possibile-stefano-vietina-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-12-02",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-02-12T08:00",
+    "fine": "2027-02-12T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 12 febbraio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-02-12/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-dei-bambini-edizione-2027-piazzola-sul-brenta",
+    "titolo": "Carnevale dei Bambini – edizione 2027",
+    "categoria": "bambini",
+    "inizio": "2027-02-14T14:30",
+    "fine": "2027-02-14T17:30",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Carnevale dei Bambini – edizione 2027»: appuntamento per bambini e famiglie a Piazzola sul Brenta (PD), domenica 14 febbraio 2027, dalle 14:30 alle 17:30. Dove: Piazza Paolo Camerini. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/carnevale-dei-bambini-edizione-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-19-02",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-02-19T08:00",
+    "fine": "2027-02-19T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 19 febbraio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-02-19/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "due-ruote-nella-storia-22-edizione-piazzola-sul-brenta",
+    "titolo": "Due Ruote nella Storia ~ 22ª edizione",
+    "categoria": "mercatino",
+    "inizio": "2027-02-20",
+    "fine": "2027-02-21",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Due Ruote nella Storia ~ 22ª edizione»: mercatino o fiera a Piazzola sul Brenta (PD), dal 20 febbraio 2027 al 21 febbraio 2027. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/due-ruote-nella-storia-22a-edizione/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cronache-di-una-casa-chiusa-rossella-menegato-piazzola-legge-e-incontr-piazzola-sul-brenta",
+    "titolo": "Cronache di una Casa chiusa Rossella Menegato – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-02-25T21:00",
+    "fine": "2027-02-25T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Cronache di una Casa chiusa Rossella Menegato – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 25 febbraio 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/cronache-di-una-casa-chiusa-rossella-menegato-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-26-02",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-02-26T08:00",
+    "fine": "2027-02-26T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 26 febbraio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-02-26/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-cose-d-altri-tempi-febbraio-2027-piazzola-sul-brenta",
+    "titolo": "Mercatino dell’antiquariato cose d’altri tempi · febbraio 2027",
+    "categoria": "mercatino",
+    "inizio": "2027-02-28T08:00",
+    "fine": "2027-02-28T17:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercatino dell’antiquariato cose d’altri tempi · febbraio 2027»: mercatino o fiera a Piazzola sul Brenta (PD), domenica 28 febbraio 2027, dalle 08:00 alle 17:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercatino-dellantiquariato-cose-daltri-tempi-%c2%b7-febbraio-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-lunga-notte-dell-informatica-italiana-michele-missaglia-piazzola-le-piazzola-sul-brenta",
+    "titolo": "La lunga notte dell’informatica italiana Michele Missaglia – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-03-04T21:00",
+    "fine": "2027-03-04T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«La lunga notte dell’informatica italiana Michele Missaglia – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 4 marzo 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/la-lunga-notte-dellinformatica-italiana-michele-missaglia-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-05-03",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-03-05T08:00",
+    "fine": "2027-03-05T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 5 marzo 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-03-05/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "come-riflessi-sulle-onde-lettere-ad-angelo-vassallo-giglio-di-mare-rec-piazzola-sul-brenta",
+    "titolo": "Come riflessi sulle Onde. Lettere ad Angelo Vassallo, Giglio di mare Reciso dalla mafia – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-03-11T10:00",
+    "fine": "2027-03-11T12:00",
+    "luogo": "IIS Rolando da Piazzola",
+    "indirizzo": "Piazzola sul Brenta",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Come riflessi sulle Onde. Lettere ad Angelo Vassallo, Giglio di mare Reciso dalla mafia – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 11 marzo 2027, dalle 10:00 alle 12:00. Dove: IIS Rolando da Piazzola. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/come-riflessi-sulle-onde-lettere-ad-angelo-vassallo-giglio-di-mare-reciso-dalla-mafia-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-12-03",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-03-12T08:00",
+    "fine": "2027-03-12T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 12 marzo 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-03-12/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cammini-maestri-isabella-malvestio-piazzola-legge-e-incontra-2027-piazzola-sul-brenta",
+    "titolo": "Cammini maestri Isabella Malvestio – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-03-18T21:00",
+    "fine": "2027-03-18T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Cammini maestri Isabella Malvestio – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 18 marzo 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/cammini-maestri-isabella-malvestio-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-19-03",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-03-19T08:00",
+    "fine": "2027-03-19T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 19 marzo 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-03-19/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-26-03",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-03-26T08:00",
+    "fine": "2027-03-26T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 26 marzo 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-03-26/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-cose-d-altri-tempi-marzo-2027-piazzola-sul-brenta",
+    "titolo": "Mercatino dell’antiquariato cose d’altri tempi · marzo 2027",
+    "categoria": "mercatino",
+    "inizio": "2027-03-29T08:00",
+    "fine": "2027-03-29T18:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercatino dell’antiquariato cose d’altri tempi · marzo 2027»: mercatino o fiera a Piazzola sul Brenta (PD), lunedì 29 marzo 2027, dalle 08:00 alle 18:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercatino-dellantiquariato-cose-daltri-tempi-%c2%b7-marzo-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "questo-clima-deve-cambiare-daniele-pernigotti-piazzola-legge-e-incontr-piazzola-sul-brenta",
+    "titolo": "Questo clima deve cambiare Daniele Pernigotti – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-04-01T21:00",
+    "fine": "2027-04-01T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Questo clima deve cambiare Daniele Pernigotti – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 1° aprile 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/questo-clima-deve-cambiare-daniele-pernigotti-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-02-04",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-04-02T08:00",
+    "fine": "2027-04-02T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 2 aprile 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-04-02/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-questione-ecologica-nell-opera-di-mario-rigoni-stern-a-cura-di-marg-piazzola-sul-brenta",
+    "titolo": "La questione ecologica nell’Opera di Mario Rigoni Stern a cura di Marguerite Bordry – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-04-08T21:00",
+    "fine": "2027-04-08T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«La questione ecologica nell’Opera di Mario Rigoni Stern a cura di Marguerite Bordry – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 8 aprile 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/la-questione-ecologica-nellopera-di-mario-rigoni-stern-a-cura-di-marguerite-bordry-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-09-04",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-04-09T08:00",
+    "fine": "2027-04-09T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 9 aprile 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-04-09/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "diario-di-un-naturalista-enzo-moretto-piazzola-legge-e-incontra-2027-piazzola-sul-brenta",
+    "titolo": "Diario di un naturalista Enzo Moretto – Piazzola legge e incontra 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-04-15T21:00",
+    "fine": "2027-04-15T23:00",
+    "luogo": "Biblioteca – Centro Culturale Andrea Mantegna",
+    "indirizzo": "Piazza IV Novembre",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Diario di un naturalista Enzo Moretto – Piazzola legge e incontra 2027»: incontro a Piazzola sul Brenta (PD), giovedì 15 aprile 2027, dalle 21:00 alle 23:00. Dove: Biblioteca – Centro Culturale Andrea Mantegna, Piazza IV Novembre. Organizza: Fondazione G.E. Ghirardi E.T.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione G.E. Ghirardi E.T.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/diario-di-un-naturalista-enzo-moretto-piazzola-legge-e-incontra-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-16-04",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-04-16T08:00",
+    "fine": "2027-04-16T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 16 aprile 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-04-16/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-23-04",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-04-23T08:00",
+    "fine": "2027-04-23T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 23 aprile 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-04-23/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-cose-d-altri-tempi-aprile-2027-piazzola-sul-brenta",
+    "titolo": "Mercatino dell’antiquariato cose d’altri tempi · aprile 2027",
+    "categoria": "mercatino",
+    "inizio": "2027-04-25T08:00",
+    "fine": "2027-04-25T17:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercatino dell’antiquariato cose d’altri tempi · aprile 2027»: mercatino o fiera a Piazzola sul Brenta (PD), domenica 25 aprile 2027, dalle 08:00 alle 17:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercatino-dellantiquariato-cose-daltri-tempi-%c2%b7-aprile-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-30-04",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-04-30T08:00",
+    "fine": "2027-04-30T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 30 aprile 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-04-30/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-07-05",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-05-07T08:00",
+    "fine": "2027-05-07T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 7 maggio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-05-07/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-14-05",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-05-14T08:00",
+    "fine": "2027-05-14T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 14 maggio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-05-14/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-21-05",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-05-21T08:00",
+    "fine": "2027-05-21T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 21 maggio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-05-21/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-28-05",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-05-28T08:00",
+    "fine": "2027-05-28T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 28 maggio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-05-28/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-cose-d-altri-tempi-maggio-2027-piazzola-sul-brenta",
+    "titolo": "Mercatino dell’antiquariato cose d’altri tempi · maggio 2027",
+    "categoria": "mercatino",
+    "inizio": "2027-05-30T08:00",
+    "fine": "2027-05-30T17:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercatino dell’antiquariato cose d’altri tempi · maggio 2027»: mercatino o fiera a Piazzola sul Brenta (PD), domenica 30 maggio 2027, dalle 08:00 alle 17:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercatino-dellantiquariato-cose-daltri-tempi-%c2%b7-maggio-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-04-06",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-06-04T08:00",
+    "fine": "2027-06-04T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 4 giugno 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-06-04/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-11-06",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-06-11T08:00",
+    "fine": "2027-06-11T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 11 giugno 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-06-11/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-18-06",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-06-18T08:00",
+    "fine": "2027-06-18T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 18 giugno 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-06-18/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-25-06",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-06-25T08:00",
+    "fine": "2027-06-25T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 25 giugno 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-06-25/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-cose-d-altri-tempi-giugno-2027-piazzola-sul-brenta",
+    "titolo": "Mercatino dell’antiquariato cose d’altri tempi · giugno 2027",
+    "categoria": "mercatino",
+    "inizio": "2027-06-27T08:00",
+    "fine": "2027-06-27T18:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercatino dell’antiquariato cose d’altri tempi · giugno 2027»: mercatino o fiera a Piazzola sul Brenta (PD), domenica 27 giugno 2027, dalle 08:00 alle 18:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercatino-dellantiquariato-cose-daltri-tempi-%c2%b7-giugno-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-02-07",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-07-02T08:00",
+    "fine": "2027-07-02T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 2 luglio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-07-02/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-09-07",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-07-09T08:00",
+    "fine": "2027-07-09T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 9 luglio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-07-09/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-16-07",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-07-16T08:00",
+    "fine": "2027-07-16T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 16 luglio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-07-16/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-23-07",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-07-23T08:00",
+    "fine": "2027-07-23T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 23 luglio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-07-23/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-cose-d-altri-tempi-luglio-2027-piazzola-sul-brenta",
+    "titolo": "Mercatino dell’antiquariato cose d’altri tempi · luglio 2027",
+    "categoria": "mercatino",
+    "inizio": "2027-07-25T08:00",
+    "fine": "2027-07-25T18:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercatino dell’antiquariato cose d’altri tempi · luglio 2027»: mercatino o fiera a Piazzola sul Brenta (PD), domenica 25 luglio 2027, dalle 08:00 alle 18:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercatino-dellantiquariato-cose-daltri-tempi-%c2%b7-luglio-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-settimanale-piazzola-sul-brenta-30-07",
+    "titolo": "Mercato settimanale",
+    "categoria": "mercatino",
+    "inizio": "2027-07-30T08:00",
+    "fine": "2027-07-30T13:00",
+    "luogo": "Piazza Paolo Camerini",
+    "indirizzo": "Piazza Paolo Camerini",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercato settimanale»: mercatino o fiera a Piazzola sul Brenta (PD), venerdì 30 luglio 2027, dalle 08:00 alle 13:00. Dove: Piazza Paolo Camerini.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercato-settimanale-04luglio2025-2/2027-07-30/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-cose-d-altri-tempi-agosto-2027-piazzola-sul-brenta",
+    "titolo": "Mercatino dell’antiquariato cose d’altri tempi · agosto 2027",
+    "categoria": "mercatino",
+    "inizio": "2027-08-29T08:00",
+    "fine": "2027-08-29T18:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercatino dell’antiquariato cose d’altri tempi · agosto 2027»: mercatino o fiera a Piazzola sul Brenta (PD), domenica 29 agosto 2027, dalle 08:00 alle 18:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercatino-dellantiquariato-cose-daltri-tempi-%c2%b7-agosto-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-dell-antiquariato-cose-d-altri-tempi-settembre-2027-piazzola-sul-brenta",
+    "titolo": "Mercatino dell’antiquariato cose d’altri tempi · settembre 2027",
+    "categoria": "mercatino",
+    "inizio": "2027-09-26T08:00",
+    "fine": "2027-09-26T18:00",
+    "luogo": "Ex Jutificio Sala della Filatura",
+    "indirizzo": "Via dei Carrara",
+    "cap": null,
+    "comune": "028063",
+    "frazione": null,
+    "lat": 45.54192,
+    "lon": 11.77696,
+    "coordinateApprossimate": true,
+    "descrizione": "«Mercatino dell’antiquariato cose d’altri tempi · settembre 2027»: mercatino o fiera a Piazzola sul Brenta (PD), domenica 26 settembre 2027, dalle 08:00 alle 18:00. Dove: Ex Jutificio Sala della Filatura, Via dei Carrara. Organizza: Pro Loco Piazzola A.P.S..",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Piazzola A.P.S.",
+    "fonti": [
+      {
+        "nome": "propiazzola.it",
+        "tipo": "aggregatore",
+        "url": "https://www.propiazzola.it/event/mercatino-dellantiquariato-cose-daltri-tempi-%c2%b7-settembre-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
