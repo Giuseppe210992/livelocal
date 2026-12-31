@@ -154,7 +154,7 @@
   "https://www.cuneocultura.it/eventi": {
    "ultima": "2026-12-31",
    "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "0d7d6b9a7cbcce88",
    "letta": "2026-12-31"
@@ -481,10 +481,10 @@
   },
   "https://www.visitpistoia.eu/eventi": {
    "ultima": "2026-12-31",
-   "eventi": 0,
-   "esito": "ok: 9 proposti, 0 superano il controllo",
+   "eventi": 6,
+   "esito": "ok: 9 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "ceec373c233f2010",
+   "hash": "5f9cf9280c74e3d6",
    "letta": "2026-12-31"
   },
   "https://www.comune.badiapolesine.ro.it/eventi": {
@@ -504,7 +504,7 @@
   "https://www.comune.asola.mn.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-31",
    "eventi": 2,
-   "esito": "ok: 4 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "5a964b6834d56347",
    "letta": "2026-12-31"
@@ -574,7 +574,7 @@
   "https://saisonculturellevda.it/spettacoli": {
    "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 4 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "d7fb8147fa9bb719",
    "letta": "2026-12-31"
