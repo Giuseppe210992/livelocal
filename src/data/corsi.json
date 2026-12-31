@@ -9522,5 +9522,63 @@
     "stato": "pubblicato",
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-pittura-ad-olio-paesaggi-su-tela-ancona",
+    "titolo": "Corso di Pittura ad olio \"Paesaggi su tela\"",
+    "tema": "pittura",
+    "inizio": "2027-01-09T16:00",
+    "fine": null,
+    "luogo": "laboratorio \"La Tavolozza Rotonda APS\"",
+    "indirizzo": "Ancona",
+    "comune": "042002",
+    "descrizione": "Corso di Pittura ad olio \"Paesaggi su tela\" che si terrà il 9 gennaio 2027 dalle 16:00 alle 19:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ancona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ancona.it/it/categorie-eventi/77021",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-pittura-miniature-eroi-in-miniatura-ancona",
+    "titolo": "Corso di Pittura miniature \"Eroi in miniatura\"",
+    "tema": "pittura",
+    "inizio": "2027-01-10T16:00",
+    "fine": null,
+    "luogo": "laboratorio \"La Tavolozza Rotonda APS\"",
+    "indirizzo": "Ancona",
+    "comune": "042002",
+    "descrizione": "Corso di Pittura miniature \"Eroi in miniatura\" che si terrà il 10 gennaio 2027 dalle 16:00 alle 19:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ancona",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ancona.it/it/categorie-eventi/77021",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
