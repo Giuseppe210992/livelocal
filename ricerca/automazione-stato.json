@@ -1018,12 +1018,12 @@
    "falliti": 1
   },
   "https://www.maxxi.art/en/events": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 13 proposti, 0 superano il controllo",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "054638cbc5c3ed51",
-   "letta": "2026-12-30"
+   "hash": "380affb4b488453b",
+   "letta": "2026-12-31"
   },
   "https://miramare.cultura.gov.it/eventi": {
    "ultima": "2026-12-23",
@@ -1040,60 +1040,56 @@
    "letta": "2026-12-31"
   },
   "https://www.nuovaorchestrascarlatti.it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 10 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "74cef3da6f885cd8",
    "letta": "2026-12-30"
   },
   "https://www.teatrocasalmaggiore.it/it/calendario": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "de7c9e1068137026",
    "letta": "2026-12-30"
   },
   "https://www.teatrodinapoli.it/stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0,
-   "hash": "d6740d3ce095272d",
-   "letta": "2026-12-30"
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "non letta: fetch failed",
+   "falliti": 1
   },
   "https://touristofficeapp.com/it/caorle/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "3585f79b9fa4d0a9",
    "letta": "2026-12-30"
   },
   "https://www.visitmandello.it/en-us/vivi/appuntamenti": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "68a66e18120984b0",
-   "letta": "2026-12-30"
+   "hash": "7507bdd939c299de",
+   "letta": "2026-12-31"
   },
   "https://www.visitmoladibari.it/evento": {
-   "ultima": "2026-12-30",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
-   "falliti": 0,
-   "hash": "3118e0cf67a82b63",
-   "letta": "2026-12-30"
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
   "https://www.teatromagnetto.it/event": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 8,
+   "esito": "ok: 8 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "12cee1e02aa74abe",
-   "letta": "2026-12-30"
+   "hash": "b219e8701f7f2039",
+   "letta": "2026-12-31"
   },
   "https://barberinicorsini.org/evento": {
    "ultima": "2026-12-24",
@@ -1102,12 +1098,10 @@
    "falliti": 6
   },
   "https://cannetosabino.it/event": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0,
-   "hash": "1937710d708d21a3",
-   "letta": "2026-12-30"
+   "esito": "non letta: fetch failed",
+   "falliti": 1
   },
   "https://cartellone.emiliaromagnacultura.it/it/evento": {
    "ultima": "2026-12-24",
@@ -1116,12 +1110,12 @@
    "falliti": 6
   },
   "https://www.alexala.it/it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 2,
+   "esito": "ok: 3 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "56aa88549ef26992",
-   "letta": "2026-12-30"
+   "hash": "b95bcd12519b10d1",
+   "letta": "2026-12-31"
   },
   "https://www.cittametropolitanaroma.it/events": {
    "ultima": "2026-12-24",
@@ -1130,17 +1124,17 @@
    "falliti": 6
   },
   "https://www.canellieventi.it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "82c0306cb6482947",
    "letta": "2026-12-30"
   },
   "https://www.comune.altavaltidone.pc.it/it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 14,
-   "esito": "ok: 14 proposti, 14 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "d729911750eeb222",
    "letta": "2026-12-30"
@@ -1152,52 +1146,52 @@
    "falliti": 4
   },
   "https://www.comune.bagheria.pa.it/it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 6 proposti, 5 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "bd6258e2a9c46441",
-   "letta": "2026-12-30"
+   "hash": "c67f4db1be85ad07",
+   "letta": "2026-12-31"
   },
   "https://www.comune.bitonto.ba.it/it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 3,
-   "esito": "ok: 4 proposti, 3 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "f5d7664af1ac1805",
-   "letta": "2026-12-30"
+   "hash": "35bafb3201fea900",
+   "letta": "2026-12-31"
   },
   "https://www.comune.alzano.bg.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 6,
-   "esito": "ok: 8 proposti, 6 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "d8f399cb5457dbdb",
    "letta": "2026-12-30"
   },
   "https://www.comune.bresso.mi.it/it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "cc80663b42be865f",
-   "letta": "2026-12-30"
+   "hash": "02c0614d2a679bb6",
+   "letta": "2026-12-31"
   },
   "https://www.comune.buccinasco.mi.it/it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "45e6ee07e3b1e9c6",
-   "letta": "2026-12-30"
+   "hash": "83c6f1db06d5d7c8",
+   "letta": "2026-12-31"
   },
   "https://www.comune.bustoarsizio.va.it/it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 3,
+   "esito": "ok: 3 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "f81a22af265e2bc9",
-   "letta": "2026-12-30"
+   "hash": "ca37f6fc08a6c575",
+   "letta": "2026-12-31"
   },
   "https://comune.cameri.no.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-31",
@@ -1208,28 +1202,28 @@
    "letta": "2026-12-31"
   },
   "https://www.comune.cerreto-guidi.fi.it/it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "1fb6af3723d9ae56",
-   "letta": "2026-12-30"
+   "hash": "6d0e2e934699dad7",
+   "letta": "2026-12-31"
   },
   "https://www.comune.cuneo.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 7 proposti, 6 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "3a0082c53b0a92c3",
-   "letta": "2026-12-30"
+   "hash": "3741b47c8b48bd5c",
+   "letta": "2026-12-31"
   },
   "https://www.comune.firenze.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 2,
    "esito": "ok: 2 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "7f39be5b66f7ef93",
-   "letta": "2026-12-30"
+   "hash": "20fe89b542f85000",
+   "letta": "2026-12-31"
   },
   "https://www.comune.castelgoffredo.mn.it/it/events": {
    "ultima": "2026-12-31",
@@ -1240,25 +1234,25 @@
    "letta": "2026-12-31"
   },
   "https://www.comune.desio.mb.it/it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0,
-   "hash": "136c14c1c02cce20",
-   "letta": "2026-12-30"
-  },
-  "https://www.comune.massalombarda.ra.it/Vivere-il-comune/Eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "b8ae48b9d08a12b2",
+   "letta": "2026-12-31"
+  },
+  "https://www.comune.massalombarda.ra.it/Vivere-il-comune/Eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "invariata",
    "falliti": 0,
    "hash": "00ac375e1963d88e",
    "letta": "2026-12-30"
   },
   "https://comune.melito.na.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "54ddd70304689bc2",
    "letta": "2026-12-30"
@@ -1272,25 +1266,25 @@
    "letta": "2026-12-31"
   },
   "https://www.comune.monteargentario.gr.it/it-it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "647e8798f96dab13",
-   "letta": "2026-12-30"
+   "hash": "812eaf86bf1911f7",
+   "letta": "2026-12-31"
   },
   "https://www.comune.mantova.it/it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "a88d7e913f25884c",
-   "letta": "2026-12-30"
+   "hash": "e1db06458bf987a6",
+   "letta": "2026-12-31"
   },
   "https://comune.mondovi.cn.it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 1,
-   "esito": "ok: 2 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "ddc91b0505383c2a",
    "letta": "2026-12-30"
@@ -1320,44 +1314,44 @@
    "falliti": 4
   },
   "https://www.comune.orvieto.tr.it/it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "280032b559d577d9",
    "letta": "2026-12-30"
   },
   "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 2,
-   "esito": "ok: 3 proposti, 2 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "f4ec5a4bdeffdb2a",
-   "letta": "2026-12-30"
+   "hash": "1197c7b7b86bc177",
+   "letta": "2026-12-31"
   },
   "https://www.comune.pavullo-nel-frignano.mo.it/evento": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 2,
-   "esito": "ok: 3 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "1549ba95354f4b2a",
    "letta": "2026-12-30"
   },
   "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
    "falliti": 0,
-   "hash": "a5956294843916c2",
-   "letta": "2026-12-30"
+   "hash": "fabf13d69a0ccd64",
+   "letta": "2026-12-31"
   },
   "https://www.comune.ragusa.it/it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 3,
    "esito": "ok: 3 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "600a5ae053f746ad",
-   "letta": "2026-12-30"
+   "hash": "83f841f88f06b7f2",
+   "letta": "2026-12-31"
   },
   "https://direzioneregionalemuseilazio.cultura.gov.it/eventi": {
    "ultima": "2026-12-28",
@@ -1366,92 +1360,88 @@
    "falliti": 6
   },
   "https://eventi.comune.verbania.it/Eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "858ccde616d27b25",
    "letta": "2026-12-30"
   },
   "https://eventi.comune.vicenza.it/Eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "94c62607080c8753",
    "letta": "2026-12-30"
   },
   "https://emiliaromagnaturismo.it/it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "a457983232d0dff0",
    "letta": "2026-12-30"
   },
   "https://www.fondazionemacte.com/it/programma": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "e86bc5f79b801455",
    "letta": "2026-12-30"
   },
   "https://www.comunefiv.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "1690b19b478856d9",
    "letta": "2026-12-30"
   },
   "https://www.feltrinellieditore.it/appuntamenti": {
-   "ultima": "2026-12-30",
-   "eventi": 10,
-   "esito": "ok: 10 proposti, 10 superano il controllo",
-   "falliti": 0,
-   "hash": "cc9619b1092f9c28",
-   "letta": "2026-12-30"
-  },
-  "https://lacascinacornaredo.it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 10,
-   "esito": "ok: 10 proposti, 10 superano il controllo",
-   "falliti": 0,
-   "hash": "6898f41147f4fbb7",
-   "letta": "2026-12-30"
-  },
-  "https://www.laquilacongressi.it/evento": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0,
-   "hash": "a59d98a0eff569d1",
-   "letta": "2026-12-30"
-  },
-  "https://jesolo.it/events-1/categoria/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 11 proposti, 4 superano il controllo",
-   "falliti": 0,
-   "hash": "a38b0461bb198b1c",
-   "letta": "2026-12-30"
-  },
-  "https://www.illagomaggiore.it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 7,
    "esito": "ok: 7 proposti, 7 superano il controllo",
    "falliti": 0,
-   "hash": "b14f1ceeb55f05df",
-   "letta": "2026-12-30"
+   "hash": "0cbbd15f04c6415c",
+   "letta": "2026-12-31"
+  },
+  "https://lacascinacornaredo.it/eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 3,
+   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "falliti": 0,
+   "hash": "d84f87157694457e",
+   "letta": "2026-12-31"
+  },
+  "https://www.laquilacongressi.it/evento": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://jesolo.it/events-1/categoria/eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.illagomaggiore.it/eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "falliti": 0,
+   "hash": "39a4d99d7587b881",
+   "letta": "2026-12-31"
   },
   "https://letsgo.gorizia.it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 2,
+   "esito": "ok: 3 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "a43017e7bde1f1f1",
-   "letta": "2026-12-30"
+   "hash": "de5437f4b0a4cac9",
+   "letta": "2026-12-31"
   },
   "https://www.museodellacittalivorno.it/eventi": {
    "ultima": "2026-12-31",
@@ -1468,17 +1458,17 @@
    "falliti": 6
   },
   "https://www.merano-suedtirol.it/it/merano/informazioni-servizi/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 2 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "0c33781ea454db32",
    "letta": "2026-12-30"
   },
   "https://www.museibassano.it/it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "99b7467fd7b63fff",
    "letta": "2026-12-30"
@@ -1490,28 +1480,28 @@
    "falliti": 6
   },
   "https://palazzoareseborromeo.it/evento": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 4,
+   "esito": "ok: 5 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "ad7ba6adfec240ee",
-   "letta": "2026-12-30"
+   "hash": "f806e465b3bc102c",
+   "letta": "2026-12-31"
   },
   "https://prolocobotticino.it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "099f8ce8a56dbca5",
    "letta": "2026-12-30"
   },
   "https://prolocoaversa.it/evento": {
-   "ultima": "2026-12-30",
-   "eventi": 3,
-   "esito": "ok: 7 proposti, 3 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 4,
+   "esito": "ok: 4 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "c5e8e9c07ed670cd",
-   "letta": "2026-12-30"
+   "hash": "ae3df5efc01e648c",
+   "letta": "2026-12-31"
   },
   "https://www.spaziomosaico.it/evento": {
    "ultima": "2026-12-25",
@@ -1526,17 +1516,17 @@
    "falliti": 3
   },
   "https://www.teatromassimobellini.it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 7,
-   "esito": "ok: 7 proposti, 7 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "2250f38a3439203b",
-   "letta": "2026-12-30"
+   "hash": "f06ab58a9b43c95f",
+   "letta": "2026-12-31"
   },
   "https://www.teatrodannunziolatina.it/programmazione": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 21,
-   "esito": "ok: 21 proposti, 21 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "9bfbf90e70b144ef",
    "letta": "2026-12-30"
@@ -1548,41 +1538,41 @@
    "falliti": 6
   },
   "https://www.scopri.gorizia.it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 7,
-   "esito": "ok: 14 proposti, 7 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 3,
+   "esito": "ok: 6 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "e5f542a7dafb6991",
-   "letta": "2026-12-30"
+   "hash": "18a047e1557694bd",
+   "letta": "2026-12-31"
   },
   "https://www.ted.com/tedx/events": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 10 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "8b6f87768666b20c",
-   "letta": "2026-12-30"
+   "hash": "2bed2f4872f03c94",
+   "letta": "2026-12-31"
   },
   "https://unionetresinarosecchia.it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 1,
-   "esito": "ok: 8 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "b0f27d7c53d8f0e7",
    "letta": "2026-12-30"
   },
   "https://valledaostaheritage.com/whats-on": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 5,
-   "esito": "ok: 8 proposti, 5 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "8cdd29e6710023c6",
    "letta": "2026-12-30"
   },
   "https://www.visitlmr.it/it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 3 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "c8185c8f2573cea2",
    "letta": "2026-12-30"
@@ -1594,12 +1584,12 @@
    "falliti": 6
   },
   "https://www.visitbrescia.it/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 9,
    "esito": "ok: 9 proposti, 9 superano il controllo",
    "falliti": 0,
-   "hash": "63d4a23dfae7051c",
-   "letta": "2026-12-30"
+   "hash": "bbb86bf69058669b",
+   "letta": "2026-12-31"
   },
   "https://www.visitpiemonte.com/en/events": {
    "ultima": "2026-12-25",
@@ -1608,20 +1598,20 @@
    "falliti": 6
   },
   "https://www.visitmuve.it/evento": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "5619fc5b3297daa1",
    "letta": "2026-12-30"
   },
   "https://visitcesenatico.it/vivi-cesenatico/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 2,
-   "esito": "ok: 3 proposti, 2 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "9473c3176d15cdcc",
-   "letta": "2026-12-30"
+   "hash": "a20c54b0d812a638",
+   "letta": "2026-12-31"
   },
   "https://www.visittuscany.com/en/events": {
    "ultima": "2026-12-30",
@@ -1632,20 +1622,20 @@
    "letta": "2026-12-30"
   },
   "https://www.visitrimini.com/en/events": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 10 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "85446160ef30bef1",
    "letta": "2026-12-30"
   },
   "https://www.visitrovereto.it/vivi/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 11,
-   "esito": "ok: 14 proposti, 11 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "a629d9472c423dc9",
-   "letta": "2026-12-30"
+   "hash": "bc5dd609d55266fd",
+   "letta": "2026-12-31"
   },
   "https://www.corriere.it/giochi/prima-o-dopo/?intcmp=fascia-giochi-hpcor": {
    "ultima": "2026-12-31",
