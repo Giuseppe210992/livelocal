@@ -1140219,5 +1140219,566 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aladdin-on-ice-assago",
+    "titolo": "Aladdin on Ice",
+    "categoria": "sport",
+    "inizio": "2027-01-04T19:00",
+    "fine": "2027-01-05T21:00",
+    "luogo": "Teatro Repower",
+    "indirizzo": "Assago",
+    "cap": null,
+    "comune": "015011",
+    "frazione": null,
+    "lat": 45.40264,
+    "lon": 9.13555,
+    "coordinateApprossimate": true,
+    "descrizione": "Aladdin on Ice è uno spettacolo che fonde la grazia del pattinaggio artistico con il teatro, la danza e le arti circensi, con coreografie sui pattini e numeri di acrobazie aeree.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Il Giorno",
+        "tipo": "stampa",
+        "url": "https://www.ilgiorno.it/milano/cosa-fare/pattinaggio-piste-spettacoli-milano-azskh5xy",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-omaggio-a-fabrizio-de-andre-sennori",
+    "titolo": "Concerto omaggio a Fabrizio de Andrè",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T21:00",
+    "fine": null,
+    "luogo": "Auditorium del Centro Culturale “A. Pazzola”",
+    "indirizzo": "Sennori",
+    "cap": null,
+    "comune": "112053",
+    "frazione": null,
+    "lat": 40.80048,
+    "lon": 8.62272,
+    "coordinateApprossimate": true,
+    "descrizione": "Una serata speciale dedicata alla grande musica d'autore con un omaggio al cantautore genovese Fabrizio De Andrè. Sul palco si esibiscono Franco Cossu e Antonio Puggioni in acustico, proponendo due chitarre e brani celebri per ripercorrere la carriera dell'artista. L'appuntamento è a ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "amministrazione comunale di Sennori",
+    "fonti": [
+      {
+        "nome": "L'Unione Sarda",
+        "tipo": "stampa",
+        "url": "https://www.unionesarda.it/news-sardegna/agenda/san-basilio-a-sennori-concerto-omaggio-a-fabrizio-de-andre-xgcpbqa7",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alghero-next-alghero",
+    "titolo": "Alghero Next",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T20:00",
+    "fine": null,
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "Una serata musicale interamente dedicata alla scena artistica locale all'interno della tensostruttura cittadina. Sul palco si alternano numerosi gruppi e artisti del territorio, con la partecipazione straordinaria dei Mad-Dog come ospiti speciali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Alghero",
+    "fonti": [
+      {
+        "nome": "L'Unione Sarda",
+        "tipo": "stampa",
+        "url": "https://www.unionesarda.it/news-sardegna/agenda/alghero-next-la-musica-continua-con-artisti-locali-e-i-mad-dog-ebvonp83",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "una-notte-all-opera-santu-lussurgiu",
+    "titolo": "Una Notte all'Opera",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Fondazione Hymnos",
+    "indirizzo": "Santu Lussurgiu",
+    "cap": null,
+    "comune": "115057",
+    "frazione": null,
+    "lat": 40.15834,
+    "lon": 8.66605,
+    "coordinateApprossimate": true,
+    "descrizione": "Un concerto di musica classica pensato per salutare l'anno nuovo e offrire al pubblico un viaggio nella tradizione operistica. La serata vede protagonisti la soprano Francesca Sassu e il tenore Valerio Borgioni, accompagnati al pianoforte dal maestro Riccardo Pinna.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Hymnos",
+    "fonti": [
+      {
+        "nome": "L'Unione Sarda",
+        "tipo": "stampa",
+        "url": "https://www.unionesarda.it/news-sardegna/agenda/santu-lussurgiu-saluta-il-nuovo-anno-con-la-musica-classica-rbwzt23d",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-a-villa-e-collezione-panza-varese",
+    "titolo": "Mostra a Villa e Collezione Panza",
+    "categoria": "mostra",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-10",
+    "luogo": "Villa e Collezione Panza",
+    "indirizzo": "Varese",
+    "cap": null,
+    "comune": "012133",
+    "frazione": null,
+    "lat": 45.8243,
+    "lon": 8.81294,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione di capolavori quasi mai esposti, con un viaggio nella meditazione cromatica di Josef Albers. L’evento si svolge fino al 10 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "la Prealpina",
+        "tipo": "stampa",
+        "url": "https://www.prealpina.it/sezioni/1150/agenda",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "costellazioni-al-teatro-comunale-l-aquila",
+    "titolo": "CostellAzioni al Teatro comunale",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "Teatro comunale",
+    "indirizzo": "L'Aquila",
+    "cap": null,
+    "comune": "066049",
+    "frazione": null,
+    "lat": 42.39344,
+    "lon": 13.42474,
+    "coordinateApprossimate": true,
+    "descrizione": "CostellAzioni, il festival delle identità aquilane, chiude il suo percorso con due serate gratuite al Teatro comunale: Fiorella Mannoia il 31 dicembre.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "notizie.it L'Aquila",
+        "tipo": "stampa",
+        "url": "https://laquila.notizie.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sicily-crypto-summit-2026-caltanissetta",
+    "titolo": "Sicily Crypto Summit 2026",
+    "categoria": "conferenza",
+    "inizio": "2027-07-18",
+    "fine": null,
+    "luogo": "Centro Culturale Polivalente Michele Abbate",
+    "indirizzo": "Caltanissetta",
+    "cap": null,
+    "comune": "085004",
+    "frazione": null,
+    "lat": 37.4696,
+    "lon": 14.00735,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 18 luglio il primo Sicily Crypto Summit ha portato crypto, Web3 e AI nel cuore della Sicilia, a Caltanissetta: un centinaio di partecipanti, dodici speaker, le istituzioni presenti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "SpazioCrypto",
+    "fonti": [
+      {
+        "nome": "SpazioCrypto",
+        "tipo": "stampa",
+        "url": "https://www.spaziocrypto.com/eventi/sicily-crypto-summit-2026-recap-evento-caltanissetta",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-germignaga-se-brusa-ul-vecc-germignaga",
+    "titolo": "A Germignaga: «Se brûsa ûl vécc»",
+    "categoria": "sagra",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "Germignaga",
+    "indirizzo": "Germignaga",
+    "cap": null,
+    "comune": "012076",
+    "frazione": null,
+    "lat": 45.99168,
+    "lon": 8.72372,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale evento di Capodanno a Germignaga, dove si bruciano simbolicamente i mali dell'anno vecchio. L'evento è aperto a tutta la comunità e si svolge in piazza, con partecipazione popolare e rituali tipici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/cosa-fare-varese-eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cabaret-di-capodanno-con-francesco-rizzuto-tradate",
+    "titolo": "Cabaret di Capodanno con Francesco Rizzuto",
+    "categoria": "teatro",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "Cinema Teatro Nuovo",
+    "indirizzo": "Tradate",
+    "cap": null,
+    "comune": "012127",
+    "frazione": null,
+    "lat": 45.71521,
+    "lon": 8.91804,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di cabaret di Capodanno con Francesco Rizzuto al Cinema Teatro Nuovo di Tradate. Lo spettacolo è pensato per intrattenere il pubblico con musica, humor e performance dal vivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/cosa-fare-oggi-varese-eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-lozza-cena-condivisa-lozza",
+    "titolo": "Capodanno a Lozza: Cena condivisa",
+    "categoria": "conferenza",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Ristorante indiano di Lozza",
+    "indirizzo": "Lozza",
+    "cap": null,
+    "comune": "012091",
+    "frazione": null,
+    "lat": 45.77495,
+    "lon": 8.86286,
+    "coordinateApprossimate": true,
+    "descrizione": "Cena di Capodanno organizzata per chi non deve restare solo, in un ambiente conviviale e accogliente. L'evento si svolge in un ristorante indiano e mira a favorire la socializzazione e il sostegno reciproco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/cosa-fare-oggi-varese-eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "qadr-destino-o-scelta-saronno",
+    "titolo": "«Qadr – Destino o scelta?»",
+    "categoria": "conferenza",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Centro Culturale Islamico",
+    "indirizzo": "Saronno",
+    "cap": null,
+    "comune": "012119",
+    "frazione": null,
+    "lat": 45.62707,
+    "lon": 9.03614,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro notturno organizzato dai Giovani Musulmani di Saronno per riflettere sul tema del destino e delle scelte personali. L'evento è aperto a tutti e si svolge in un contesto culturale e riflessivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/category-evento/eventi-incontri",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-tematico-a-cadrezzate-cadrezzate-con-osmate",
+    "titolo": "Presepe tematico a Cadrezzate",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-25",
+    "fine": "2027-01-06",
+    "luogo": "Chiesa Parrocchiale S. Margherita",
+    "indirizzo": "Cadrezzate con Osmate",
+    "cap": null,
+    "comune": "012143",
+    "frazione": null,
+    "lat": 45.7914,
+    "lon": 8.64791,
+    "coordinateApprossimate": true,
+    "descrizione": "Presepe tematico che rivive la tradizione natalizia nella Chiesa Parrocchiale di Cadrezzate. L'evento è aperto a tutta la comunità e offre una suggestiva rappresentazione del Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/category-evento/natale-eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "jago-corpi-esposti-al-museo-ma-ga-gallarate",
+    "titolo": "«Jago. Corpi Esposti» al Museo MA*GA",
+    "categoria": "mostra",
+    "inizio": "2026-12-24",
+    "fine": "2027-01-10",
+    "luogo": "Museo MA*GA",
+    "indirizzo": "Gallarate",
+    "cap": null,
+    "comune": "012070",
+    "frazione": null,
+    "lat": 45.66305,
+    "lon": 8.7929,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che esplora il corpo umano attraverso l’arte, la guerra e il potere. L'esposizione è aperta al pubblico e offre un percorso artistico e riflessivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/cosa-fare-varese-eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dinamo-comunicazione-futurismo-impresa-al-ma-ga-gallarate",
+    "titolo": "«Dinamo. Comunicazione Futurismo Impresa» al MA*GA",
+    "categoria": "sagra",
+    "inizio": "2026-12-24",
+    "fine": "2027-01-10",
+    "luogo": "Museo MA*GA",
+    "indirizzo": "Gallarate",
+    "cap": null,
+    "comune": "012070",
+    "frazione": null,
+    "lat": 45.66305,
+    "lon": 8.7929,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento che dialoga tra arte e industria, esplorando il tema della comunicazione e del futurismo. L'evento è aperto al pubblico e offre un approccio innovativo e culturale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/cosa-fare-varese-eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepi-al-chiostro-di-voltorre-a-gavirate-gavirate",
+    "titolo": "Presepi al Chiostro di Voltorre a Gavirate",
+    "categoria": "mostra",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-10",
+    "luogo": "Chiostro di Voltorre",
+    "indirizzo": "Gavirate",
+    "cap": null,
+    "comune": "012072",
+    "frazione": null,
+    "lat": 45.84256,
+    "lon": 8.72525,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dei presepi che racconta la tradizione natalizia da oltre sessant’anni. L'evento si svolge in un contesto storico e artistico, aperto a tutta la comunità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/cosa-fare-varese-eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "albo-illustrato-natale-notte-di-meraviglia-gornate-olona",
+    "titolo": "Albo illustrato «Natale, notte di meraviglia»",
+    "categoria": "bambini",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Monastero di Torba",
+    "indirizzo": "Gornate Olona",
+    "cap": null,
+    "comune": "012080",
+    "frazione": null,
+    "lat": 45.73609,
+    "lon": 8.86191,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento per bambini che prende vita dall'albo illustrato «Natale, notte di meraviglia». Si svolge in un contesto suggestivo e familiare, ideale per trascorrere una mattinata di magia natalizia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/category-evento/eventi-bambini",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-nuove-briciole-a-laveno-mombello-laveno-mombello",
+    "titolo": "Spettacolo «Nuove Briciole» a Laveno Mombello",
+    "categoria": "teatro",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Villa Frua Municipio Laveno Mombello",
+    "indirizzo": "Laveno-Mombello",
+    "cap": null,
+    "comune": "012087",
+    "frazione": null,
+    "lat": 45.90712,
+    "lon": 8.6127,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per bambini e famiglie, «Nuove Briciole», portato in scena dal Teatro dei Burattini di Varese. L'evento è pensato per intrattenere e coinvolgere i più piccoli in un mondo di burattini e storie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/category-evento/eventi-bambini",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
