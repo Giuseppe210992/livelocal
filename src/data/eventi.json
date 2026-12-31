@@ -1151328,6 +1151328,12 @@
         "tipo": "ufficiale",
         "url": "https://teatrocivico.it/2026/11/brusco/",
         "consultata": "2026-12-31"
+      },
+      {
+        "nome": "Teatro Civico La Spezia",
+        "tipo": "ufficiale",
+        "url": "https://teatrocivico.it/author/beside-agency",
+        "consultata": "2026-12-31"
       }
     ],
     "stato": "pubblicato",
@@ -1152492,39 +1152498,6 @@
     "inseritoDa": "consegna"
   },
   {
-    "slug": "brusco-la-spezia",
-    "titolo": "Brusco",
-    "categoria": "teatro",
-    "inizio": "2027-01-08",
-    "fine": "2027-01-09",
-    "luogo": "Chapiteau TRAC - PIN",
-    "indirizzo": "La Spezia",
-    "cap": null,
-    "comune": "011015",
-    "frazione": null,
-    "lat": 44.10989,
-    "lon": 9.82119,
-    "coordinateApprossimate": true,
-    "descrizione": "Spettacolo della Compagnia Circolabile (FR/IT), in programma l'8 e il 9 gennaio 2027 alle ore 21 al Chapiteau TRAC - PIN di La Spezia.",
-    "prezzo": {
-      "tipo": "non-indicato"
-    },
-    "prenotazione": null,
-    "organizzatore": "Compagnia Circolabile",
-    "fonti": [
-      {
-        "nome": "Teatro Civico La Spezia",
-        "tipo": "ufficiale",
-        "url": "https://teatrocivico.it/author/beside-agency",
-        "consultata": "2026-12-31"
-      }
-    ],
-    "stato": "pubblicato",
-    "inizioPrecedente": null,
-    "inserito": "2026-12-31",
-    "inseritoDa": "consegna"
-  },
-  {
     "slug": "orchestre-d-harmonie-du-val-d-aoste-pont-saint-martin",
     "titolo": "Orchestre d'Harmonie du Val d'Aoste",
     "categoria": "concerto",
@@ -1152715,6 +1152688,1422 @@
         "nome": "cheventi.it: Rovereto",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/regioni/trentino-alto-adige/trento/rovereto",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-putignano-2027-giovedi-dei-pazzi-putignano",
+    "titolo": "Carnevale di Putignano 2027: Giovedì dei Pazzi",
+    "categoria": "sagra",
+    "inizio": "2027-01-21",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Putignano",
+    "cap": null,
+    "comune": "072036",
+    "frazione": null,
+    "lat": 40.84235,
+    "lon": 17.0886,
+    "coordinateApprossimate": true,
+    "descrizione": "Uno dei giovedì che accompagnano il Carnevale di Putignano verso le sfilate dei carri, ognuno dedicato a una categoria diversa di persone. Gli orari non sono ancora annunciati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Puglia.com",
+        "tipo": "stampa",
+        "url": "https://puglia.com/carnevale-putignano-2027-festa-delle-propaggini-sfilate-febbraio",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "lagazzettadelmezzogiorno.it",
+        "tipo": "stampa",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2194856/carnevale-di-putignano-ecco-il-programma-dal-31-gennaio-le-sfilate-della-633ma-edizion.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-putignano-2027-giovedi-delle-donne-sposate-putignano",
+    "titolo": "Carnevale di Putignano 2027: Giovedì delle Donne sposate",
+    "categoria": "sagra",
+    "inizio": "2027-01-28",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Putignano",
+    "cap": null,
+    "comune": "072036",
+    "frazione": null,
+    "lat": 40.84235,
+    "lon": 17.0886,
+    "coordinateApprossimate": true,
+    "descrizione": "Centro storico, Putignano, 28/01. Uno dei giovedì che accompagnano il Carnevale di Putignano verso le sfilate dei carri, ognuno dedicato a una categoria diversa di persone. Gli orari non sono ancora annunciati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Puglia.com",
+        "tipo": "stampa",
+        "url": "https://puglia.com/carnevale-putignano-2027-festa-delle-propaggini-sfilate-febbraio",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "lagazzettadelmezzogiorno.it",
+        "tipo": "stampa",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2194856/carnevale-di-putignano-ecco-il-programma-dal-31-gennaio-le-sfilate-della-633ma-edizion.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-putignano-2027-giovedi-dei-cornuti-putignano",
+    "titolo": "Carnevale di Putignano 2027: Giovedì dei Cornuti",
+    "categoria": "sagra",
+    "inizio": "2027-02-04",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Putignano",
+    "cap": null,
+    "comune": "072036",
+    "frazione": null,
+    "lat": 40.84235,
+    "lon": 17.0886,
+    "coordinateApprossimate": true,
+    "descrizione": "Centro storico, Putignano, 04/02. Uno dei giovedì che accompagnano il Carnevale di Putignano verso le sfilate dei carri, ognuno dedicato a una categoria diversa di persone. Gli orari non sono ancora annunciati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Puglia.com",
+        "tipo": "stampa",
+        "url": "https://puglia.com/carnevale-putignano-2027-festa-delle-propaggini-sfilate-febbraio",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "lagazzettadelmezzogiorno.it",
+        "tipo": "stampa",
+        "url": "https://www.lagazzettadelmezzogiorno.it/news/bari/2194856/carnevale-di-putignano-ecco-il-programma-dal-31-gennaio-le-sfilate-della-633ma-edizion.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-venezia-2027-festa-veneziana-corteo-sul-canal-grande-venezia",
+    "titolo": "Carnevale di Venezia 2027: Festa Veneziana, corteo sul Canal Grande",
+    "categoria": "sagra",
+    "inizio": "2027-01-24T11:00",
+    "fine": null,
+    "luogo": "Canal Grande",
+    "indirizzo": "Venezia",
+    "cap": null,
+    "comune": "027042",
+    "frazione": null,
+    "lat": 45.46695,
+    "lon": 12.34601,
+    "coordinateApprossimate": true,
+    "descrizione": "Corteo acqueo di barche a remi con equipaggi in maschera lungo il Canal Grande, tra i primi appuntamenti del Carnevale. L’orario di partenza è indicativo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "La Piazza",
+        "tipo": "stampa",
+        "url": "https://lapiazzaweb.it/news/attualita/856252/venezia-il-carnevale-2027-apre-al-mondo-18-giorni-di-maschere-spettacoli-e-tradizioni-internazionali.html",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "venice-italy.info",
+        "tipo": "stampa",
+        "url": "https://venice-italy.info/it/cosa-fare/carnevale-di-venezia",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-venezia-2027-water-show-wearing-the-world-all-arsenale-venezia",
+    "titolo": "Carnevale di Venezia 2027: Water Show «Wearing the World» all’Arsenale",
+    "categoria": "sagra",
+    "inizio": "2027-01-29",
+    "fine": "2027-01-31",
+    "luogo": "Arsenale",
+    "indirizzo": "Venezia",
+    "cap": null,
+    "comune": "027042",
+    "frazione": null,
+    "lat": 45.46695,
+    "lon": 12.34601,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo sull’acqua del Carnevale all’Arsenale, dedicato ai carnevali del mondo. Due repliche ogni sera, alle 18:30 e alle 21:00, con biglietto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "La Piazza",
+        "tipo": "stampa",
+        "url": "https://lapiazzaweb.it/news/attualita/856252/venezia-il-carnevale-2027-apre-al-mondo-18-giorni-di-maschere-spettacoli-e-tradizioni-internazionali.html",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "carnevale.venezia.it",
+        "tipo": "stampa",
+        "url": "https://carnevale.venezia.it/eventi/2027-01-31/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-venezia-2027-water-show-wearing-the-world-all-arsenale-venezia-04-02",
+    "titolo": "Carnevale di Venezia 2027: Water Show «Wearing the World» all’Arsenale",
+    "categoria": "sagra",
+    "inizio": "2027-02-04",
+    "fine": "2027-02-09",
+    "luogo": "Arsenale",
+    "indirizzo": "Venezia",
+    "cap": null,
+    "comune": "027042",
+    "frazione": null,
+    "lat": 45.46695,
+    "lon": 12.34601,
+    "coordinateApprossimate": true,
+    "descrizione": "Arsenale, Venezia, 04/02. Spettacolo sull’acqua del Carnevale all’Arsenale, dedicato ai carnevali del mondo. Due repliche ogni sera, alle 18:30 e alle 21:00, con biglietto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "La Piazza",
+        "tipo": "stampa",
+        "url": "https://lapiazzaweb.it/news/attualita/856252/venezia-il-carnevale-2027-apre-al-mondo-18-giorni-di-maschere-spettacoli-e-tradizioni-internazionali.html",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "carnevale.venezia.it",
+        "tipo": "stampa",
+        "url": "https://carnevale.venezia.it/eventi/2027-01-31/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-venezia-2027-sfilata-dei-carri-a-chirignago-venezia",
+    "titolo": "Carnevale di Venezia 2027: sfilata dei carri a Chirignago",
+    "categoria": "sagra",
+    "inizio": "2027-01-31T15:00",
+    "fine": "2027-01-31T18:00",
+    "luogo": "Chirignago",
+    "indirizzo": "Venezia",
+    "cap": null,
+    "comune": "027042",
+    "frazione": null,
+    "lat": 45.46695,
+    "lon": 12.34601,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di carri e gruppi in maschera nel quartiere di Chirignago, in terraferma, inserito nel programma ufficiale del Carnevale di Venezia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Carnevale di Venezia",
+        "tipo": "ufficiale",
+        "url": "https://carnevale.venezia.it/eventi/2027-01-31/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-ronciglione-2027-127-carica-dei-nasi-rossi-ronciglione",
+    "titolo": "Carnevale di Ronciglione 2027: 127ª Carica dei Nasi Rossi",
+    "categoria": "sagra",
+    "inizio": "2027-02-08T16:30",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Ronciglione",
+    "cap": null,
+    "comune": "056045",
+    "frazione": null,
+    "lat": 42.2871,
+    "lon": 12.21799,
+    "coordinateApprossimate": true,
+    "descrizione": "I Nasi Rossi, maschere in camicia da notte bianca, invadono il paese distribuendo rigatoni al sugo: è uno dei momenti più attesi del Carnevale di Ronciglione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Carnevale di Ronciglione",
+        "tipo": "organizzatore",
+        "url": "https://www.carnevaledironciglione.org/it/programma-2026_26/",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "instagram.com",
+        "tipo": "stampa",
+        "url": "https://www.instagram.com/p/DgabEjOCJ8u/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-jotto-2027-a-ronciglione-ronciglione",
+    "titolo": "Carnevale Jotto 2027 a Ronciglione",
+    "categoria": "sagra",
+    "inizio": "2027-02-06",
+    "fine": null,
+    "luogo": "Centro storico",
+    "indirizzo": "Ronciglione",
+    "cap": null,
+    "comune": "056045",
+    "frazione": null,
+    "lat": 42.2871,
+    "lon": 12.21799,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento del sabato di Carnevale a Ronciglione, inserito nel programma della manifestazione tra il primo e il secondo corso di gala dei carri.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Carnevale di Ronciglione",
+        "tipo": "organizzatore",
+        "url": "https://www.carnevaledironciglione.org/it/programma-2026_26/",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "instagram.com",
+        "tipo": "stampa",
+        "url": "https://www.instagram.com/p/DgabEjOCJ8u/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-busca-2027-busca",
+    "titolo": "Carnevale di Busca 2027",
+    "categoria": "sagra",
+    "inizio": "2027-01-17",
+    "fine": null,
+    "luogo": "Centro cittadino",
+    "indirizzo": "Busca",
+    "cap": null,
+    "comune": "004034",
+    "frazione": null,
+    "lat": 44.50924,
+    "lon": 7.44984,
+    "coordinateApprossimate": true,
+    "descrizione": "Sfilata di Carnevale a Busca, una delle tappe del nuovo circuito dei Carnevali della Granda che unisce più città della provincia di Cuneo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Cuneese",
+        "tipo": "ufficiale",
+        "url": "https://www.visitcuneese.it/dettaglio-comunicato/-/d/nasce-il-circuito-carnevali-in-granda",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "cuneodice.it",
+        "tipo": "stampa",
+        "url": "https://cuneodice.it/varie/cuneo-e-valli/tra-coriandoli-carri-e-allegria-nasce-il-circuito-carnevali-della-granda_131318.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-fossano-2027-fossano",
+    "titolo": "Carnevale di Fossano 2027",
+    "categoria": "sagra",
+    "inizio": "2027-01-30",
+    "fine": null,
+    "luogo": "Centro cittadino",
+    "indirizzo": "Fossano",
+    "cap": null,
+    "comune": "004089",
+    "frazione": null,
+    "lat": 44.54418,
+    "lon": 7.69281,
+    "coordinateApprossimate": true,
+    "descrizione": "Sfilata di Carnevale a Fossano, una delle tappe del nuovo circuito dei Carnevali della Granda che unisce più città della provincia di Cuneo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Cuneese",
+        "tipo": "ufficiale",
+        "url": "https://www.visitcuneese.it/dettaglio-comunicato/-/d/nasce-il-circuito-carnevali-in-granda",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "cuneodice.it",
+        "tipo": "stampa",
+        "url": "https://cuneodice.it/varie/cuneo-e-valli/tra-coriandoli-carri-e-allegria-nasce-il-circuito-carnevali-della-granda_131318.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-di-racconigi-2027-racconigi",
+    "titolo": "Carnevale di Racconigi 2027",
+    "categoria": "sagra",
+    "inizio": "2027-02-13",
+    "fine": null,
+    "luogo": "Centro cittadino",
+    "indirizzo": "Racconigi",
+    "cap": null,
+    "comune": "004179",
+    "frazione": null,
+    "lat": 44.77627,
+    "lon": 7.67303,
+    "coordinateApprossimate": true,
+    "descrizione": "Sfilata di Carnevale a Racconigi, una delle tappe del nuovo circuito dei Carnevali della Granda che unisce più città della provincia di Cuneo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Cuneese",
+        "tipo": "ufficiale",
+        "url": "https://www.visitcuneese.it/dettaglio-comunicato/-/d/nasce-il-circuito-carnevali-in-granda",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "cuneodice.it",
+        "tipo": "stampa",
+        "url": "https://cuneodice.it/varie/cuneo-e-valli/tra-coriandoli-carri-e-allegria-nasce-il-circuito-carnevali-della-granda_131318.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "falo-di-sant-antonio-abate-con-fiaccolata-in-piazza-luporini-valsamoggia",
+    "titolo": "Falò di Sant’Antonio Abate con fiaccolata in piazza Luporini",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-17",
+    "fine": null,
+    "luogo": "Piazza Luporini",
+    "indirizzo": "Piazza Luporini",
+    "cap": null,
+    "comune": "037061",
+    "frazione": null,
+    "lat": 44.44408,
+    "lon": 11.09137,
+    "coordinateApprossimate": true,
+    "descrizione": "Accensione del falò per Sant’Antonio Abate con fiaccolata e stand gastronomici in piazza. L’appuntamento è pubblicato nell’agenda degli eventi di Valsamoggia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "InValsamoggia",
+        "tipo": "ufficiale",
+        "url": "https://invalsamoggia.it/agenda/falo-di-santantonio-abate-domenica-17-gennaio-2027-fiaccolata-e-stand-gastronomici-in-piazza-luporini",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-qualcuno-piace-caldo-prato",
+    "titolo": "A qualcuno piace caldo",
+    "categoria": "teatro",
+    "inizio": "2027-01-23T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Euridice Axen, Giulio Corso e Gianluca Ferrato nella commedia dei due musicisti in fuga travestiti da donna. Regia di Geppy Gleijeses.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "teatro.it",
+        "tipo": "stampa",
+        "url": "https://teatro.it/spettacoli/prato/politeama-pratese/2026-2027/euridice-axen-giulio-corso-gianluca-ferrato-a-qualcuno-piace-caldo",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-qualcuno-piace-caldo-prato-24-01",
+    "titolo": "A qualcuno piace caldo",
+    "categoria": "teatro",
+    "inizio": "2027-01-24T16:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Politeama Pratese, Prato, 24/01. Euridice Axen, Giulio Corso e Gianluca Ferrato nella commedia dei due musicisti in fuga travestiti da donna. Regia di Geppy Gleijeses.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "teatro.it",
+        "tipo": "stampa",
+        "url": "https://teatro.it/spettacoli/prato/politeama-pratese/2026-2027/euridice-axen-giulio-corso-gianluca-ferrato-a-qualcuno-piace-caldo",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-reginetta-di-leenane-prato",
+    "titolo": "La reginetta di Leenane",
+    "categoria": "teatro",
+    "inizio": "2027-02-03T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Ambra Angiolini e Ivana Monti sono figlia e madre in un rapporto feroce, chiuse in una casa isolata d’Irlanda. Regia di Raphael Tobia Vogel.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-reginetta-di-leenane-prato-04-02",
+    "titolo": "La reginetta di Leenane",
+    "categoria": "teatro",
+    "inizio": "2027-02-04T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Politeama Pratese, Prato, 04/02. Ambra Angiolini e Ivana Monti sono figlia e madre in un rapporto feroce, chiuse in una casa isolata d’Irlanda. Regia di Raphael Tobia Vogel.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "e-lasciatemi-divertire-prato",
+    "titolo": "E lasciatemi divertire!",
+    "categoria": "teatro",
+    "inizio": "2027-02-09T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Maria Cassi e Leonardo Brizzi rendono omaggio a Paolo Poli in uno spettacolo tra comicità, teatro e musica dal vivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "teatro.it",
+        "tipo": "stampa",
+        "url": "https://teatro.it/spettacoli/prato/politeama-pratese/2026-2027/e-lasciatemi-divertire-omaggio-a-paolo-poli",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-turni-prato",
+    "titolo": "I turni",
+    "categoria": "teatro",
+    "inizio": "2027-02-20T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Cristina Donadio, Iaia Forte e Andrea Renzi in una commedia scritta e diretta da Cristina Comencini per la stagione del Politeama.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-turni-prato-21-02",
+    "titolo": "I turni",
+    "categoria": "teatro",
+    "inizio": "2027-02-21T16:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Politeama Pratese, Prato, 21/02. Cristina Donadio, Iaia Forte e Andrea Renzi in una commedia scritta e diretta da Cristina Comencini per la stagione del Politeama.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "contrazioni-pericolose-prato",
+    "titolo": "Contrazioni pericolose",
+    "categoria": "teatro",
+    "inizio": "2027-03-06T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia scritta e diretta da Gabriele Pignotta, in scena insieme a Rocío Muñoz Morales e Giorgio Lupano nella stagione del Politeama.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "contrazioni-pericolose-prato-07-03",
+    "titolo": "Contrazioni pericolose",
+    "categoria": "teatro",
+    "inizio": "2027-03-07T16:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Politeama Pratese, Prato, 07/03. Commedia scritta e diretta da Gabriele Pignotta, in scena insieme a Rocío Muñoz Morales e Giorgio Lupano nella stagione del Politeama.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-berretto-a-sonagli-prato",
+    "titolo": "Il berretto a sonagli",
+    "categoria": "teatro",
+    "inizio": "2027-03-23T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Silvio Orlando porta in scena il classico di Pirandello sull’onore, le apparenze e la follia come via di fuga. Regia di Andrea Baracco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "teatro.it",
+        "tipo": "stampa",
+        "url": "https://teatro.it/spettacoli/prato/politeama-pratese/2026-2027/silvio-orlando-il-berretto-a-sonagli",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-berretto-a-sonagli-prato-24-03",
+    "titolo": "Il berretto a sonagli",
+    "categoria": "teatro",
+    "inizio": "2027-03-24T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Politeama Pratese, Prato, 24/03. Silvio Orlando porta in scena il classico di Pirandello sull’onore, le apparenze e la follia come via di fuga. Regia di Andrea Baracco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      },
+      {
+        "nome": "teatro.it",
+        "tipo": "stampa",
+        "url": "https://teatro.it/spettacoli/prato/politeama-pratese/2026-2027/silvio-orlando-il-berretto-a-sonagli",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cena-con-sorpresa-prato",
+    "titolo": "Cena con sorpresa",
+    "categoria": "teatro",
+    "inizio": "2027-04-10T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Tosca D’Aquino, Simone Montedoro, Toni Fornari ed Elisabetta Mirra in una commedia diretta dallo stesso Fornari, al Politeama di Prato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cena-con-sorpresa-prato-11-04",
+    "titolo": "Cena con sorpresa",
+    "categoria": "teatro",
+    "inizio": "2027-04-11T16:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro Politeama Pratese, Prato, 11/04. Tosca D’Aquino, Simone Montedoro, Toni Fornari ed Elisabetta Mirra in una commedia diretta dallo stesso Fornari, al Politeama di Prato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Mondospettacolo",
+        "tipo": "stampa",
+        "url": "https://www.mondospettacolo.com/politeama-pratese-i-prossimi-spettacoli-da-non-perdere/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dal-cuore-ai-cuori-apertura-dell-anno-beethoveniano-prato",
+    "titolo": "Dal cuore ai cuori: apertura dell’anno beethoveniano",
+    "categoria": "concerto",
+    "inizio": "2027-01-28T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto che apre a Prato le iniziative per l’anno dedicato a Beethoven, a duecento anni dalla morte del compositore.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Politeama Pratese",
+        "tipo": "organizzatore",
+        "url": "https://politeamapratese.it/eventi/dal-cuore-ai-cuori-apertura-dellanno-beethoveniano",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dal-cuore-ai-cuori-hugo-ticciati-prato",
+    "titolo": "Dal cuore ai cuori: Hugo Ticciati",
+    "categoria": "concerto",
+    "inizio": "2027-03-18T21:00",
+    "fine": null,
+    "luogo": "Teatro Politeama Pratese",
+    "indirizzo": "Via Garibaldi 33",
+    "cap": null,
+    "comune": "100005",
+    "frazione": null,
+    "lat": 43.87825,
+    "lon": 11.08516,
+    "coordinateApprossimate": true,
+    "descrizione": "Il violinista Hugo Ticciati è protagonista di una serata del ciclo «Dal cuore ai cuori», dedicato a Beethoven, sul palco del Politeama.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Politeama Pratese",
+    "fonti": [
+      {
+        "nome": "Politeama Pratese",
+        "tipo": "organizzatore",
+        "url": "https://politeamapratese.it/eventi/dal-cuore-ai-cuori-hugo-ticciati",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-ditelo-voi-tour-se-potrei-matera",
+    "titolo": "I Ditelo Voi: «Tour se potrei»",
+    "categoria": "teatro",
+    "inizio": "2027-03-15",
+    "fine": null,
+    "luogo": "Cineteatro Comunale Guerrieri",
+    "indirizzo": "Matera",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Il trio comico napoletano dei Ditelo Voi porta a Matera il nuovo spettacolo della tournée, tra battute, personaggi e giochi di parole.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Clubber",
+        "tipo": "aggregatore",
+        "url": "https://www.clubber.agency/teatro/matera/i-ditelo-voi-tour-se-potrei-matera/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-van-beethoven-nel-bicentenario-della-morte-san-severo",
+    "titolo": "L. van Beethoven: nel bicentenario della morte",
+    "categoria": "concerto",
+    "inizio": "2027-01-24",
+    "fine": null,
+    "luogo": "Auditorium Sacra Famiglia",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Franco Mezzena al violino, Luca Provenzani al violoncello e Fabiana Barbini al pianoforte. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "elio-la-rivalutazione-della-tristezza-san-severo",
+    "titolo": "Elio & la rivalutazione della tristezza",
+    "categoria": "concerto",
+    "inizio": "2027-02-14",
+    "fine": null,
+    "luogo": "Teatro Comunale Giuseppe Verdi",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Elio canta accompagnato da Alberto Tafuri, Sophia Tomelleri, Giulio Molteni e Martino Malacrida. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-donna-e-l-amore-san-severo",
+    "titolo": "La donna e l’amore",
+    "categoria": "concerto",
+    "inizio": "2027-02-28",
+    "fine": null,
+    "luogo": "Auditorium Sacra Famiglia",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Recital del mezzosoprano Elisabetta Paglia con Angela Ignacchiti al pianoforte. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "anime-in-tempesta-san-severo",
+    "titolo": "Anime in tempesta",
+    "categoria": "concerto",
+    "inizio": "2027-03-14",
+    "fine": null,
+    "luogo": "Teatro Comunale Giuseppe Verdi",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Enzo Gragnaniello con il Solis String Quartet e l’attrice Cristina Donadio. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gran-gala-della-lirica-omaggio-a-callas-e-pavarotti-san-severo",
+    "titolo": "Gran gala della lirica: omaggio a Callas e Pavarotti",
+    "categoria": "concerto",
+    "inizio": "2027-03-20",
+    "fine": null,
+    "luogo": "Teatro Comunale Giuseppe Verdi",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Orchestra Filarmonica Pugliese con il soprano Maria Tomassi e il tenore Giovanni Formisano. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "una-sera-a-teatro-tra-opera-e-balletto-san-severo",
+    "titolo": "Una sera a teatro tra opera e balletto",
+    "categoria": "concerto",
+    "inizio": "2027-04-10",
+    "fine": null,
+    "luogo": "Auditorium Sacra Famiglia",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Maria Sbeglia e Umberto Zamuner suonano a quattro mani al pianoforte. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "grandi-interpreti-francesco-manara-e-pietro-laera-san-severo",
+    "titolo": "Grandi interpreti: Francesco Manara e Pietro Laera",
+    "categoria": "concerto",
+    "inizio": "2027-04-17",
+    "fine": null,
+    "luogo": "Auditorium Sacra Famiglia",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Il primo violino della Scala in duo con il pianista Pietro Laera. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "di-trio-in-trio-harmonia-trio-san-severo",
+    "titolo": "Di trio in trio: Harmonia Trio",
+    "categoria": "concerto",
+    "inizio": "2027-05-08",
+    "fine": null,
+    "luogo": "Auditorium Sacra Famiglia",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Gabriele Oliveti al violino, Paolo Manfrin al violoncello e Ilaria Costantino al pianoforte. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canzoni-e-cinema-all-italiana-san-severo",
+    "titolo": "Canzoni e cinema all’italiana",
+    "categoria": "concerto",
+    "inizio": "2027-06-27",
+    "fine": null,
+    "luogo": "Cortile Santa Maria della Libera",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Mary Grace Quintet propone all’aperto canzoni e musiche del cinema italiano. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giovani-talenti-maria-giovanna-cardia-e-amedeo-cannas-san-severo",
+    "titolo": "Giovani talenti: Maria Giovanna Cardia e Amedeo Cannas",
+    "categoria": "concerto",
+    "inizio": "2027-10-09",
+    "fine": null,
+    "luogo": "Auditorium Sacra Famiglia",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Duo di violoncello e pianoforte dedicato ai giovani musicisti. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "grandi-interpreti-giuliano-mazzoccante-san-severo",
+    "titolo": "Grandi interpreti: Giuliano Mazzoccante",
+    "categoria": "concerto",
+    "inizio": "2027-10-23",
+    "fine": null,
+    "luogo": "Auditorium Sacra Famiglia",
+    "indirizzo": "San Severo",
+    "cap": null,
+    "comune": "071051",
+    "frazione": null,
+    "lat": 41.65628,
+    "lon": 15.42363,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata per pianoforte solo con Giuliano Mazzoccante. Fa parte della 58ª stagione degli Amici della Musica; orario non indicato nel programma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amici della Musica di San Severo",
+    "fonti": [
+      {
+        "nome": "Eventi San Severo",
+        "tipo": "stampa",
+        "url": "https://www.eventisansevero.it/agenda/58-stagione-concertistica-amici-della-musica-2027/",
         "consultata": "2026-12-31"
       }
     ],
