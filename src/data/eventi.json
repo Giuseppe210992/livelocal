@@ -1123115,5 +1123115,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "vallerano-incantata-vallerano",
+    "titolo": "Vallerano Incantata",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Piazza della Repubblica",
+    "indirizzo": "Vallerano",
+    "cap": null,
+    "comune": "056054",
+    "frazione": null,
+    "lat": 42.36876,
+    "lon": 12.25726,
+    "coordinateApprossimate": true,
+    "descrizione": "Cartellone di festività natalizie promosso dal Comune di Vallerano insieme alle associazioni del territorio. Comprende concerti, passeggiate, giochi da tavolo, cinema e incontri culturali nel borgo, con l'apertura in piazza della Repubblica e il gran finale con l'arrivo della Befana il 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Vallerano",
+    "fonti": [
+      {
+        "nome": "@comunedivallerano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dgknw1PgfAZ",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "winter-game-days-vallerano",
+    "titolo": "Winter Game Days",
+    "categoria": "bambini",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Palazzo della Cultura",
+    "indirizzo": "Vallerano",
+    "cap": null,
+    "comune": "056054",
+    "frazione": null,
+    "lat": 42.36876,
+    "lon": 12.25726,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di giochi da tavolo aperto a ragazzi e adulti dagli 11 anni in su, nell'ambito di Vallerano Incantata. I partecipanti potranno cimentarsi in sfide di strategia e scoprire nuovi giochi, con regole spiegate dagli organizzatori. Ingresso libero con posti limitati e prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Kalipè APS",
+    "fonti": [
+      {
+        "nome": "@comunedivallerano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhFaA8tiGAd",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
