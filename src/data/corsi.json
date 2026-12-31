@@ -9111,5 +9111,416 @@
     "stato": "pubblicato",
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-fotografia-conegliano",
+    "titolo": "Corso di fotografia",
+    "tema": "foto-video",
+    "inizio": "2027-01-13",
+    "fine": "2027-01-27",
+    "luogo": "Sede Inquadra",
+    "indirizzo": "Conegliano",
+    "comune": "026021",
+    "descrizione": "Corso di fotografia aperto a tutti. Iscrizioni aperte dalla pagina del corso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi: Foto e video (1)",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/Dhkn0ayup69",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-make-up-asti",
+    "titolo": "Corso di Make-up",
+    "tema": "altro",
+    "inizio": "2027-01-21T19:30",
+    "fine": "2027-03-21T21:30",
+    "luogo": "Circolo Nosenzo-Saloncino, Piazza Del Palio-Aperto, Ristorante Dente-Sala",
+    "indirizzo": "Asti",
+    "comune": "005005",
+    "descrizione": "Corso pratico per imparare a realizzare make-up personalizzato, adattato alle caratteristiche individuali. Si alternano esercitazioni pratiche e consigli su prodotti e tecniche. Rivolto a principianti e appassionati, con lezioni settimanali di due ore. Iscrizioni aperte fino alla data di inizio.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 99
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Il Tempo Ritrovato",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Asti",
+        "tipo": "aggregatore",
+        "url": "https://www.iltemporitrovato.org/corsi-in-presenza/piemonte/asti",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-degustazione-vini-asti",
+    "titolo": "Corso di Degustazione Vini",
+    "tema": "cucina",
+    "inizio": "2027-03-02T20:30",
+    "fine": "2027-05-02T22:30",
+    "luogo": "Circolo Nosenzo-Saloncino, Piazza Del Palio-Aperto, Ristorante Dente-Sala",
+    "indirizzo": "Asti",
+    "comune": "005005",
+    "descrizione": "Corso introduttivo alla degustazione e cultura enologica, ideale per appassionati e curiosi. Ogni lezione affronta aspetti teorici e pratici, con focus su abbinamenti e storia dei vini. Lezioni settimanali di due ore, aperte a tutti. Iscrizioni aperte fino alla data di inizio.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 99
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Il Tempo Ritrovato",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Asti",
+        "tipo": "aggregatore",
+        "url": "https://www.iltemporitrovato.org/corsi-in-presenza/piemonte/asti",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-da-sommelier-trapani",
+    "titolo": "Corso da Sommelier",
+    "tema": "cucina",
+    "inizio": "2027-02-03",
+    "fine": "2027-03-03",
+    "luogo": "Assosommelier",
+    "indirizzo": "Trapani",
+    "comune": "081021",
+    "descrizione": "Il corso di sommelier si svolge a Trapani ogni mercoledì, con cinque lezioni e una visita in cantina. È aperto al pubblico e prevede una quota di partecipazione di 200 euro a persona. Il programma include degustazioni, teoria del vino e tecniche di sommelieraggio.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 200
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Assosommelier",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Trapani",
+        "tipo": "aggregatore",
+        "url": "https://www.instagram.com/p/DhFdJ4ciG_U",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-apnea-open-pavia",
+    "titolo": "Corso Apnea Open",
+    "tema": "altro",
+    "inizio": "2027-01-12",
+    "fine": "2027-03-16",
+    "luogo": "Piscina In Sport Campus Pavia",
+    "indirizzo": "Pavia",
+    "comune": "018110",
+    "descrizione": "Corso di apnea per principianti, con 10 lezioni settimanali in piscina e 4 sessioni al mare. Il corso include teoria, esercizi pratici e immersioni in apnea.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 450
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Paviapnea",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Pavia",
+        "tipo": "aggregatore",
+        "url": "https://paviapnea.academy/corso-apnea-open",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-italiano-per-stranieri-castellammare-di-stabia",
+    "titolo": "Corso di italiano per stranieri",
+    "tema": "lingue",
+    "inizio": "2027-01-04",
+    "fine": "2027-03-04",
+    "luogo": "ScuolaSI Castellammare di Stabia",
+    "indirizzo": "Castellammare di Stabia",
+    "comune": "063024",
+    "descrizione": "Corso di italiano per stranieri rivolto a adulti e bambini, con focus su comunicazione efficace, comprensione, pronuncia, lettura e scrittura. Durata di 2 mesi (8 lezioni da 2 ore), con possibilità di personalizzazione del programma. Inclusi corsi per preparazione al test ufficiale di lingua italiana (CILS/CELI). Iscrizioni chiuse il 4 gennaio 2027.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 620
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "ScuolaSI",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Castellammare di Stabia",
+        "tipo": "aggregatore",
+        "url": "https://www.scuolasi.it/lingua-lingue/corso-italiano-per-stranieri--castellammare-di-stabia.aspx",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-storia-savonese-savona",
+    "titolo": "Corso di storia savonese",
+    "tema": "cultura",
+    "inizio": "2027-01-27",
+    "fine": null,
+    "luogo": "Salone di Storia Patria",
+    "indirizzo": "Savona",
+    "comune": "009056",
+    "descrizione": "Corso di storia savonese con cinque lezioni a Savona nel Salone di Storia Patria.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Savona",
+        "tipo": "aggregatore",
+        "url": "https://www.facebook.com/groups/1163217913712570/posts/30243861421888166",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-blsd-pblsd-molfetta",
+    "titolo": "Corso di BLSD - PBLSD",
+    "tema": "cultura",
+    "inizio": "2027-01-16T08:30",
+    "fine": null,
+    "luogo": "Centro di formazione Progetto Assistenza",
+    "indirizzo": "Via XX Settembre",
+    "comune": "072029",
+    "descrizione": "Corso di BLSD - PBLSD per professionisti della sanità. Il corso si terrà il 16 gennaio 2027 alle ore 8:30 presso il centro di formazione Progetto Assistenza.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Molfetta",
+        "tipo": "aggregatore",
+        "url": "https://www.facebook.com/deiudicibus/photos/molfetta-laggiornamento-passa-dalla-simulazione-il-21-gennaio-il-corso-bls-hcp-p/10241997051136026",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-yoga-per-i-piu-piccoli-e-per-adulti-legnano",
+    "titolo": "Corso di yoga per i più piccoli e per adulti",
+    "tema": "benessere",
+    "inizio": "2026-09-01",
+    "fine": null,
+    "luogo": "Laboratorio Danza e Fitness",
+    "indirizzo": "Viale Luigi Cadorna 36, 20025 Legnano (dietro supermercato Action)",
+    "comune": "015118",
+    "descrizione": "Corso di yoga rivolto sia ai bambini che agli adulti, pensato per sviluppare respiro, equilibrio e concentrazione attraverso attività ludiche e divertenti. Adatto a chi desidera introdurre il benessere e la calma in modo accessibile e coinvolgente. Le iscrizioni sono aperte tutto l'anno e si gestiscono tramite app dedicata (Golee) o tramite il portale Wellhub per chi ha piani welfare aziendali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": "2026/2027",
+    "quando": "ogni settimana, orari non specificati",
+    "organizzatore": "Laboratorio Danza ASD",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Legnano",
+        "tipo": "aggregatore",
+        "url": "http://laboratoriodanzaasd.it/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "laboratori-di-scrittura-creativa-emozioni-diffuse-legnano",
+    "titolo": "Laboratori di scrittura creativa Emozioni diffuse",
+    "tema": "scrittura",
+    "inizio": "2026-11-13",
+    "fine": "2026-12-31",
+    "luogo": "Biblioteca Centrale",
+    "indirizzo": "Legnano (indirizzo non specificato)",
+    "comune": "015118",
+    "descrizione": "Sei laboratori gratuiti di scrittura creativa rivolti a giovani tra i 18 e i 30 anni. Gli incontri, tenuti da Marta Palummieri e Fabio Rossi, mirano a stimolare la creatività e l'espressione scritta in un ambiente collaborativo. Le iscrizioni sono gestite dalla Biblioteca Centrale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Comune di Legnano - Biblioteca Civica",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Legnano",
+        "tipo": "aggregatore",
+        "url": "https://comune.legnano.mi.it/argomenti/argomento-dettaglio/1702731",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fotografia-per-social-media-faenza",
+    "titolo": "Fotografia per Social Media",
+    "tema": "foto-video",
+    "inizio": "2027-01-26",
+    "fine": null,
+    "luogo": "Scuola d’Arte Minardi",
+    "indirizzo": "Via Ughi, 3",
+    "comune": "039010",
+    "descrizione": "Corso pratico di fotografia per social media rivolto a ragazzi e adulti. Il corso si terrà ogni martedì dalle 20 alle 22 e durerà 10 lezioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Faenza",
+        "tipo": "aggregatore",
+        "url": "https://www.scuolaminardi.it/nuovi-corsi-in-partenza-a-gennaio",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "incisione-faenza",
+    "titolo": "Incisione",
+    "tema": "pittura",
+    "inizio": "2027-02-10",
+    "fine": null,
+    "luogo": "Scuola d’Arte Minardi",
+    "indirizzo": "Via Ughi, 3",
+    "comune": "039010",
+    "descrizione": "Corso di incisione rivolto agli adulti, dedicato all’approfondimento delle tecniche tradizionali della grafica d’arte. Il corso si terrà ogni mercoledì dalle 18.30 alle 20.30 e durerà 10 lezioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Faenza",
+        "tipo": "aggregatore",
+        "url": "https://www.scuolaminardi.it/nuovi-corsi-in-partenza-a-gennaio",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "decorazione-ceramica-faenza",
+    "titolo": "Decorazione Ceramica",
+    "tema": "artigianato",
+    "inizio": "2027-02-17",
+    "fine": null,
+    "luogo": "Scuola d’Arte Minardi",
+    "indirizzo": "Via Ughi, 3",
+    "comune": "039010",
+    "descrizione": "Corso di decorazione ceramica in collaborazione con Ente Ceramica Faenza. Il corso si terrà ogni mercoledì dalle 19 alle 22 e durerà 10 lezioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Faenza",
+        "tipo": "aggregatore",
+        "url": "https://www.scuolaminardi.it/nuovi-corsi-in-partenza-a-gennaio",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "arte-contemporanea-faenza",
+    "titolo": "Arte Contemporanea",
+    "tema": "cultura",
+    "inizio": "2027-03-11",
+    "fine": null,
+    "luogo": "Scuola d’Arte Minardi",
+    "indirizzo": "Via Ughi, 3",
+    "comune": "039010",
+    "descrizione": "Corso di arte contemporanea condotto da Matteo Zauli, direttore del Museo Carlo Zauli. Il corso si terrà ogni giovedì dalle 20 alle 22 e durerà 10 lezioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Corsi a Faenza",
+        "tipo": "aggregatore",
+        "url": "https://www.scuolaminardi.it/nuovi-corsi-in-partenza-a-gennaio",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
