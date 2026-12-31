@@ -1152490,5 +1152490,72 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "brusco-la-spezia",
+    "titolo": "Brusco",
+    "categoria": "teatro",
+    "inizio": "2027-01-08",
+    "fine": "2027-01-09",
+    "luogo": "Chapiteau TRAC - PIN",
+    "indirizzo": "La Spezia",
+    "cap": null,
+    "comune": "011015",
+    "frazione": null,
+    "lat": 44.10989,
+    "lon": 9.82119,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo della Compagnia Circolabile (FR/IT), in programma l'8 e il 9 gennaio 2027 alle ore 21 al Chapiteau TRAC - PIN di La Spezia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia Circolabile",
+    "fonti": [
+      {
+        "nome": "Teatro Civico La Spezia",
+        "tipo": "ufficiale",
+        "url": "https://teatrocivico.it/author/beside-agency",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "orchestre-d-harmonie-du-val-d-aoste-pont-saint-martin",
+    "titolo": "Orchestre d'Harmonie du Val d'Aoste",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T21:00",
+    "fine": null,
+    "luogo": "Auditorium",
+    "indirizzo": "Pont-Saint-Martin",
+    "cap": null,
+    "comune": "007052",
+    "frazione": null,
+    "lat": 45.599,
+    "lon": 7.81181,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del nuovo anno dell'Orchestre d'Harmonie du Val d'Aoste diretto da M° Lino Blanchod. Il programma prevede musica originale per orchestra d'harmonie.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Saison Culturelle",
+        "tipo": "organizzatore",
+        "url": "https://saisonculturellevda.it/spettacoli/musica/orchestre-dharmonie-du-val-daoste",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
