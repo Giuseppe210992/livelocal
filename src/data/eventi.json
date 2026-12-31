@@ -1140153,5 +1140153,71 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serata-di-capodanno-a-futani-futani",
+    "titolo": "Serata di Capodanno a Futani",
+    "categoria": "sagra",
+    "inizio": "2026-12-31T20:30",
+    "fine": null,
+    "luogo": "Mensa scolastica Amalia Fluri e Marchina Cuda",
+    "indirizzo": "Futani",
+    "cap": null,
+    "comune": "065054",
+    "frazione": null,
+    "lat": 40.16006,
+    "lon": 15.32125,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di Capodanno aperta al pubblico con ricco menù, musica e brindisi per salutare il nuovo anno. Organizzata dal Comune in collaborazione con l'Associazione Onlus Futani Insieme. Gli ambienti sono completamente riscaldati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Futani e Associazione Onlus Futani Insieme",
+    "fonti": [
+      {
+        "nome": "@comunedifutani",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhdnQa0RLWh",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-romanzo-segreto-svelato-di-luisa-falcione-carovilli",
+    "titolo": "Presentazione del romanzo \"Segreto svelato\" di Luisa Falcione",
+    "categoria": "mostra",
+    "inizio": "2027-01-03T18:00",
+    "fine": null,
+    "luogo": "Società Operaia",
+    "indirizzo": "Carovilli",
+    "cap": null,
+    "comune": "094007",
+    "frazione": null,
+    "lat": 41.70885,
+    "lon": 14.29188,
+    "coordinateApprossimate": true,
+    "descrizione": "La Società Operaia di Carovilli ospita la presentazione del romanzo \"Segreto svelato\" di Luisa Falcione. Un evento per gli amanti della letteratura.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Società Operaia",
+    "fonti": [
+      {
+        "nome": "@prolococarovilli",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhcot16t1vT",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
