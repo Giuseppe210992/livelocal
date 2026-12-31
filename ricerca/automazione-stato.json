@@ -4136,10 +4136,12 @@
    "letta": "2026-12-31"
   },
   "https://letsmarche.it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 12,
+   "esito": "ok: 12 proposti, 12 superano il controllo",
+   "falliti": 0,
+   "hash": "5b2ee42a1bb40eb5",
+   "letta": "2026-12-31"
   },
   "https://cesena.emiliaromagnateatro.com/la-stagione-2026-2027": {
    "ultima": "2026-12-31",
@@ -4150,358 +4152,471 @@
    "letta": "2026-12-31"
   },
   "https://www.visitfermo.it/it/stagione-teatrale-2026-27": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 12,
+   "esito": "ok: 12 proposti, 12 superano il controllo",
+   "falliti": 0,
+   "hash": "7b3b67bfab06cfe1",
+   "letta": "2026-12-31"
   },
   "https://www.teatromarrucino.eu/stagione-di-prosa": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.slowdriveabruzzo.it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.eventipescara.it/eventipescaraedintorni/eventi-a-breve": {
-   "ultima": "2026-12-30",
-   "eventi": 12,
-   "esito": "ok: 15 proposti, 12 superano il controllo",
-   "falliti": 0
-  },
-  "https://visitatina.com/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "non letta: HTTP 403",
-   "falliti": 1
-  },
-  "https://fiuggiturismo.com/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 9,
-   "esito": "ok: 9 proposti, 9 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatroquirino.it/cetegorie-eventi/stagione-2026-7": {
-   "ultima": "2026-12-30",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.tordinonateatro.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "non letta: HTTP 429",
-   "falliti": 1
-  },
-  "https://www.visitlazio.com/appuntamenti-per-il-weekend": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://teatrobelli.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatrovittoria.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.museiincomuneroma.it/it/mostre_ed_eventi/mostre": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.operaroma.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.visiteromasotterranea.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://culture.roma.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 11,
-   "esito": "ok: 11 proposti, 11 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.alexanderplatzjazz.com/tutti-gli-eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 9,
-   "esito": "ok: 9 proposti, 9 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.palazzoesposizioniroma.it/pagine/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 9,
-   "esito": "ok: 9 proposti, 9 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.orionliveclub.com/tutti-gli-eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.boogieclub.it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 10,
-   "esito": "ok: 10 proposti, 10 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.tusciainjazzforsla.it/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 4,
    "esito": "ok: 4 proposti, 4 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "cbbd89ad126b55df",
+   "letta": "2026-12-31"
   },
-  "https://teatroaugusteo.it/1/concerti_eventi_2026_27_1363682.html": {
-   "ultima": "2026-12-30",
+  "https://www.slowdriveabruzzo.it/eventi": {
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "900d9936f439388e",
+   "letta": "2026-12-31"
   },
-  "https://duelclub.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 8 proposti, 5 superano il controllo",
-   "falliti": 0
+  "https://www.eventipescara.it/eventipescaraedintorni/eventi-a-breve": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "d82225a22e1b99cd",
+   "letta": "2026-12-31"
   },
-  "https://www.visitamalfi.info/eventi": {
-   "ultima": "2026-12-30",
+  "https://visitatina.com/eventi": {
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "non letta: HTTP 403",
-   "falliti": 1
+   "falliti": 2
   },
-  "https://www.teatroelicantropo.com/stagione-2026-2027": {
-   "ultima": "2026-12-30",
-   "eventi": 7,
-   "esito": "ok: 7 proposti, 7 superano il controllo",
-   "falliti": 0
-  },
-  "https://sistemairpinia.provincia.avellino.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 7 proposti, 6 superano il controllo",
-   "falliti": 0
-  },
-  "https://demodeclub.it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.ragusawelcome.com/it": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.puglialive.net/eventi": {
-   "ultima": "2026-12-30",
+  "https://fiuggiturismo.com/eventi": {
+   "ultima": "2026-12-31",
    "eventi": 9,
-   "esito": "ok: 13 proposti, 9 superano il controllo",
-   "falliti": 0
+   "esito": "ok: 9 proposti, 9 superano il controllo",
+   "falliti": 0,
+   "hash": "189d2075c155f9fe",
+   "letta": "2026-12-31"
   },
-  "https://www.teatrosocialemantova.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 9,
-   "esito": "ok: 15 proposti, 9 superano il controllo",
-   "falliti": 0
-  },
-  "https://mynews.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-di-oggi": {
-   "ultima": "2026-12-30",
+  "https://www.teatroquirino.it/cetegorie-eventi/stagione-2026-7": {
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "48e056da323c2358",
+   "letta": "2026-12-31"
   },
-  "https://bluenotemilano.com/": {
-   "ultima": "2026-12-30",
+  "https://www.tordinonateatro.it/": {
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "b9696e3ea5b8844e",
+   "letta": "2026-12-31"
   },
-  "https://www.piccoloteatro.org/it/pages/prossimi-spettacoli": {
-   "ultima": "2026-12-30",
-   "eventi": 13,
-   "esito": "ok: 13 proposti, 13 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatromanzoni.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 8,
-   "esito": "ok: 9 proposti, 8 superano il controllo",
-   "falliti": 0
-  },
-  "https://teatronazionale.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
-  },
-  "https://triennale.org/program/mostre": {
-   "ultima": "2026-12-30",
+  "https://www.visitlazio.com/appuntamenti-per-il-weekend": {
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "c3862e788e83891b",
+   "letta": "2026-12-31"
   },
-  "https://nidaba.it/concerti/concerti": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.liveclub.it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.associazionedimorestoricheitaliane.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.agrigentonotizie.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.circolomagnolia.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.anconatoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 7,
-   "esito": "ok: 10 proposti, 7 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.arezzonotizie.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.avellinotoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.baritoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.brindisireport.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.cagliaritoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.bresciatoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 13,
-   "esito": "ok: 13 proposti, 13 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.cataniatoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.chietitoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 11,
-   "esito": "ok: 11 proposti, 11 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.cesenatoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.ferraratoday.it/eventi/": {
-   "ultima": "2026-12-30",
+  "https://teatrobelli.it/": {
+   "ultima": "2026-12-31",
    "eventi": 6,
    "esito": "ok: 6 proposti, 6 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "2bcc22dca52270d3",
+   "letta": "2026-12-31"
+  },
+  "https://www.teatrovittoria.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "27a5187da90ae994",
+   "letta": "2026-12-31"
+  },
+  "https://www.museiincomuneroma.it/it/mostre_ed_eventi/mostre": {
+   "ultima": "2026-12-31",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
+   "falliti": 0,
+   "hash": "c1d90b1be2a151c7",
+   "letta": "2026-12-31"
+  },
+  "https://www.operaroma.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "336e69cbb7aa48eb",
+   "letta": "2026-12-31"
+  },
+  "https://www.visiteromasotterranea.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "4dd50defeb3177f9",
+   "letta": "2026-12-31"
+  },
+  "https://culture.roma.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 12,
+   "esito": "ok: 12 proposti, 12 superano il controllo",
+   "falliti": 0,
+   "hash": "e0b1d17d812a8d93",
+   "letta": "2026-12-31"
+  },
+  "https://www.alexanderplatzjazz.com/tutti-gli-eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "244cd50daaba037f",
+   "letta": "2026-12-31"
+  },
+  "https://www.palazzoesposizioniroma.it/pagine/eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "71a47301ebaeacbc",
+   "letta": "2026-12-31"
+  },
+  "https://www.orionliveclub.com/tutti-gli-eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "falliti": 0,
+   "hash": "008176955074e7c3",
+   "letta": "2026-12-31"
+  },
+  "https://www.boogieclub.it/eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "6cef2f7f0edd9b58",
+   "letta": "2026-12-31"
+  },
+  "https://www.tusciainjazzforsla.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 4,
+   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "falliti": 0,
+   "hash": "2c42d0dc8f770116",
+   "letta": "2026-12-31"
+  },
+  "https://teatroaugusteo.it/1/concerti_eventi_2026_27_1363682.html": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "4261cf942078bde1",
+   "letta": "2026-12-31"
+  },
+  "https://duelclub.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 7,
+   "esito": "ok: 7 proposti, 7 superano il controllo",
+   "falliti": 0,
+   "hash": "cb5c3490efad87c7",
+   "letta": "2026-12-31"
+  },
+  "https://www.visitamalfi.info/eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "non letta: HTTP 403",
+   "falliti": 2
+  },
+  "https://www.teatroelicantropo.com/stagione-2026-2027": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "216c7cf4530190bd",
+   "letta": "2026-12-31"
+  },
+  "https://sistemairpinia.provincia.avellino.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 2,
+   "esito": "ok: 9 proposti, 2 superano il controllo",
+   "falliti": 0,
+   "hash": "fe0ec645a66859c0",
+   "letta": "2026-12-31"
+  },
+  "https://demodeclub.it/eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 8,
+   "esito": "ok: 10 proposti, 8 superano il controllo",
+   "falliti": 0,
+   "hash": "ab4022f65e2012e8",
+   "letta": "2026-12-31"
+  },
+  "https://www.ragusawelcome.com/it": {
+   "ultima": "2026-12-31",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "falliti": 0,
+   "hash": "5c6b9704cb41ca41",
+   "letta": "2026-12-31"
+  },
+  "https://www.puglialive.net/eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 7,
+   "esito": "ok: 8 proposti, 7 superano il controllo",
+   "falliti": 0,
+   "hash": "42762702734919ff",
+   "letta": "2026-12-31"
+  },
+  "https://www.teatrosocialemantova.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 11,
+   "esito": "ok: 15 proposti, 11 superano il controllo",
+   "falliti": 0,
+   "hash": "684af6e5a7ea1bf6",
+   "letta": "2026-12-31"
+  },
+  "https://mynews.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 7 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "0617622ce550bacb",
+   "letta": "2026-12-31"
+  },
+  "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-di-oggi": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "errore: modello non raggiungibile o troppo occupato",
+   "falliti": 1,
+   "letta": "2026-12-31"
+  },
+  "https://bluenotemilano.com/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "2c5e217798e23707",
+   "letta": "2026-12-31"
+  },
+  "https://www.piccoloteatro.org/it/pages/prossimi-spettacoli": {
+   "ultima": "2026-12-31",
+   "eventi": 9,
+   "esito": "ok: 11 proposti, 9 superano il controllo",
+   "falliti": 0,
+   "hash": "788b41f07ee2676c",
+   "letta": "2026-12-31"
+  },
+  "https://www.teatromanzoni.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 7,
+   "esito": "ok: 7 proposti, 7 superano il controllo",
+   "falliti": 0,
+   "hash": "72a4199447a13b8e",
+   "letta": "2026-12-31"
+  },
+  "https://teatronazionale.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "b5c2b8e68adc93f8",
+   "letta": "2026-12-31"
+  },
+  "https://triennale.org/program/mostre": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "f94359aa471ba64a",
+   "letta": "2026-12-31"
+  },
+  "https://nidaba.it/concerti/concerti": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "8418eca2c36eeb69",
+   "letta": "2026-12-31"
+  },
+  "https://www.liveclub.it/eventi": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "8fa5f50157b6818d",
+   "letta": "2026-12-31"
+  },
+  "https://www.associazionedimorestoricheitaliane.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "1a0e211d4174c4d9",
+   "letta": "2026-12-31"
+  },
+  "https://www.agrigentonotizie.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "b529b8effd61f2a5",
+   "letta": "2026-12-31"
+  },
+  "https://www.circolomagnolia.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
+   "falliti": 0,
+   "hash": "41072592de80daa4",
+   "letta": "2026-12-31"
+  },
+  "https://www.anconatoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 9,
+   "esito": "ok: 11 proposti, 9 superano il controllo",
+   "falliti": 0,
+   "hash": "00b89e68c635b590",
+   "letta": "2026-12-31"
+  },
+  "https://www.arezzonotizie.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 15,
+   "esito": "ok: 16 proposti, 15 superano il controllo",
+   "falliti": 0,
+   "hash": "78b7e7df7ef8b10f",
+   "letta": "2026-12-31"
+  },
+  "https://www.avellinotoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 2 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "bd9b8d75a61f0181",
+   "letta": "2026-12-31"
+  },
+  "https://www.baritoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 15,
+   "esito": "ok: 15 proposti, 15 superano il controllo",
+   "falliti": 0,
+   "hash": "ab5de8c346093e9a",
+   "letta": "2026-12-31"
+  },
+  "https://www.brindisireport.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "073f0b28bbf25f2e",
+   "letta": "2026-12-31"
+  },
+  "https://www.cagliaritoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "f8af3c08861df0d1",
+   "letta": "2026-12-31"
+  },
+  "https://www.bresciatoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "15cb4aea29bd00d0",
+   "letta": "2026-12-31"
+  },
+  "https://www.cataniatoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "edbb762118482f0c",
+   "letta": "2026-12-31"
+  },
+  "https://www.chietitoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 9,
+   "esito": "ok: 14 proposti, 9 superano il controllo",
+   "falliti": 0,
+   "hash": "f34e0ec03ecda7d0",
+   "letta": "2026-12-31"
+  },
+  "https://www.cesenatoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 16,
+   "esito": "ok: 16 proposti, 16 superano il controllo",
+   "falliti": 0,
+   "hash": "9efc148f1170ad07",
+   "letta": "2026-12-31"
+  },
+  "https://www.ferraratoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 7,
+   "esito": "ok: 12 proposti, 7 superano il controllo",
+   "falliti": 0,
+   "hash": "c4592a98f93cecb1",
+   "letta": "2026-12-31"
   },
   "https://www.foggiatoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 11,
-   "esito": "ok: 11 proposti, 11 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 4,
+   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "falliti": 0,
+   "hash": "c5abcf14b9e1758d",
+   "letta": "2026-12-31"
   },
   "https://www.frosinonetoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "ffc725ea1285f285",
+   "letta": "2026-12-31"
   },
   "https://www.forlitoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "a08348c066108b55",
+   "letta": "2026-12-31"
   },
   "https://www.lecceprima.it/eventi/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "05840faf1df2a2c2",
+   "letta": "2026-12-31"
   },
   "https://www.ilpiacenza.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "58b90c6fec00599d",
+   "letta": "2026-12-31"
   },
   "https://www.leccotoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 3 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "04e9621472c9b010",
+   "letta": "2026-12-31"
   },
   "https://www.livornotoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 2 proposti, 1 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "07197cf73be6451f",
+   "letta": "2026-12-31"
   },
   "https://www.modenatoday.it/eventi/": {
    "ultima": "2026-12-30",

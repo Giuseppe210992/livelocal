@@ -9053,5 +9053,34 @@
     "stato": "pubblicato",
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-orticoltura-rigenerativa-jesi",
+    "titolo": "Corso Orticoltura Rigenerativa",
+    "tema": "altro",
+    "inizio": "2026-10-03",
+    "fine": "2027-04-17",
+    "luogo": "Jesi",
+    "indirizzo": "Jesi",
+    "comune": "042021",
+    "descrizione": "Corso di orticoltura rigenerativa a Jesi, aperto al pubblico, in programma dal 3 ottobre 2026 al 17 aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Let's Marche, turismo Regione Marche",
+        "tipo": "ufficiale",
+        "url": "https://letsmarche.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
