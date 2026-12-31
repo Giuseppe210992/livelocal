@@ -8907,5 +8907,35 @@
     "stato": "pubblicato",
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "workshop-di-acquerello-con-pasqualino-fracasso-atmosfere-alpine-bard",
+    "titolo": "Workshop di acquerello con Pasqualino Fracasso, Atmosfere alpine",
+    "tema": "pittura",
+    "inizio": "2027-01-03T09:00",
+    "fine": null,
+    "luogo": "Forte di Bard",
+    "indirizzo": "Forte di Bard",
+    "comune": "007009",
+    "descrizione": "Giornata dedicata alla sperimentazione artistica del paesaggio alpino attraverso segno, materia, acqua e colore. Il workshop, curato da Pasqualino Fracasso, è aperto a tutti e include un kit di prodotti tecnici Staedtler.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 49
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Pasqualino Fracasso",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Forte di Bard",
+        "tipo": "ufficiale",
+        "url": "https://www.fortedibard.it/evento/workshop-di-acquerello-con-pasqualino-fracasso-atmosfere-alpine",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
