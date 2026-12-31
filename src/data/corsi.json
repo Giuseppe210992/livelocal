@@ -8995,5 +8995,63 @@
     "stato": "pubblicato",
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canzoni-corso-di-scrittura-cologno-monzese",
+    "titolo": "Canzoni - Corso di scrittura",
+    "tema": "scrittura",
+    "inizio": "2026-11-13",
+    "fine": "2027-05-31",
+    "luogo": "Centro Giovani Sirio",
+    "indirizzo": "Via Pascoli 29",
+    "comune": "015081",
+    "descrizione": "Percorso di scrittura cantautorale rivolto ai giovani dai 14 ai 18 anni, condotto da Marco Mele. Gli incontri si svolgono ogni martedì alle 18.00 al Centro Giovani Sirio. Il laboratorio permette di passare dall'ispirazione al testo alla linea melodica in modo gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Centro Giovani Sirio",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cologno Monzese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.colognomonzese.mi.it/it/eventi/canzoni-corso-di-scrittura",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rotte-di-lettura-cologno-monzese",
+    "titolo": "Rotte di Lettura",
+    "tema": "scrittura",
+    "inizio": "2026-10-01",
+    "fine": "2027-05-31",
+    "luogo": "Biblioteca Ragazzi",
+    "indirizzo": "Via Giuseppe Mazzini, 13",
+    "comune": "015081",
+    "descrizione": "Reading challenge dedicata ai ragazzi dai 10 ai 14 anni. I partecipanti possono ritirare un Passaporto di lettura in biblioteca per collezionare viaggi letterari attraverso sei temi: amicizia, classici, premi letterari, fantasy, fumetti e novità. Sono previsti piccoli premi alla fine del percorso.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Biblioteca Ragazzi",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cologno Monzese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.colognomonzese.mi.it/it/eventi/rotte-di-lettura",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
