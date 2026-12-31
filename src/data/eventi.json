@@ -1098788,5 +1098788,2696 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "perugia-suona-lucio-battisti-perugia",
+    "titolo": "Perugia Suona: Lucio Battisti",
+    "categoria": "concerto",
+    "inizio": "2027-01-07T21:00",
+    "fine": null,
+    "luogo": "Teatro del Pavone",
+    "indirizzo": "Perugia",
+    "cap": null,
+    "comune": "054039",
+    "frazione": null,
+    "lat": 43.13658,
+    "lon": 12.39516,
+    "coordinateApprossimate": true,
+    "descrizione": "Il concerto si terrà al Teatro del Pavone. L'evento prevede l'esecuzione di brani del celebre cantautore. L'ingresso è a pagamento, con biglietti a partire da 26 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 26
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Perugia",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/teatro-del-pavone",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "orchestra-da-camera-di-perugia-con-alexandra-soumm-perugia",
+    "titolo": "Orchestra da Camera di Perugia con Alexandra Soumm",
+    "categoria": "concerto",
+    "inizio": "2027-01-16T17:30",
+    "fine": null,
+    "luogo": "Teatro del Pavone",
+    "indirizzo": "Perugia",
+    "cap": null,
+    "comune": "054039",
+    "frazione": null,
+    "lat": 43.13658,
+    "lon": 12.39516,
+    "coordinateApprossimate": true,
+    "descrizione": "L'Orchestra da Camera di Perugia, diretta da Alexandra Soumm, si esibirà al Teatro del Pavone. Il concerto presenterà un repertorio di musica da camera con solisti di rilievo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Perugia",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/teatro-del-pavone",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nascondini-perugia",
+    "titolo": "Nascondini",
+    "categoria": "teatro",
+    "inizio": "2027-01-10T17:00",
+    "fine": null,
+    "luogo": "Teatro Bertolt Brecht",
+    "indirizzo": "Perugia",
+    "cap": null,
+    "comune": "054039",
+    "frazione": null,
+    "lat": 43.13658,
+    "lon": 12.39516,
+    "coordinateApprossimate": true,
+    "descrizione": "Nascondini è uno spettacolo di famiglia presentato al Teatro Bertolt Brecht. La produzione è curata dal Teatro Telaio e la regia è di Angelo Facchetti. Ideale per bambini e adulti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Telaio",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Perugia",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/teatro-brecht",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-vestito-nuovo-dell-imperatopo-perugia",
+    "titolo": "Il vestito nuovo dell'imperatopo",
+    "categoria": "teatro",
+    "inizio": "2027-01-17T17:00",
+    "fine": null,
+    "luogo": "Teatro Bertolt Brecht",
+    "indirizzo": "Perugia",
+    "cap": null,
+    "comune": "054039",
+    "frazione": null,
+    "lat": 43.13658,
+    "lon": 12.39516,
+    "coordinateApprossimate": true,
+    "descrizione": "Il vestito nuovo dell'imperatopo è una rappresentazione teatrale al Teatro Bertolt Brecht, prodotta da Accademia Perduta/Romagna Teatri e Tanti Cosi Progetti, con regia di Danilo Conti e Antonella Piroli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Accademia Perduta/Romagna Teatri e Tanti Cosi Progetti",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Perugia",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/teatro-brecht",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sir-perugia-allianz-milano-perugia",
+    "titolo": "Sir Perugia - Allianz Milano",
+    "categoria": "sport",
+    "inizio": "2027-01-02T20:30",
+    "fine": null,
+    "luogo": "Pala Barton",
+    "indirizzo": "Perugia",
+    "cap": null,
+    "comune": "054039",
+    "frazione": null,
+    "lat": 43.13658,
+    "lon": 12.39516,
+    "coordinateApprossimate": true,
+    "descrizione": "Sir Perugia - Allianz Milano è una partita di pallavolo di Coppa Italia al Pala Barton. Le due squadre si sfideranno in un quarto di finale. L'evento è aperto agli spettatori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Perugia",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/palabarton",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-filarmonic-di-busseto-parma",
+    "titolo": "Concerto di Capodanno - Filarmonic di Busseto",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T18:00",
+    "fine": null,
+    "luogo": "Teatro Regio di Parma",
+    "indirizzo": "Parma",
+    "cap": null,
+    "comune": "034027",
+    "frazione": null,
+    "lat": 44.79369,
+    "lon": 10.32759,
+    "coordinateApprossimate": true,
+    "descrizione": "Il concerto di Capodanno è affidato ai Filarmonic di Busseto e si svolge al Teatro Regio di Parma. L'evento inizia alle ore 18:00 del 1° gennaio 2027. Si tratta di un appuntamento musicale per celebrare l'inizio del nuovo anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Filarmonic di Busseto",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Parma",
+        "tipo": "aggregatore",
+        "url": "https://www.vivaticket.com/it/ticket/concerto-di-capodanno-filarmonici-di-busseto/315050",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "zebre-rugby-club-parma",
+    "titolo": "Zebre Rugby Club",
+    "categoria": "sport",
+    "inizio": "2027-01-02T16:00",
+    "fine": null,
+    "luogo": "Stadio Sergio Lanfranchi",
+    "indirizzo": "Ingresso Via del Popolo, 43100, Parma",
+    "cap": null,
+    "comune": "034027",
+    "frazione": null,
+    "lat": 44.79369,
+    "lon": 10.32759,
+    "coordinateApprossimate": true,
+    "descrizione": "Le Zebre Rugby Club giocano una partita a Parma il 2 gennaio 2027. L'incontro si terrà allo Stadio Sergio Lanfranchi, ingresso Via del Popolo. L'appuntamento sportivo è previsto per le ore 16:00 ed è aperto al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Parma",
+        "tipo": "aggregatore",
+        "url": "https://www.saimicadove.it/emilia-romagna/parma/parma/sport/zebre-rugby-club-2027-01-02",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "caravaggio-e-i-suoi-seguaci-parma",
+    "titolo": "Caravaggio e i suoi seguaci",
+    "categoria": "mostra",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Palazzo Tarasconi",
+    "indirizzo": "strada Luigi Carlo Farini 37",
+    "cap": null,
+    "comune": "034027",
+    "frazione": null,
+    "lat": 44.79369,
+    "lon": 10.32759,
+    "coordinateApprossimate": true,
+    "descrizione": "La mostra \"Caravaggio e i suoi seguaci\" è ospitata al Palazzo Tarasconi. L'esposizione apre il 1° gennaio 2027 alle ore 14:00 e rimane accessibile fino alle 20:30. Si trova in strada Luigi Carlo Farini 37, nel centro di Parma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Parma",
+        "tipo": "aggregatore",
+        "url": "https://chiaramagazine.it/articoli/cosa-fare-parma-1-gennaio-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "christmas-soul-concerto-di-capodanno-ravenna",
+    "titolo": "Christmas Soul – Concerto di Capodanno",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T11:30",
+    "fine": null,
+    "luogo": "Teatro Alighieri",
+    "indirizzo": "Ravenna",
+    "cap": null,
+    "comune": "039014",
+    "frazione": null,
+    "lat": 44.41269,
+    "lon": 12.19304,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Teatro Alighieri di Ravenna ospita il concerto di Capodanno organizzato da Christmas Soul. Sul palco si esibiranno Emmanuel Pi Djob e The Feelin’s 9, con un repertorio che spazia tra pop, soul e ritmi internazionali. L'evento è dedicato a tutti i pubblici ed è previsto per la mattina di Capodanno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Ravenna",
+        "tipo": "aggregatore",
+        "url": "https://www.viviromagna.it/ravenna?d=2027-01&idcat=",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "musica-al-museo-concerti-a-lume-di-candela-ravenna",
+    "titolo": "Musica al Museo – Concerti a lume di candela",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Museo Nazionale",
+    "indirizzo": "Ravenna",
+    "cap": null,
+    "comune": "039014",
+    "frazione": null,
+    "lat": 44.41269,
+    "lon": 12.19304,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Museo Nazionale di Ravenna apre le porte a “Musica al Museo”, una rassegna di concerti dal vivo a lume di candela. L’iniziativa è curata dall’Ensemble Mariani e propone performance di musica classica e contemporanea in un’atmosfera intima.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ensemble Mariani",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Ravenna",
+        "tipo": "aggregatore",
+        "url": "https://www.viviravenna.it/ravenna?d=2027-01&idcat=",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-zen-circus-in-concerto-al-the-cage-theatre-livorno",
+    "titolo": "The Zen Circus in concerto al The Cage Theatre",
+    "categoria": "concerto",
+    "inizio": "2027-01-16T22:30",
+    "fine": null,
+    "luogo": "The Cage Theatre",
+    "indirizzo": "Via del Vecchio Lazzaretto 20",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Il gruppo rock The Zen Circus torna sul palco del The Cage Theatre di Livorno per un concerto serale. L’appuntamento è previsto per sabato 16 gennaio 2027 con inizio alle 22:30. I biglietti sono in vendita su TicketOne.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Livorno",
+        "tipo": "aggregatore",
+        "url": "https://toscana.piazzainfesta.it/livorno/the-zen-circus-in-concerto-al-the-cage-theatre-177179",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "otello-di-verdi-al-teatro-goldoni-livorno",
+    "titolo": "Otello di Verdi al Teatro Goldoni",
+    "categoria": "teatro",
+    "inizio": "2027-01-31",
+    "fine": null,
+    "luogo": "Teatro Goldoni",
+    "indirizzo": "Via Goldoni 51",
+    "cap": null,
+    "comune": "049009",
+    "frazione": null,
+    "lat": 43.5221,
+    "lon": 10.34831,
+    "coordinateApprossimate": true,
+    "descrizione": "Le serate sono programmate per il 31 gennaio 2027. L’organizzazione è a cura del Teatro Goldoni di Livorno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Goldoni di Livorno",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Livorno",
+        "tipo": "aggregatore",
+        "url": "https://toscana.piazzainfesta.it/livorno/otello-di-verdi-al-teatro-goldoni-180235",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "new-years-day-classic-club-rimini",
+    "titolo": "New Years Day Classic Club",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T05:00",
+    "fine": null,
+    "luogo": "Classic Club, Via Feleto, 15",
+    "indirizzo": "Via Feleto, 15, 47924 Rimini",
+    "cap": null,
+    "comune": "099014",
+    "frazione": null,
+    "lat": 44.03879,
+    "lon": 12.53052,
+    "coordinateApprossimate": true,
+    "descrizione": "Maratona di ventiquattro ore di musica house e tech-house a partire dalle 5 del mattino fino all'alba del giorno dopo. In programma i DJ DA VID, Mahony, Neverdogs, Matteo Gatti, Gibo, Hertz, Lenny Krazyz, Ocular e Tynx. Ingresso riservato over 18.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Classic Club",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Rimini",
+        "tipo": "aggregatore",
+        "url": "https://discoteche-riccione-rimini.it/classic-club/new-years-day-01-gennaio-2027-ticket-tavoli",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "primo-bagno-del-2027-a-torre-pedrera-rimini",
+    "titolo": "Primo bagno del 2027 a Torre Pedrera",
+    "categoria": "sport",
+    "inizio": "2027-01-01T10:30",
+    "fine": null,
+    "luogo": "Parco del Lavatoio, via Apollonia 8",
+    "indirizzo": "via Apollonia 8",
+    "cap": null,
+    "comune": "099014",
+    "frazione": null,
+    "lat": 44.03879,
+    "lon": 12.53052,
+    "coordinateApprossimate": true,
+    "descrizione": "Ritrovo al tendone di Tombola Park per il primo bagno dell'anno. Da lì si raggiunge il Bagno Luca 66 col trenino. Gli istruttori di Fluxo guidano una preparazione prima di entrare in acqua; la giornata si chiude con una bevanda calda. Partecipazione gratuita.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fluxo",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Rimini",
+        "tipo": "aggregatore",
+        "url": "https://chiaramagazine.it/articoli/cosa-fare-rimini-1-gennaio-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "camminata-della-salute-rimini",
+    "titolo": "Camminata della Salute",
+    "categoria": "sport",
+    "inizio": "2027-01-01T12:00",
+    "fine": null,
+    "luogo": "Bagno Tiki 26, lungomare Tintori 30/A",
+    "indirizzo": "lungomare Tintori 30/A",
+    "cap": null,
+    "comune": "099014",
+    "frazione": null,
+    "lat": 44.03879,
+    "lon": 12.53052,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso di dieci chilometri sulla battigia fino a Riccione, con quindici minuti di riscaldamento iniziale guidato dal team di Elen Souza. Partenza a mezzogiorno dal Bagno Tiki 26. Partecipazione gratuita; il biglietto del Metromare per il ritorno si acquista a parte.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Rimini",
+        "tipo": "aggregatore",
+        "url": "https://chiaramagazine.it/articoli/cosa-fare-rimini-1-gennaio-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nabucco-rimini-02-01",
+    "titolo": "Nabucco",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T20:30",
+    "fine": null,
+    "luogo": "Teatro Amintore Galli",
+    "indirizzo": "Rimini",
+    "cap": null,
+    "comune": "099014",
+    "frazione": null,
+    "lat": 44.03879,
+    "lon": 12.53052,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione di Nabucco nell'ambito della stagione 2027 del Teatro Amintore Galli di Rimini. L'opera lirica è in programma per il sabato del 2 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Rimini",
+        "tipo": "aggregatore",
+        "url": "https://www.vivaticket.com/it/ticket/nabucco/327046",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "goran-bregovic-in-concerto-rimini",
+    "titolo": "Goran Bregović in concerto",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T18:00",
+    "fine": null,
+    "luogo": "Piazza Malatesta",
+    "indirizzo": "piazza Malatesta",
+    "cap": null,
+    "comune": "099014",
+    "frazione": null,
+    "lat": 44.03879,
+    "lon": 12.53052,
+    "coordinateApprossimate": true,
+    "descrizione": "Goran Bregović si esibisce in concerto all'aperto con la sua Wedding and Funeral Orchestra. L'evento fa parte del programma del Capodanno più lungo del mondo a Rimini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Rimini",
+        "tipo": "aggregatore",
+        "url": "https://www.vivirimini.it/eventi_weekend.php?d=s",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gran-gala-di-capodanno-2027-salerno",
+    "titolo": "Gran Gala di Capodanno 2027",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T21:30",
+    "fine": null,
+    "luogo": "Teatro Municipale Giuseppe Verdi",
+    "indirizzo": "Matteo Luciani 5, Salerno (SA)",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Seconda replica serale del Gran Gala di Capodanno 2027 al Teatro Municipale Giuseppe Verdi di Salerno. Il programma propone celebri pagine del repertorio classico eseguite dal vivo, in una cornice suggestiva.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://oazis.app/en/event/gran-gala-di-capodanno-2027-al-teatro-municipale-giuseppe",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gigi-finizio-solo-tu-tour-2026-salerno",
+    "titolo": "Gigi Finizio – Solo tu Tour 2026",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T21:00",
+    "fine": null,
+    "luogo": "Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Prima data salernitana del Solo tu Tour di Gigi Finizio al Teatro Augusteo. L'artista è in scena per quattro repliche dal 9 al 13 gennaio 2027. Biglietti disponibili su TicketOne.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 37
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://campaniaevents.eu/event/gigi-finizio-solo-tu-tour-teatro-augusteo-salerno",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gigi-finizio-solo-tu-tour-2026-salerno-10-01",
+    "titolo": "Gigi Finizio – Solo tu Tour 2026",
+    "categoria": "concerto",
+    "inizio": "2027-01-10T21:00",
+    "fine": null,
+    "luogo": "Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Seconda data salernitana del Solo tu Tour di Gigi Finizio al Teatro Augusteo. L'artista è in scena per quattro repliche dal 9 al 13 gennaio 2027. Biglietti disponibili su TicketOne.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 37
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://campaniaevents.eu/event/gigi-finizio-solo-tu-tour-teatro-augusteo-salerno",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gigi-finizio-solo-tu-tour-2026-salerno-12-01",
+    "titolo": "Gigi Finizio – Solo tu Tour 2026",
+    "categoria": "concerto",
+    "inizio": "2027-01-12T21:00",
+    "fine": null,
+    "luogo": "Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Terza data salernitana del Solo tu Tour di Gigi Finizio al Teatro Augusteo. L'artista è in scena per quattro repliche dal 9 al 13 gennaio 2027. Biglietti disponibili su TicketOne.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 37
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://campaniaevents.eu/event/gigi-finizio-solo-tu-tour-teatro-augusteo-salerno",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gigi-finizio-solo-tu-tour-2026-salerno-13-01",
+    "titolo": "Gigi Finizio – Solo tu Tour 2026",
+    "categoria": "concerto",
+    "inizio": "2027-01-13T21:00",
+    "fine": null,
+    "luogo": "Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Ultima data salernitana del Solo tu Tour di Gigi Finizio al Teatro Augusteo. L'artista è in scena per quattro repliche dal 9 al 13 gennaio 2027. Biglietti disponibili su TicketOne.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 37
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://campaniaevents.eu/event/gigi-finizio-solo-tu-tour-teatro-augusteo-salerno",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-legend-continues-tribute-michael-jackson-salerno",
+    "titolo": "The Legend Continues – Tribute Michael Jackson",
+    "categoria": "concerto",
+    "inizio": "2027-01-29T21:00",
+    "fine": null,
+    "luogo": "Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo tributo a Michael Jackson al Teatro Augusteo di Salerno. Biglietti disponibili su TicketOne a partire da 25 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://campaniaevents.eu/location/salerno/page/3",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rondo-veneziano-salerno",
+    "titolo": "Rondò Veneziano",
+    "categoria": "concerto",
+    "inizio": "2027-02-13T20:30",
+    "fine": null,
+    "luogo": "Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del gruppo Rondò Veneziano al Teatro Augusteo di Salerno. Biglietti disponibili su TicketOne a partire da 55 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 55
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://campaniaevents.eu/location/salerno/page/3",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-ditelo-voi-se-potrei-tour-salerno",
+    "titolo": "I Ditelo Voi – Se potrei Tour",
+    "categoria": "concerto",
+    "inizio": "2027-02-20T21:00",
+    "fine": null,
+    "luogo": "Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dei Ditelo Voi al Teatro Augusteo di Salerno nell'ambito del Se potrei Tour. Biglietti disponibili su TicketOne.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://campaniaevents.eu/location/salerno/page/3",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "michael-jackson-anthology-the-italian-tribute-salerno",
+    "titolo": "Michael Jackson Anthology – The Italian Tribute",
+    "categoria": "concerto",
+    "inizio": "2027-05-22T19:00",
+    "fine": null,
+    "luogo": "Teatro Augusteo",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo tributo a Michael Jackson al Teatro Augusteo di Salerno. Biglietti disponibili su TicketOne a partire da 38 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 38
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Salerno",
+        "tipo": "aggregatore",
+        "url": "https://campaniaevents.eu/location/salerno/page/3",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "al-cavallino-bianco-foggia",
+    "titolo": "Al Cavallino Bianco",
+    "categoria": "concerto",
+    "inizio": "2027-01-20T20:30",
+    "fine": null,
+    "luogo": "Teatro Umberto Giordano",
+    "indirizzo": "Foggia",
+    "cap": null,
+    "comune": "071024",
+    "frazione": null,
+    "lat": 41.45675,
+    "lon": 15.58313,
+    "coordinateApprossimate": true,
+    "descrizione": "Operetta della Compagnia Teatro Musica Novecento diretta dal maestro Stefano Giaroli. L'evento inaugura la XII edizione della rassegna Musica felix, che prevede otto appuntamenti di musica, danza e teatro a Foggia con protagonisti della scena nazionale e internazionale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Apulia Felix",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Foggia",
+        "tipo": "aggregatore",
+        "url": "https://www.latestata.it/agenda-cittadina/concerto/foggia-musica-felix-2027-programma-abbonamenti-biglietti",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aria-foggia",
+    "titolo": "Aria",
+    "categoria": "teatro",
+    "inizio": "2027-02-13T19:00",
+    "fine": null,
+    "luogo": "Teatro del Fuoco",
+    "indirizzo": "Foggia",
+    "cap": null,
+    "comune": "071024",
+    "frazione": null,
+    "lat": 41.45675,
+    "lon": 15.58313,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza del NoGravity Theatre che unisce musica barocca ad acrobazie. In programma nell'ambito della XII edizione della rassegna Musica felix, con artisti della scena nazionale e internazionale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Apulia Felix",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Foggia",
+        "tipo": "aggregatore",
+        "url": "https://www.latestata.it/agenda-cittadina/concerto/foggia-musica-felix-2027-programma-abbonamenti-biglietti",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "foggia-crotone-foggia",
+    "titolo": "Foggia - Crotone",
+    "categoria": "sport",
+    "inizio": "2027-01-03T12:30",
+    "fine": null,
+    "luogo": "Stadio Pino Zaccheria",
+    "indirizzo": "Foggia",
+    "cap": null,
+    "comune": "071024",
+    "frazione": null,
+    "lat": 41.45675,
+    "lon": 15.58313,
+    "coordinateApprossimate": true,
+    "descrizione": "Gara della prima giornata di ritorno del campionato di Serie C Sky Wifi tra Foggia e Crotone. In programma allo stadio Pino Zaccheria. I biglietti per il settore ospiti sono in vendita online sul circuito Vivaticket.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Foggia",
+        "tipo": "aggregatore",
+        "url": "https://www.fccrotone.it/news/foggiacrotone-info-biglietti-settore-ospiti",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ilaria-borraccetti-ferrara",
+    "titolo": "Ilaria Borraccetti",
+    "categoria": "teatro",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Teatro Comunale di Ferrara",
+    "indirizzo": "Ferrara",
+    "cap": null,
+    "comune": "038008",
+    "frazione": null,
+    "lat": 44.82286,
+    "lon": 11.64921,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Ilaria Borraccetti in programma al Teatro Comunale di Ferrara. Evento aperto al pubblico con biglietti acquistabili tramite Vivaticket.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Ferrara",
+        "tipo": "aggregatore",
+        "url": "https://www.vivaticket.com/it/venue/teatro-comunale-di-ferrara/512169059?culture=it-it",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tiromancino-in-concerto-pescara",
+    "titolo": "Tiromancino in concerto",
+    "categoria": "concerto",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Area di Risulta",
+    "indirizzo": "Pescara",
+    "cap": null,
+    "comune": "068028",
+    "frazione": null,
+    "lat": 42.4558,
+    "lon": 14.20337,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dei Tiromancino in programma per il primo dell'anno nell'Area di Risulta di Pescara. L'appuntamento è inserito nel calendario natalizio del Comune. Non sono ancora comunicati l'orario di inizio né le modalità di accesso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pescara",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Pescara",
+        "tipo": "aggregatore",
+        "url": "https://www.eventipescara.it/tiromancino-primo-gennaio-pescara-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lee-miller-opere-1930-1955-forli",
+    "titolo": "Lee Miller. Opere 1930-1955",
+    "categoria": "mostra",
+    "inizio": "2026-12-26",
+    "fine": "2027-01-10",
+    "luogo": "Museo Civico San Domenico",
+    "indirizzo": "Forlì",
+    "cap": null,
+    "comune": "040012",
+    "frazione": null,
+    "lat": 44.2274,
+    "lon": 12.04983,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di opere di Lee Miller datate tra il 1930 e il 1955, ospitata al Museo Civico San Domenico di Forlì. La rassegna è in corso dal 26 dicembre 2026 al 10 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Forlì",
+        "tipo": "aggregatore",
+        "url": "https://www.vivaticket.com/it/ticket/lee-miller-opere-1930-1955/317392",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-opera-dei-pupi-compagnia-vaccaro-mauceri-siracusa",
+    "titolo": "L'Opera dei Pupi – Compagnia Vaccaro-Mauceri",
+    "categoria": "teatro",
+    "inizio": "2027-01-01T17:00",
+    "fine": null,
+    "luogo": "Teatro Alfeo",
+    "indirizzo": "via della Giudecca 22",
+    "cap": null,
+    "comune": "089017",
+    "frazione": null,
+    "lat": 37.03919,
+    "lon": 15.2136,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione dei pupi della compagnia Vaccaro-Mauceri al Teatro Alfeo, nel quartiere della Giudecca. I paladini della tradizione cavalleresca prendono vita attraverso le armature, i fondali e le voci dei pupari, che fanno parte del racconto insieme ai personaggi. Ingresso a 12 euro intero, 6 euro per i bambini da 3 a 12 anni.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 12
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia Vaccaro-Mauceri",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Siracusa",
+        "tipo": "aggregatore",
+        "url": "https://chiaramagazine.it/articoli/cosa-fare-siracusa-1-gennaio-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-teatro-massimo-siracusa",
+    "titolo": "Concerto di Capodanno – Teatro Massimo",
+    "categoria": "concerto",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Teatro Massimo Città di Siracusa",
+    "indirizzo": "Siracusa",
+    "cap": null,
+    "comune": "089017",
+    "frazione": null,
+    "lat": 37.03919,
+    "lon": 15.2136,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in occasione del Capodanno 2027 presso il Teatro Massimo Città di Siracusa. L'evento si svolge in una data unica. I biglietti sono acquistabili tramite la biglietteria collegata al Teatro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Siracusa",
+        "tipo": "aggregatore",
+        "url": "https://comuniaitalia.it/event/concerto-di-capodanno-21",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-2027-teatro-tenda-siracusa",
+    "titolo": "Concerto di Capodanno 2027 – Teatro Tenda",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T18:00",
+    "fine": null,
+    "luogo": "Teatro Tenda",
+    "indirizzo": "Siracusa",
+    "cap": null,
+    "comune": "089017",
+    "frazione": null,
+    "lat": 37.03919,
+    "lon": 15.2136,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Capodanno 2027 al Teatro Tenda a Siracusa. L'evento è in programma venerdì 1° gennaio alle 18:00. Il prezzo del biglietto va verificato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Siracusa",
+        "tipo": "aggregatore",
+        "url": "https://www.eventbrite.it/b/italy--siracusa/music",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-commedia-di-aristofane-teatro-greco-di-siracusa-siracusa",
+    "titolo": "La commedia di Aristofane – Teatro Greco di Siracusa",
+    "categoria": "teatro",
+    "inizio": "2027-07-23T21:00",
+    "fine": null,
+    "luogo": "Teatro Greco di Siracusa",
+    "indirizzo": "Siracusa",
+    "cap": null,
+    "comune": "089017",
+    "frazione": null,
+    "lat": 37.03919,
+    "lon": 15.2136,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di commedia di Aristofane nel cartellone della stagione 2027 della Fondazione Inda al Teatro Greco di Siracusa. L'evento fa parte della programmazione di teatro antico della nuova stagione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Inda",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Siracusa",
+        "tipo": "aggregatore",
+        "url": "https://www.ticketone.it/cityd/siracusa-1131",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-tragedia-di-euripide-teatro-greco-di-siracusa-siracusa",
+    "titolo": "La tragedia di Euripide – Teatro Greco di Siracusa",
+    "categoria": "teatro",
+    "inizio": "2027-03-13T21:00",
+    "fine": null,
+    "luogo": "Teatro Greco di Siracusa",
+    "indirizzo": "Siracusa",
+    "cap": null,
+    "comune": "089017",
+    "frazione": null,
+    "lat": 37.03919,
+    "lon": 15.2136,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di tragedia di Euripide nel cartellone della stagione 2027 della Fondazione Inda al Teatro Greco di Siracusa. L'evento fa parte della programmazione di teatro antico della nuova stagione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Inda",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Siracusa",
+        "tipo": "aggregatore",
+        "url": "https://www.ticketone.it/cityd/siracusa-1131",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carmen-bergamo",
+    "titolo": "Carmen",
+    "categoria": "teatro",
+    "inizio": "2027-01-02T17:00",
+    "fine": null,
+    "luogo": "Teatro Donizetti",
+    "indirizzo": "Bergamo",
+    "cap": null,
+    "comune": "016024",
+    "frazione": null,
+    "lat": 45.69653,
+    "lon": 9.66378,
+    "coordinateApprossimate": true,
+    "descrizione": "Allestimento del Balletto di Milano che porta in scena la storia di Carmen e Don José in versione coreutica. Prima volta che il titolo entra nel cartellone del teatro cittadino di Bergamo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Donizetti",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Bergamo",
+        "tipo": "aggregatore",
+        "url": "https://lombardia.piazzainfesta.it/bergamo/carmen-162848",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "c-era-una-volta-disney-il-concerto-trento",
+    "titolo": "C'era una volta...Disney Il Concerto",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Centro Servizi Culturali Santa Chiara",
+    "indirizzo": "Trento",
+    "cap": null,
+    "comune": "022205",
+    "frazione": null,
+    "lat": 46.06136,
+    "lon": 11.11077,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dal titolo C'era una volta...Disney in programma al Centro Servizi Culturali Santa Chiara di Trento. Evento inserito nella sezione concerti del sito di riferimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Trento",
+        "tipo": "aggregatore",
+        "url": "https://iltaccodibacco.it/trentino/eventi/342088.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alla-scoperta-di-morricone-ensemble-symphony-orchestra-trento",
+    "titolo": "Alla scoperta di Morricone - Ensemble Symphony Orchestra",
+    "categoria": "concerto",
+    "inizio": "2027-01-08",
+    "fine": null,
+    "luogo": "Centro Servizi Culturali Santa Chiara",
+    "indirizzo": "Trento",
+    "cap": null,
+    "comune": "022205",
+    "frazione": null,
+    "lat": 46.06136,
+    "lon": 11.11077,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell'Ensemble Symphony Orchestra dedicato alla musica di Morricone, in programma al Centro Servizi Culturali Santa Chiara di Trento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Trento",
+        "tipo": "aggregatore",
+        "url": "https://iltaccodibacco.it/trentino/eventi/342088.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fabio-concato-trento",
+    "titolo": "Fabio Concato",
+    "categoria": "concerto",
+    "inizio": "2027-01-23",
+    "fine": null,
+    "luogo": "Centro Servizi Culturali Santa Chiara",
+    "indirizzo": "Trento",
+    "cap": null,
+    "comune": "022205",
+    "frazione": null,
+    "lat": 46.06136,
+    "lon": 11.11077,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Fabio Concato in programma al Centro Servizi Culturali Santa Chiara di Trento. Evento inserito nella sezione concerti del sito di riferimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Trento",
+        "tipo": "aggregatore",
+        "url": "https://iltaccodibacco.it/trentino/eventi/342088.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fair-priced-vintage-giugliano-giugliano-in-campania",
+    "titolo": "Fair Priced Vintage Giugliano",
+    "categoria": "mercatino",
+    "inizio": "2027-01-16T09:00",
+    "fine": "2027-01-17T19:00",
+    "luogo": "Palazzetto dello Sport",
+    "indirizzo": "Via Campopannone",
+    "cap": null,
+    "comune": "063034",
+    "frazione": null,
+    "lat": 40.92916,
+    "lon": 14.10184,
+    "coordinateApprossimate": true,
+    "descrizione": "Tappa italiana del mercato di abbigliamento vintage Fair Priced Vintage. Si trovano capi vintage selezionati, di marca e senza marca, venduti a pezzo con prezzi fissati per categoria da 2,50 a 30 euro. L'ingresso è gratuito ma richiede un biglietto da scaricare online; il pagamento avviene solo con carta.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fair Priced Vintage",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Giugliano in Campania",
+        "tipo": "aggregatore",
+        "url": "https://vintagery.it/mercatini/eventi/fair-priced-vintage-giugliano-giugliano-in-campania-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "grande-pianismo-per-l-anno-nuovo-terni",
+    "titolo": "Grande pianismo per l'anno nuovo",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T17:30",
+    "fine": null,
+    "luogo": "Teatro Secci",
+    "indirizzo": "Terni",
+    "cap": null,
+    "comune": "055032",
+    "frazione": null,
+    "lat": 42.57959,
+    "lon": 12.66045,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di pianoforte solista con Pasquale Iannone, dedicato a Beethoven, Chopin e Rachmaninov. Biglietti da 19,50 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 19.5
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Filarmonica Umbra",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Terni",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/teatro-secci",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "voice-omaggio-a-ornella-vanoni-terni",
+    "titolo": "Voice, omaggio a Ornella Vanoni",
+    "categoria": "concerto",
+    "inizio": "2027-01-17T17:30",
+    "fine": null,
+    "luogo": "Teatro Secci",
+    "indirizzo": "Terni",
+    "cap": null,
+    "comune": "055032",
+    "frazione": null,
+    "lat": 42.57959,
+    "lon": 12.66045,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di canto con Lisa Manara, la Perugia Big Band e Massimo Morganti, omaggio alla canzone di Ornella Vanoni. Appuntamento nella stagione Filarmonica Umbra 2026-27 al Teatro Secci di Terni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Filarmonica Umbra",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Terni",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/eventi/stagione-filarmonica-umbra",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fantasia-le-musiche-di-walt-disney-terni",
+    "titolo": "Fantàsia: le musiche di Walt Disney",
+    "categoria": "concerto",
+    "inizio": "2027-01-10T17:30",
+    "fine": null,
+    "luogo": "Palazzo Gazzoli",
+    "indirizzo": "Terni",
+    "cap": null,
+    "comune": "055032",
+    "frazione": null,
+    "lat": 42.57959,
+    "lon": 12.66045,
+    "coordinateApprossimate": true,
+    "descrizione": "Recital di voce e pianoforte con Daniela Placci e Luigi Giachino, dedicato alle colonne sonore dei film Disney. Appuntamento della Stagione Concertistica Araba Fenice 2026/27 all'Auditorium del Palazzo Gazzoli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Araba Fenice",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Terni",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/palazzo-gazzoli",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corrado-nuzzo-e-maria-di-biase-totalmente-incompatibili-terni",
+    "titolo": "Corrado Nuzzo e Maria Di Biase - Totalmente incompatibili",
+    "categoria": "teatro",
+    "inizio": "2027-01-07T21:00",
+    "fine": null,
+    "luogo": "PalaTerni",
+    "indirizzo": "Terni",
+    "cap": null,
+    "comune": "055032",
+    "frazione": null,
+    "lat": 42.57959,
+    "lon": 12.66045,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale in cui Corrado Nuzzo e Maria Di Biase, in veste di interpreti e autori, propongono un racconto di due personaggi in contrasto tra loro e in disaccordo con il mondo. Biglietti da 33 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 33
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Terni",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/palaterni",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sigfrido-ranucci-diario-di-un-trapezista-terni",
+    "titolo": "Sigfrido Ranucci - Diario di un trapezista",
+    "categoria": "teatro",
+    "inizio": "2027-01-09T21:00",
+    "fine": null,
+    "luogo": "PalaTerni",
+    "indirizzo": "Terni",
+    "cap": null,
+    "comune": "055032",
+    "frazione": null,
+    "lat": 42.57959,
+    "lon": 12.66045,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale con Sigfrido Ranucci, giornalista e scrittore, che propone il suo monologo Diario di un trapezista. L'appuntamento si terrà al PalaTerni di Terni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Terni",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/palaterni",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rigoletto-novara",
+    "titolo": "Rigoletto",
+    "categoria": "concerto",
+    "inizio": "2027-01-29",
+    "fine": "2027-01-31",
+    "luogo": "Teatro Coccia",
+    "indirizzo": "Novara",
+    "cap": null,
+    "comune": "003106",
+    "frazione": null,
+    "lat": 45.4393,
+    "lon": 8.61537,
+    "coordinateApprossimate": true,
+    "descrizione": "La rappresentazione è programmata per diverse date tra fine gennaio. I biglietti sono disponibili tramite la biglietteria online della Fondazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Coccia",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Novara",
+        "tipo": "aggregatore",
+        "url": "https://fondazioneteatrococcia.vivaticket.it/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "novara-fc-novara",
+    "titolo": "Novara FC",
+    "categoria": "sport",
+    "inizio": "2027-01-02T14:30",
+    "fine": null,
+    "luogo": "Stadio Silvio Piola",
+    "indirizzo": "viale John Fitzgerald Kennedy 8, 28100 Novara",
+    "cap": null,
+    "comune": "003106",
+    "frazione": null,
+    "lat": 45.4393,
+    "lon": 8.61537,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro di calcio della Novara FC disputato allo Stadio Silvio Piola. La biglietteria è gestita tramite TicketOne e i prezzi sono consultabili sul sito ufficiale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Novara FC",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Novara",
+        "tipo": "aggregatore",
+        "url": "https://www.saimicadove.it/piemonte/novara/novara/sport/novara-fc",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "facciamo-pace-dal-19-dicembre-al-9-gennaio-andria",
+    "titolo": "Facciamo Pace, dal 19 dicembre al 9 gennaio",
+    "categoria": "teatro",
+    "inizio": "2026-12-19",
+    "fine": "2027-01-09",
+    "luogo": "Piazza Catuma",
+    "indirizzo": "Andria",
+    "cap": null,
+    "comune": "110001",
+    "frazione": null,
+    "lat": 41.1572,
+    "lon": 16.23553,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna invernale del Festival Internazionale di Andria Castel dei Mondi, dedicata alle famiglie e ai più piccoli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Andria - Assessorato alla Bellezza",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Andria",
+        "tipo": "aggregatore",
+        "url": "https://comune.andria.bt.it/it/news/facciamo-pace-dal-19-dicembre-al-9-gennaio-torna-lo-chapiteau-in-piazza-catuma",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sulle-orme-di-san-riccardo-andria",
+    "titolo": "Sulle orme di San Riccardo",
+    "categoria": "visita-guidata",
+    "inizio": "2027-09-20",
+    "fine": "2027-09-22",
+    "luogo": "Info Point Iat, Piazza Vittorio Emanuele II",
+    "indirizzo": "16",
+    "cap": null,
+    "comune": "110001",
+    "frazione": null,
+    "lat": 41.1572,
+    "lon": 16.23553,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata di circa 2 ore attraverso i luoghi di culto di Andria legati a San Riccardo, promossa dal Comitato Feste Patronali in occasione dei festeggiamenti dei Santi Patroni. L'itinerario comprende San Bartolomeo, Porta Santa, Stele Piazza La Corte, Duomo e Murales Geniale. Ingresso gratuito con prenotazione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comitato Feste Patronali della Città di Andria",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Andria",
+        "tipo": "aggregatore",
+        "url": "https://comune.andria.bt.it/it/news/1895666",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-cesena-2027-cesena",
+    "titolo": "Capodanno a Cesena 2027",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Piazza del Popolo",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione di Capodanno a Cesena della durata di due giorni, con concerti dal vivo, dj set internazionali e spettacoli in piazza del Popolo. L'evento è aperto a tutti e trasforma la piazza in un grande palcoscenico a cielo aperto per accogliere il nuovo anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Cesena",
+        "tipo": "aggregatore",
+        "url": "https://www.viviriccione.it/cesena?d=2027-01&idcat=",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-calisese-cesena",
+    "titolo": "Natale a Calisese",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Parrocchia di Calisese",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione natalizia nella frazione di Calisese con tradizioni romagnole, sapori invernali e momenti di festa per tutta la famiglia. Il teatrino parrocchiale ospita le tradizionali rappresentazioni teatrali del Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Cesena",
+        "tipo": "aggregatore",
+        "url": "https://www.viviriccione.it/cesena?d=2027-01&idcat=",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "beatlestory-the-fabulous-tribute-show-arezzo",
+    "titolo": "Beatlestory – The Fabulous Tribute Show",
+    "categoria": "concerto",
+    "inizio": "2027-01-16T20:30",
+    "fine": null,
+    "luogo": "Teatro Tenda",
+    "indirizzo": "Viale G. Amendola",
+    "cap": null,
+    "comune": "051002",
+    "frazione": null,
+    "lat": 43.44506,
+    "lon": 11.90426,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo tributo alla musica dei Beatles, intitolato The Fabulous Tribute Show, in programma al Teatro Tenda di Arezzo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Arezzo",
+        "tipo": "aggregatore",
+        "url": "https://www.follerumba.it/arezzo",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-magical-music-of-harry-potter-arezzo",
+    "titolo": "The Magical Music of Harry Potter",
+    "categoria": "concerto",
+    "inizio": "2027-01-12T17:00",
+    "fine": null,
+    "luogo": "Teatro Tenda",
+    "indirizzo": "Viale G. Amendola",
+    "cap": null,
+    "comune": "051002",
+    "frazione": null,
+    "lat": 43.44506,
+    "lon": 11.90426,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto pomeridiano in cui le musiche dei film di Harry Potter vengono eseguite dal vivo. L'evento si tiene al Teatro Tenda di Arezzo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 49.99
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Arezzo",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/teatro-tenda-arezzo",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-music-of-hans-zimmer-others-arezzo",
+    "titolo": "The Music of Hans Zimmer & Others",
+    "categoria": "concerto",
+    "inizio": "2027-01-12T20:00",
+    "fine": null,
+    "luogo": "Teatro Tenda",
+    "indirizzo": "Viale G. Amendola",
+    "cap": null,
+    "comune": "051002",
+    "frazione": null,
+    "lat": 43.44506,
+    "lon": 11.90426,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto serale dedicato alle colonne sonore di Hans Zimmer e di altri autori di musica da film, in programma al Teatro Tenda di Arezzo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Arezzo",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/teatro-tenda-arezzo",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lo-schiaccianoci-di-mauro-bigonzetti-arezzo",
+    "titolo": "Lo Schiaccianoci di Mauro Bigonzetti",
+    "categoria": "teatro",
+    "inizio": "2027-01-15T21:00",
+    "fine": null,
+    "luogo": "Teatro Petrarca",
+    "indirizzo": "Via Guido Monaco",
+    "cap": null,
+    "comune": "051002",
+    "frazione": null,
+    "lat": 43.44506,
+    "lon": 11.90426,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza con coreografia di Mauro Bigonzetti e musica di Čajkovskij, a cura della MM Contemporary Dance Company. In scena al Teatro Petrarca di Arezzo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "MM Contemporary Dance Company",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Arezzo",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/teatro-petrarca",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-lago-dei-cigni-arezzo",
+    "titolo": "Il lago dei cigni",
+    "categoria": "teatro",
+    "inizio": "2027-01-29T20:30",
+    "fine": null,
+    "luogo": "Teatro Petrarca",
+    "indirizzo": "Via Guido Monaco",
+    "cap": null,
+    "comune": "051002",
+    "frazione": null,
+    "lat": 43.44506,
+    "lon": 11.90426,
+    "coordinateApprossimate": true,
+    "descrizione": "Il lago dei cigni nella versione del coreografo Luigi Martelletta, portato in scena dalla Compagnia Almatanz al Teatro Petrarca di Arezzo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia Almatanz",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Arezzo",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/teatro-petrarca",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiera-antiquaria-di-arezzo-arezzo",
+    "titolo": "Fiera Antiquaria di Arezzo",
+    "categoria": "mercatino",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-03",
+    "luogo": "Piazza Grande",
+    "indirizzo": "Piazza Grande",
+    "cap": null,
+    "comune": "051002",
+    "frazione": null,
+    "lat": 43.44506,
+    "lon": 11.90426,
+    "coordinateApprossimate": true,
+    "descrizione": "La più antica e famosa fiera dell'antiquariato d'Italia, nata negli anni Sessanta, con centinaia di espositori di mobili, oggetti d'epoca, stampe, libri, gioielli e curiosità. Si svolge in Piazza Grande e nelle vie del centro storico di Arezzo, dalle 9 alle 19 il sabato e dalle 9 alle 18 la domenica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Arezzo",
+        "tipo": "aggregatore",
+        "url": "https://sagramap.com/evento/fiera-antiquaria-di-arezzo",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-teatrale-2026-27-del-teatro-curci-barletta",
+    "titolo": "Stagione teatrale 2026/27 del Teatro Curci",
+    "categoria": "teatro",
+    "inizio": "2026-10-25",
+    "fine": "2027-04-29",
+    "luogo": "Teatro Curci",
+    "indirizzo": "Corso Vittorio Emanuele 71",
+    "cap": null,
+    "comune": "110002",
+    "frazione": null,
+    "lat": 41.28882,
+    "lon": 16.21602,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di 26 spettacoli tra prosa, danza e teatro per famiglie al Teatro Curci di Barletta, in programma dal 25 ottobre 2026 al 29 aprile 2027. La stagione include titoli serali e pomeridiani rivolti a un pubblico di tutte le età.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Barletta",
+        "tipo": "aggregatore",
+        "url": "https://eventi-italiani.it/eventi/teatro/stagione-teatrale-teatro-curci-barletta",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-teatro-contatto-2026-2027-udine",
+    "titolo": "Stagione Teatro Contatto 2026-2027",
+    "categoria": "teatro",
+    "inizio": "2026-10-09",
+    "fine": "2027-04-13",
+    "luogo": "Teatro Palamostre, Teatro S. Giorgio, Teatro Nuovo Giovanni da Udine",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna teatrale condivisa tra CSS Teatro stabile di innovazione del Friuli Venezia Giulia e Fondazione Teatro Nuovo Giovanni da Udine. Il percorso comprende produzioni e spettacoli distribuiti su tre sale udinesi per l'intera stagione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "CSS Teatro stabile di innovazione del Friuli Venezia Giulia",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Udine",
+        "tipo": "aggregatore",
+        "url": "https://www.cssudine.it/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "open-day-liceo-delle-scienze-umane-e-liceo-quadriennale-udine",
+    "titolo": "Open Day Liceo delle Scienze Umane e Liceo Quadriennale",
+    "categoria": "conferenza",
+    "inizio": "2027-01-17T10:00",
+    "fine": "2027-01-17T12:00",
+    "luogo": "Educandato Uccellis",
+    "indirizzo": "Via Aspromonte, 1/e, 33100 Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione dell'attività formativa del Liceo delle Scienze Umane e del Liceo Quadriennale delle Scienze Umane dell'Educandato Uccellis. La partecipazione è gratuita ma richiede registrazione; ogni studente può essere accompagnato da un solo genitore.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Udine",
+        "tipo": "aggregatore",
+        "url": "https://www.eventbrite.it/e/registrazione-liceo-delle-scienze-umaneliceo-quadriennale-open-day-2026-2002931366635?aff=ebdssbcategorybrowse",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "achille-lauro-per-sempre-noi-udine",
+    "titolo": "Achille Lauro - Per Sempre Noi",
+    "categoria": "concerto",
+    "inizio": "2027-06-03",
+    "fine": null,
+    "luogo": "Bluenergy Stadium",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del tour stadi 2027 di Achille Lauro, intitolato «Per Sempre Noi», con tappe in diversi stadi italiani. La data udinese si svolge alla Bluenergy Stadium.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Udine",
+        "tipo": "aggregatore",
+        "url": "https://www.ticketone.it/artist/achille-lauro",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "trac-festival-teatro-e-circo-contemporaneo-la-spezia",
+    "titolo": "TRAC Festival - Teatro e circo contemporaneo",
+    "categoria": "teatro",
+    "inizio": "2026-12-25",
+    "fine": "2027-01-17",
+    "luogo": "Giardini storici di La Spezia",
+    "indirizzo": "La Spezia",
+    "cap": null,
+    "comune": "011015",
+    "frazione": null,
+    "lat": 44.10989,
+    "lon": 9.82119,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di teatro e circo contemporaneo alla sua quarta edizione, ospitata nel chapiteau della compagnia CiRcO PaNiKo. Un mese di spettacoli e workshop aperti a tutti con date dal 25 al 30 dicembre e dal 1 al 17 gennaio, in cui si mescolano acrobazia e musica dal vivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune della Spezia",
+    "fonti": [
+      {
+        "nome": "Ricerca web: La Spezia",
+        "tipo": "aggregatore",
+        "url": "https://centroitaliaevents.it/liguria/la-spezia/la-spezia/trac-festival-la-spezia.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-lago-dei-cigno-balletto-di-milano-pesaro",
+    "titolo": "Il lago dei cigno – Balletto di Milano",
+    "categoria": "teatro",
+    "inizio": "2027-01-07T21:00",
+    "fine": null,
+    "luogo": "Teatro Rossini",
+    "indirizzo": "Pesaro",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza del Balletto di Milano, proposto fuori abbonamento nell'ambito della stagione di prosa e danza del Teatro Rossini. La produzione è programmata dal Comune di Pesaro con l'AMAT.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pesaro e AMAT",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Pesaro",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/eventi/stagione-teatro-rossini-pesaro",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cmt-orange-tools-pesaro-crifo-wines-ruvo-di-puglia-giornata-20-pesaro",
+    "titolo": "CMT Orange Tools Pesaro – Crifo Wines Ruvo di Puglia (Giornata 20)",
+    "categoria": "sport",
+    "inizio": "2027-01-09T20:30",
+    "fine": null,
+    "luogo": "Vitrifrigo Arena",
+    "indirizzo": "via Gagarin, Villa San Martino",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "La CMT Orange Tools Pesaro riceve la Crifo Wines Ruvo di Puglia presso la Vitrifrigo Arena di Villa San Martino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "CMT Orange Tools Pesaro",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Pesaro",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/vitrifrigo-arena",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-viale-del-tramonto-iaia-forte-muta-imago-pesaro",
+    "titolo": "Il viale del tramonto – Iaia Forte (Muta Imago)",
+    "categoria": "teatro",
+    "inizio": "2027-01-15T21:00",
+    "fine": null,
+    "luogo": "Teatro Rossini",
+    "indirizzo": "Pesaro",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Seconda data dello spettacolo di prosa con Iaia Forte, produzione Muta Imago, nell'ambito della stagione di prosa e danza del Teatro Rossini. Il titolo va in scena da giovedì a domenica.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Pesaro e AMAT",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Pesaro",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/eventi/stagione-teatro-rossini-pesaro",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cmt-orange-tools-pesaro-banco-di-sardegna-sassari-giornata-24-pesaro",
+    "titolo": "CMT Orange Tools Pesaro – Banco di Sardegna Sassari (Giornata 24)",
+    "categoria": "sport",
+    "inizio": "2027-01-30T20:30",
+    "fine": null,
+    "luogo": "Vitrifrigo Arena",
+    "indirizzo": "via Gagarin, Villa San Martino",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "La CMT Orange Tools Pesaro affronta il Banco di Sardegna Sassari alla Vitrifrigo Arena.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "CMT Orange Tools Pesaro",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Pesaro",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/vitrifrigo-arena",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "awed-dadda-e-dose-a-teatro-lasciate-ogni-esperienza-voi-che-entrate-pesaro",
+    "titolo": "Awed, Dadda e Dose a teatro – Lasciate ogni esperienza, voi che entrate",
+    "categoria": "teatro",
+    "inizio": "2027-03-05T20:30",
+    "fine": null,
+    "luogo": "Auditorium Scavolini",
+    "indirizzo": "viale dei Partigiani",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo dal vivo del trio comico Awed, Dadda e Dose, intitolato «Lasciate ogni esperienza, voi che entrate». Il trio si esibisce all'Auditorium Scavolini di Pesaro, sala per spettacoli in viale dei Partigiani.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 31
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Pesaro",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/auditorium-scavolini",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giuseppe-giacobazzi-osteria-giacobazzi-pesaro",
+    "titolo": "Giuseppe Giacobazzi – Osteria Giacobazzi",
+    "categoria": "teatro",
+    "inizio": "2027-03-06T20:30",
+    "fine": null,
+    "luogo": "Auditorium Scavolini",
+    "indirizzo": "viale dei Partigiani",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Giuseppe Giacobazzi insieme ad Andrea Vasumi, intitolato «Osteria Giacobazzi», in programma all'Auditorium Scavolini di Pesaro. Si tratta di un'esibizione di stand-up comedy presso la sala di viale dei Partigiani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Pesaro",
+        "tipo": "aggregatore",
+        "url": "https://eventiok.it/luoghi/auditorium-scavolini",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tutto-il-capodanno-minuto-per-minuto-catanzaro",
+    "titolo": "Tutto il Capodanno Minuto per Minuto",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "Piazza Basilica Immacolata",
+    "indirizzo": "Catanzaro",
+    "cap": null,
+    "comune": "079023",
+    "frazione": null,
+    "lat": 38.89001,
+    "lon": 16.60246,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione del Capodanno 2027 in Piazza Basilica Immacolata. Per la notte è in vigore un'ordinanza comunale che vieta la somministrazione e il trasporto di bevande in contenitori di vetro o metallo nel centro storico. Sono attivi parcheggi e navette (Musofalo, Area Normanni, Bellavista, Funicolare Valle) con servizio fino alle 05:00 del 1° gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Catanzaro",
+        "tipo": "aggregatore",
+        "url": "https://www.infooggi.it/articolo/capodanno-2027-a-catanzaro-tra-divieti-in-centro-e-navette-per-il-concerto/159855",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pupo-pistoia",
+    "titolo": "Pupo",
+    "categoria": "teatro",
+    "inizio": "2027-01-16",
+    "fine": null,
+    "luogo": "Teatro Verdi",
+    "indirizzo": "Pistoia",
+    "cap": null,
+    "comune": "047014",
+    "frazione": null,
+    "lat": 43.97694,
+    "lon": 10.91555,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale-musicale che ripercorre i successi leggendari dell'artista Pupo, raccontando la sua storia di vita e musica. Lo show è in programma al Teatro Verdi di Pistoia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Pistoia",
+        "tipo": "aggregatore",
+        "url": "https://eventi-italiani.it/eventi/teatro/pupo-teatro-pistoia-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "back-to-hawkins-lecce",
+    "titolo": "Back to Hawkins",
+    "categoria": "teatro",
+    "inizio": "2027-01-22T20:30",
+    "fine": null,
+    "luogo": "Teatro Apollo",
+    "indirizzo": "Via Salvatore Trinchese, 13/A",
+    "cap": null,
+    "comune": "075035",
+    "frazione": null,
+    "lat": 40.40294,
+    "lon": 18.17419,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale musicale \"Back to Hawkins\" in programma al Teatro Apollo di Lecce. Ingresso a pagamento con biglietti da 27,50 a 44 euro, acquistabili tramite TicketOne.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 27.5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Lecce",
+        "tipo": "aggregatore",
+        "url": "https://www.saimicadove.it/puglia/lecce/lecce/teatro/back-to-hawkins-lecce",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-racconti-del-merlo-lecce",
+    "titolo": "I Racconti del Merlo",
+    "categoria": "teatro",
+    "inizio": "2027-01-02T18:30",
+    "fine": null,
+    "luogo": "Manifatture Knos - Sala Piccola",
+    "indirizzo": "Lecce",
+    "cap": null,
+    "comune": "075035",
+    "frazione": null,
+    "lat": 40.40294,
+    "lon": 18.17419,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo \"I Racconti del Merlo\" in programma alla Manifatture Knos - Sala Piccola di Lecce. Ulteriori informazioni su orari e biglietti disponibili tramite la piattaforma Oazis.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Lecce",
+        "tipo": "aggregatore",
+        "url": "https://oazis.app/it/evento/i-racconti-del-merlo-lecce",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "solonauta-lecce",
+    "titolo": "Solonauta",
+    "categoria": "teatro",
+    "inizio": "2027-01-03T16:30",
+    "fine": null,
+    "luogo": "Bastioni Mura Urbiche",
+    "indirizzo": "Lecce",
+    "cap": null,
+    "comune": "075035",
+    "frazione": null,
+    "lat": 40.40294,
+    "lon": 18.17419,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento \"Solonauta\" in programma ai Bastioni Mura Urbiche di Lecce. Ulteriori informazioni su orari e biglietti disponibili tramite la piattaforma Oazis.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Lecce",
+        "tipo": "aggregatore",
+        "url": "https://oazis.app/it/evento/solonauta-lecce",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-bottega-della-befana-torre-del-greco",
+    "titolo": "La bottega della Befana",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T10:00",
+    "fine": "2027-01-05T13:30",
+    "luogo": "Villa Macrina",
+    "indirizzo": "Torre del Greco",
+    "cap": null,
+    "comune": "063084",
+    "frazione": null,
+    "lat": 40.78732,
+    "lon": 14.40326,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento in occasione dell'Epifania con la Bottega della Befana, un evento aperto al pubblico che si svolge al mattino nella Villa Macrina. Fa parte del calendario natalizio cittadino che si conclude la prima settimana di gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Torre del Greco",
+        "tipo": "aggregatore",
+        "url": "https://www.vesuviolive.it/brand/549109-natale-a-torre-del-greco-la-citta-si-accende-concerti-spettacoli-e-grandi-appuntamenti-fino-al-6-gennaio",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-presepiale-torre-del-greco",
+    "titolo": "Mostra presepiale",
+    "categoria": "mostra",
+    "inizio": "2026-12-24",
+    "fine": "2027-01-24",
+    "luogo": "Cappella delle confessioni della Parrocchia Santa Maria del Buon Consiglio",
+    "indirizzo": "Torre del Greco",
+    "cap": null,
+    "comune": "063084",
+    "frazione": null,
+    "lat": 40.78732,
+    "lon": 14.40326,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra presepiale curata dall'Associazione Italiana Amici del Presepe – sede Antonio D'Auria, inaugurata il 24 dicembre nella cappella delle confessioni della parrocchia Santa Maria del Buon Consiglio. L'esposizione resta aperta al pubblico nelle fasce orarie 10-12 e 17-19 fino al 24 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Italiana Amici del Presepe – sede Antonio D'Auria",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Torre del Greco",
+        "tipo": "aggregatore",
+        "url": "https://www.volwer.it/natale-torre-del-greco-eventi-mostre",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "locomotive-piccoli-convogli-e-vagoncini-secondo-turno-como",
+    "titolo": "Locomotive, piccoli convogli e vagoncini - secondo turno",
+    "categoria": "mostra",
+    "inizio": "2027-01-02T17:00",
+    "fine": null,
+    "luogo": "Chiesa di San Pietro in Atrio",
+    "indirizzo": "Via Odescalchi 16, 22100 Como",
+    "cap": null,
+    "comune": "013075",
+    "frazione": null,
+    "lat": 45.80459,
+    "lon": 9.08099,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di modellismo ferroviario con locomotive, piccoli convogli e vagoncini esposti in uno spazio coperto del centro città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Como",
+        "tipo": "aggregatore",
+        "url": "https://lombardia.piazzainfesta.it/como/locomotive-small-trains-and-wagons-second-round-229263",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "candlelight-disney-journeys-como",
+    "titolo": "Candlelight: Disney Journeys",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T18:00",
+    "fine": null,
+    "luogo": "Sala Bianca del Teatro Sociale",
+    "indirizzo": "Via Vincenzo Bellini 1, Como",
+    "cap": null,
+    "comune": "013075",
+    "frazione": null,
+    "lat": 45.80459,
+    "lon": 9.08099,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto con esecuzioni dal vivo delle colonne sonore Disney in un ambiente illuminato a candele, con il pubblico disposto attorno agli strumenti. Rientra nel circuito Candlelight che propone concerti di musica da film in sale storiche italiane.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 36
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Como",
+        "tipo": "aggregatore",
+        "url": "https://lombardia.piazzainfesta.it/como/candlelight-disney-journeys-190897",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "candlelight-disney-journeys-como-21-02",
+    "titolo": "Candlelight: Disney Journeys",
+    "categoria": "concerto",
+    "inizio": "2027-02-21",
+    "fine": null,
+    "luogo": "Sala Bianca del Teatro Sociale",
+    "indirizzo": "Via Vincenzo Bellini 1, Como",
+    "cap": null,
+    "comune": "013075",
+    "frazione": null,
+    "lat": 45.80459,
+    "lon": 9.08099,
+    "coordinateApprossimate": true,
+    "descrizione": "Seconda data del concerto con colonne sonore Disney eseguite dal vivo in sala illuminata a candele. Il pubblico è disposto attorno agli strumenti in un ambiente storico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Como",
+        "tipo": "aggregatore",
+        "url": "https://lombardia.piazzainfesta.it/como/candlelight-disney-journeys-190897",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "english-stand-up-comedy-con-delia-como",
+    "titolo": "English Stand Up Comedy con Delia",
+    "categoria": "teatro",
+    "inizio": "2027-01-15T21:00",
+    "fine": null,
+    "luogo": "Ostello Bello Como",
+    "indirizzo": "Viale Fratelli Rosselli 9, 22100 Como",
+    "cap": null,
+    "comune": "013075",
+    "frazione": null,
+    "lat": 45.80459,
+    "lon": 9.08099,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di stand-up comedy in inglese a cura di Delia, presentato come primo evento del 2027 dal circuito Yellow Di Comedy Club. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Yellow Di Comedy Club",
+    "fonti": [
+      {
+        "nome": "Ricerca web: Como",
+        "tipo": "aggregatore",
+        "url": "https://lombardia.piazzainfesta.it/como/english-stand-up-comedy-con-delia-223857",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
