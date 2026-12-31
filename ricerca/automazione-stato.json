@@ -2,7 +2,7 @@
  "_nota": "Generato da scripts/estrai-eventi-ia.mjs: ultimo giro per ogni fonte.",
  "fonti": {
   "https://www.comune.peschieraborromeo.mi.it/it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 7,
    "esito": "invariata",
    "falliti": 0,
@@ -10,15 +10,15 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.piacenza.it/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 2,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 10,
+   "esito": "ok: 11 proposti, 10 superano il controllo",
    "falliti": 0,
-   "hash": "c97aad52b87e67af",
-   "letta": "2026-12-31"
+   "hash": "b87f0120753490fb",
+   "letta": "2027-01-01"
   },
   "https://visitpiacenza.it/events/natale-a-piacenza/": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 2,
    "esito": "invariata",
    "falliti": 0,
@@ -32,23 +32,23 @@
    "falliti": 6
   },
   "https://www.culturabologna.it/agenda": {
-   "ultima": "2026-12-31",
-   "eventi": 10,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 15,
+   "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0,
-   "hash": "9f391b74b8848978",
-   "letta": "2026-12-31"
+   "hash": "88634be183545371",
+   "letta": "2027-01-01"
   },
   "https://www.comune.pianodisorrento.na.it/": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 2,
-   "esito": "invariata",
+   "esito": "ok: 2 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "14079cf0d417a0a0",
-   "letta": "2026-12-31"
+   "hash": "1a9e9522e3d112c3",
+   "letta": "2027-01-01"
   },
   "https://teatrostabile.umbria.it/calendario": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 14,
    "esito": "invariata",
    "falliti": 0,
@@ -62,7 +62,7 @@
    "falliti": 6
   },
   "https://www.teatrotrianon.org/programmazione": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 13,
    "esito": "invariata",
    "falliti": 0,
@@ -88,7 +88,7 @@
    "falliti": 6
   },
   "https://www.teatrosancarlo.it/spettacoli": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -102,12 +102,12 @@
    "falliti": 6
   },
   "https://www.comune.monza.it/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 0,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 9,
+   "esito": "ok: 14 proposti, 9 superano il controllo",
    "falliti": 0,
-   "hash": "e4f618b93397a6c5",
-   "letta": "2026-12-31"
+   "hash": "6778cb07886f52bb",
+   "letta": "2027-01-01"
   },
   "https://www.teatrodiroma.net/spettacoli": {
    "ultima": "2026-12-22",
@@ -116,12 +116,12 @@
    "falliti": 6
   },
   "https://teatripiacenza.it/calendario/": {
-   "ultima": "2026-12-31",
-   "eventi": 1,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 10,
+   "esito": "ok: 12 proposti, 10 superano il controllo",
    "falliti": 0,
-   "hash": "7c581d2d3c7d6014",
-   "letta": "2026-12-31"
+   "hash": "5e79925b5fea15e9",
+   "letta": "2027-01-01"
   },
   "https://www.museodelnovecento.org/it/eventi": {
    "ultima": "2026-12-22",
@@ -130,7 +130,7 @@
    "falliti": 6
   },
   "https://acqualagna.com/programma": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -144,7 +144,7 @@
    "falliti": 6
   },
   "https://teatrogrande.it/it/calendario": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 23,
    "esito": "invariata",
    "falliti": 0,
@@ -152,12 +152,12 @@
    "letta": "2026-12-29"
   },
   "https://www.cuneocultura.it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 5,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 4,
+   "esito": "ok: 4 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "0d7d6b9a7cbcce88",
-   "letta": "2026-12-31"
+   "hash": "6376f576d389a6e4",
+   "letta": "2027-01-01"
   },
   "https://www.in-lombardia.it/evento": {
    "ultima": "2026-12-22",
@@ -166,15 +166,15 @@
    "falliti": 6
   },
   "https://www.comune.montecchio-maggiore.vi.it/it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 2,
-   "esito": "invariata",
+   "esito": "ok: 6 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "8e14e15dfff0707b",
-   "letta": "2026-12-29"
+   "hash": "4469efffdd79ae8d",
+   "letta": "2027-01-01"
   },
   "https://www.fierasanmartinochieri.it/programma": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 12,
    "esito": "invariata",
    "falliti": 0,
@@ -182,7 +182,7 @@
    "letta": "2026-12-29"
   },
   "https://romajazzfestival.it/programma": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -190,12 +190,12 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.noviligure.al.it/it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 1,
-   "esito": "invariata",
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "9d304439ba12af30",
-   "letta": "2026-12-30"
+   "hash": "2caa863b807beb2d",
+   "letta": "2027-01-01"
   },
   "https://eliseoteatro.it/spettacoli": {
    "ultima": "2026-12-22",
@@ -204,7 +204,7 @@
    "falliti": 6
   },
   "https://teatromanzoniroma.it/programma": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -212,31 +212,31 @@
    "letta": "2026-12-30"
   },
   "https://www.teatropetrolini.it/spettacoli": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 17 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "48f0d3adb181707b",
-   "letta": "2026-12-30"
+   "hash": "9223736ebbc08139",
+   "letta": "2027-01-01"
   },
   "https://www.fondazionepetruzzelli.it/category/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 2,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 0,
+   "esito": "ok: 5 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "6ca755ae926eed5e",
-   "letta": "2026-12-30"
+   "hash": "3238b0548b2969ab",
+   "letta": "2027-01-01"
   },
   "https://www.comune.giussano.mb.it/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 13,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 8,
+   "esito": "ok: 12 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "4b09d5428d4970d4",
-   "letta": "2026-12-29"
+   "hash": "25ae62da0743608e",
+   "letta": "2027-01-01"
   },
   "https://romaeuropa.net/programma": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -250,7 +250,7 @@
    "falliti": 6
   },
   "https://www.teatrolafenice.it/en/whats-on": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -258,7 +258,7 @@
    "letta": "2026-12-29"
   },
   "https://comune.gorgonzola.mi.it/vivere-il-comune/evento": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 1,
    "esito": "invariata",
    "falliti": 0,
@@ -272,15 +272,15 @@
    "falliti": 6
   },
   "https://www.auditorium.com/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 7,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
    "falliti": 0,
-   "hash": "92f4a51847688491",
-   "letta": "2026-12-31"
+   "hash": "531cf292cbffe1ad",
+   "letta": "2027-01-01"
   },
   "https://www.comune.chiavari.ge.it/it/events": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 1,
    "esito": "invariata",
    "falliti": 0,
@@ -288,15 +288,15 @@
    "letta": "2026-12-31"
   },
   "https://novara.circololettori.it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 9,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 12,
+   "esito": "ok: 12 proposti, 12 superano il controllo",
    "falliti": 0,
-   "hash": "bd7e6b73dd4dd95b",
-   "letta": "2026-12-29"
+   "hash": "e9334cf02f32ca17",
+   "letta": "2027-01-01"
   },
   "https://www.turismo.comunecervia.it/it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 10,
    "esito": "invariata",
    "falliti": 0,
@@ -304,12 +304,12 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.martinengo.bg.it/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 4,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "91788bca5270712c",
-   "letta": "2026-12-29"
+   "hash": "b401550c322feefb",
+   "letta": "2027-01-01"
   },
   "https://www.comune.atripalda.av.it/it/eventi": {
    "ultima": "2026-12-22",
@@ -318,7 +318,7 @@
    "falliti": 6
   },
   "https://comune.cesate.mi.it/vivere-il-comune/evento": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -326,7 +326,7 @@
    "letta": "2026-12-31"
   },
   "https://www.auditoriumalbignasego.it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -334,15 +334,15 @@
    "letta": "2026-12-29"
   },
   "https://www.liricocagliari.it/evento": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "03775865dc7a89ba",
-   "letta": "2026-12-29"
+   "hash": "0eec23fcb29abdc7",
+   "letta": "2027-01-01"
   },
   "https://www.teatroguglielmi.it/spettacoli": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 15,
    "esito": "invariata",
    "falliti": 0,
@@ -350,7 +350,7 @@
    "letta": "2026-12-29"
   },
   "https://www.reggioemiliawelcome.it/it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -370,12 +370,12 @@
    "falliti": 6
   },
   "https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 4 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "562c0866a07fae3a",
-   "letta": "2026-12-31"
+   "hash": "182560d00e667f5c",
+   "letta": "2027-01-01"
   },
   "https://www.comune.capannori.lu.it/vivere-il-comune/eventi": {
    "ultima": "2026-12-31",
@@ -384,12 +384,12 @@
    "falliti": 3
   },
   "https://www.comune.ancona.it/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 9,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 8,
+   "esito": "ok: 10 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "2a205f880b15114d",
-   "letta": "2026-12-31"
+   "hash": "52c6b8b367af100f",
+   "letta": "2027-01-01"
   },
   "https://eventi.sondrioevalmalenco.it/evento": {
    "ultima": "2026-12-22",
@@ -404,15 +404,15 @@
    "falliti": 6
   },
   "https://www.comune.cento.fe.it/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 10,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 8,
+   "esito": "ok: 9 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "a20f566ab4178a03",
-   "letta": "2026-12-31"
+   "hash": "d5c03bd124a97457",
+   "letta": "2027-01-01"
   },
   "https://www.prolococolleferro.it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -420,7 +420,7 @@
    "letta": "2026-12-30"
   },
   "https://www.teatrosociale.it/spettacoli": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 1,
    "esito": "invariata",
    "falliti": 0,
@@ -428,7 +428,7 @@
    "letta": "2026-12-30"
   },
   "https://turismo.comune.terni.it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 6,
    "esito": "invariata",
    "falliti": 0,
@@ -436,12 +436,12 @@
    "letta": "2026-12-31"
   },
   "https://www.comune.melzo.mi.it/it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 3,
-   "esito": "invariata",
+   "esito": "ok: 3 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "cf5e4876d89dd2a7",
-   "letta": "2026-12-29"
+   "hash": "722de8b48cf92b29",
+   "letta": "2027-01-01"
   },
   "https://www.turismofvg.it/it/mare/eventi": {
    "ultima": "2026-12-25",
@@ -450,7 +450,7 @@
    "falliti": 4
   },
   "https://www.goldoniteatro.it/spettacoli": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 4,
    "esito": "invariata",
    "falliti": 0,
@@ -458,7 +458,7 @@
    "letta": "2026-12-31"
   },
   "https://visitcittasantangelo.it/evento": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 6,
    "esito": "invariata",
    "falliti": 0,
@@ -472,20 +472,20 @@
    "falliti": 6
   },
   "https://www.bruneck.com/it/scoprire/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 1,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 4,
+   "esito": "ok: 5 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "c63bf17360a143c2",
-   "letta": "2026-12-31"
+   "hash": "5b9687f1e72461d9",
+   "letta": "2027-01-01"
   },
   "https://www.visitpistoia.eu/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 6,
-   "esito": "ok: 9 proposti, 6 superano il controllo",
+   "ultima": "2027-01-01",
+   "eventi": 15,
+   "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0,
-   "hash": "5f9cf9280c74e3d6",
-   "letta": "2026-12-31"
+   "hash": "611d9f4386f6c86d",
+   "letta": "2027-01-01"
   },
   "https://www.comune.badiapolesine.ro.it/eventi": {
    "ultima": "2026-12-21",
@@ -494,15 +494,15 @@
    "falliti": 4
   },
   "https://www.comune.albino.bg.it/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 6,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "3adc1b8f7c0d0889",
-   "letta": "2026-12-30"
+   "hash": "d49f86b6ca413479",
+   "letta": "2027-01-01"
   },
   "https://www.comune.asola.mn.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 2,
    "esito": "invariata",
    "falliti": 0,
@@ -516,31 +516,31 @@
    "falliti": 6
   },
   "https://www.comune.erba.co.it/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 6,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
    "falliti": 0,
-   "hash": "4f5b7ac57bf5aac0",
-   "letta": "2026-12-29"
+   "hash": "b3955624d5d4d8ef",
+   "letta": "2027-01-01"
   },
   "https://www.comune.gerenzano.va.it/it/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 1,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "daaa6b3b736556ba",
-   "letta": "2026-12-29"
+   "hash": "5d55fb6540718fe7",
+   "letta": "2027-01-01"
   },
   "https://www.comune.calenzano.fi.it/it/events": {
-   "ultima": "2026-12-31",
-   "eventi": 3,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 0,
+   "esito": "ok: 13 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "fe48a6ea29b76de1",
-   "letta": "2026-12-31"
+   "hash": "0633f195ea30e7f2",
+   "letta": "2027-01-01"
   },
   "https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -548,44 +548,44 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.marsala.tp.it/it/events": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "8b8a414c6fccfb61",
-   "letta": "2026-12-31"
+   "hash": "ddcc9bb1c9362e55",
+   "letta": "2027-01-01"
   },
   "https://www.comune.pesaro.pu.it/novita-in-comune/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 7,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 9,
+   "esito": "ok: 17 proposti, 9 superano il controllo",
    "falliti": 0,
-   "hash": "0a26b44ba92305c6",
-   "letta": "2026-12-31"
+   "hash": "80564bfabdc39295",
+   "letta": "2027-01-01"
   },
   "https://www.comune.cassanodadda.mi.it/it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 1,
-   "esito": "invariata",
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "4dab3e33a2c594f2",
-   "letta": "2026-12-29"
+   "hash": "0eccb18b9c4d9811",
+   "letta": "2027-01-01"
   },
   "https://saisonculturellevda.it/spettacoli": {
-   "ultima": "2026-12-31",
-   "eventi": 0,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 2,
+   "esito": "ok: 4 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "d7fb8147fa9bb719",
-   "letta": "2026-12-31"
+   "hash": "fa714b012872be88",
+   "letta": "2027-01-01"
   },
   "https://www.teatroalfieriasti.it/events": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 5 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "0346baefaebd7a95",
-   "letta": "2026-12-29"
+   "hash": "0f790e57c0c53bf1",
+   "letta": "2027-01-01"
   },
   "https://www.abruzzoturismo.it/it/eventi": {
    "ultima": "2026-12-22",
@@ -594,7 +594,7 @@
    "falliti": 6
   },
   "https://www.visitbertinoro.it/it/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -602,7 +602,7 @@
    "letta": "2026-12-31"
   },
   "https://www.comune.adro.bs.it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -624,7 +624,7 @@
    "falliti": 6
   },
   "https://teatrobiondo.it/calendario": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 8,
    "esito": "invariata",
    "falliti": 0,
@@ -632,12 +632,12 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.bernareggio.mb.it/it/events": {
-   "ultima": "2026-12-31",
-   "eventi": 4,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "4c85dbb374613867",
-   "letta": "2026-12-29"
+   "hash": "e60a9ba2dcac4608",
+   "letta": "2027-01-01"
   },
   "https://www.comune.chieri.to.it/it/eventi": {
    "ultima": "2026-12-31",
