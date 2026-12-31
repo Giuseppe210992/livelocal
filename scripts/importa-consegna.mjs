@@ -196,6 +196,9 @@ lettura: for (const c of lette) {
     const m = c.descrizione.toLowerCase().match(new RegExp(`\\b(domenica|luned[iì]|marted[iì]|mercoled[iì]|gioved[iì]|venerd[iì]|sabato) (\\d{1,2})[°º]? (${['gennaio', 'febbraio', 'marzo', 'aprile', 'maggio', 'giugno', 'luglio', 'agosto', 'settembre', 'ottobre', 'novembre', 'dicembre'][Number(inizio.slice(5, 7)) - 1]})`));
     if (m && Number(m[2]) === Number(inizio.slice(8, 10)) && ['dom', 'lun', 'mar', 'mer', 'gio', 'ven', 'sab'][new Date(inizio.slice(0, 10) + 'T12:00:00Z').getUTCDay()] !== m[1].slice(0, 3)) err.push('il giorno della settimana nella descrizione non coincide con la data');
   }
+  // Agenda Sabauda pubblica ogni evento anche in francese: la versione francese faceva un doppione che il confronto dei titoli non vede.
+  if (/agendasabauda\.eu\/(vallee-d-aoste|evenement)\//i.test(url)) err.push('versione francese di una scheda già letta in italiano');
+  if (/^(parcheggi|sosta gratuita|divieto di)/i.test(c.titolo)) err.push('non è un evento (viabilità o sosta)');
   if (profiloPersonale(url)) err.push('la fonte è il profilo Facebook di una persona');
   if (/^(piazza|teatro|chiesa|biblioteca|centro|sede|palestra|sala|parco|via)$/i.test(c.luogo.trim()) && (abitanti[comune?.codiceIstat] ?? 0) > 10000) err.push('luogo troppo generico per una città');
   if (escluse.has(url.replace(/\/$/, ''))) err.push('pagina esclusa (ricerca/pagine-escluse.json)');
