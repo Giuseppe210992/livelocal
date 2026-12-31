@@ -1614,9 +1614,9 @@
    "letta": "2026-12-31"
   },
   "https://www.visittuscany.com/en/events": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "2464b601bbdacac2",
    "letta": "2026-12-30"
@@ -1646,7 +1646,7 @@
    "letta": "2026-12-31"
   },
   "https://t.me/s/comunediminturnocomunicazioni": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -1708,12 +1708,12 @@
    "letta": "2026-12-31"
   },
   "https://www.latinatoday.it/eventi/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "453219334f5ff4bd",
-   "letta": "2026-12-30"
+   "hash": "22c79956245f6c4d",
+   "letta": "2026-12-31"
   },
   "https://www.ilsole24ore.com/art/l-agenda-lunedi-16-novembre-AJWUmIGC": {
    "ultima": "2026-12-30",
@@ -2194,20 +2194,20 @@
    "letta": "2026-12-30"
   },
   "https://www.milanotoday.it/eventi/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "9ce6c8e2e5e7e289",
-   "letta": "2026-12-30"
+   "hash": "a03583378bfc0bb4",
+   "letta": "2026-12-31"
   },
   "https://www.napolitoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 12,
-   "esito": "ok: 14 proposti, 12 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
    "falliti": 0,
-   "hash": "8f677b7f65086389",
-   "letta": "2026-12-30"
+   "hash": "7fb96ef567f3eb9d",
+   "letta": "2026-12-31"
   },
   "https://indicatoreweb.it/category/eventi/": {
    "ultima": "2026-12-30",
@@ -2290,20 +2290,20 @@
    "letta": "2026-12-31"
   },
   "https://reggiadicaserta.cultura.gov.it/iniziative/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "4f43a234b48e36c4",
    "letta": "2026-12-30"
   },
   "https://www.salernotoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 12 proposti, 4 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "3c3506a6f34a51b2",
-   "letta": "2026-12-30"
+   "hash": "4ba8cb3556b4db7d",
+   "letta": "2026-12-31"
   },
   "https://www.casertanews.it/eventi/": {
    "ultima": "2026-12-29",
@@ -2312,36 +2312,36 @@
    "falliti": 4
   },
   "https://www.romatoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0,
-   "hash": "701d9f24ca269a6d",
-   "letta": "2026-12-30"
-  },
-  "https://www.torinotoday.it/eventi/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 15,
    "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0,
-   "hash": "7d7fda5010e3b217",
-   "letta": "2026-12-30"
+   "hash": "e67820afe79d62ee",
+   "letta": "2026-12-31"
   },
-  "https://www.bolognatoday.it/eventi/": {
-   "ultima": "2026-12-30",
+  "https://www.torinotoday.it/eventi/": {
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "aa1f3a03ab373a85",
-   "letta": "2026-12-30"
+   "hash": "141ac46536f22054",
+   "letta": "2026-12-31"
+  },
+  "https://www.bolognatoday.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 14,
+   "esito": "ok: 14 proposti, 14 superano il controllo",
+   "falliti": 0,
+   "hash": "5c0fa458735d8cfb",
+   "letta": "2026-12-31"
   },
   "https://www.firenzetoday.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 7 proposti, 5 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "611f687448173315",
-   "letta": "2026-12-30"
+   "hash": "4dece156e699a967",
+   "letta": "2026-12-31"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/natale-a-cassino-gli-eventi-da-non-perdere-fino-al-21-dicembre-108798-1-e950e9df8be1ae8639aaa66fee4d3c0a": {
    "ultima": "2026-12-06",
@@ -2350,81 +2350,81 @@
    "falliti": 0
   },
   "https://visitciociaria.com/eventi/natale-di-luce-in-abbazia-a-montecassino-dal-29-novembre-al-6-gennaio": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "65218836a2da2670",
    "letta": "2026-12-30"
   },
   "https://campania.piazzainfesta.it/en/telese-terme": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "b025908ccd83e2f1",
    "letta": "2026-12-30"
   },
   "https://tuttocassino.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 7 proposti, 5 superano il controllo",
+   "ultima": "2026-12-31",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "ae155dde26d5007d",
-   "letta": "2026-12-30"
+   "hash": "c9855fd11bdb485a",
+   "letta": "2026-12-31"
   },
   "https://festivalinitalia.it/festival/magico-natale-telese-terme": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 6,
-   "esito": "ok: 10 proposti, 6 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "b0c1dcb581505d3e",
    "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "1de064c859f8fa73",
    "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/natale-di-luce-a-montecassino-l-abbazia-si-accende-di-magia-tra-luminarie-musica-e-tradizioni-133388-1-49b7640b944b17b0967637a8d953c43d": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "be8d860ac95e6f42",
    "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/il-natale-a-cassino-e-magia-il-29-novembre-l-accensione-delle-luminarie-e-dell-albero-133792-1-711d3d837bed39ce8f01fdedb09c3230": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "47564411844667f8",
    "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/la-musica-abita-qui-a-cassino-tre-appuntamenti-imperdibili-tra-concerti-magia-del-natale-e-133718-1-946e76864e1dcc6368fd2d3f1bb7f181": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 1,
-   "esito": "ok: 3 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "5836d30dbd672f75",
    "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/io-frate-francesco-a-cassino-un-viaggio-straordinario-tra-fede-storia-e-spiritualita-a-800-133724-1-d06f9f81e9a743fd8c03a59c43490fc7": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "8c6c1466d353d257",
    "letta": "2026-12-30"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/l-arte-della-bella-scrittura-rivive-a-montecassino-tre-giorni-alla-scoperta-della-magia-della-133396-1-fb8e97d5c7061f968defe338c1b432f9": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "9ae2bb55ba7b8fd1",
    "letta": "2026-12-30"
@@ -2950,236 +2950,304 @@
    "falliti": 0
   },
   "https://www.viviminturnoscauri.it/eventi_vms/la-magia-del-natale-la-gioia-di-stare-insieme/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "9bd1517096020319",
    "letta": "2026-12-30"
   },
   "https://www.viviminturnoscauri.it/eventi/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "c6a26f72e81be0d3",
    "letta": "2026-12-30"
   },
   "https://www.civediamoincalabria.it/eventi/teatro-cilea-di-reggio-calabria-spettacoli-2027-mese-per-mese": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "56c86f5a0a00ec74",
+   "letta": "2026-12-31"
   },
   "https://www.civediamoincalabria.it/eventi/concerti-in-calabria-2027-il-calendario-mese-per-mese": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "ce736b11f7a53163",
+   "letta": "2026-12-31"
   },
   "https://www.civediamoincalabria.it/it/eventi": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
+   "falliti": 0,
+   "hash": "cf2240fd0256e7dc",
+   "letta": "2026-12-31"
   },
   "https://www.cineteatrodonbosco.com/teatro/sartoria-teatrale/": {
-   "ultima": "2026-12-30",
-   "eventi": 8,
-   "esito": "ok: 9 proposti, 8 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "812356629c787842",
+   "letta": "2026-12-31"
   },
   "https://www.ebas.it/eventi/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://events.materawelcome.it/home": {
-   "ultima": "2026-12-30",
-   "eventi": 2,
-   "esito": "ok: 6 proposti, 2 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.politeamacatanzaro.net/stagione-artistica-2026-2027/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://scopriformia.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://scopriminturno.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 14,
-   "esito": "ok: 15 proposti, 14 superano il controllo",
-   "falliti": 0
-  },
-  "https://scopriterracina.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://scoprigaeta.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 7,
-   "esito": "ok: 10 proposti, 7 superano il controllo",
-   "falliti": 0
-  },
-  "https://ilrossetti.vivaticket.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "esito": "non letta: The operation was aborted due to timeout",
    "falliti": 1
   },
-  "https://piemontedalvivo.it/cartellone/?season=Vercelli&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatroallevigne.com/spettacoli/stagione-2026-2027/tutti": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Nizza%20Monferrato&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Asti&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://scoprisperlonga.it/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Canelli&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 3 proposti, 1 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Crescentino&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Novara&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Fontanetto%20Po&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Oleggio&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Villadossola&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Ovada&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Alessandria&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Casale%20Monferrato&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Ceva&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Mondov%C3%AC&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Varallo&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 7 proposti, 5 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Novi%20Ligure&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Saluzzo&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Cuneo&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 12,
-   "esito": "ok: 15 proposti, 12 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Savigliano&type=stagione": {
-   "ultima": "2026-12-30",
+  "https://events.materawelcome.it/home": {
+   "ultima": "2026-12-31",
    "eventi": 1,
    "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "b90e1f850476aa20",
+   "letta": "2026-12-31"
   },
-  "https://piemontedalvivo.it/cartellone/?season=Valenza&type=stagione": {
-   "ultima": "2026-12-30",
+  "https://www.politeamacatanzaro.net/stagione-artistica-2026-2027/": {
+   "ultima": "2026-12-31",
+   "eventi": 4,
+   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "falliti": 0,
+   "hash": "330b2defda6703a6",
+   "letta": "2026-12-31"
+  },
+  "https://scopriformia.it/eventi/": {
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "6cf8548c88dc528f",
+   "letta": "2026-12-31"
   },
-  "https://piemontedalvivo.it/cartellone/?season=Carignano&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Avigliana&type=stagione": {
-   "ultima": "2026-12-30",
+  "https://scopriminturno.it/eventi/": {
+   "ultima": "2026-12-31",
    "eventi": 5,
    "esito": "ok: 5 proposti, 5 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "17ac22eece2865d2",
+   "letta": "2026-12-31"
+  },
+  "https://scopriterracina.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "aa7f16a0e0a057bb",
+   "letta": "2026-12-31"
+  },
+  "https://scoprigaeta.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "be426ba1555183f8",
+   "letta": "2026-12-31"
+  },
+  "https://ilrossetti.vivaticket.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 2
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Vercelli&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "e284ccf24c4a599b",
+   "letta": "2026-12-31"
+  },
+  "https://www.teatroallevigne.com/spettacoli/stagione-2026-2027/tutti": {
+   "ultima": "2026-12-31",
+   "eventi": 15,
+   "esito": "ok: 15 proposti, 15 superano il controllo",
+   "falliti": 0,
+   "hash": "e5db3b8a99d066e5",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Nizza%20Monferrato&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "falliti": 0,
+   "hash": "cb36f9e379423e3e",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Asti&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 6,
+   "esito": "ok: 7 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "94bdc94dba64ea53",
+   "letta": "2026-12-31"
+  },
+  "https://scoprisperlonga.it/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "c363c80307f32d70",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Canelli&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 3,
+   "esito": "ok: 4 proposti, 3 superano il controllo",
+   "falliti": 0,
+   "hash": "ca9196559066ee42",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Crescentino&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
+   "falliti": 0,
+   "hash": "a8a4cbf5a9ae4d49",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Novara&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 11,
+   "esito": "ok: 12 proposti, 11 superano il controllo",
+   "falliti": 0,
+   "hash": "6337edb784f425a7",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Fontanetto%20Po&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 2,
+   "esito": "ok: 4 proposti, 2 superano il controllo",
+   "falliti": 0,
+   "hash": "7894dab5bcfb63cc",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Oleggio&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "falliti": 0,
+   "hash": "923b7f8055aa988e",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Villadossola&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "3d73fa637193a1fb",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Ovada&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 7,
+   "esito": "ok: 7 proposti, 7 superano il controllo",
+   "falliti": 0,
+   "hash": "56f246e50bb79fbf",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Alessandria&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
+   "falliti": 0,
+   "hash": "8d6c600e6fbc1e67",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Casale%20Monferrato&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "bfad8332e11e0914",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Ceva&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "4731577748d5c306",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Mondov%C3%AC&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 11,
+   "esito": "ok: 11 proposti, 11 superano il controllo",
+   "falliti": 0,
+   "hash": "1d2bc086408706bd",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Varallo&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 2,
+   "esito": "ok: 5 proposti, 2 superano il controllo",
+   "falliti": 0,
+   "hash": "74bf7ca80a04b83e",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Novi%20Ligure&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "0cda877696b428b9",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Saluzzo&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 6,
+   "esito": "ok: 7 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "edb6ec03c7e2d198",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Cuneo&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "00482f54dc49f21f",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Savigliano&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "e1c5efcbaff72c4d",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Valenza&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "7d6eeff6d1e749b7",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Carignano&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "09e96e6088231c89",
+   "letta": "2026-12-31"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Avigliana&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "2b00c7fc89a76894",
+   "letta": "2026-12-31"
   },
   "https://piemontedalvivo.it/cartellone/?season=Chivasso%20&type=stagione": {
    "ultima": "2026-12-30",
@@ -3188,10 +3256,12 @@
    "falliti": 0
   },
   "https://piemontedalvivo.it/cartellone/?season=Tortona&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 14,
-   "esito": "ok: 15 proposti, 14 superano il controllo",
-   "falliti": 0
+   "ultima": "2026-12-31",
+   "eventi": 4,
+   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "falliti": 0,
+   "hash": "f6c5cae9b14c993c",
+   "letta": "2026-12-31"
   },
   "https://piemontedalvivo.it/cartellone/?season=Pinerolo&type=stagione": {
    "ultima": "2026-12-30",
