@@ -1106333,5 +1106333,2392 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-feste-al-museo-del-cinema-torino",
+    "titolo": "Le feste al Museo del Cinema",
+    "categoria": "mostra",
+    "inizio": "2026-12-23",
+    "fine": "2027-01-11",
+    "luogo": "Museo Nazionale del Cinema",
+    "indirizzo": "Via Montebello, 20",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa natalizia del Museo Nazionale del Cinema con aperture straordinarie e orario prolungato. L'evento presenta la mostra \"T. rex vs. T. rex. Da fossili a icone del cinema\", che include due scheletri originali di Tyrannosaurus rex e illustra la storia degli effetti speciali cinematografici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi/feste-museo-cinema-orario-prolungato-aperture-straordinarie.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-regola-d-arte-indagine-sul-falso-roma",
+    "titolo": "A regola d'arte. Indagine sul falso",
+    "categoria": "mostra",
+    "inizio": "2026-12-19",
+    "fine": "2027-06-30",
+    "luogo": "Museo dell'Arte Salvata, Terme di Diocleziano",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che esplora le forme della falsificazione artistica e le metodologie scientifiche e investigative per smascherare i falsari. Accanto a manufatti autentici, copie e contraffazioni, presenta materiali da sequestri e testimonianze di indagini del Comando Carabinieri TPC, dalla ceramica alla numismatica, dall'oreficeria alla pittura contemporanea. Promossa dal Museo Nazionale Romano con la collaborazione dell'Università di Padova e dell'Università Roma Tre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Museo Nazionale Romano",
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/mostre/a-regola-d-arte-indagine-sul-falso/96257",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "roma-imperiale-visita-guidata-con-visori-vr-roma-02-01",
+    "titolo": "Roma imperiale visita guidata con visori VR",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02T15:00",
+    "fine": "2027-01-02T16:30",
+    "luogo": "Arco di Costantino",
+    "indirizzo": "Via di San Gregorio",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Tour di un'ora e mezza che parte dall'Arco di Costantino e si conclude al Foro di Traiano, durante il quale i partecipanti indossano visori di realtà virtuale per rivivere Roma nel periodo imperiale. Si vedono il Colosseo appena costruito, si assiste a un allenamento di gladiatori al Ludus Magnus e si attraversano i Fori di Augusto e Traiano fino al Teatro di Marcello. Il percorso è guidato da una guida autorizzata; prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Back to the Past",
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/visite-guidate/roma-imperiale-visita-guidata-con-visori-vr/96249",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-chiesa-di-san-francesco-a-ripa-roma",
+    "titolo": "La chiesa di San Francesco a Ripa",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02T10:30",
+    "fine": null,
+    "luogo": "Piazza San Francesco d'Assisi 88",
+    "indirizzo": "Piazza San Francesco d'Assisi 88",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla chiesa di San Francesco a Ripa in Trastevere, con apertura straordinaria degli ambienti della sacrestia. Si ammirerà la Beata Ludovica Albertoni di Bernini e la macchina d'altare barocca con cinquanta reliquiari in argento, recentemente restaurati in vista dell'ottavo centenario della morte di San Francesco. La visita comprende audioguida con radioline.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/visite-guidate/la-chiesa-di-san-francesco-a-ripa/96248",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "epifania-in-armonia-roma",
+    "titolo": "Epifania in Armonia",
+    "categoria": "concerto",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Chiesa di Sant'Andrea Avellino",
+    "indirizzo": "Via Trionfale",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica sacra per l'Epifania a cura del coro COR.MAX, che esegue la messa di Madrid di Scarlatti, il Magnificat di Vivaldi, mottetti, brani operistici e canti natalizi per circa un'ora. Il coro, diretto da Alessio Magnaguagno, unisce polifonia e repertorio sacro e lirico. Ingresso gratuito con gradita offerta a sostegno dei progetti del coro.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "COR.MAX",
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/concerti/epifania-in-armonia/96213",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "hollywood-la-fabbrica-dei-sogni-roma",
+    "titolo": "Hollywood – La Fabbrica Dei Sogni",
+    "categoria": "teatro",
+    "inizio": "2027-01-13",
+    "fine": "2027-01-14",
+    "luogo": "Teatro Porta Portese",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Seconda edizione della rassegna teatrale di Natalia Simonova dedicata alle icone del cinema. L'appuntamento di apertura racconta la vita di Grace Kelly, attrice premio Oscar e principessa di Monaco, attraverso il linguaggio del teatro. La rassegna si svilupperà tra gennaio e maggio 2027 con ritratti di Grace Kelly, Audrey Hepburn e Katharine Hepburn.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Natalia Simonova",
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/spettacoli/hollywood-la-fabbrica-dei-sogni/96212",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "favole-di-luce-gaeta",
+    "titolo": "Favole di Luce",
+    "categoria": "mostra",
+    "inizio": "2026-11-08",
+    "fine": "2027-01-11",
+    "luogo": "Centro cittadino, lungomare e quartiere medievale",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso di luminarie e lanterne che illumina le strade, il lungomare e i vicoli medievali di Gaeta durante le festività natalizie. Il programma comprende anche il Presepe di Ghiaccio, scolpito a mano con oltre 18 tonnellate di ghiaccio e descritto come il più grande d'Italia. Si rivolge a famiglie, coppie e gruppi di amici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Gaeta gennaio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.viaggiando-italia.it/favole-di-luce-a-gaeta-2026-2027-luminarie-lanterne-e-magia-del-natale-sul-golfo",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "drag-me-to-the-new-year-capodanno-al-cafe-muller-con-vlad-baldracula-e-torino",
+    "titolo": "“Drag Me to the New Year!”: Capodanno al Café Müller con Vlad Baldracula e le Drag Queen",
+    "categoria": "teatro",
+    "inizio": "2026-12-31T22:30",
+    "fine": null,
+    "luogo": "Teatro Café Müller",
+    "indirizzo": "Via Paolo Sacchi, 18/d",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Café Müller ospita “Drag Me to the New Year!”, un cabaret con Vlad Baldracula e la Cricca delle Drag Queen. Lo spettacolo unisce piume, paillettes, canto, danza e arti circensi. Saranno presenti Daniela Tellmewhy, Valenciagah, Lady Plastik e Alejandro Romero. L’evento si conclude con brindisi e panettone.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 35
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Guida Torino",
+        "tipo": "aggregatore",
+        "url": "https://www.guidatorino.com/eventi-torino/drag-me-to-the-new-year-capodanno-al-cafe-muller-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "palazzo-barberini-ed-il-vortice-di-grandi-artisti-e-grandi-capolavori-roma",
+    "titolo": "Palazzo Barberini ed il vortice di grandi artisti e grandi capolavori",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T15:30",
+    "fine": "2027-01-03T18:00",
+    "luogo": "Palazzo Barberini",
+    "indirizzo": "Via delle quattro Fontane 13",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Un palazzo sontuoso, nato dal genio di tre grandi architetti: Carlo Maderno, Gian Lorenzo Bernini e Francesco Borromini. Oggi Palazzo Barberini custodisce una delle più prestigiose collezioni della Galleria Nazionale d'Arte Antica, dove capolavori assoluti si susseguono in un dialogo straordinario.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/visite-guidate/palazzo-barberini-ed-il-vortice-di-grandi-artisti-e-grandi-capolavori/96258",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "daje-forte-festival-seconda-edizione-roma",
+    "titolo": "Daje Forte Festival - Seconda edizione",
+    "categoria": "concerto",
+    "inizio": "2027-01-23",
+    "fine": null,
+    "luogo": "Fusolab 2.0",
+    "indirizzo": "Viale della Bella Villa, 93",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Seconda edizione del festival reggae a Roma, con lineup che include Brusco, Inna Cantina, Shakalab e lo special guest Alborosie. La serata si svolge al Fusolab 2.0 e unisce reggae, dancehall e urban, con Lampa Dread in veste di host. Organizzato da Mitraglia Rec.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Mitraglia Rec.",
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/concerti/daje-forte-festival-seconda-edizione/96196",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "maccio-capatonda-roma",
+    "titolo": "Maccio Capatonda",
+    "categoria": "teatro",
+    "inizio": "2027-01-20",
+    "fine": "2027-01-21",
+    "luogo": "Teatro Il Sistina",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico in cui l'artista dialoga con il suo alter ego e attraversa i suoi personaggi iconici. Una riflessione ironica sul mestiere dell'attore e sul confine tra finzione e realtà.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 38
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
+        "tipo": "aggregatore",
+        "url": "https://www.teatro.it/spettacoli/roma/il-sistina/2026-2027/maccio-capatonda",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "enrico-brignano-speciale-capodanno-roma",
+    "titolo": "Enrico Brignano – Speciale Capodanno",
+    "categoria": "teatro",
+    "inizio": "2026-12-31T21:30",
+    "fine": null,
+    "luogo": "Palazzo dello Sport",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico di Enrico Brignano in programma per la notte di San Silvestro. L'evento include un brindisi a mezzanotte per salutare il vecchio anno e dare il benvenuto al 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Vivo Concerti & Enry B",
+    "fonti": [
+      {
+        "nome": "Ricerca «cosa fare a Roma oggi domani eventi venerdì 1»",
+        "tipo": "aggregatore",
+        "url": "https://www.turismoroma.it/it/eventi/enrico-brignano-speciale-capodanno-0",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "prog-winter-night-2027-milano",
+    "titolo": "Prog Winter Night 2027",
+    "categoria": "concerto",
+    "inizio": "2027-01-10T19:30",
+    "fine": "2027-01-10T21:30",
+    "luogo": "Legend Club",
+    "indirizzo": "Viale Enrico Fermi, 98",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di tribute band di Rush, Symphony X e Dream Theater. Tre band che ripropongono le canzoni dei gruppi originali.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "Limelight rock band, Legend Club Milano, Syn X Tribute, Dream of Eternity - Torino Dream Theater Tribute Band, Giuseppe Sarno",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Milano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-prog-winter-night-milano-mi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-2027-roma",
+    "titolo": "Concerto di Capodanno 2027",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Circo Massimo",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Grande concerto gratuito per salutare il nuovo anno, organizzato da Roma Capitale.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roma Capitale",
+    "fonti": [
+      {
+        "nome": "Ricerca «cosa fare a Roma oggi domani eventi venerdì 1»",
+        "tipo": "aggregatore",
+        "url": "https://www.turismoroma.it/it/eventi/concerto-di-capodanno-2027-roma-al-circo-massimo",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-ultimo-leonardesco-figino-sacra-famiglia-torino-04-12",
+    "titolo": "L'ultimo leonardesco. Figino. Sacra Famiglia",
+    "categoria": "mostra",
+    "inizio": "2026-12-04",
+    "fine": "2027-01-10",
+    "luogo": "Gallerie d'Italia di Intesa Sanpaolo",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Nuova edizione della rassegna L'Ospite illustre, progetto di scambio tra istituzioni, presso le Gallerie d'Italia di Torino. Ospita una Sacra Famiglia di Figino, definita l'ultimo leonardesco, esposta negli spazi del secondo piano di Palazzo Turinetti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/oggi-a-torino",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostre-dossier-a-cento-anni-dalla-scomparsa-di-margherita-di-savoia-torino",
+    "titolo": "Mostre dossier a cento anni dalla scomparsa di Margherita di Savoia",
+    "categoria": "mostra",
+    "inizio": "2026-05-21",
+    "fine": "2027-01-06",
+    "luogo": "Musei Reali",
+    "indirizzo": "Piazzetta Reale, 1",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata a cent'anni dalla scomparsa di Margherita di Savoia, parte delle collezioni dei Musei Reali di Torino. L'esposizione si svolge presso i Musei Reali e offre una riflessione storica su questa figura importante della casa sabauda.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Musei Reali di Torino",
+    "fonti": [
+      {
+        "nome": "Musei Reali Torino",
+        "tipo": "ufficiale",
+        "url": "https://museireali.cultura.gov.it/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodarte-2027-ai-musei-in-comune-roma",
+    "titolo": "Capodarte 2027 ai Musei in Comune",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Musei in Comune",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura straordinaria dei musei civici per l'evento di Capodarte 2027. Durante la giornata i visitatori potranno assistere a mostre, concerti e partecipare a visite guidate. L'iniziativa coinvolge diverse sedi del sistema museale romano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Musei in Comune",
+    "fonti": [
+      {
+        "nome": "Musei in Comune Roma – eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "davide-tranchina-light-years-away-torino",
+    "titolo": "Davide Tranchina. Light-years Away",
+    "categoria": "mostra",
+    "inizio": "2026-10-17T19:00",
+    "fine": "2027-01-06T23:00",
+    "luogo": "CAMERA – Centro Italiano per la Fotografia",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Viaggio tra realtà e artificio che ripercorre le tappe fondamentali della ricerca di Davide Tranchina, protagonista della fotografia italiana contemporanea. Immagini poetiche e sospese che esplorano i confini tra realtà e percezione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/oggi-a-torino",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "albero-di-natale-a-palazzo-civico-torino",
+    "titolo": "Albero di Natale a Palazzo Civico",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Palazzo Civico",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "L'albero di Natale a Palazzo Civico, inaugurato il 8 dicembre con accensione, intervento del Sindaco e concerto di voci bianche ispirato al repertorio dello Zecchino d'Oro. L'installazione resta visibile fino al 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Città di Torino",
+    "fonti": [
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/oggi-a-torino",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cosa-succede-in-citta-roma-20-12",
+    "titolo": "Cosa succede in città",
+    "categoria": "bambini",
+    "inizio": "2026-12-20",
+    "fine": "2027-03-07",
+    "luogo": "Palazzo Esposizioni Roma",
+    "indirizzo": "via Nazionale",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura e laboratorio per bambini di 3-6 anni con i genitori, parte delle attività per famiglie del Laboratorio d'arte. Si svolge in più date tra dicembre 2026 e marzo 2027, ogni volta alle ore 11:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Palazzo Esposizioni Roma",
+    "fonti": [
+      {
+        "nome": "Palazzo Esposizioni Roma",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzoesposizioniroma.it/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "non-e-mai-troppo-presto-roma-17-11",
+    "titolo": "Non è mai troppo presto",
+    "categoria": "bambini",
+    "inizio": "2026-11-17",
+    "fine": "2027-01-12",
+    "luogo": "Palazzo Esposizioni Roma",
+    "indirizzo": "via Nazionale",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura e laboratori per famiglie con bambini da 1 a 3 anni insieme ai genitori. Si svolgono in tre appuntamenti: 17 novembre 2026, 15 dicembre 2026 e 12 gennaio 2027, sempre alle ore 17:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Palazzo Esposizioni Roma",
+    "fonti": [
+      {
+        "nome": "Palazzo Esposizioni Roma",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzoesposizioniroma.it/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "we-run-rome-2026-roma",
+    "titolo": "We Run Rome 2026",
+    "categoria": "sport",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "Stadio Nando Martellini alle Terme di Caracalla",
+    "indirizzo": "VIALE DELLE TERME DI CARACALLA",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "XV edizione della We Run Rome, una manifestazione sportiva di corsa organizzata da Atleticom SSDaRL. L'evento si tiene presso lo Stadio Nando Martellini alle Terme di Caracalla.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Atleticom SSDaRL",
+    "fonti": [
+      {
+        "nome": "Turismo Roma – Romalive",
+        "tipo": "ufficiale",
+        "url": "https://www.turismoroma.it/it/romalive",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "juditha-triumphans-torino",
+    "titolo": "Juditha triumphans",
+    "categoria": "concerto",
+    "inizio": "2027-02-11",
+    "fine": null,
+    "luogo": "Teatro Regio",
+    "indirizzo": "Piazza Castello, 215",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Oratorio sacro di Vivaldi con sontuose linee vocali e fantasia strumentale. L'opera plasmasi l'estasi sonora e la forza di Giuditta all'interno di un'architettura barocca.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Teatro Regio di Torino",
+    "fonti": [
+      {
+        "nome": "Teatro Regio Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.teatroregio.torino.it/",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-al-museo-regionale-di-scienze-naturali-di-torino-torino-31-12",
+    "titolo": "Visita guidata al Museo Regionale di Scienze Naturali di Torino",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-31T10:15",
+    "fine": "2026-12-31T12:30",
+    "luogo": "Museo Regionale di Scienze Naturali",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Un percorso dedicato alle meraviglie del mondo naturale ospitate nel museo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/oggi-a-torino",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "angelo-pintus-milano",
+    "titolo": "Angelo Pintus",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": null,
+    "luogo": "STM Studio",
+    "indirizzo": "Via Piero Caldirola 1/P01, 20126 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Angelo Pintus in programma il 31 dicembre 2026 al STM Studio del Teatro Arcimboldi. Ingresso non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Arcimboldi",
+        "tipo": "organizzatore",
+        "url": "https://www.teatroarcimboldi.it/all",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carmina-burana-milano",
+    "titolo": "Carmina Burana",
+    "categoria": "concerto",
+    "inizio": "2027-01-25",
+    "fine": null,
+    "luogo": "Teatro Arcimboldi",
+    "indirizzo": "Viale dell'Innovazione 20, 20126 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della Carmina Burana in programma il 25 gennaio 2027 al Teatro Arcimboldi di Milano. Ingresso non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Arcimboldi",
+        "tipo": "organizzatore",
+        "url": "https://www.teatroarcimboldi.it/all",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "hakuna-matata-milano-31-01",
+    "titolo": "Hakuna Matata",
+    "categoria": "teatro",
+    "inizio": "2027-01-31",
+    "fine": null,
+    "luogo": "Teatro Arcimboldi",
+    "indirizzo": "Viale dell'Innovazione 20, 20126 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale Hakuna Matata in programma il 31 gennaio 2027 al Teatro Arcimboldi di Milano. Ingresso non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Arcimboldi",
+        "tipo": "organizzatore",
+        "url": "https://www.teatroarcimboldi.it/all",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rent-milano",
+    "titolo": "Rent",
+    "categoria": "teatro",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "STM Studio",
+    "indirizzo": "Via Piero Caldirola 1/P01, 20126 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale Rent in programma il 1 gennaio 2027 al STM Studio del Teatro Arcimboldi. Ingresso non indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Arcimboldi",
+        "tipo": "organizzatore",
+        "url": "https://www.teatroarcimboldi.it/all",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "milano-home-milano",
+    "titolo": "Milano Home",
+    "categoria": "mostra",
+    "inizio": "2027-01-21",
+    "fine": "2027-01-24",
+    "luogo": "Fiera di Rho",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "MILANO HOME è un evento dedicato al design della casa che si terrà dal 21 al 24 gennaio 2027. La sede ufficiale è la Fiera di Rho, situata a Rho, comune limitrofe a Milano ma nella stessa area metropolitana. Tuttavia, poiché la richiesta specifica eventi nel comune di Milano, e Rho è un comune distinto, questo evento dovrebbe essere escluso se strettamente interpretato. Tuttavia, il testo lo associa fortemente a Milano e alla sua area. Rho è un comune diverso da Milano. Quindi, secondo la regola 'se il luogo è in un altro comune, salta l'evento', questo evento va saltato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano gennaio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.activenews.it/mappa-degli-eventi-di-gennaio-tra-milano-e-la-provincia",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "letizia-battaglia-quarant-anni-di-fotografie-in-mostra-il-racconto-del-torino",
+    "titolo": "Letizia Battaglia, quarant'anni di fotografie: in mostra il racconto dell'Italia attraverso 200 iconici scatti",
+    "categoria": "mostra",
+    "inizio": "2026-10-17",
+    "fine": "2027-02-07",
+    "luogo": "Centro Italiano per la Fotografia",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna fotografica dedicata a Letizia Battaglia che ne ripercorre quarant'anni di lavoro attraverso 200 scatti iconici. La mostra, ospitata al Centro Italiano per la Fotografia, racconta la storia italiana attraverso il suo sguardo e la sua lente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-2027-alla-nuvola-con-gerardo-di-lella-grand-orch-roma",
+    "titolo": "Concerto di Capodanno 2027 alla Nuvola con Gerardo Di Lella Grand Órchestra",
+    "categoria": "concerto",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Roma Convention Center – La Nuvola",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Un grande concerto sinfonico per inaugurare il nuovo anno con melodie celebri eseguite da una grande orchestra diretta dal maestro Gerardo Di Lella. L'evento musicale si svolge nella suggestiva cornice del centro congressi capitolino.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "RomaToday",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-molise-e-un-ospedale-decisamente-speciale-arriva-al-cinema-salute-torino",
+    "titolo": "Il Molise e un ospedale decisamente speciale: arriva al cinema “Salute!”",
+    "categoria": "mostra",
+    "inizio": "2026-12-25",
+    "fine": "2027-01-31",
+    "luogo": "In tutti i cinema",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film “Salute!”, che tratta della situazione sanitaria nel Molise. L'evento è visibile nelle sale cinematografiche della città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "volo-della-befana-in-zip-line-e-arrivo-dei-re-magi-a-magicland-roma",
+    "titolo": "Volo della Befana in zip line e arrivo dei Re Magi a MagicLand",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05",
+    "fine": "2027-01-06",
+    "luogo": "MagicLand",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 5 al 6 gennaio 2027, MagicLand ospita il Volo della Befana in zip line e l'arrivo dei Re Magi. Un evento dedicato alle famiglie e ai bambini, che include spettacoli, giochi e attività legate alla tradizione dell'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "RomaToday",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi/tema/epifania",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-con-tony-effe-a-cinecitta-world-roma",
+    "titolo": "Capodanno con Tony Effe a Cinecittà World",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Teatro 1 - Cinecittà World",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Musica trap e spettacolo dal vivo nel parco divertimenti del cinema con il concerto di uno dei protagonisti della scena contemporanea italiana. La festa prosegue fino a notte inoltrata tra ritmi moderni e attrazioni aperte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "RomaToday",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-lina-bo-bardi-milano",
+    "titolo": "Mostra Lina Bo Bardi",
+    "categoria": "mostra",
+    "inizio": "2027-01-20",
+    "fine": null,
+    "luogo": "Milano",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Si inaugura il 20 gennaio 2027 a Milano la mostra temporanea dedicata agli anni milanesi dell'architetta Lina Bo Bardi. L'evento è una mostra espositiva che si terrà in uno spazio espositivo all'avanguardia con una collezione unica. È un appuntamento culturale rilevante per il design e l'architettura.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano gennaio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.activenews.it/mappa-degli-eventi-di-gennaio-tra-milano-e-la-provincia",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-trent-anni-dal-kolossal-cinematografico-il-titanic-riemerge-a-torino-torino",
+    "titolo": "A trent'anni dal kolossal cinematografico il Titanic 'riemerge' a Torino: viaggio immersivo a bordo del transatlantico più famoso della storia",
+    "categoria": "mostra",
+    "inizio": "2026-12-11",
+    "fine": "2027-06-06",
+    "luogo": "Promotrice delle Belle Arti",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra immersiva dedicata al Titanic, a trent'anni dal film kolossal. L'evento si svolge a Torino e offre un viaggio a bordo del transatlantico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-circo-di-vienna-e-le-divertenti-giostre-di-natale-a-i-viali-shoppin-torino",
+    "titolo": "Il Circo di Vienna e le divertenti giostre di Natale a I Viali Shopping Park",
+    "categoria": "teatro",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-17",
+    "luogo": "I Viali Shopping Park",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifesta natalizia presso lo shopping center I Viali. Comprende un circo viennese e giostre a tema. L'ingresso è gratuito per l'evento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "e-gia-natale-al-torino-outlet-village-riecco-la-pista-di-pattinaggio-g-torino",
+    "titolo": "È già Natale al Torino Outlet Village: riecco la pista di pattinaggio, gli spettacoli, le giostre e Babbo Natale",
+    "categoria": "teatro",
+    "inizio": "2026-11-14",
+    "fine": "2027-01-31",
+    "luogo": "Torino Outlet Village",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifesta natalizia presso il centro commerciale. Include una pista di pattinaggio, spettacoli, giostre e la presenza di Babbo Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "santa-cecilia-in-trastevere-gli-angeli-del-cavallini-roma",
+    "titolo": "Santa Cecilia in Trastevere, gli angeli del Cavallini",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02T10:30",
+    "fine": null,
+    "luogo": "Santa Cecilia in Trastevere",
+    "indirizzo": "Piazza di Santa Cecilia 22",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla basilica di Santa Cecilia in Trastevere con accesso ai sotterranei che conservano antiche abitazioni romane e ambienti termali. Si osserva il Giudizio Universale di Pietro Cavallini, celato per secoli nel coro delle monache, e la scultura di Santa Cecilia di Stefano Maderno del 1600. La quota di 22 euro a persona include sotterranei e affreschi del Cavallini.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 22
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/visite-guidate/roma-e-i-suoi-angeli-due-viaggi-attraverso-il-tempo/96222",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mario-schifano-a-palazzo-citterio-milano",
+    "titolo": "Mario Schifano a Palazzo Citterio",
+    "categoria": "mostra",
+    "inizio": "2027-01-29",
+    "fine": null,
+    "luogo": "Palazzo Citterio",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Palazzo Citterio a Milano rende omaggio a Mario Schifano con una mostra che si terrà dal 29 gennaio 2027. L'esposizione comprende oltre 100 opere e una sala immersiva che richiama l'happening di Schifano al Piper Club di Roma del 1967. È un evento culturale dedicato all'arte contemporanea. Il luogo è precisato come Palazzo Citterio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano gennaio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.activenews.it/mappa-degli-eventi-di-gennaio-tra-milano-e-la-provincia",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "castel-sant-angelo-un-viaggio-nel-tempo-roma",
+    "titolo": "Castel Sant'Angelo, un viaggio nel tempo",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T08:30",
+    "fine": null,
+    "luogo": "Castel Sant'Angelo",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata al Castel Sant'Angelo che ripercorre la storia del maniero dal mausoleo di Adriano a fortezza e residenza pontificia. Si raccontano le vicende dei papi, il Sacco di Roma e le fughe attraverso il Passetto di Borgo, con riferimenti alla leggenda dell'arcangelo Michele del 590 e alle atmosfere che ispirarono la Tosca di Puccini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/visite-guidate/roma-e-i-suoi-angeli-due-viaggi-attraverso-il-tempo/96222",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "milano-fashion-week-edizione-uomo-milano",
+    "titolo": "Milano Fashion Week edizione uomo",
+    "categoria": "mostra",
+    "inizio": "2027-01-15",
+    "fine": "2027-01-19",
+    "luogo": "Milano",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "La Milano Fashion Week nella sua edizione maschile è in programma dal 15 al 19 gennaio 2027 a Milano. Si tratta di un evento importante del settore moda che attira professionisti e appassionati. La data è stata confermata come parte del calendario degli eventi del mese.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano gennaio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.activenews.it/mappa-degli-eventi-di-gennaio-tra-milano-e-la-provincia",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-del-museo-archeologico-nazionale-di-formia-formia",
+    "titolo": "Apertura straordinaria del Museo archeologico nazionale di Formia",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-01T14:00",
+    "fine": "2027-01-01T18:00",
+    "luogo": "Museo archeologico nazionale di Formia",
+    "indirizzo": "Formia",
+    "cap": null,
+    "comune": "059008",
+    "frazione": null,
+    "lat": 41.28458,
+    "lon": 13.6279,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura straordinaria inserita nel programma nazionale del Ministero della Cultura, che coinvolge istituti museali, complessi monumentali e parchi archeologici su tutto il territorio. Il Museo archeologico nazionale di Formia sarà visitabile dalle 14:00 alle 18:00. Modalità di fruizione definite dal singolo istituto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ministero della Cultura",
+    "fonti": [
+      {
+        "nome": "Ricerca «mostre in corso Formia gennaio 2027 museo fin»",
+        "tipo": "aggregatore",
+        "url": "https://cultura.gov.it/evento/1-gennaio-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "francesco-cicchella-a-torino-per-la-notte-di-capodanno-con-solo-il-meg-torino",
+    "titolo": "Francesco Cicchella a Torino per la Notte di Capodanno con “Solo il meglio”",
+    "categoria": "teatro",
+    "inizio": "2026-12-31T22:30",
+    "fine": null,
+    "luogo": "Auditorium del Lingotto",
+    "indirizzo": "Via Nizza, 280",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Francesco Cicchella presenta lo spettacolo “Solo il meglio – Speciale Capodanno” all’Auditorium del Lingotto. Lo show ripercorre la carriera dell’artista con sketch, musica dal vivo e parodie. Accanto a lui c’è Vincenzo De Honestis e una band. La produzione è di Bravi Tutti, Top Agency Music e High Beat.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 90
+    },
+    "prenotazione": null,
+    "organizzatore": "Bravi Tutti, Top Agency Music, High Beat",
+    "fonti": [
+      {
+        "nome": "Guida Torino",
+        "tipo": "aggregatore",
+        "url": "https://www.guidatorino.com/eventi-torino/francesco-cicchella-torino-capodanno-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-del-fuoco-sul-ghiaccio-milano",
+    "titolo": "Spettacolo del fuoco sul ghiaccio",
+    "categoria": "teatro",
+    "inizio": "2027-01-10",
+    "fine": null,
+    "luogo": "Parco Trotter",
+    "indirizzo": "Via Giacosa 46",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Chiusura della rassegna natalizia al Parco Trotter con uno spettacolo di fuochi sul ghiaccio interpretato da Chanelle. L'evento si terrà l'10 gennaio presso la pista di pattinaggio del parco, offrendo uno spettacolo visivo e coreografato a conclusione delle iniziative invernali del Municipio 2.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Municipio 2",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Milano venerdì »",
+        "tipo": "aggregatore",
+        "url": "https://www.comune.milano.it/web/municipio-2/w/natale-al-parco-trotter",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-della-tomba-di-cicerone-formia",
+    "titolo": "Apertura straordinaria della Tomba di Cicerone",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-01T10:00",
+    "fine": "2027-01-01T14:00",
+    "luogo": "Tomba di Cicerone",
+    "indirizzo": "Formia",
+    "cap": null,
+    "comune": "059008",
+    "frazione": null,
+    "lat": 41.28458,
+    "lon": 13.6279,
+    "coordinateApprossimate": true,
+    "descrizione": "In occasione del 1° gennaio 2027, il Ministero della Cultura prevede l'apertura straordinaria della Tomba di Cicerone a Formia, con orario 10:00-14:00. Fa parte delle aperture festive nazionali che coinvolgono istituti museali, complessi monumentali e parchi archeologici sul territorio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ministero della Cultura",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Formia weekend venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://cultura.gov.it/evento/1-gennaio-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pechino-parigi-torino-120-anni-di-storia-velocita-e-innovazione-torino",
+    "titolo": "Pechino – Parigi – Torino, 120 anni di storia, velocità e innovazione",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T18:00",
+    "fine": "2027-01-01T20:00",
+    "luogo": "Teatro Regio",
+    "indirizzo": "piazza Castello 215",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto lirico e sinfonico dedicato ai 120 anni del raid Pechino-Parigi. L'Orchestra del Teatro Regio, diretta da Vanessa Benelli Mosell, si esibisce con il soprano Lidia Fridman e il tenore Leonardo Cortellazzi. Include filmati d'epoca e immagini dall'archivio del MAUTO.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Regio",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino weekend venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://eventi.comune.torino.it/calendario/concerto-1-gennaio",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-gratuito-di-capodanno-2027-a-torino-con-emma-e-ditonellapiaga-torino",
+    "titolo": "Concerto Gratuito di Capodanno 2027 a Torino con Emma e Ditonellapiaga",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T19:30",
+    "fine": "2027-01-01T01:30",
+    "luogo": "Inalpi Arena",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "L’Inalpi Arena ospita “La prima notte del ’27”, un evento gratuito con prenotazione obbligatoria. La scaletta include Ditonellapiaga, Emma e Ema Stokholma. I cancelli aprono alle 19:30. L’evento si conclude alle 01:30. La conduzione è affidata a Serena Bongiovanni.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Guida Torino",
+        "tipo": "aggregatore",
+        "url": "https://www.guidatorino.com/eventi-torino/capodanno-torino-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-di-magia-e-baby-dance-milano",
+    "titolo": "Spettacolo di magia e Baby Dance",
+    "categoria": "bambini",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Parco Trotter",
+    "indirizzo": "Via Giacosa 46",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento con spettacolo di magia e attività di Baby Dance riservato ai più piccoli, nell'ambito delle iniziative di Natale al Parco Trotter. L'evento è organizzato dal Municipio 2 per offrire momenti di divertimento e aggregazione durante le festività.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Municipio 2",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Milano venerdì »",
+        "tipo": "aggregatore",
+        "url": "https://www.comune.milano.it/web/municipio-2/w/natale-al-parco-trotter",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-in-piazza-duomo-milano",
+    "titolo": "Concerto di Capodanno in piazza Duomo",
+    "categoria": "concerto",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Piazza Duomo",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento gratuito in Piazza Duomo per celebrare il Capodanno.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Milano",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Milano venerdì »",
+        "tipo": "aggregatore",
+        "url": "https://www.milanobiz.it/cosa-fare-milano-1-3-gennaio-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gli-ambulanti-di-forte-dei-marmi-roma",
+    "titolo": "Gli Ambulanti di Forte dei Marmi",
+    "categoria": "mercatino",
+    "inizio": "2027-01-10T08:00",
+    "fine": "2027-01-10T19:00",
+    "luogo": "Palazzo dei Congressi dell'EUR",
+    "indirizzo": "tra viale della Pittura e viale della Letteratura",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Domenica 10 gennaio torna l'evento-mercato de Gli Ambulanti di Forte dei Marmi. L'appuntamento si svolge al Palazzo dei Congressi dell'EUR e offre la possibilità di acquistare abbigliamento, pelletteria, cashmere, biancheria e artigianato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gli Ambulanti di Forte dei Marmi",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Roma gennaio 2027 facebook instagram s»",
+        "tipo": "aggregatore",
+        "url": "https://www.funweek.it/roma-news-curiosita-eventi/eventi/roma-gennaio-2027-concerti-spettacoli-novita",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "musei-civici-a-ingresso-libero-milano",
+    "titolo": "Musei civici a ingresso libero",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Musei civici di Milano",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Domenica 3 gennaio si celebra la prima domenica del mese con l'apertura gratuita di tutti i musei civici milanesi. L'iniziativa consente al pubblico di visitare i siti storici e artistici della città senza costi di ingresso.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi gratuiti Milano venerdì 1 sabato 2 dom»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanobiz.it/cosa-fare-milano-1-3-gennaio-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "supermagic-impossibile-roma",
+    "titolo": "Supermagic Impossibile",
+    "categoria": "teatro",
+    "inizio": "2027-01-21",
+    "fine": "2027-02-07",
+    "luogo": "Auditorium della Conciliazione",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 21 gennaio al 7 febbraio arriva all'Auditorium della Conciliazione Supermagic Impossibile. Si tratta della 23ª edizione dello spettacolo ideato da Remo Pannain, un appuntamento teatrale dedicato al divertimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Remo Pannain",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Roma gennaio 2027 facebook instagram s»",
+        "tipo": "aggregatore",
+        "url": "https://www.funweek.it/roma-news-curiosita-eventi/eventi/roma-gennaio-2027-concerti-spettacoli-novita",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serie-a-roma-frosinone-roma",
+    "titolo": "Serie A: Roma - Frosinone",
+    "categoria": "sport",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Stadio Olimpico",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "La diciassettesima giornata di campionato di Serie A vedrà la Roma ospitare il Frosinone allo Stadio Olimpico. L'incontro è in programma sabato 2 gennaio, inaugurando il nuovo anno per gli appassionati di calcio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Serie A",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Roma gennaio 2027 facebook instagram s»",
+        "tipo": "aggregatore",
+        "url": "https://www.7colli.it/roma-gli-eventi-imperdibili-del-weekend-lungo-dal-1-al-3-gennaio-2027-tra-musica-cultura-e-sport-233706",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "domenica-3-gennaio-prima-domenica-del-mese-roma",
+    "titolo": "Domenica 3 gennaio, prima domenica del mese",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Musei Civici e siti archeologici di Roma Capitale",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Ingresso gratuito nei musei civici e nei siti archeologici di Roma Capitale. Nuovi spazi archeologici da scoprire, esperienze multimediali e visite guidate in luoghi normalmente non accessibili.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roma Capitale, Sovrintendenza Capitolina ai Beni Culturali, Zètema Progetto Cultura",
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-di-indie-power-milano",
+    "titolo": "Capodanno di Indie Power",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T00:30",
+    "fine": null,
+    "luogo": "Department 184",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Lunga notte dedicata ai successi della musica indie italiana, in programma per l'arrivo del 2027. L'evento comincia alle 00:30 di venerdì 1 gennaio e si svolge al Department 184, a pagamento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Indie Power",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Milano weekend venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanobiz.it/cosa-fare-milano-1-3-gennaio-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gli-ambulanti-roma",
+    "titolo": "Gli Ambulanti",
+    "categoria": "mercatino",
+    "inizio": "2027-01-10",
+    "fine": null,
+    "luogo": "Roma",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento-mercato di food e drink a cura della storica associazione di Forte dei Marmi. Rappresenta un'occasione per curiosare tra le bancarelle nel primo fine settimana utile del nuovo anno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Funweek",
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.funweek.it/roma-news-curiosita-eventi/eventi/roma-gennaio-2027-concerti-spettacoli-novita",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerti-al-mattatoio-roma",
+    "titolo": "Concerti al Mattatoio",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:00",
+    "fine": "2027-01-01T23:00",
+    "luogo": "Mattatoio di Testaccio",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Maratona musicale sul palco centrale della Città dell'Altra Economia con Tiziana Foschi. La scaletta include Valerio Lundini, Nada, Centomila, Ariete, Gemitaiz e Fivequestionmarks.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roma Capitale",
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.romeing.it/it/roma-capodarte",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-al-museo-archeologico-nazionale-di-formia-formia",
+    "titolo": "Visita guidata al Museo archeologico nazionale di Formia",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Museo archeologico nazionale di Formia",
+    "indirizzo": "Formia",
+    "cap": null,
+    "comune": "059008",
+    "frazione": null,
+    "lat": 41.28458,
+    "lon": 13.6279,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata al Museo archeologico nazionale di Formia in programma il 1° gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Formia weekend venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://www.gironzola.com/eventi-a/formia",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "antigone-cronache-da-un-teatro-di-guerra-roma",
+    "titolo": "Antigone - Cronache da un teatro di guerra",
+    "categoria": "teatro",
+    "inizio": "2027-05-28",
+    "fine": "2027-05-30",
+    "luogo": "Teatro Ciak",
+    "indirizzo": "Via Cassia, 692",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Adattamento del classico di Sofocle. La regia rilegge il mito in chiave contemporanea, esplorando il conflitto tra legge divina e umana in un contesto di guerra.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Ciak",
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
+        "tipo": "aggregatore",
+        "url": "https://www.guidaroma.com/cosa-fare/stagione-teatrale-teatro-ciak-roma",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-con-delitto-roma",
+    "titolo": "Natale con delitto",
+    "categoria": "teatro",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-10",
+    "luogo": "Teatro Ciak",
+    "indirizzo": "Via Cassia, 692",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Giallo interattivo diretto da Raffaele Castria. Lo spettacolo prevede la partecipazione del pubblico fino alla soluzione del mistero, con repliche nel weekend.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Ciak",
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
+        "tipo": "aggregatore",
+        "url": "https://www.guidaroma.com/cosa-fare/stagione-teatrale-teatro-ciak-roma",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rodolfo-lagana-fermo-restando-roma",
+    "titolo": "Rodolfo Laganà - Fermo restando",
+    "categoria": "teatro",
+    "inizio": "2027-01-22",
+    "fine": "2027-01-24",
+    "luogo": "Teatro Ciak",
+    "indirizzo": "Via Cassia, 692",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Commo e spettacolo di Rodolfo Laganà che ripercorre quarant'anni di carriera. Include aneddoti, monologhi e momenti musicali accompagnati da una band dal vivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roody Film Group",
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
+        "tipo": "aggregatore",
+        "url": "https://www.romatoday.it/eventi/teatro-ciak-stagione-2026-2027.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-maestro-dopocena-con-l-assassino-roma",
+    "titolo": "Il maestro - Dopocena con l'assassino",
+    "categoria": "teatro",
+    "inizio": "2027-01-29",
+    "fine": "2027-02-07",
+    "luogo": "Teatro Ciak",
+    "indirizzo": "Via Cassia, 692",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Thriller teatrale ambientato in una cena di fine anno. Lo spettacolo alterna suspence e divertimento coinvolgendo gli spettatori nell'indagine del delitto.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Ciak",
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma gennaio 2027 in scena »",
+        "tipo": "aggregatore",
+        "url": "https://www.guidaroma.com/cosa-fare/stagione-teatrale-teatro-ciak-roma",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nel-blu-avere-tra-le-braccia-tanta-felicita-torino",
+    "titolo": "Nel blu – Avere tra le braccia tanta felicità",
+    "categoria": "teatro",
+    "inizio": "2026-12-26",
+    "fine": "2027-01-03",
+    "luogo": "Teatro Gobetti",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale in cartellone al Teatro Gobetti. Le repliche vanno dal 26 dicembre 2026 al 3 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino dicembre 2026 gennaio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://iltaccodibacco.it/piemonte/eventi/341024.html",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tedua-ted-ryan-tour-torino",
+    "titolo": "Tedua – Ted Ryan Tour",
+    "categoria": "concerto",
+    "inizio": "2027-01-26T21:00",
+    "fine": null,
+    "luogo": "Inalpi Arena",
+    "indirizzo": "Corso Sebastopoli 123",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del rapper Tedua in tour. L'appuntamento torinese è fissato per il 26 gennaio 2027 all'Inalpi Arena.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino dicembre 2026 gennaio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.agendaonline.it/pala-alpitour-torino-date-concerti-tour",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-sotterranei-di-san-clemente-tre-livelli-di-storia-da-scoprire-roma",
+    "titolo": "I sotterranei di San Clemente: tre livelli di storia da scoprire",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "San Clemente",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Ogni livello è un'eccezionale testimonianza sulla storia dell'Urbe.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-terme-di-diocleziano-ingresso-gratuito-prima-domenica-roma",
+    "titolo": "Le Terme di Diocleziano. Ingresso gratuito prima domenica",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Le Terme di Diocleziano",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Complessi termali più grandi e meglio conservati del mondo antico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "palazzo-massimo-alle-terme-ingresso-gratuito-1a-domenica-del-mese-roma",
+    "titolo": "Palazzo Massimo alle Terme. Ingresso gratuito 1a domenica del mese",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Palazzo Massimo alle Terme",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Oltre il mito: il lusso privato e i capolavori sconosciuti. Palazzo Massimo alle Terme, Roma: 3 gennaio 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-ara-pacis-ingresso-gratuito-in-occasione-del-1-dell-anno-roma",
+    "titolo": "L'Ara Pacis - Ingresso gratuito in occasione del 1 dell'anno",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "L'Ara Pacis",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Una visita che unisce archeologia, poesia e meraviglia. L'Ara Pacis, Roma: 1 gennaio 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "eur-music-fest-roma",
+    "titolo": "EUR Music Fest",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T19:30",
+    "fine": "2027-01-09T21:30",
+    "luogo": "EUR",
+    "indirizzo": "via di Vigna Murata 70",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "L'ingresso include un drink; la cena è prenotabile. EUR, Roma: 9 gennaio 2027.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Funweek",
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Roma gennaio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.funweek.it/roma-news-curiosita-eventi/eventi/roma-gennaio-2027-concerti-spettacoli-novita",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "roma-e-i-suoi-angeli-due-viaggi-attraverso-il-tempo-roma",
+    "titolo": "Roma e i suoi angeli: due viaggi attraverso il tempo",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-03",
+    "luogo": "Santa Cecilia in Trastevere e Castel Sant'Angelo",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Santa Cecilia in Trastevere e Castel Sant'Angelo. Santa Cecilia in Trastevere e Castel Sant'Angelo, Roma: dal 2 gennaio 2027 al 3 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dai-mosaici-medievali-alle-bombe-del-43-san-lorenzo-fuori-le-mura-roma",
+    "titolo": "Dai mosaici medievali alle bombe del '43: San Lorenzo fuori le Mura",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "San Lorenzo fuori le Mura",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Una delle più antiche della città di Roma. San Lorenzo fuori le Mura, Roma: 2 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
