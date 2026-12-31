@@ -3250,10 +3250,10 @@
    "letta": "2026-12-31"
   },
   "https://piemontedalvivo.it/cartellone/?season=Chivasso%20&type=stagione": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
   "https://piemontedalvivo.it/cartellone/?season=Tortona&type=stagione": {
    "ultima": "2026-12-31",
@@ -3264,358 +3264,406 @@
    "letta": "2026-12-31"
   },
   "https://piemontedalvivo.it/cartellone/?season=Pinerolo&type=stagione": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
   "https://piemontedalvivo.it/cartellone/?season=Vi%C3%B9&type=stagione": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
   "https://piemontedalvivo.it/cartellone/?season=Vigone&type=stagione": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
   "https://piemontedalvivo.it/cartellone/?season=Venaria&type=stagione": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
   "https://www.pugliaculture.it/ricerca-eventi/?parola_chiave=&citta=&categoria=&dal_giorno=&al_giorno=&pagina_corrente=circuito": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Nichelino&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
-   "falliti": 0
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Ciri%C3%A8&type=stagione": {
-   "ultima": "2026-12-30",
-   "eventi": 13,
-   "esito": "ok: 15 proposti, 13 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.cedacsardegna.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.cedacsardegna.it/san-gavino-monreale/": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.cedacsardegna.it/lanusei/": {
-   "ultima": "2026-12-30",
-   "eventi": 10,
-   "esito": "ok: 10 proposti, 10 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/teatro-modernissimo-telese-terme/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-ricciardi-capua/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/auditorium-tommasiello-teano/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.cedacsardegna.it/assemini/": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-garibaldi-santa-maria-capua-vetere/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/teatro-eduardo-de-filippo-agropoli/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-verdi-salerno/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/teatro-comunale-scarpetta-sala-consilina/": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 8 proposti, 6 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/spettacoli/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/teatro-diana-nocera-inferiore/": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 8 proposti, 4 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-cineteatro-ferrari-sapri/": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 5 proposti, 4 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-la-provvidenza-vallo-della-lucania/": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 5 proposti, 4 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-umberto-nola/": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-gloria-pomigliano-darco/": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-magic-vision-casalnuovo-di-napoli/": {
-   "ultima": "2026-12-30",
-   "eventi": 9,
-   "esito": "ok: 9 proposti, 9 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-minerva-boscoreale/": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-nexus-torre-annunziata/": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 5 proposti, 4 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/programma-teatro-barone-melito-di-napoli/": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 8 proposti, 6 superano il controllo",
-   "falliti": 0
-  },
-  "https://teatrostabile.abruzzo.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.teatropubblicocampano.com/teatri/teatro-italia-acerra-2/": {
-   "ultima": "2026-12-30",
-   "eventi": 7,
-   "esito": "ok: 8 proposti, 7 superano il controllo",
-   "falliti": 0
-  },
-  "https://socteatromusica.it/": {
-   "ultima": "2026-12-30",
-   "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.concerti-italia.it/concerti/toscana/firenze/": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.concerti-italia.it/concerti/campania/napoli/": {
-   "ultima": "2026-12-30",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.allmusicitalia.it/concerti/unipol-forum": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 15 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.allmusicitalia.it/concerti/stadio-olimpico": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 15 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://bellezzediroma.it/mostre-roma/": {
-   "ultima": "2026-12-30",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.siciliaspettacoli.it/enna-eventi-spettacoli/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.siciliaspettacoli.it/agrigento-eventi-spettacoli/": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 13 proposti, 1 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=RG": {
-   "ultima": "2026-12-30",
-   "eventi": 3,
-   "esito": "ok: 7 proposti, 3 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=CL": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=SR": {
-   "ultima": "2026-12-30",
-   "eventi": 10,
-   "esito": "ok: 15 proposti, 10 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=TP": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.siciliaorientale.com/eventi/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=ME": {
-   "ultima": "2026-12-30",
-   "eventi": 7,
-   "esito": "ok: 15 proposti, 7 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.toscanaspettacolo.it/calendario": {
-   "ultima": "2026-12-30",
-   "eventi": 7,
-   "esito": "ok: 7 proposti, 7 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.amatmarche.net/andar-per-fiabe-2026-27/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.siciliaspettacoli.it/luoghi/teatro-regina-margherita-caltanissetta/": {
-   "ultima": "2026-12-30",
-   "eventi": 14,
-   "esito": "ok: 14 proposti, 14 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.amatmarche.net/playlist-pesaro-2026-27/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.amatmarche.net/fermo-2026-27/": {
-   "ultima": "2026-12-30",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
-  },
-  "https://www.amatmarche.net/teatroltre-2027/": {
-   "ultima": "2026-12-30",
+   "ultima": "2026-12-31",
    "eventi": 14,
    "esito": "ok: 15 proposti, 14 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "4a4d95098f2bf0d2",
+   "letta": "2026-12-31"
   },
-  "https://www.amatmarche.net/porto-santelpidio-2026-2027/": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
-   "falliti": 0
+  "https://piemontedalvivo.it/cartellone/?season=Nichelino&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
-  "https://www.amatmarche.net/porto-san-giorgio-2026-27/": {
-   "ultima": "2026-12-30",
-   "eventi": 9,
-   "esito": "ok: 10 proposti, 9 superano il controllo",
-   "falliti": 0
+  "https://piemontedalvivo.it/cartellone/?season=Ciri%C3%A8&type=stagione": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
-  "https://www.amatmarche.net/montalto-delle-marche-2026-2027/": {
-   "ultima": "2026-12-30",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
-   "falliti": 0
+  "https://www.cedacsardegna.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
-  "https://www.amatmarche.net/santelpidio-a-mare-2026-2027/": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 6 proposti, 5 superano il controllo",
-   "falliti": 0
+  "https://www.cedacsardegna.it/san-gavino-monreale/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
-  "https://www.amatmarche.net/montegranaro-2026-27/": {
-   "ultima": "2026-12-30",
-   "eventi": 5,
-   "esito": "ok: 6 proposti, 5 superano il controllo",
-   "falliti": 0
+  "https://www.cedacsardegna.it/lanusei/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
-  "https://www.amatmarche.net/san-benedetto-del-tronto-2026-2027/": {
-   "ultima": "2026-12-30",
-   "eventi": 7,
-   "esito": "ok: 8 proposti, 7 superano il controllo",
-   "falliti": 0
+  "https://www.teatropubblicocampano.com/teatri/teatro-modernissimo-telese-terme/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
-  "https://www.amatmarche.net/ripatransone-2026-27/": {
-   "ultima": "2026-12-30",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
-   "falliti": 0
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-ricciardi-capua/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
-  "https://www.amatmarche.net/offida-colibri-festival-2026-27/": {
-   "ultima": "2026-12-30",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
-   "falliti": 0
+  "https://www.teatropubblicocampano.com/teatri/auditorium-tommasiello-teano/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
   },
-  "https://www.amatmarche.net/ascoli-piceno-2026-27/": {
-   "ultima": "2026-12-30",
+  "https://www.cedacsardegna.it/assemini/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-garibaldi-santa-maria-capua-vetere/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/teatro-eduardo-de-filippo-agropoli/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-verdi-salerno/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/teatro-comunale-scarpetta-sala-consilina/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/spettacoli/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/teatro-diana-nocera-inferiore/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-cineteatro-ferrari-sapri/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-la-provvidenza-vallo-della-lucania/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-umberto-nola/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-gloria-pomigliano-darco/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-magic-vision-casalnuovo-di-napoli/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-minerva-boscoreale/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-nexus-torre-annunziata/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/programma-teatro-barone-melito-di-napoli/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://teatrostabile.abruzzo.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.teatropubblicocampano.com/teatri/teatro-italia-acerra-2/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://socteatromusica.it/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.concerti-italia.it/concerti/toscana/firenze/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.concerti-italia.it/concerti/campania/napoli/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.allmusicitalia.it/concerti/unipol-forum": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 15 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "b60baec40decb5bf",
+   "letta": "2026-12-31"
+  },
+  "https://www.allmusicitalia.it/concerti/stadio-olimpico": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 15 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "4b5cd5c86a779c16",
+   "letta": "2026-12-31"
+  },
+  "https://bellezzediroma.it/mostre-roma/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.siciliaspettacoli.it/enna-eventi-spettacoli/": {
+   "ultima": "2026-12-31",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
-   "falliti": 0
+   "falliti": 0,
+   "hash": "52e16cb82a1762de",
+   "letta": "2026-12-31"
+  },
+  "https://www.siciliaspettacoli.it/agrigento-eventi-spettacoli/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "b4831cad69a32ff7",
+   "letta": "2026-12-31"
+  },
+  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=RG": {
+   "ultima": "2026-12-31",
+   "eventi": 5,
+   "esito": "ok: 10 proposti, 5 superano il controllo",
+   "falliti": 0,
+   "hash": "b0c0fb684a28a388",
+   "letta": "2026-12-31"
+  },
+  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=CL": {
+   "ultima": "2026-12-31",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "835abbed41274339",
+   "letta": "2026-12-31"
+  },
+  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=SR": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "db13ce0c709868a5",
+   "letta": "2026-12-31"
+  },
+  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=TP": {
+   "ultima": "2026-12-31",
+   "eventi": 5,
+   "esito": "ok: 14 proposti, 5 superano il controllo",
+   "falliti": 0,
+   "hash": "9cf0e0cbf64181c2",
+   "letta": "2026-12-31"
+  },
+  "https://www.siciliaorientale.com/eventi/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "02b4928f0c78fab8",
+   "letta": "2026-12-31"
+  },
+  "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=ME": {
+   "ultima": "2026-12-31",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "96c72be43151c515",
+   "letta": "2026-12-31"
+  },
+  "https://www.toscanaspettacolo.it/calendario": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "pagina vuota (probabile contenuto caricato con JavaScript)",
+   "falliti": 1
+  },
+  "https://www.amatmarche.net/andar-per-fiabe-2026-27/": {
+   "ultima": "2026-12-31",
+   "eventi": 14,
+   "esito": "ok: 14 proposti, 14 superano il controllo",
+   "falliti": 0,
+   "hash": "d7f45b7f054eb8ca",
+   "letta": "2026-12-31"
+  },
+  "https://www.siciliaspettacoli.it/luoghi/teatro-regina-margherita-caltanissetta/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "4676654790d134cf",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/playlist-pesaro-2026-27/": {
+   "ultima": "2026-12-31",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
+   "falliti": 0,
+   "hash": "75641c4057d81a00",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/fermo-2026-27/": {
+   "ultima": "2026-12-31",
+   "eventi": 13,
+   "esito": "ok: 13 proposti, 13 superano il controllo",
+   "falliti": 0,
+   "hash": "710c8a87f2d62e58",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/teatroltre-2027/": {
+   "ultima": "2026-12-31",
+   "eventi": 7,
+   "esito": "ok: 8 proposti, 7 superano il controllo",
+   "falliti": 0,
+   "hash": "b7cd8a303c672c3f",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/porto-santelpidio-2026-2027/": {
+   "ultima": "2026-12-31",
+   "eventi": 8,
+   "esito": "ok: 9 proposti, 8 superano il controllo",
+   "falliti": 0,
+   "hash": "c28b0f0b4e90e97c",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/porto-san-giorgio-2026-27/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "3795a22ac8322244",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/montalto-delle-marche-2026-2027/": {
+   "ultima": "2026-12-31",
+   "eventi": 5,
+   "esito": "ok: 6 proposti, 5 superano il controllo",
+   "falliti": 0,
+   "hash": "d4c2d5fefdcb4cde",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/santelpidio-a-mare-2026-2027/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "non letta: fetch failed",
+   "falliti": 1
+  },
+  "https://www.amatmarche.net/montegranaro-2026-27/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "a6ae5113f4a9f8d6",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/san-benedetto-del-tronto-2026-2027/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "3138eda6577b87b7",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/ripatransone-2026-27/": {
+   "ultima": "2026-12-31",
+   "eventi": 3,
+   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "falliti": 0,
+   "hash": "d134ed71c12df5a3",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/offida-colibri-festival-2026-27/": {
+   "ultima": "2026-12-31",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "e95f87ef5460304a",
+   "letta": "2026-12-31"
+  },
+  "https://www.amatmarche.net/ascoli-piceno-2026-27/": {
+   "ultima": "2026-12-31",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "falliti": 0,
+   "hash": "0aa424d92b26d8e7",
+   "letta": "2026-12-31"
   },
   "https://www.amatmarche.net/fano-2026-27/": {
    "ultima": "2026-12-30",

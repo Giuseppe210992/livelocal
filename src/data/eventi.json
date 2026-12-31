@@ -1127384,5 +1127384,766 @@
     "inizioPrecedente": null,
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ve-ne-dico-quattro-palagiano",
+    "titolo": "Ve Ne Dico Quattro",
+    "categoria": "teatro",
+    "inizio": "2027-01-07T20:30",
+    "fine": null,
+    "luogo": "Teatro Comunale Karol Wojtyla",
+    "indirizzo": "Palagiano",
+    "cap": null,
+    "comune": "073021",
+    "frazione": null,
+    "lat": 40.55221,
+    "lon": 17.02124,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico di Pino Strabioli, parte della Stagione Teatrale 2026 di Palagiano. Monologo di prosa comica con il comico pugliese, in programma al Teatro Comunale Karol Wojtyla con ingresso a partire da 10 euro.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Puglia Culture – tutti gli spettacoli del circuito",
+        "tipo": "organizzatore",
+        "url": "https://www.pugliaculture.it/ricerca-eventi/?parola_chiave=&citta=&categoria=&dal_giorno=&al_giorno=&pagina_corrente=circuito",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "annalisa-minetti-canta-il-natale-alla-chiesa-madre-di-resuttano-resuttano",
+    "titolo": "Annalisa Minetti canta il Natale alla Chiesa Madre di Resuttano",
+    "categoria": "concerto",
+    "inizio": "2027-01-04T21:30",
+    "fine": null,
+    "luogo": "Chiesa Madre",
+    "indirizzo": "Resuttano",
+    "cap": null,
+    "comune": "085014",
+    "frazione": null,
+    "lat": 37.68058,
+    "lon": 14.05017,
+    "coordinateApprossimate": true,
+    "descrizione": "Recital natalizio a cura di Annalisa Minetti, che alterna melodie natalizie e grandi successi a racconti personali. Lo spettacolo intitolato 'Il Suono del Dono' si svolge nella chiesa madre del paese nisseno, intrecciando musica e parole su temi di gratitudine e rinascita.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Caltanissetta",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/annalisa-minetti-canta-il-natale-alla-chiesa-madre-di-resuttano",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-mussomeli-re-magi-e-befana-tra-presepe-e-luci-mussomeli",
+    "titolo": "Natale a Mussomeli, Re Magi e Befana tra presepe e luci",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T12:00",
+    "fine": "2027-01-06T17:30",
+    "luogo": "Parrocchia del Carmelo",
+    "indirizzo": "Mussomeli",
+    "cap": null,
+    "comune": "085012",
+    "frazione": null,
+    "lat": 37.55615,
+    "lon": 13.81685,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione dell'Epifania che si snoda tra diverse piazze del paese. Alle 12 parte il corteo dei Re Magi dalla Parrocchia del Carmelo, con arrivo previsto in piazza Caltanissetta. Nel pomeriggio la festa prosegue con la discesa della Befana in piazza della Repubblica.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Caltanissetta",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/natale-a-mussomeli-re-magi-e-befana-tra-presepe-e-luci",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "notte-di-follia-tedeschi-e-de-rossi-all-odeon-di-caltanissetta-caltanissetta",
+    "titolo": "Notte di follia, Tedeschi e De Rossi all’Odeon di Caltanissetta",
+    "categoria": "teatro",
+    "inizio": "2027-01-09T21:00",
+    "fine": null,
+    "luogo": "Odeon Home Cinema Teatro",
+    "indirizzo": "Caltanissetta",
+    "cap": null,
+    "comune": "085004",
+    "frazione": null,
+    "lat": 37.4696,
+    "lon": 14.00735,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale diretto da Corrado Tedeschi, basato sul testo di Josiane Balasko. In scena Tedeschi, Barbara De Rossi e Gianluca Delle Fontane. La trama segue i personaggi di un bar in stazione durante una notte, mescolando situazioni paradossali e dialoghi arguti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Caltanissetta",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/notte-di-follia-tedeschi-e-de-rossi-allodeon-di-caltanissetta",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-modica-con-toky-e-alteria-modica",
+    "titolo": "Capodanno a Modica con Toky e Alteria",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:00",
+    "fine": null,
+    "luogo": "Piazza Matteotti",
+    "indirizzo": "Modica",
+    "cap": null,
+    "comune": "088006",
+    "frazione": null,
+    "lat": 36.85399,
+    "lon": 14.82285,
+    "coordinateApprossimate": true,
+    "descrizione": "La notte di San Silvestro a Modica si apre con il concerto di Toky e Alteria, accompagnati dall'opening act di Elektrovice.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Ragusa",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/capodanno-a-modica-con-toky-e-alteria-in-piazza-matteotti",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-2027-di-ragusa-ragusa",
+    "titolo": "Concerto di Capodanno 2027 di Ragusa",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T18:00",
+    "fine": null,
+    "luogo": "Teatro Tenda",
+    "indirizzo": "via Ingegnere Mario Spadola 2",
+    "cap": null,
+    "comune": "088009",
+    "frazione": null,
+    "lat": 36.90686,
+    "lon": 14.66391,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Gran Concerto di Capodanno vede l'Orchestra Bellini diretta da Umberto Terranova. La serata include le performance di Mario Incudine, del soprano Gonca Dogan e del tenore Filippo Micale, con un programma che spazia dalla musica orchestrale alla tradizione lirica siciliana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Orchestra Bellini",
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Ragusa",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/concerto-di-capodanno-al-garibaldi-orchestra-e-coro-aprono-il-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mario-venuti-a-marsala-per-il-capodanno-in-piazza-marsala",
+    "titolo": "Mario Venuti a Marsala per il Capodanno in piazza",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:00",
+    "fine": null,
+    "luogo": "Piazza della Repubblica",
+    "indirizzo": "Marsala",
+    "cap": null,
+    "comune": "081011",
+    "frazione": null,
+    "lat": 37.81472,
+    "lon": 12.53995,
+    "coordinateApprossimate": true,
+    "descrizione": "Il cantautore Mario Venuti si esibirà in piazza per il Capodanno, accompagnato dai Musicanti di Gregorio Caimi e dai musicisti del territorio. La serata, condotta da Vittoria Abbenante, si protrarrà fino a tardi con un DJ set dopo la mezzanotte, celebrando il nuovo anno nel centro storico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Trapani",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/mario-venuti-a-marsala-per-il-capodanno-in-piazza",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-vivente-di-custonaci-la-grotta-mangiapane-si-anima-custonaci",
+    "titolo": "Presepe Vivente di Custonaci, la Grotta Mangiapane si anima",
+    "categoria": "sagra",
+    "inizio": "2027-01-03T16:00",
+    "fine": "2027-01-06T21:00",
+    "luogo": "Grotta Mangiapane",
+    "indirizzo": "Custonaci",
+    "cap": null,
+    "comune": "081007",
+    "frazione": null,
+    "lat": 38.07163,
+    "lon": 12.71648,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione natalizia itinerante con oltre 150 figuranti che ricreano mestieri e vita quotidiana della Sicilia ottocentesca nella grotta e nel borgo rurale. Il percorso include la preparazione di prodotti tipici e le musiche degli zampognari, con navetta incluso nel biglietto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Trapani",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/presepe-vivente-di-custonaci-la-grotta-mangiapane-si-anima",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capo-boeo-a-marsala-una-visita-guidata-tra-i-mosaici-di-lilibeo-marsala",
+    "titolo": "Capo Boeo, a Marsala una visita guidata tra i mosaici di Lilibeo",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T10:30",
+    "fine": "2027-01-03T13:00",
+    "luogo": "Parco Archeologico di Lilibeo",
+    "indirizzo": "Marsala",
+    "cap": null,
+    "comune": "081011",
+    "frazione": null,
+    "lat": 37.81472,
+    "lon": 12.53995,
+    "coordinateApprossimate": true,
+    "descrizione": "Tour a piedi di circa due ore e mezza alla scoperta dell'antica Lilybaeum. Il percorso analizza l'impianto urbano punico-romano con focus particolare sui mosaici conservati nel settore affacciato sul mare, offrendo una lettura di architettura e decorazione pavimentale.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Trapani",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/capo-boeo-a-marsala-una-visita-guidata-tra-i-mosaici-di-lilibeo",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mauro-carpi-sextet-in-concerto-a-favignana-con-zabbinata-favignana",
+    "titolo": "Mauro Carpi Sextet in concerto a Favignana con zabbìnata",
+    "categoria": "concerto",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Isole Egadi",
+    "indirizzo": "Favignana",
+    "cap": null,
+    "comune": "081009",
+    "frazione": null,
+    "lat": 37.95295,
+    "lon": 12.23777,
+    "coordinateApprossimate": true,
+    "descrizione": "Il gruppo jazz Mauro Carpi Sextet si esibisce a Favignana. La serata si conclude con la zabbìnata, la tipica tradizione di degustazione delle mandorle dolci locale, offrendo un abbinamento tra musica e cultura enogastronomica delle isole minori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Trapani",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=TP",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "christmas-soul-lidia-schillaci-canta-a-castellammare-del-golfo-castellammare-del-golfo",
+    "titolo": "Christmas & Soul, Lidia Schillaci canta a Castellammare del Golfo",
+    "categoria": "concerto",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Chiesa Madre",
+    "indirizzo": "Castellammare del Golfo",
+    "cap": null,
+    "comune": "081005",
+    "frazione": null,
+    "lat": 38.01097,
+    "lon": 12.82713,
+    "coordinateApprossimate": true,
+    "descrizione": "Lidia Schillaci torna sul palco a Castellammare del Golfo per il ciclo Christmas & Soul. L'esibizione si terrà nella chiesa principale del paese, proiettando le note del soul e delle canzoni di Natale in un ambiente solenne e suggestivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Trapani",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/cartellone/?when=all&prov=TP",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-in-piazza-duomo-clara-guest-star-a-messina-messina",
+    "titolo": "Capodanno in piazza Duomo, Clara guest star a Messina",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:00",
+    "fine": "2027-01-01T04:00",
+    "luogo": "Piazza Duomo",
+    "indirizzo": "Piazza Duomo, Messina",
+    "cap": null,
+    "comune": "083048",
+    "frazione": null,
+    "lat": 38.19119,
+    "lon": 15.51054,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa di Capodanno aperta al pubblico, con Clara in guest star dopo la mezzanotte, Sasà Salvaggio alla conduzione e musica dal vivo, disco dance e dj set, con Big Band Johnny Bellebambine & Friends, Miscela 2 Ensemble, Sorrenti Bros & Fabio e Leo Lippolis. Organizzato da Radio Antenna dello Stretto insieme al Comune. Rientra in «20/27 Messina Incanta».",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Radio Antenna dello Stretto insieme al Comune",
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Messina",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/capodanno-in-piazza-duomo-messina-saluta-il-2027-nel-cuore-citta",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-in-piazza-a-barcellona-pozzo-di-gotto-con-paoletta-barcellona-pozzo-di-gotto",
+    "titolo": "Capodanno in piazza a Barcellona Pozzo di Gotto con Paoletta",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T23:30",
+    "fine": null,
+    "luogo": "Piazza Duomo",
+    "indirizzo": "Piazza Duomo, Barcellona Pozzo di Gotto",
+    "cap": null,
+    "comune": "083005",
+    "frazione": null,
+    "lat": 38.13258,
+    "lon": 15.22751,
+    "coordinateApprossimate": true,
+    "descrizione": "Capodanno in piazza a Barcellona Pozzo di Gotto con Paoletta come ospite, insieme a Turè Muschio all'apertura, Carmy DJ alla chiusura e conduzione di Benny Russo e Luciano Fraita. La serata in piazza duomo, all'aperto, unisce musica, animazione e dj set per accompagnare il brindisi pubblico nel centro della città.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Messina",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/capodanno-in-piazza-a-barcellona-pozzo-di-gotto-con-paoletta",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-taormina-in-piazza-duomo-musica-live-e-dj-set-taormina",
+    "titolo": "Capodanno a Taormina, in piazza Duomo musica live e dj set",
+    "categoria": "concerto",
+    "inizio": "2026-12-31T22:00",
+    "fine": null,
+    "luogo": "Piazza Duomo",
+    "indirizzo": "Piazza Duomo, Taormina",
+    "cap": null,
+    "comune": "083097",
+    "frazione": null,
+    "lat": 37.84494,
+    "lon": 15.26437,
+    "coordinateApprossimate": true,
+    "descrizione": "Capodanno a Taormina in piazza duomo, con inizio alle 22 e prosecuzione fino alla mezzanotte: musica dal vivo, conduzione e dj set pensati per il pubblico locale e per i visitatori. Anna Safroncik guida la serata, con Greta Tedeschi in consolle affiancata da Alberto Anguzza alla tromba, Laura Lo Re al canto e Kateryna Radchenko al violino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Messina",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/timeormina-capodanno-in-piazza-duomo-con-musica-e-dj-set",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-al-teatro-vittorio-emanuele-di-messina-messina",
+    "titolo": "Concerto di Capodanno al Teatro Vittorio Emanuele di Messina",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T19:00",
+    "fine": null,
+    "luogo": "Teatro Vittorio Emanuele",
+    "indirizzo": "Teatro Vittorio Emanuele, Messina",
+    "cap": null,
+    "comune": "083048",
+    "frazione": null,
+    "lat": 38.19119,
+    "lon": 15.51054,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Capodanno in Sala Grande, con Carlo Palleschi alla guida dell'Orchestra del Teatro Vittorio Emanuele e del Coro lirico «F. Cilea», preparato da Bruno Tirotta. Il programma va da Verdi a Strauss, con Offenbach, e include anche un intervento coreutico dei danzatori, con coreografie di Mariangela Bonanno e Alice Rella.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Vittorio Emanuele",
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Messina",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/concerto-di-capodanno-al-teatro-vittorio-emanuele-di-messina-2",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sugarfree-in-concerto-a-capo-d-orlando-per-il-capodanno-in-musica-capo-d-orlando",
+    "titolo": "Sugarfree in concerto a Capo d'Orlando per il Capodanno in musica",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T20:00",
+    "fine": null,
+    "luogo": "Piazza Matteotti",
+    "indirizzo": "Piazza Matteotti, Capo d'Orlando",
+    "cap": null,
+    "comune": "083009",
+    "frazione": null,
+    "lat": 38.1405,
+    "lon": 14.74127,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in piazza degli Sugarfree a Capo d'Orlando, tappa del Winter Tour 2026 per il Capodanno in musica. La formazione siciliana del pop rock, nota tra l'altro per «Cleptomania», si esibisce in Piazza Matteotti nel cuore del centro cittadino, nell'ambito del programma festivo del Comune nebroideo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SiciliaSpettacoli – cartellone Messina",
+        "tipo": "aggregatore",
+        "url": "https://www.siciliaspettacoli.it/evento/sugarfree-in-concerto-a-capo-dorlando-per-il-capodanno-in-musica",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lostato-brado-e-pianura-pesaro",
+    "titolo": "Lostato Brado e Pianura",
+    "categoria": "concerto",
+    "inizio": "2027-01-23",
+    "fine": null,
+    "luogo": "Teatro Rossini - Sala della Repubblica",
+    "indirizzo": "Pesaro",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Performance musicale firmata Lostato Brado insieme a Pianura. L'evento si colloca nel progetto di rete Glocal Sound e si terrà nella Sala della Repubblica del Teatro Rossini a Pesaro durante la stagione 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, TeatrOltre 2027",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/teatroltre-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-ragazzo-dai-pantaloni-rosa-fermo",
+    "titolo": "Il ragazzo dai pantaloni rosa",
+    "categoria": "teatro",
+    "inizio": "2027-10-23",
+    "fine": "2027-10-25",
+    "luogo": "Teatro dell'Aquila",
+    "indirizzo": "via Mazzini, 8",
+    "cap": null,
+    "comune": "109006",
+    "frazione": null,
+    "lat": 43.1608,
+    "lon": 13.71686,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di prosa tratto dall'omonimo film, con adattamento di Roberto Proia e Massimo Romeo Piparo. La pièce vede in scena Rossella Brescia con la regia di Massimo Romeo Piparo. L'evento fa parte della stagione di prosa 2026/27 del Teatro dell'Aquila.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "PeepArrow, Il Sistina",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Fermo",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/fermo-2026-27",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "frida-fermo",
+    "titolo": "Frida",
+    "categoria": "teatro",
+    "inizio": "2027-01-15",
+    "fine": "2027-01-17",
+    "luogo": "Teatro dell'Aquila",
+    "indirizzo": "via Mazzini, 8",
+    "cap": null,
+    "comune": "109006",
+    "frazione": null,
+    "lat": 43.1608,
+    "lon": 13.71686,
+    "coordinateApprossimate": true,
+    "descrizione": "Opera musical scritta da Andrea Ortis e Gianmario Pagano, con musiche e liriche di Vincenzo Incenzo e coreografie di Marco Bebbu. La regia è di Andrea Ortis per la MIC International Company.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "MIC INTERNATIONAL COMPANY",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Fermo",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/fermo-2026-27",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bancal-fermo",
+    "titolo": "Bancàl",
+    "categoria": "teatro",
+    "inizio": "2027-04-17",
+    "fine": "2027-04-18",
+    "luogo": "Teatro dell'Aquila",
+    "indirizzo": "via Mazzini, 8",
+    "cap": null,
+    "comune": "109006",
+    "frazione": null,
+    "lat": 43.1608,
+    "lon": 13.71686,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo scritto da Virginia Raffaele con Francesco Freyrie, che vede anche la partecipazione di Daniele Prato e Giovanni Todescan. La regia è di Federico Tiezzi. La produzione è di Itc 2000.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Itc 2000",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Fermo",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/fermo-2026-27",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pamela-olivieri-saltata-porto-sant-elpidio",
+    "titolo": "Pamela Olivieri: Saltata",
+    "categoria": "teatro",
+    "inizio": "2027-02-13",
+    "fine": null,
+    "luogo": "Teatro delle Api",
+    "indirizzo": "via della Pace, 7",
+    "cap": null,
+    "comune": "109034",
+    "frazione": null,
+    "lat": 43.25521,
+    "lon": 13.74499,
+    "coordinateApprossimate": true,
+    "descrizione": "Monologo teatrale tratto dall'opera omonima di Antonio Santori. La produzione vede l'ideazione, regia, adattamento del testo e luci a cura di Mizar Tagliavini, con la robotica di Giorgio Liberini. Rientra nel progetto Teatro Made in Marche.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Porto Sant'Elpidio",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/porto-santelpidio-2026-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "preludes-porto-sant-elpidio",
+    "titolo": "Preludes",
+    "categoria": "concerto",
+    "inizio": "2027-03-12",
+    "fine": null,
+    "luogo": "Teatro delle Api",
+    "indirizzo": "via della Pace, 7",
+    "cap": null,
+    "comune": "109034",
+    "frazione": null,
+    "lat": 43.25521,
+    "lon": 13.74499,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza al pianoforte. Vede la partecipazione di Anbeta Toromani, Alessandro Macario e Amilcar Moret Gonzalez. Le coreografie sono di Massimo Moricone, con Sofia Vasheruk al pianoforte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Porto Sant'Elpidio",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/porto-santelpidio-2026-2027",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "10-e-11-ottobre-ambra-angiolini-la-misteriosa-scomparsa-di-w-stefano-b-ascoli-piceno",
+    "titolo": "10 E 11 ottobre Ambra Angiolini la Misteriosa scomparsa di W Stefano Benni Dardust",
+    "categoria": "teatro",
+    "inizio": "2027-10-10",
+    "fine": "2027-10-11",
+    "luogo": "Teatro Ventidio Basso",
+    "indirizzo": "via del Trivio, 33 – 63100 Ascoli Piceno",
+    "cap": null,
+    "comune": "044007",
+    "frazione": null,
+    "lat": 42.85123,
+    "lon": 13.56875,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di Ambra Angiolini con il testo di Stefano Benni \"La misteriosa scomparsa di W\". Rappresentato in doppia data. Parte della Stagione 2026-27.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Ascoli Piceno",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/ascoli-piceno-2026-27",
+        "consultata": "2026-12-31"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2026-12-31",
+    "inseritoDa": "consegna"
   }
 ]
