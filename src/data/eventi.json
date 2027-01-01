@@ -1162465,13 +1162465,19 @@
     "lat": 41.88539,
     "lon": 12.46072,
     "coordinateApprossimate": true,
-    "descrizione": "Ricostruzione in dimensioni reali del Colosso di Costantino esposta nel giardino di Villa Caffarelli. L'installazione è parte delle collezioni dei Musei Capitolini e rappresenta un'opera monumentale di grande impatto visivo per i visitatori.",
+    "descrizione": "Ai Musei Capitolini, nel giardino di Villa Caffarelli, è esposta una ricostruzione in scala 1:1 del Colosso di Costantino, alta circa 13 metri. La statua, realizzata con tecniche innovative, è basata sui frammenti originali del IV secolo d.C. conservati nei Musei Capitolini. La ricostruzione è stata presentata per la prima volta a Milano nel 2022.",
     "prezzo": {
       "tipo": "gratuito"
     },
     "prenotazione": null,
     "organizzatore": null,
     "fonti": [
+      {
+        "nome": "Musei Capitolini",
+        "tipo": "ufficiale",
+        "url": "https://www.museicapitolini.org/it/mostra-evento/il-colosso-di-costantino-0",
+        "consultata": "2027-01-01"
+      },
       {
         "nome": "Musei Capitolini",
         "tipo": "ufficiale",
@@ -1167888,13 +1167894,19 @@
     "lat": 45.46841,
     "lon": 9.17304,
     "coordinateApprossimate": true,
-    "descrizione": "Esperienza immersiva che porta i visitatori a esplorare le sette meraviglie del mondo attraverso realtà virtuale e tecnologie innovative. Un viaggio emozionante tra storia e cultura.",
+    "descrizione": "7 Wonders of the World: The Immersive Experience è un viaggio alla scoperta delle Sette Meraviglie del Mondo Antico. Attraverso proiezioni immersive, realtà virtuale e punti interattivi, i visitatori possono esplorare monumenti storici come la Grande Piramide di Giza e il Colosso di Rodi. La guida virtuale Zara accompagna i visitatori, raccontando storie e curiosità legate a queste meraviglie. L'esperienza è adatta a tutte le età e dura circa 60-90 minuti.",
     "prezzo": {
       "tipo": "non-indicato"
     },
     "prenotazione": null,
     "organizzatore": null,
     "fonti": [
+      {
+        "nome": "MilanoToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.milanotoday.it/eventi/mostre/7-wonders-world-immersive-experience-milano-shoptoday.html",
+        "consultata": "2027-01-01"
+      },
       {
         "nome": "MilanoToday – Eventi",
         "tipo": "stampa",
@@ -1180238,13 +1180250,19 @@
     "lat": 45.46841,
     "lon": 9.17304,
     "coordinateApprossimate": true,
-    "descrizione": "Arriva dalla Svizzera il supergruppo dei Golden Vultures, con un sound di blues rock ruvido ed energetico. L'evento propone chitarre potenti e groove tipici del rock contemporaneo. Due repliche previste.",
+    "descrizione": "I Golden Vultures presentano un concerto di blues rock svizzero al Nidaba Theatre. La band, nata nel 2021 nel sud della Svizzera attorno al cantautore Yari Copt, unisce elementi di modern blues rock, heavy blues, roots rock e soul. Il programma prevede due serate: uno show alle 20:00 e un secondo alle 22:30, con un sound caratterizzato da chitarre potenti, groove energico e atmosfere che richiamano le radici del blues americano. La formazione include musicisti con esperienza internazionale e collaborazioni con artisti come Deep Purple e Wolfmother.",
     "prezzo": {
       "tipo": "non-indicato"
     },
     "prenotazione": null,
     "organizzatore": "Nidaba Theatre",
     "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/golden-vultures-swiss-blues-rock-explosion-2",
+        "consultata": "2027-01-01"
+      },
       {
         "nome": "Nidaba Theatre Milano",
         "tipo": "organizzatore",
@@ -1183596,6 +1183614,4940 @@
         "nome": "cheventi.it: Saronno",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-saronno-banff-mountain-film-festival-va",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "coro-heart-gospel-in-music-roma",
+    "titolo": "Coro Heart Gospel in Music",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T19:00",
+    "fine": null,
+    "luogo": "Cavea",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gratuito del coro Heart Gospel in Music guidato dalla direttrice Johanna Pezone. L'evento rientra nell'iniziativa Natale sotto l’Albero e propone canti natalizi e sonorità gospel.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "JP Vocal Studio Academy",
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/event/coro-heart-gospel-in-music",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-del-poliziotto-2027-roma",
+    "titolo": "La Befana del Poliziotto 2027",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T15:30",
+    "fine": null,
+    "luogo": "Oasi Park",
+    "indirizzo": "Via Tarquinio Collatino, 56",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento tradizionale che si tiene nella zona Don Bosco con la collaborazione della CONSAP. Il programma prevede spettacoli, animazione, magia e musica con il DJ Kiko. Al termine dell'evento è previsto l'arrivo della Befana e la consegna delle calze ai bambini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "CONSAP (Confederazione Sindacale Autonoma di Polizia)",
+    "fonti": [
+      {
+        "nome": "RomaToday",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi/befana-poliziotto-oasi-park-6-gennaio-2027.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "toma-toma-il-venerdi-dell-alcatraz-di-milano-milano",
+    "titolo": "Toma Toma: Il venerdì dell'Alcatraz di Milano",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T23:00",
+    "fine": null,
+    "luogo": "Alcatraz Milano",
+    "indirizzo": "Via Valtellina, 25",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata musicale all'Alcatraz che alterna Baile Funk brasiliano, Dominican Dembow e Reggaeton. L'evento propone un percorso attraverso le culture di Rio de Janeiro e Santo Domingo. L'ingresso include drink a prezzo scontato per chi acquista il voucher online.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 7.5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "MilanoToday",
+        "tipo": "stampa",
+        "url": "https://www.milanotoday.it/eventi/il-venerdi-alcatraz-milano.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pino-marino-si-racconta-a-enrico-deregibus-roma",
+    "titolo": "Pino Marino si racconta a Enrico Deregibus",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T21:00",
+    "fine": null,
+    "luogo": "Antica Stamperia Rubattino",
+    "indirizzo": "Via Rubattino, 1",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro tra il cantautore Pino Marino e il giornalista Enrico Deregibus nel teatrino dell'Antica Stamperia. Marino racconta la sua carriera e propone canzoni del suo repertorio, insieme a omaggi ai grandi classici della canzone d'autore italiana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "RomaToday",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi/pino-marino-enrico-deregibus-antica-stamperia-rubattino-8-gennaio-2027.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "calais-l-alba-dell-oro-nero-roma",
+    "titolo": "Calais – L'alba dell'oro nero",
+    "categoria": "teatro",
+    "inizio": "2027-01-10T18:00",
+    "fine": null,
+    "luogo": "Teatro San Gaspare",
+    "indirizzo": "via Tor Caldara 23",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia inedita di Alessandro Gravano ambientata a Calais nei primi del Novecento. Lo spettacolo racconta le vicende di Luigi e Cloè Bianchi, una giovane coppia di figli di carbonari, inserita in un contesto sociale dominato dall'estrazione del carbone e dalle ambizioni borghesi. La trama esplora le contraddizioni morali di un'epoca in cui ricchezza e potere si intrecciano con le fragilità umane.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/spettacoli/calais-l-alba-dell-oro-nero/96281",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "caccia-al-tesoro-in-compagnia-della-befana-tra-i-magici-vicoli-di-roma-roma",
+    "titolo": "Caccia al tesoro in compagnia della Befana tra i magici vicoli di Roma",
+    "categoria": "bambini",
+    "inizio": "2027-01-05T15:00",
+    "fine": null,
+    "luogo": "Galleria Alberto Sordi",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata tematica per famiglie che segue le tracce della Befana partendo dalla Galleria Alberto Sordi. L'itinerario percorre vicoli storici come Piazza di Pietra, Pantheon e Piazza Navona, con indizi e storie per scoprire il legame tra l'Epifania, i raccolti e la fine delle feste di Natale. L'evento è pensato per coinvolgere attivamente i bambini con il supporto degli adulti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/bambini-e-famiglie/caccia-al-tesoro-in-compagnia-della-befana-tra-i-magici-vicoli-di-roma/96275",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "caccia-agli-dei-dell-olimpo-nei-giardini-incantati-di-villa-sciarra-roma",
+    "titolo": "Caccia agli Dei dell'Olimpo nei Giardini Incantati di Villa Sciarra",
+    "categoria": "bambini",
+    "inizio": "2027-01-05T11:00",
+    "fine": null,
+    "luogo": "Giardini di Villa Sciarra",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita giocata a tema mitologico per bambini e famiglie. I partecipanti risolvono enigmi e decifrano indizi per trovare le statue degli Dei dell'Olimpo nascoste tra le fontane e il verde del giardino di Villa Sciarra, situato tra Trastevere e il Gianicolo. L'attività include la scoperta della storia della famiglia Sciarra e del restauro delle fontane settecentesche.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/bambini-e-famiglie/caccia-agli-dei-dell-olimpo-nei-giardini-incantati-di-villa-sciarra/96273",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-kandinsky-a-roma-palazzo-bonaparte-roma",
+    "titolo": "Mostra Kandinsky a Roma Palazzo Bonaparte",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02T15:30",
+    "fine": "2027-01-02T17:00",
+    "luogo": "Palazzo Bonaparte",
+    "indirizzo": "Via del Corso, 266",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla mostra dedicata a Vassily Kandinsky, che presenta circa settanta capolavori provenienti dal Centre Pompidou di Parigi. L'evento esplora l'evoluzione dell'artista dalle sperimentazioni figurative all'astrattismo, analizzando il rapporto tra forma, colore e dimensione spirituale. La visita dura 90 minuti con guida Marika.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 32
+    },
+    "prenotazione": null,
+    "organizzatore": "Laboratorio 104 tour e visite guidate",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-la-mostra-kandinsky-a-roma-palazzo-bonaparte-sabato-02012027-ore-15-30-rm",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ma-a-che-serve-la-luce-di-virgilio-sieni-al-teatro-vascello-roma",
+    "titolo": "Ma a che serve la luce? di Virgilio Sieni al Teatro Vascello",
+    "categoria": "teatro",
+    "inizio": "2027-02-18T21:00",
+    "fine": "2027-02-21T17:00",
+    "luogo": "Teatro Vascello",
+    "indirizzo": "Via Giacinto Carini 78, Monteverde Vecchio",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo «Ma a che serve la luce? Le ceneri di Gramsci» di Virgilio Sieni si basa sul poemetto di Pier Paolo Pasolini, interpretando le terzine dantesche con un linguaggio danzato e poetico. Sieni, che coreografa e interpreta da solo, unisce il proprio corpo a una voce registrata del poeta e a musiche di Bach, Basinski e Odetta Holmes. Lo spettacolo esplora temi di riflessione civile e malinconia, legati alla società dei consumi e alla perdita di una cultura autentica, attraverso gesti, respiri e una meloterapia coreutica che mescola arte e impegno sociale. Durata di 55 minuti, con quattro repliche al Teatro Vascello di Roma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.estateromana.com/proposte/ma-a-che-serve-la-luce-virgilio-sieni-teatro-vascello-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capital-cards-roma-roma",
+    "titolo": "Capital Cards Roma",
+    "categoria": "mostra",
+    "inizio": "2027-01-10T10:00",
+    "fine": "2027-01-10T19:00",
+    "luogo": "Fusolab",
+    "indirizzo": "Viale della Bella Villa 94/96",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Primo grande cards show della Capitale dedicato al collezionismo. L'evento include aree espositive, compravendita di carte sportive e figurine e scambi di Trading Card Game. È previsto anche un progetto creativo per la creazione di un mosaico-collage collettivo. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/fiere/capital-cards-roma/96225",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pino-marino-ed-enrico-deregibus-insieme-tra-musica-e-parole-roma",
+    "titolo": "Pino Marino ed Enrico Deregibus insieme tra musica e parole",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T21:00",
+    "fine": null,
+    "luogo": "Teatrino dell'Antica Stamperia Rubattino",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro tra musica e parole che vedrà protagonisti il cantautore romano Pino Marino ed Enrico Deregibus. Marino racconterà il suo percorso artistico offrendo canzoni proprie e omaggi a grandi artisti della canzone d'autore italiana. L'ingresso richiede prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/spettacoli/pino-marino-ed-enrico-deregibus-insieme-tra-musica-e-parole/96217",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "f1-live-milan-milano",
+    "titolo": "F1 Live Milan",
+    "categoria": "sport",
+    "inizio": "2027-02-18",
+    "fine": "2027-02-20",
+    "luogo": "Milano (luogo non specificato)",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 18 al 20 febbraio 2027 Milano ospiterà l'evento *F1 Live Milan*, dedicato alla presentazione del campionato mondiale di Formula 1 2027. L'iniziativa prevede una sfilata delle undici scuderie e dei loro piloti, accompagnata da spettacoli dal vivo e momenti di intrattenimento. Il programma include un *Fan Festival* di tre giorni e uno show serale, *F1 The Show*, in cui i protagonisti del campionato si esibiranno davanti al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Formula 1",
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanotoday.it/sport/formula-1-live-milan-2027-presentazione.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "artica-quando-il-ghiaccio-diventa-arte-torino",
+    "titolo": "Artica - Quando il ghiaccio diventa arte",
+    "categoria": "teatro",
+    "inizio": "2027-02-27T21:00",
+    "fine": null,
+    "luogo": "Palavela",
+    "indirizzo": "Via Ventimiglia 145, 10126 Torino TO",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "ARTICA è uno spettacolo che unisce pattinaggio, musica e creatività. La pista diventa una tela dove movimento, luce e immagini si incontrano per creare un'opera d'arte. Lo spettacolo include pattinaggio artistico, danza, performance e scenografie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://www.vivatorino.it/events/artica-quando-il-ghiaccio-diventa-arte-il-27-febbraio-2027-al-palavela-di-torino-uno-spettacolo-che-unisce-pattinaggio-musica-e-creativita",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "popbeat-roma",
+    "titolo": "PopBeat",
+    "categoria": "teatro",
+    "inizio": "2027-01-06T16:00",
+    "fine": null,
+    "luogo": "Teatro Lifra",
+    "indirizzo": "Via Pietro Blaserna, 105",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto-spettacolo per famiglie con musica dal vivo della PopBeat Band. L'evento è ideato e diretto da Daniele Antonini e prevede la presenza della Befana trampoliera. Il ricavato viene devoluto in beneficenza.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Animazioni Pedagogiche – Daniele Antonini",
+    "fonti": [
+      {
+        "nome": "Oggi Roma",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/spettacoli/popbeat/96280",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "torino-festival-torino",
+    "titolo": "Torino Festival",
+    "categoria": "concerto",
+    "inizio": "2027-03-25",
+    "fine": "2027-03-29",
+    "luogo": "Via Perugia",
+    "indirizzo": "Via Perugia 20, Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Il **Torino Tango Festival** si svolgerà dal 25 al 29 marzo 2027 lungo Via Perugia, dedicandosi alla danza tango e alle sue varianti. Durante questi giorni, si alterneranno performance, incontri e momenti di apprendimento, con artisti e gruppi che si esibiranno in un ambiente che celebra questa arte. L’evento si rivolge a chi ama il tango, sia come spettatore che come partecipante, con un programma che spazia tra concerti, lezioni e serate culturali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://happeningnext.com/torino/festivals",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "orestea-di-carmelo-rifici-al-teatro-vascello-roma",
+    "titolo": "Orestea di Carmelo Rifici al Teatro Vascello",
+    "categoria": "teatro",
+    "inizio": "2027-02-03T21:00",
+    "fine": "2027-02-14T21:00",
+    "luogo": "Teatro Vascello",
+    "indirizzo": "Via Giacinto Carini 78, Monteverde Vecchio",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo \"Orestea\" di Carmelo Rifici, basato sulla trilogia di Eschilo, è in scena al Teatro Vascello dal 3 al 14 febbraio 2027. La rappresentazione è divisa in due parti: Mithos (3-5 febbraio) e Logos (9-12 febbraio), ciascuna durata un'ora e trenta, e l'integrale (6-14 febbraio) che unisce le due parti. Con undici interpreti, tra cui Fausto Cabra e Giusi Merli, lo spettacolo esplora le origini della democrazia occidentale attraverso la vendetta e il tribunale di Atene.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "LAC Lugano Arte e Cultura",
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.estateromana.com/proposte/orestea-carmelo-rifici-teatro-vascello-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "earthrise-26-from-the-ground-torino",
+    "titolo": "Earthrise 26 – From the Ground",
+    "categoria": "mostra",
+    "inizio": "2026-10-14T14:00",
+    "fine": "2027-01-30T19:00",
+    "luogo": "Circolo del Design",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Il progetto espositivo è interamente incentrato sull'argilla, una delle prime materie estratte dalla terra e lavorate dall'essere umano. Il percorso esplora un elemento che attraversa acqua, fuoco, tecniche tradizionali e sperimentazioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/oggi-a-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "battle-royale-di-federica-sasso-torino",
+    "titolo": "Battle Royale di Federica Sasso",
+    "categoria": "mostra",
+    "inizio": "2026-10-24",
+    "fine": "2027-01-30",
+    "luogo": "Mucho mas – Artist-run space",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Il progetto è stato esposto nella tredicesima edizione di Cortona on The Move e gode del supporto di CAMERA Centro Italiano per la Fotografia e FUTURES Photography. Nella ricerca visiva dell'artista il corpo assume un ruolo centrale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/oggi-a-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "harald-klingelholler-and-the-world-apart-twice-horizont-torino",
+    "titolo": "Harald Klingelhöller – And the world apart, twice (Horizont)",
+    "categoria": "mostra",
+    "inizio": "2026-09-15T18:00",
+    "fine": "2027-01-30T20:00",
+    "luogo": "Tucci Russo Chambres D’Art",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "La mostra presenta opere scultoree recenti dell’artista Harald Klingelhöller, datate 2026, che esplorano la relazione tra spazio e linguaggio attraverso forme che richiamano la struttura delle parole. Le sculture giocano con elementi come la ripetizione e la disposizione lineare, riflettendo un’evoluzione della ricerca artistica. L’esposizione è dedicata a un progetto intitolato *and the world apart, twice (Horizont)* e si svolge presso una galleria d’arte. L’accesso è gratuito e aperto a tutti, senza necessità di prenotazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Tucci Russo Chambres d'Art",
+    "fonti": [
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/calendario/harald-klingelholler-and-the-world-apart-twice-horizont",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/oggi-a-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-world-of-banksy-torino",
+    "titolo": "The World of Banksy",
+    "categoria": "mostra",
+    "inizio": "2026-10-22T10:00",
+    "fine": "2027-01-31T18:00",
+    "luogo": "Palazzo Barolo",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "La mostra *The World of Banksy* a Palazzo Barolo a Torino presenta oltre 150 opere dell’artista britannico, tra cui icone come *Girl with Balloon* e *Flower Thrower*, accompagnate da installazioni video e contenuti multimediali. Si approfondiscono le tematiche sociali e critiche di Banksy, come conflitti, consumismo e migrazioni, attraverso un percorso immersivo che spazia tra immagini e audiovisivi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Palazzo Barolo",
+    "fonti": [
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/calendario/the-world-of-banksy",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/oggi-a-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "liberta-torino",
+    "titolo": "Libertà",
+    "categoria": "mostra",
+    "inizio": "2026-11-27T16:00",
+    "fine": "2027-01-30T19:00",
+    "luogo": "Metroquadro",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "La mostra personale presenta una serie di dipinti realizzati dall'artista giapponese Shinya Sakurai. Il tema centrale dell'esposizione è la farfalla, utilizzata come simbolo per rappresentare il concetto di libertà inteso come diritto fondamentale di ogni individuo e creativo. L'evento è ospitato presso lo spazio Metroquadro di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Metroquadro",
+    "fonti": [
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/calendario/liberta",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Città di Torino – oggi",
+        "tipo": "ufficiale",
+        "url": "https://eventi.comune.torino.it/oggi-a-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "madre-courage-e-i-suoi-figli-milano",
+    "titolo": "Madre Courage e i suoi figli",
+    "categoria": "teatro",
+    "inizio": "2027-01-13",
+    "fine": "2027-01-17",
+    "luogo": "Teatro Carcano",
+    "indirizzo": "Corso di Porta Romana, 63",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale con Lunetta Savino che racconta la storia di una donna non travolta dalla guerra, ma che vive grazie alla guerra. La rappresentazione vede la presenza di una sopravvissuta amorale attraversata da energia feroce, accompagnata da una forte componente musicale suonata e cantata dal vivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Carcano",
+        "tipo": "organizzatore",
+        "url": "https://www.teatrocarcano.com/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-cielo-degli-innamorati-roma-02-01",
+    "titolo": "Il cielo degli innamorati",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-24",
+    "luogo": "Planetario",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Un viaggio sotto il cielo del planetario per ripercorrere storie di innamorati celesti provenienti da varie culture del mondo, riprodotte nel firmamento di un anno intero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Musei in Comune Roma – eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "still-image-fotografie-di-jessica-lange-torino-05-11",
+    "titolo": "Still image. Fotografie di Jessica Lange",
+    "categoria": "mostra",
+    "inizio": "2026-11-05",
+    "fine": "2027-04-04",
+    "luogo": "Galleria Sabauda",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Still Image. Fotografie di Jessica Lange è una retrospettiva dedicata all'attrice e fotografa americana, con oltre 200 immagini inedite. La mostra, articolata in otto sezioni tematiche, offre un viaggio attraverso quasi trent’anni di ricerca artistica di Jessica Lange, rivelando il suo lato di osservatrice attenta e sensibile del mondo. Il percorso espositivo include immagini della Highway 61, scatti urbani di New York, fotografie del Messico e lavori che esplorano il paesaggio come luogo della memoria e dell’emozione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Turismo Torino e Provincia",
+        "tipo": "ufficiale",
+        "url": "https://turismotorino.org/it/visita/eventi/still-image-fotografie-di-jessica-lange",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Turismo Torino e Provincia",
+        "tipo": "ufficiale",
+        "url": "https://turismotorino.org/it/visita/eventi/agenda",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visite-per-singoli-gennaio-2027-al-bunker-e-ai-rifugi-antiaerei-roma",
+    "titolo": "Visite per singoli gennaio 2027 al Bunker e ai rifugi antiaerei",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-31",
+    "luogo": "Musei di Villa Torlonia",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita al Rifugio antiaereo e al Bunker situati sotto il Casino Nobile, strutture sotterranee riaperte al pubblico con un allestimento multimediale esperienziale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Musei in Comune Roma – eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-notte-stellata-roma-02-01",
+    "titolo": "La Notte Stellata",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-30",
+    "luogo": "Planetario",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro con gli astronomi per osservare stelle, costellazioni e oggetti del cielo profondo come nebulose e galassie, visibili nell'oscurità del cielo notturno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Musei in Comune Roma – eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-ara-si-rivela-2027-roma",
+    "titolo": "L’Ara si rivela 2027",
+    "categoria": "mostra",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-31",
+    "luogo": "Museo dell'Ara Pacis",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Prosegue nel 2027 l'esperienza immersiva multimediale dedicata alla scoperta di uno dei monumenti simbolo della città, l'Ara Pacis.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Musei in Comune Roma – eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "from-earth-to-universe-roma",
+    "titolo": "From Earth to Universe",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": "2027-01-29",
+    "luogo": "Planetario",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo in lingua inglese proiettato al Planetario di Roma. La programmazione continua da gennaio fino alla fine del mese.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Musei in Comune Roma – eventi",
+        "tipo": "ufficiale",
+        "url": "https://www.museiincomuneroma.it/it/mostre_ed_eventi/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dentro-la-pittura-otto-luoghi-che-hanno-cambiato-la-storia-dell-arte-torino",
+    "titolo": "Dentro la pittura. Otto luoghi che hanno cambiato la storia dell’arte",
+    "categoria": "conferenza",
+    "inizio": "2026-10-12",
+    "fine": "2027-02-01",
+    "luogo": "Palazzo Madama",
+    "indirizzo": "Piazza Castello, 10122 Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Otto incontri dedicati ad approfondire la pittura italiana tra Tre e Cinquecento, guidati da Giovanni Carlo Federico Villa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Palazzo Madama Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzomadamatorino.it/it",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "non-humani-pictoris-il-divino-antonello-conferenza-in-biblioteca-con-g-torino",
+    "titolo": "Non humani pictoris. Il Divino Antonello – conferenza in biblioteca con Giovanni C. F. Villa",
+    "categoria": "conferenza",
+    "inizio": "2027-01-26",
+    "fine": null,
+    "luogo": "Palazzo Madama",
+    "indirizzo": "Piazza Castello, 10122 Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Conferenza nella biblioteca Cesare Pavese a cura di Giovanni C. F. Villa, dedicata al Divino Antonello.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Palazzo Madama Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzomadamatorino.it/it",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lydia-tra-le-nazioni-milano",
+    "titolo": "Lydia tra le nazioni",
+    "categoria": "teatro",
+    "inizio": "2027-01-25",
+    "fine": null,
+    "luogo": "Teatro Carcano",
+    "indirizzo": "Corso di Porta Romana, 63",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento dedicato alle scuole medie inferiori e superiori in occasione della Giornata della Memoria. Viene ripercorsa la storia di Lydia Gelmi Cattaneo, prima lombarda ad aver ricevuto il riconoscimento di Giusta tra le Nazioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Carcano",
+        "tipo": "organizzatore",
+        "url": "https://www.teatrocarcano.com/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "scacco-al-re-torino",
+    "titolo": "Scacco al re",
+    "categoria": "visita-guidata",
+    "inizio": "2027-03-20",
+    "fine": null,
+    "luogo": "Palazzo Madama",
+    "indirizzo": "Piazza Castello, 10122 Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Il sabato 20 marzo 2027, alle 16.00, si terrà una visita guidata tematica ispirata alla stagione OFT. La visita esplorerà strategia e tattica, concentrandosi su una partita a scacchi tra una dama in verde e un misterioso cavaliere, con cortigiani e dame che suggeriscono le mosse. La visita è a pagamento e include il biglietto di ingresso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Dipartimenti Educazione della Fondazione Torino Musei",
+    "fonti": [
+      {
+        "nome": "Palazzo Madama Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzomadamatorino.it/it/evento/scacco-al-re",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Palazzo Madama Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzomadamatorino.it/it",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stella-polare-torino",
+    "titolo": "Stella polare",
+    "categoria": "visita-guidata",
+    "inizio": "2027-04-24",
+    "fine": null,
+    "luogo": "Palazzo Madama",
+    "indirizzo": "Piazza Castello, 10122 Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite guidate in collaborazione con OFT, dedicate al tema della stella polare.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Palazzo Madama Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzomadamatorino.it/it",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "erykah-badu-imeho-milano",
+    "titolo": "Erykah Badu – Imeho",
+    "categoria": "concerto",
+    "inizio": "2027-10-19",
+    "fine": "2027-10-20",
+    "luogo": "Teatro Nazionale",
+    "indirizzo": "Via Asti 2, 20149 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Erykah Badu presenta il suo progetto live IMEHO al Teatro Nazionale con due concerti esclusivi, uniche date italiane dello spettacolo. L'artista si esibisce accompagnata solo da voce, pianoforte e percussioni, creando un'esperienza intima guidata dall'improvvisazione e dall'energia del pubblico. IMEHO rappresenta un alter ego creativo che rivendica la libertà di essere sé stessa, al di là delle aspettative esterne. Le date previste per il 19 e 20 ottobre 2026 sono state riprogrammate per circostanze indipendenti dalla volontà del festival.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Nazionale",
+    "fonti": [
+      {
+        "nome": "Teatro Nazionale Milano",
+        "tipo": "organizzatore",
+        "url": "https://teatronazionale.it/produzione/erykah-badu-imeho-an-intimate-experience-with-erykah-badu",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Teatro Nazionale Milano",
+        "tipo": "organizzatore",
+        "url": "https://teatronazionale.it/stagione-2026-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "angelo-pintus-milano-01-01",
+    "titolo": "Angelo Pintus",
+    "categoria": "concerto",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Teatro Arcimboldi",
+    "indirizzo": "Via Piero Caldirola 1/P01, 20126 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Angelo Pintus previsto per il 1 gennaio. La pagina elenca il nome dell'artista senza fornire orari precisi o dettagli sul repertorio specifico in questa vista.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Arcimboldi",
+    "fonti": [
+      {
+        "nome": "Teatro Arcimboldi",
+        "tipo": "organizzatore",
+        "url": "https://www.teatroarcimboldi.it/all",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luminarie-e-presepe-vivente-magia-del-natale-a-torino-torino",
+    "titolo": "Luminarie e presepe vivente: magia del Natale a Torino",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-01",
+    "fine": "2027-01-06",
+    "luogo": "Luoghi diffusi (tra cui piazza San Carlo e Boschetto)",
+    "indirizzo": "Piazza San Carlo, Boschetto",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Eventi natalizi diffusi per le strade di Torino, tra luminarie, presepi viventi e spettacoli. Inclusi appuntamenti come il presepe ai Giardini Sambuy e il Boschetto in piazza San Carlo. Gratuito e aperto a tutti, con particolare attenzione alle tradizioni natalizie.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nel-blu-spettacolo-al-teatro-gobetti-26-dicembre-3-gennaio-torino",
+    "titolo": "'Nel blu', spettacolo al Teatro Gobetti (26 dicembre - 3 gennaio)",
+    "categoria": "concerto",
+    "inizio": "2026-12-26T20:00",
+    "fine": "2027-01-03T20:00",
+    "luogo": "Teatro Gobetti",
+    "indirizzo": "Via Sant'Anna, 14",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale dedicato alle canzoni di Domenico Modugno, con brani iconici come *Nel blu dipinto di blu*. Ideale per appassionati di musica leggera e famiglie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "art-is-light-al-gazometro-oltre-20-artisti-internazionali-e-il-ritorno-roma",
+    "titolo": "Art Is Light al Gazometro: oltre 20 artisti internazionali e il ritorno del Luxometro",
+    "categoria": "mostra",
+    "inizio": "2026-12-04",
+    "fine": "2027-01-09",
+    "luogo": "Gazometro",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di luce e installazioni immersive presso il Gazometro, con la partecipazione di oltre 20 artisti internazionali e il ritorno del Luxometro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "RomaToday",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "torna-il-villaggio-di-natale-piu-iconico-di-roma-roma",
+    "titolo": "Torna il Villaggio di Natale più iconico di Roma",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-09-26",
+    "fine": "2027-01-17",
+    "luogo": "Casal Palocco",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Apertura del Villaggio di Natale a Casal Palocco, struttura ricreativa natalizia. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "RomaToday",
+        "tipo": "stampa",
+        "url": "https://www.romatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-di-marina-baciocchi-roma",
+    "titolo": "Mostra di Marina Baciocchi",
+    "categoria": "mostra",
+    "inizio": "2026-10-30",
+    "fine": "2027-01-31",
+    "luogo": "Museo delle Mura",
+    "indirizzo": "Via di Porta San Sebastiano, 18",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "La mostra presenta le opere di Marina Baciocchi, caratterizzate dall’utilizzo di pigmenti, calce e gesso e da una tecnica pittorica basata sulla stratificazione dei materiali. Il percorso espositivo affronta i temi del tempo, della memoria e della storia attraverso la rappresentazione di paesaggi, architetture e suggestioni urbane.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi gratuiti Roma venerdì 1 sabato 2 domen»",
+        "tipo": "aggregatore",
+        "url": "https://www.il-colosseo.it/roma-gratis.php",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "scauri-2027-capodanno-che-canta-minturno-01-01",
+    "titolo": "Scauri 2027 – Capodanno che canta",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-01T18:30",
+    "fine": null,
+    "luogo": "Piazza Rotelli",
+    "indirizzo": "Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Una grande festa all'aperto pensata per accogliere il nuovo anno con musica, intrattenimento e momenti di allegria collettiva. L'appuntamento, inizialmente rimandato per maltempo, anima la piazza con una serata di festa aperta a tutti i cittadini e visitatori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Minturno Scauri gennaio 2027 febbrai»",
+        "tipo": "aggregatore",
+        "url": "https://www.instagram.com/p/DhlEYxuA_0r",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "eternity-mostra-personale-di-ilian-rachov-roma",
+    "titolo": "Eternity: mostra personale di Ilian Rachov",
+    "categoria": "mostra",
+    "inizio": "2026-12-18",
+    "fine": "2027-01-15",
+    "luogo": "Area Contesa ArteDesign",
+    "indirizzo": "Via Margutta, 90",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "La mostra presenta le opere dell'artista bulgaro Ilian Rachov, caratterizzate dall'utilizzo di pigmenti, calce e gesso. Il percorso espositivo affronta temi come il tempo, la memoria e la storia attraverso paesaggi, architetture e suggestioni urbane.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi gratuiti Roma venerdì 1 sabato 2 domen»",
+        "tipo": "aggregatore",
+        "url": "https://www.il-colosseo.it/roma-gratis.php",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "atomic-bingo-spettacolo-scientifico-torino",
+    "titolo": "Atomic Bingo! - Spettacolo scientifico",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-01T15:00",
+    "fine": "2027-01-06T15:00",
+    "luogo": "Museo della Chimica (MU-CH)",
+    "indirizzo": "via Leinì 84, Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività interattiva per famiglie basata sulla tavola periodica degli elementi, con esperimenti e premi. Adatto a tutte le età, con ingresso gratuito fino a 4 anni e costo di 5 euro per gli altri partecipanti. Ingresso al museo separato non incluso.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Torino venerdì »",
+        "tipo": "aggregatore",
+        "url": "https://www.viaggiapiccoli.com/eventi-befana-torino-piemonte",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "animazione-per-bambini-alle-officine-s-torino",
+    "titolo": "Animazione per bambini alle Officine S!",
+    "categoria": "bambini",
+    "inizio": "2027-01-03T15:30",
+    "fine": "2027-01-03T18:30",
+    "luogo": "Officine S!",
+    "indirizzo": "Corso Mortara 24, Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività gratuite e senza prenotazione per bambini dai 4 ai 10 anni. Laboratori creativi e divertenti organizzati in diversi appuntamenti durante i giorni dell’Epifania. Un’occasione per trascorrere del tempo in compagnia in un ambiente stimolante.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Torino venerdì »",
+        "tipo": "aggregatore",
+        "url": "https://www.findglocal.com/IT/Moncalieri/118441121533441/GUIDABIMBI-TORINO",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ai-festival-2027-milano",
+    "titolo": "AI Festival 2027",
+    "categoria": "conferenza",
+    "inizio": "2027-02-11",
+    "fine": "2027-02-12",
+    "luogo": "Superstudio Maxi",
+    "indirizzo": "Via Moncucco, 35 – Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival internazionale sull'intelligenza artificiale con keynote, tavole rotonde e sessioni formative. L'evento riunisce aziende, startup, investitori e istituzioni per discutere governance, tecnologie emergenti e applicazioni pratiche dell'AI.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Search On Media Group, WMF – We Make Future",
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.searchon.it/it/edutech/eventi/ai-festival",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-vien-di-notte-laboratorio-creativo-torino",
+    "titolo": "La Befana vien di notte: laboratorio creativo",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02T14:00",
+    "fine": "2027-01-06T19:00",
+    "luogo": "MAcA Torino",
+    "indirizzo": "via Madama Cristina 70, Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per bambini che aiuta la Befana a costruire giochi originali e sostenibili. Attività creativa incentrata sulla fantasia e la scoperta di materiali riciclabili. Prenotazione obbligatoria. Museo aperto dalle 14:00 alle 19:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Torino venerdì »",
+        "tipo": "aggregatore",
+        "url": "https://www.torino.plus/2026/12/attivita-scientifiche-bambini-natale-torino-piemonte-2027.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-fa-sosta-al-parco-gaeta",
+    "titolo": "La Befana fa sosta al parco",
+    "categoria": "bambini",
+    "inizio": "2027-01-05T10:30",
+    "fine": null,
+    "luogo": "Sede del Parco Riviera di Ulisse",
+    "indirizzo": "Gaeta",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Mattinata di festa dedicata ai più piccoli con attività ludiche, laboratori creativi e la presenza di pony all'interno della sede dell'ente protetto. Un'occasione per celebrare l'Epifania all'aperto e a contatto con la natura.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Gaeta gennaio 2027 febbraio 2027 dat»",
+        "tipo": "aggregatore",
+        "url": "https://rottadiulisse.it/c/eventi-tradizioni-riviera-ulisse",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-straordinaria-al-parco-archeologico-di-minturnae-e-ponte-real-minturno",
+    "titolo": "Apertura straordinaria al Parco archeologico di Minturnae e Ponte Real Ferdinando",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-01T10:00",
+    "fine": "2027-01-01T14:00",
+    "luogo": "Parco archeologico di Minturnae e Ponte Real Ferdinando",
+    "indirizzo": "Minturno",
+    "cap": null,
+    "comune": "059014",
+    "frazione": null,
+    "lat": 41.26652,
+    "lon": 13.7439,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 1° gennaio 2027 il Parco archeologico di Minturnae e il Ponte Real Ferdinando di Minturno aprono al pubblico dalle 10:00 alle 14:00 per le aperture straordinarie promosse dalla Direzione regionale Musei nazionali Lazio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Direzione regionale Musei nazionali Lazio",
+    "fonti": [
+      {
+        "nome": "Ricerca «mostre in corso Minturno Scauri febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://direzioneregionalemuseilazio.cultura.gov.it/eventi/aperture-1-gennaio-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "maurizio-battista-uno-nessuno-e-centomila-milano",
+    "titolo": "Maurizio Battista - Uno Nessuno e Centomila",
+    "categoria": "teatro",
+    "inizio": "2027-01-08",
+    "fine": null,
+    "luogo": "Teatro Lirico Giorgio Gaber",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico di Maurizio Battista che propone una serata di comicità con battute, aneddoti e ospiti. Lo spettacolo è rivolto a un pubblico adulto e si inserisce nel cartellone del Teatro Lirico Giorgio Gaber.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Milano febbraio 2027 in sce»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatro.it/teatri/lirico-milano-cartellone",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ho-un-pezzettino-in-gola-di-valentina-dal-mas-roma",
+    "titolo": "Ho un pezzettino in gola di Valentina Dal Mas",
+    "categoria": "teatro",
+    "inizio": "2027-02-20T21:00",
+    "fine": "2027-02-21T21:00",
+    "luogo": "Teatro Della Visitazione",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo 'Ho un pezzettino in gola' di Valentina Dal Mas, che racconta le emozioni di una bambina, sarà in scena al Teatro Della Visitazione dal 20 al 21 febbraio 2027. Le recite sono previste alle 21:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatro.it/spettacoli/roma/della-visitazione/programmazione?page=5",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-al-planetario-di-roma-tra-stelle-e-pianeti-roma",
+    "titolo": "Natale al Planetario di Roma tra stelle e pianeti",
+    "categoria": "bambini",
+    "inizio": "2027-01-02T12:00",
+    "fine": "2027-01-03T12:00",
+    "luogo": "Planetario di Roma",
+    "indirizzo": "Piazza Giovanni Agnelli 10, Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacoli astronomici per bambini dedicati alle stelle e ai pianeti del Sistema Solare. Gli spettacoli includono storie come 'Il Dottor Stellarium e la stella del primo Natale' e 'Girotondo tra i pianeti'.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Planetario di Roma",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Roma venerdì 1 »",
+        "tipo": "aggregatore",
+        "url": "https://www.viaggiapiccoli.com/cosa-fare-roma-weekend-bambini",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lei-non-sa-cosa-vuole-di-luisa-merloni-roma",
+    "titolo": "Lei non sa cosa vuole di Luisa Merloni",
+    "categoria": "teatro",
+    "inizio": "2027-02-25T21:00",
+    "fine": "2027-02-28T21:00",
+    "luogo": "Teatro Della Visitazione",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo 'Lei non sa cosa vuole' di Luisa Merloni, con la regia di Manuela Cherubini, sarà in scena al Teatro Della Visitazione dal 25 al 28 febbraio 2027. Le recite sono previste alle 21:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatro.it/spettacoli/roma/della-visitazione/programmazione?page=5",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bolero-west-side-story-an-american-in-paris-pehlivanian-milano",
+    "titolo": "Boléro, West Side Story, An American in Paris – Pehlivanian",
+    "categoria": "concerto",
+    "inizio": "2027-02-04T20:00",
+    "fine": null,
+    "luogo": "Teatro Dal Verme",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto orchestrale con esecuzioni di brani celebri come Boléro, West Side Story e An American in Paris. Diretto da Pehlivanian, l'evento è rivolto agli amanti della musica classica e sinfonica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.clubber.agency/eventi-febbraio-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnival-party-alle-ogr-torino-torino",
+    "titolo": "Carnival Party alle OGR Torino",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-02-22",
+    "fine": null,
+    "luogo": "OGR Torino",
+    "indirizzo": "Corso Castelfidardo 22, 10138 Torino TO",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Grande festa di Carnevale in maschera organizzata negli spazi delle sale Fucine. La serata prevede musica, intrattenimento e la partecipazione straordinaria in console del dj Giorgio Prezioso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://torinotoday.it/eventi/snodo-eventi-febbraio-san-valentino-carnevale.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bit-borsa-internazionale-del-turismo-milano",
+    "titolo": "BIT - Borsa Internazionale del Turismo",
+    "categoria": "mercatino",
+    "inizio": "2027-02-09",
+    "fine": "2027-02-11",
+    "luogo": "Milano (luogo non specificato)",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione dedicata al turismo internazionale, alle destinazioni, alle strutture ricettive e alle nuove esperienze di viaggio. Rivolta a operatori turistici, agenzie e appassionati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://betogetherapp.com/blog/milano-2027-calendario-dei-principali-eventi-concerti-fiere-e-festival",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cioccolato-torino",
+    "titolo": "CioccolaTò",
+    "categoria": "sagra",
+    "inizio": "2027-02-10",
+    "fine": "2027-02-14",
+    "luogo": "Piazza Vittorio Veneto",
+    "indirizzo": "Piazza Vittorio Veneto, Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Fiera mercato dedicata al cioccolato e ai prodotti dolciari tradizionali. La manifestazione offre degustazioni, stand espositivi e appuntamenti per tutti i golosi nel cuore della città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://www.visitaretorino.it/torino-eventi.php",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fourth-sun-torino",
+    "titolo": "Fourth Sun",
+    "categoria": "concerto",
+    "inizio": "2027-01-30T21:30",
+    "fine": null,
+    "luogo": "Blah Blah",
+    "indirizzo": "Via Po, 21, 10124 Torino TO",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 30 gennaio 2027 alle 21:30, il gruppo Fourth Sun terrà un concerto live di genere post-hardcore presso il locale BLAH BLAH a Torino. L'evento prevede un'esibizione unica del gruppo senza altri artisti in programma. La durata non è specificata, ma l'inizio è fissato per le 21:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://bandtop.it/events/fourth-sun-live-blah-blah-30-gennaio-2027",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://bandtop.it/musica-live-piemonte",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "hateworld-loculo-torino",
+    "titolo": "Hateworld + Loculo",
+    "categoria": "concerto",
+    "inizio": "2027-02-06T21:30",
+    "fine": null,
+    "luogo": "Blah Blah",
+    "indirizzo": "Via Po, 21, 10124 Torino TO",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica live di genere thrash metal con due gruppi: Hateworld e Loculo. L’evento si svolge il 6 febbraio 2027 alle 21:30 presso il locale Blah Blah a Torino. Il costo per l’ingresso è di 10 euro. Gli artisti si esibiscono sul palco in successione o insieme, secondo il programma della serata.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://bandtop.it/events/hateworld-loculo-live-blah-blah-6-febbraio-2027",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://bandtop.it/musica-live-piemonte",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "candlelight-coldplay-imagine-dragons-torino",
+    "titolo": "Candlelight: Coldplay & Imagine Dragons",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T19:30",
+    "fine": null,
+    "luogo": "Palazzo della Luce",
+    "indirizzo": "Via Antonio Bertola, 40, Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto a lume di candela con le più celebri canzoni dei Coldplay e degli Imagine Dragons eseguite dal vivo. L'evento si tiene nella suggestiva sala dello storico palazzo cittadino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://anyplans.in/torino/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "trame-torino",
+    "titolo": "Trame",
+    "categoria": "concerto",
+    "inizio": "2027-02-06T17:00",
+    "fine": "2027-02-06T19:00",
+    "luogo": "Real Chiesa di San Lorenzo",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell’Ensemble Vocale Giovanile Femminile Cromantiche diretto da Matteo Gentile, con opere di Mendelssohn, Shostakovich e Puccini. Parte del Torino Chamber Music Festival.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Torino febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.torino.plus/2026/09/torino-chamber-music-festival-edizione.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "winter-showcase-torino",
+    "titolo": "Winter Showcase",
+    "categoria": "teatro",
+    "inizio": "2027-02-13",
+    "fine": null,
+    "luogo": "Spazio Kairòs",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo che esplora corpi, identità e narrazioni attraverso performance di circo contemporaneo e teatro fisico. Parte del progetto Hello Stranger! del Torino Fringe Festival.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Torino Fringe Festival",
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Torino febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.vivaticket.com/it/tour/torino-fringe-festival-2020/1879",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-governante-di-vitaliano-brancati-roma",
+    "titolo": "La governante di Vitaliano Brancati",
+    "categoria": "teatro",
+    "inizio": "2027-02-23T21:00",
+    "fine": "2027-02-28T21:00",
+    "luogo": "Teatro Della Visitazione",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "La governante di Vitaliano Brancati, con la regia di Valerio Santoro, sarà in scena al Teatro Della Visitazione dal 23 al 28 febbraio 2027. Le recite sono previste alle 21:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatro.it/spettacoli/roma/della-visitazione/programmazione?page=5",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lucia-di-lammermoor-di-donizetti-roma",
+    "titolo": "Lucia di Lammermoor di Donizetti",
+    "categoria": "teatro",
+    "inizio": "2027-02-21T21:00",
+    "fine": "2027-02-28T21:00",
+    "luogo": "Teatro dell'Opera di Roma",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Lucia di Lammermoor di Donizetti, con la coreografa Karole Armitage, sarà in scena al Teatro dell'Opera di Roma dal 21 al 28 febbraio 2027. Le recite sono previste alle 21:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.romeing.it/it/teatro-opera-di-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visionari-cosmos-milano",
+    "titolo": "Visionari · Cosmos",
+    "categoria": "concerto",
+    "inizio": "2027-02-26T22:00",
+    "fine": "2027-02-27T04:00",
+    "luogo": "Magazzini Generali",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica progressive house e house con DJ set dedicati a temi cosmici e visionari. Evento ideale per gli amanti della musica elettronica e delle atmosfere immersive.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.clubber.agency/eventi-febbraio-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "morto-dal-vivo-mao-canta-rino-gaetano-la-cricca-torino",
+    "titolo": "Morto dal Vivo - Mao canta Rino Gaetano - La Cricca",
+    "categoria": "concerto",
+    "inizio": "2027-03-16T21:00",
+    "fine": null,
+    "luogo": "La Cricca Circolo Arci",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Un evento unico in cui cantanti vivi interpretano canzoni di artisti morti, come Rino Gaetano, con Mao che si esibisce in un tributo personale. Il format, ideato e condotto da Puso, coinvolge artisti contemporanei per omaggiare la musica di grandi del passato, con un approccio creativo e ironico. L’evento si svolge al Circolo Arci La Cricca a Torino e dura circa 1 ora e 30 minuti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://happeningnext.com/event/morto-dal-vivo-%E2%80%A2-mao-canta-rino-gaetano-%E2%80%A2-la-cricca-torino-%E2%80%A2-marted%C3%AC-16-marzo-2027-ore-21-00-eid3a0efvt1q1",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://happeningnext.com/torino/festivals",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-greatest-frogman-l-uomo-che-accese-il-futuro-milano",
+    "titolo": "The Greatest Frogman – L’Uomo che Accese il Futuro",
+    "categoria": "teatro",
+    "inizio": "2027-02-23",
+    "fine": null,
+    "luogo": "Teatro della Quattordicesima",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia teatrale ambientata nella Londra del 1803, incentrata sugli esperimenti di Giovanni Aldini sull'elettricità. Lo spettacolo è prodotto da Grand Guignol de Milan.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Grand Guignol de Milan",
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Milano febbraio 2027 in sce»",
+        "tipo": "aggregatore",
+        "url": "https://www.eventiatmilano.it/luogo/teatro-della-quattordicesima",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "queen-at-the-opera-milano-02-02",
+    "titolo": "Queen At The Opera",
+    "categoria": "concerto",
+    "inizio": "2027-02-02T21:00",
+    "fine": null,
+    "luogo": "Teatro degli Arcimboldi",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale con musica rock dedicato a Queen, probabilmente con esecuzioni di brani celebri del gruppo. Rivolto a fan della band e appassionati di musica live.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.clubber.agency/eventi-febbraio-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gaeta-explosion-gaeta-02-01",
+    "titolo": "Gaeta Explosion",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T20:30",
+    "fine": null,
+    "luogo": "Molo Santa Maria",
+    "indirizzo": "Molo Santa Maria",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Esibizione musicale dal vivo con DDM e Vale Lambo che portano sul palco la rassegna Gaeta Explosion. L'evento si svolge nella suggestiva cornice portuale della città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Gaeta gennaio 2027 febbraio 2027 dat»",
+        "tipo": "aggregatore",
+        "url": "https://portaleventi.it/evento/natale-e-capodanno-a-gaeta-musica-e-tradizione-in-piazza",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "terza-sinfonia-di-mahler-roma",
+    "titolo": "Terza Sinfonia di Mahler",
+    "categoria": "teatro",
+    "inizio": "2027-02-04T21:00",
+    "fine": "2027-02-10T21:00",
+    "luogo": "Teatro dell'Opera di Roma",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Terza Sinfonia di Mahler, con la regia di John Neumeier, sarà in scena al Teatro dell'Opera di Roma dal 4 al 10 febbraio 2027. Le recite sono previste alle 21:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.romeing.it/it/teatro-opera-di-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mido-salone-internazionale-dell-occhialeria-milano",
+    "titolo": "MIDO - Salone internazionale dell'occhialeria",
+    "categoria": "mercatino",
+    "inizio": "2027-02-06",
+    "fine": "2027-02-08",
+    "luogo": "Fiera Milano Rho",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Salone internazionale dedicato al mondo dell'ottica, degli occhiali e delle tecnologie correlate. Rivolto principalmente a professionisti e operatori del settore.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://betogetherapp.com/blog/milano-2027-calendario-dei-principali-eventi-concerti-fiere-e-festival",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-borderlive-in-concerto-torino",
+    "titolo": "The Borderlive in concerto",
+    "categoria": "concerto",
+    "inizio": "2027-02-13",
+    "fine": null,
+    "luogo": "Via Principe Tommaso",
+    "indirizzo": "Via Principe Tommaso 18/bis, 10125 Turin, Italy",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dal vivo della rassegna musicale ospitata negli spazi cittadini. L'appuntamento riunisce gli amanti della musica live per una serata di intrattenimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://happeningnext.com/torino/festivals",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "musica-immortale-l-v-beethoven-torino",
+    "titolo": "Musica immortale: L. V. Beethoven",
+    "categoria": "concerto",
+    "inizio": "2027-02-24T21:00",
+    "fine": "2027-02-24T23:00",
+    "luogo": "Chiesa di San Dalmazzo",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell’Espresso Trio in occasione del bicentenario di Beethoven, con Thomas Masciaga, Sharon Zhou e Alibe Christ. Parte del Torino Chamber Music Festival.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Torino febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.torino.plus/2026/09/torino-chamber-music-festival-edizione.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "karmadrome-carnival-vs-valentine-s-day-milano",
+    "titolo": "Karmadrome: Carnival vs Valentine’s Day",
+    "categoria": "concerto",
+    "inizio": "2027-02-13T22:00",
+    "fine": "2027-02-14T03:00",
+    "luogo": "Arci Bellezza",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica electro e new wave in occasione del Carnevale e di San Valentino. Evento adatto a chi cerca intrattenimento notturno e atmosfere festose.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.clubber.agency/eventi-febbraio-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "valentina-nicolotti-torino",
+    "titolo": "Valentina Nicolotti",
+    "categoria": "concerto",
+    "inizio": "2027-01-15T21:30",
+    "fine": null,
+    "luogo": "Via Giachino",
+    "indirizzo": "Via Giachino 28/e, Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica dal vivo con l'esibizione dell'artista Valentina Nicolotti. L'evento musicale è aperto al pubblico in uno spazio della zona cittadina.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://anyplans.in/torino/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spazi-torino",
+    "titolo": "Spazi",
+    "categoria": "concerto",
+    "inizio": "2027-02-20T16:00",
+    "fine": "2027-02-20T18:00",
+    "luogo": "Cappella dei Banchieri, Negozianti e Mercanti",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del Coro Claricantus diretto da Matteo Gentile, con musiche di Bettinelli, Bernstein e Chilcott. Parte del Torino Chamber Music Festival.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Torino febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.torino.plus/2026/09/torino-chamber-music-festival-edizione.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "geppi-cucciari-perfetta-milano",
+    "titolo": "Geppi Cucciari - Perfetta",
+    "categoria": "teatro",
+    "inizio": "2027-01-21",
+    "fine": null,
+    "luogo": "Teatro Lirico Giorgio Gaber",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico di Geppi Cucciari, inserito nel cartellone del Teatro Lirico Giorgio Gaber.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Milano febbraio 2027 in sce»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatro.it/teatri/lirico-milano-cartellone",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alexander-soddy-beethoven-sostakovic-milano",
+    "titolo": "Alexander Soddy / Beethoven, Šostakovič",
+    "categoria": "concerto",
+    "inizio": "2027-01-11",
+    "fine": "2027-01-14",
+    "luogo": "Teatro alla Scala",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto diretto da Alexander Soddy con opere di Beethoven e Šostakovič. Lo spettacolo è rivolto a un pubblico appassionato di musica classica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Milano febbraio 2027 in sce»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatroamilano.it/spettacoli-stagione-2026-2027-teatro-alla-scala-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-sul-tevere-roma",
+    "titolo": "Carnevale sul Tevere",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-02-06T11:00",
+    "fine": "2027-02-06T14:00",
+    "luogo": "Scalo de Pinedo",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione di Carnevale lungo il Tevere con arresti a Castel Sant’Angelo, Ponte Sisto e ritorno. Evento in costume e con attività tradizionali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Roma febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.tourist-in-rom.com/it/carnevale-a-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatone-dell-antiquariato-milano",
+    "titolo": "Mercatone dell’Antiquariato",
+    "categoria": "mercatino",
+    "inizio": "2027-01-31",
+    "fine": null,
+    "luogo": "Navigli",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Mercatone dell’Antiquariato sui Navigli è un appuntamento mensile che si svolge lungo l’Alzaia Naviglio Grande, tra viale Gorizia e il ponte di via Valenza. Qui si trovano bancarelle con oggetti di collezione come mobili antichi, lampade vintage, porcellane, argenti e stampe, oltre a modernariato e design degli anni ’50–’80. È un luogo dove si può esplorare un’ampia varietà di pezzi unici, spesso concentrati anche nelle vie laterali come via Corsico e via Paoli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione del Naviglio Grande",
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanofree.it/milano/eventi/mercatone-dellantiquariato-sui-navigli-calendario-2026-orari-e-come-arrivare.html",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanofree.it/milano/turismo/sagre-e-mercatini-a-milano-2026-calendario-ricorrente-orari-e-consigli.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "shred-fest-obscura-pestilence-cryptic-shift-thus-dvrk-milano",
+    "titolo": "Shred Fest – Obscura + Pestilence + Cryptic Shift + Thus + DVRK",
+    "categoria": "concerto",
+    "inizio": "2027-02-02T19:00",
+    "fine": null,
+    "luogo": "Legend Club",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica metal con performance di Obscura, Pestilence, Cryptic Shift, Thus e DVRK. Evento rivolto agli appassionati del genere.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.clubber.agency/eventi-febbraio-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lunga-vita-agli-alberi-milano",
+    "titolo": "Lunga vita agli alberi",
+    "categoria": "teatro",
+    "inizio": "2027-01-15",
+    "fine": null,
+    "luogo": "Teatro Lirico Giorgio Gaber",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo comico inserito nel cartellone del Teatro Lirico Giorgio Gaber.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Milano febbraio 2027 in sce»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatro.it/teatri/lirico-milano-cartellone",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "club-mondo-presents-omar-souleyman-live-milano",
+    "titolo": "Club Mondo presents: Omar Souleyman Live",
+    "categoria": "concerto",
+    "inizio": "2027-02-12T23:00",
+    "fine": "2027-02-13T04:00",
+    "luogo": "Circolo Magnolia",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica elettronica con performance live di Omar Souleyman. Evento rivolto agli amanti della musica dance e dell'elettronica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Milano febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.clubber.agency/eventi-febbraio-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-teorema-di-ines-torino",
+    "titolo": "Il Teorema di Ines",
+    "categoria": "teatro",
+    "inizio": "2027-03-01",
+    "fine": null,
+    "luogo": "Teatro Alfieri",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale presentato al Teatro Alfieri il 1° marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Alfieri",
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Torino febbraio 2027 in sce»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatroalfieritorino.it/2026-27",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visite-guidate-a-roma-e-i-suoi-angeli-roma",
+    "titolo": "Visite guidate a Roma e i suoi angeli",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Santa Cecilia in Trastevere",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite guidate a Roma e i suoi angeli, con due viaggi attraverso il tempo a Santa Cecilia in Trastevere e Castel Sant'Angelo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «cosa fare a Roma oggi domani eventi venerdì 1»",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/sabato",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sotto-la-stella-tra-magi-e-costellazioni-al-duomo-di-milano-milano",
+    "titolo": "Sotto la stella: tra Magi e costellazioni al Duomo di Milano",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T15:00",
+    "fine": "2027-01-03T16:30",
+    "luogo": "Duomo e Museo del Duomo",
+    "indirizzo": "Piazza Duomo 12, Palazzo Reale",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata per famiglie con bambini dai 6 ai 10 anni, dedicata alla storia dei Re Magi e all'osservazione del firmamento.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 11
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Milano venerdì »",
+        "tipo": "aggregatore",
+        "url": "https://www.viaggiapiccoli.com/cosa-fare-milano-weekend-bambini",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "napoli-nobilissima-roma",
+    "titolo": "Napoli Nobilissima",
+    "categoria": "teatro",
+    "inizio": "2027-02-27T21:00",
+    "fine": "2027-03-08T21:00",
+    "luogo": "Teatro Greco",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Napoli Nobilissima, con Geppy Gleijeses e Lorenzo Gleijeses, sarà in scena al Teatro Greco dal 27 febbraio all’8 marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.instagram.com/teatro_greco_roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "antigone-cronache-da-un-teatro-di-guerra-roma-18-02",
+    "titolo": "Antigone (Cronache da un teatro di guerra)",
+    "categoria": "teatro",
+    "inizio": "2027-02-18T21:00",
+    "fine": "2027-02-28T21:00",
+    "luogo": "Teatro Arcobaleno",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Antigone (Cronache da un teatro di guerra), da Sofocle, sarà in scena al Teatro Arcobaleno dal 18 al 28 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.lacapitale.it/articolo/teatro-arcobaleno-stagione-2026-2027-programma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "odissea-il-mio-nome-e-nessuno-roma",
+    "titolo": "Odissea – Il mio nome è Nessuno",
+    "categoria": "teatro",
+    "inizio": "2027-01-29T21:00",
+    "fine": "2027-02-14T21:00",
+    "luogo": "Teatro Arcobaleno",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Odissea – Il mio nome è Nessuno, da Omero, sarà in scena al Teatro Arcobaleno dal 29 gennaio al 14 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.lacapitale.it/articolo/teatro-arcobaleno-stagione-2026-2027-programma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-favole-di-esopo-roma-03-01",
+    "titolo": "Le favole di Esopo",
+    "categoria": "teatro",
+    "inizio": "2027-01-03T11:30",
+    "fine": null,
+    "luogo": "Teatro San Carlino",
+    "indirizzo": "Viale dei Bambini, Villa Borghese",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo teatrale 'Le favole di Esopo' si terrà al Teatro San Carlino, con repliche il 3 e il 10 gennaio.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 13
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «cosa fare a Roma oggi domani eventi venerdì 1»",
+        "tipo": "aggregatore",
+        "url": "https://www.viaggiapiccoli.com/cosa-fare-roma-weekend-bambini",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-favole-di-esopo-roma-10-01",
+    "titolo": "Le favole di Esopo",
+    "categoria": "teatro",
+    "inizio": "2027-01-10T11:30",
+    "fine": null,
+    "luogo": "Teatro San Carlino",
+    "indirizzo": "Viale dei Bambini, Villa Borghese",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro San Carlino, Roma, 10/01. Lo spettacolo teatrale 'Le favole di Esopo' si terrà al Teatro San Carlino, con repliche il 3 e il 10 gennaio.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 13
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «cosa fare a Roma oggi domani eventi venerdì 1»",
+        "tipo": "aggregatore",
+        "url": "https://www.viaggiapiccoli.com/cosa-fare-roma-weekend-bambini",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-qualcuno-piace-caldo-roma",
+    "titolo": "A qualcuno piace caldo",
+    "categoria": "teatro",
+    "inizio": "2027-02-13T21:00",
+    "fine": "2027-02-22T21:00",
+    "luogo": "Teatro Greco",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "A qualcuno piace caldo, commedia di Mario Moretti, sarà in scena al Teatro Greco dal 13 al 22 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Roma febbraio 2027 in scena»",
+        "tipo": "aggregatore",
+        "url": "https://www.instagram.com/teatro_greco_roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "antiquariato-di-piazza-diaz-milano",
+    "titolo": "Antiquariato di piazza Diaz",
+    "categoria": "mercatino",
+    "inizio": "2027-01-17",
+    "fine": null,
+    "luogo": "Piazza Diaz",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di antiquariato che si tiene in Piazza Diaz, con esposizione di oggetti d’epoca e collezionismo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanofree.it/milano/turismo/sagre-e-mercatini-a-milano-2026-calendario-ricorrente-orari-e-consigli.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "antiquariato-di-piazza-diaz-milano-21-02",
+    "titolo": "Antiquariato di piazza Diaz",
+    "categoria": "mercatino",
+    "inizio": "2027-02-21",
+    "fine": null,
+    "luogo": "Piazza Diaz",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Piazza Diaz, Milano, 21/02. Mercatino di antiquariato che si tiene in Piazza Diaz, con esposizione di oggetti d’epoca e collezionismo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanofree.it/milano/turismo/sagre-e-mercatini-a-milano-2026-calendario-ricorrente-orari-e-consigli.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "antiquariato-di-piazza-diaz-milano-21-01",
+    "titolo": "Antiquariato di piazza Diaz",
+    "categoria": "mercatino",
+    "inizio": "2027-01-21",
+    "fine": null,
+    "luogo": "Piazza Diaz",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Piazza Diaz, Milano, 21/01. Mercatino di antiquariato che si tiene in Piazza Diaz, con esposizione di oggetti d’epoca e collezionismo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanofree.it/milano/turismo/sagre-e-mercatini-a-milano-2026-calendario-ricorrente-orari-e-consigli.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "antiquariato-di-piazza-diaz-milano-18-02",
+    "titolo": "Antiquariato di piazza Diaz",
+    "categoria": "mercatino",
+    "inizio": "2027-02-18",
+    "fine": null,
+    "luogo": "Piazza Diaz",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Piazza Diaz, Milano, 18/02. Mercatino di antiquariato che si tiene in Piazza Diaz, con esposizione di oggetti d’epoca e collezionismo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanofree.it/milano/turismo/sagre-e-mercatini-a-milano-2026-calendario-ricorrente-orari-e-consigli.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bryan-adams-bare-bones-live-roma",
+    "titolo": "Bryan Adams - Bare Bones Live",
+    "categoria": "concerto",
+    "inizio": "2027-02-03",
+    "fine": null,
+    "luogo": "Teatro Brancaccio",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Performance acustica intima di Bryan Adams con solo voce e chitarra, dedicata ai suoi successi classici.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Roma gennaio 2027 febbraio 2027 date»",
+        "tipo": "aggregatore",
+        "url": "https://vareseguida.com/biglietti-per-i-migliori-concerti-di-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-di-piazza-diaz-milano",
+    "titolo": "Mercatino di Piazza Diaz",
+    "categoria": "mercatino",
+    "inizio": "2027-02-08",
+    "fine": null,
+    "luogo": "Piazza Diaz",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino di antiquariato e collezionismo organizzato in Piazza Diaz, con bancarelle di oggetti vintage.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanotoday.it/social/segnalazioni/mercatini-antiquariato-vintage-febbraio-2026.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-di-brera-milano",
+    "titolo": "Mercatino di Brera",
+    "categoria": "mercatino",
+    "inizio": "2027-01-17",
+    "fine": null,
+    "luogo": "Brera",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino settimanale nel quartiere Brera, con esposizione di antiquariato, vintage e oggetti d’arte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanofree.it/milano/turismo/sagre-e-mercatini-a-milano-2026-calendario-ricorrente-orari-e-consigli.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-di-brera-milano-21-02",
+    "titolo": "Mercatino di Brera",
+    "categoria": "mercatino",
+    "inizio": "2027-02-21",
+    "fine": null,
+    "luogo": "Brera",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Mercatino di Brera si tiene ogni terza domenica del mese, esclusi agosto, in via Fiori Chiari e zone adiacenti. È uno dei mercatini più frequentati e caratteristici di Milano, con stand di antiquariato, modernariato, arte e artigianato. Gli orari sono indicativamente dalle 9:00 alle 19:00 e l'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanofree.it/milano/turismo/brera-storia-mercatino-e-pinacoteca.html",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanofree.it/milano/turismo/sagre-e-mercatini-a-milano-2026-calendario-ricorrente-orari-e-consigli.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "brera-antique-market-milano",
+    "titolo": "Brera Antique Market",
+    "categoria": "mercatino",
+    "inizio": "2027-02-15",
+    "fine": null,
+    "luogo": "Brera",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato dell’antiquariato nel quartiere Brera, con esposizione di oggetti d’epoca, libri e curiosità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mercatini fiere sagre Milano febbraio 2027»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanotoday.it/social/segnalazioni/mercatini-antiquariato-vintage-febbraio-2026.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-prime-stelle-for-kids-al-museo-interattivo-del-cinema-milano",
+    "titolo": "Le prime stelle for kids al Museo Interattivo del Cinema",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03T16:00",
+    "fine": "2027-01-03T17:10",
+    "luogo": "MIC, Museo Interattivo del Cinema",
+    "indirizzo": "Viale Fulvio Testi 121",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita interattiva per bambini dai 5 ai 10 anni, con durata di 70 minuti e massimo 20 partecipanti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Milano venerdì »",
+        "tipo": "aggregatore",
+        "url": "https://www.viaggiapiccoli.com/befana-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-twelve-irish-days-of-christmas-milano",
+    "titolo": "The Twelve Irish Days of Christmas",
+    "categoria": "teatro",
+    "inizio": "2027-01-06T17:00",
+    "fine": null,
+    "luogo": "Teatro Bruno Munari",
+    "indirizzo": "Via Giovanni Bovio 5",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo per famiglie con bambini dai 3 anni, con una tariffa ridotta per i tesserati Gens d’Ys.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi per bambini e famiglie Milano venerdì »",
+        "tipo": "aggregatore",
+        "url": "https://www.viaggiapiccoli.com/cosa-fare-milano-weekend-bambini",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-della-strass-band-torino",
+    "titolo": "Concerto della Strass Band",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T15:00",
+    "fine": "2027-01-03T17:00",
+    "luogo": "Piazza d’Armi",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della Strass Band, progetto artistico della Società Filarmonica Valperghese di Valperga.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Società Filarmonica Valperghese di Valperga",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino weekend venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://www.fortedibard.it/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "final-eight-di-coppa-italia-di-pallacanestro-torino",
+    "titolo": "Final Eight di Coppa Italia di pallacanestro",
+    "categoria": "sport",
+    "inizio": "2027-02-17",
+    "fine": "2027-02-21",
+    "luogo": "Inalpi Arena",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Competizione di pallacanestro con partite di alto livello, ospitata dall’Inalpi Arena di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Torino febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.maisonmetropole.com/eventi-a-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "danilo-sacco-canta-guccini-milano",
+    "titolo": "Danilo Sacco canta Guccini",
+    "categoria": "concerto",
+    "inizio": "2027-01-23",
+    "fine": null,
+    "luogo": "Teatro della Quattordicesima",
+    "indirizzo": "Via della Quattordicesima 14, 20123 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Danilo Sacco che canta Guccini al Teatro della Quattordicesima, il 23 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://vareseguida.com/biglietti-concerto-milano-2024",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lo-schiaccianoci-milano",
+    "titolo": "Lo schiaccianoci",
+    "categoria": "teatro",
+    "inizio": "2026-12-17",
+    "fine": "2027-01-16",
+    "luogo": "Teatro alla Scala",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo è rivolto a un pubblico di tutte le età, con particolare attenzione ai bambini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Milano febbraio 2027 in sce»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatroamilano.it/spettacoli-stagione-2026-2027-teatro-alla-scala-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "terzo-paradiso-coppede-roma-02-01",
+    "titolo": "Terzo Paradiso Coppedè",
+    "categoria": "mostra",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Piazza Mincio",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Installazione artistica ispirata all'opera di Michelangelo Pistoletto in Piazza Mincio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Roma weekend venerdì 1 sabato 2 domeni»",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/sabato",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quintorigo-and-john-de-leo-torino",
+    "titolo": "Quintorigo and John De Leo",
+    "categoria": "concerto",
+    "inizio": "2027-02-05T22:00",
+    "fine": null,
+    "luogo": "Hiroshima Mon Amour",
+    "indirizzo": "Via Bossoli, 83",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Quintorigo and John De Leo si esibiscono in concerto all'Hiroshima Mon Amour di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/hiroshima-mon-amour-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "james-blunt-milano",
+    "titolo": "James Blunt",
+    "categoria": "concerto",
+    "inizio": "2027-02-27",
+    "fine": null,
+    "luogo": "Unipol Forum",
+    "indirizzo": "Via Luigi Settala 1, 20153 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "James Blunt torna in concerto a Milano il 27 febbraio 2027 con i brani del nuovo album \"Airplane Mode\". L'artista britannico presenterà canzoni come \"Tastes Like Summer\" e \"Weight Of It All\" all'Unipol Forum di Assago. Il concerto durerà due ore.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/eventi-milano/james-blunt-milano-2027",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/concerti-milano-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gianna-nannini-milano",
+    "titolo": "Gianna Nannini",
+    "categoria": "concerto",
+    "inizio": "2027-03-15",
+    "fine": "2027-03-16",
+    "luogo": "Unipol Forum",
+    "indirizzo": "Via Luigi Settala 1, 20153 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "La cantautrice Gianna Nannini si esibisce all'Unipol Forum di Assago per due date del suo tour GiannaGold – Celebration Tour. L'evento celebra i cinquant'anni di carriera dell'artista dal lancio del suo primo album avvenuto nel 1976. Durante i concerti, la musicista propone dal vivo il suo repertorio in una serie di spettacoli organizzati nei principali impianti indoor italiani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Vivo Concerti",
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/eventi-milano/gianna-nannini-milano-2027",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/concerti-milano-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "max-pezzali-milano-17-03",
+    "titolo": "Max Pezzali",
+    "categoria": "concerto",
+    "inizio": "2027-03-17",
+    "fine": "2027-03-25",
+    "luogo": "Unipol Forum",
+    "indirizzo": "Via Luigi Settala 1, 20153 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Max Pezzali presenta a Milano dal 22 dicembre 2026 al 9 gennaio 2027 un concerto all’Unipol Dome, intitolato *Stessa storia, stesso posto, stesso bar*, che ripropone le sue canzoni più famose in un ambiente che ricorda il bar di provincia dove tutto è iniziato. Lo spettacolo combina classici e novità, con un’atmosfera festosa e intima, pensata per chi ama la sua musica e vuole vivere un momento di festa tra amici. L’artista si esibisce in un allestimento che mescola modernità e genuinità, in un’occasione per rivedere i pezzi storici e scoprire nuove composizioni in un ambiente più intimo rispetto ai concerti estivi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/eventi-milano/max-pezzali-milano-dicembre-2026",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/concerti-milano-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mamma-mia-roma",
+    "titolo": "Mamma Mia!",
+    "categoria": "teatro",
+    "inizio": "2027-01-01T18:00",
+    "fine": null,
+    "luogo": "Teatro Sistina",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento a Roma, Teatro Sistina: il programma completo è sulla pagina della fonte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Roma weekend venerdì 1 sabato 2 domeni»",
+        "tipo": "aggregatore",
+        "url": "https://www.staseraeventi.it/guide/cosa-fare-a-roma-nel-weekend-1-2-e-3-gennaio-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "correnti-metropolitane-le-acque-di-torino-tra-arte-scienza-e-sostenibi-torino",
+    "titolo": "Correnti Metropolitane. Le acque di Torino tra arte, scienza e sostenibilità",
+    "categoria": "mostra",
+    "inizio": "2026-12-15",
+    "fine": "2027-01-12",
+    "luogo": "Museo Regionale di Scienze Naturali di Torino",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "La mostra esplora le acque di Torino attraverso l'arte, la scienza e la sostenibilità.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «mostre in corso Torino febbraio 2027 museo fi»",
+        "tipo": "aggregatore",
+        "url": "https://arte.it/calendario-arte/torino/2027/01",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visite-guidate-a-san-lorenzo-fuori-le-mura-roma",
+    "titolo": "Visite guidate a San Lorenzo fuori le Mura",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "San Lorenzo fuori le Mura",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite guidate a San Lorenzo fuori le Mura, una delle più antiche chiese di Roma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «cosa fare a Roma oggi domani eventi venerdì 1»",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/sabato",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visite-guidate-ai-sotterranei-di-san-clemente-roma",
+    "titolo": "Visite guidate ai sotterranei di San Clemente",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "San Clemente",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite guidate ai sotterranei di San Clemente, tre livelli di storia da scoprire.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «cosa fare a Roma oggi domani eventi venerdì 1»",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/sabato",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visite-guidate-a-roma-imperiale-con-visori-vr-roma",
+    "titolo": "Visite guidate a Roma imperiale con visori VR",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Colosseo",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite guidate a Roma imperiale con visori VR, dal Colosseo al Foro di Traiano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «cosa fare a Roma oggi domani eventi venerdì 1»",
+        "tipo": "aggregatore",
+        "url": "https://www.oggiroma.it/eventi/sabato",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "margherita-vicario-roma",
+    "titolo": "Margherita Vicario",
+    "categoria": "concerto",
+    "inizio": "2027-02-08",
+    "fine": null,
+    "luogo": "Auditorium Conciliazione",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della cantante Margherita Vicario con un programma musicale personale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Roma gennaio 2027 febbraio 2027 date»",
+        "tipo": "aggregatore",
+        "url": "https://vareseguida.com/biglietti-per-i-migliori-concerti-di-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "otello-milano",
+    "titolo": "Otello",
+    "categoria": "concerto",
+    "inizio": "2026-12-04",
+    "fine": "2027-01-05",
+    "luogo": "Teatro alla Scala",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo è rivolto a un pubblico appassionato di musica classica e opera.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «teatro spettacoli Milano febbraio 2027 in sce»",
+        "tipo": "aggregatore",
+        "url": "https://www.teatroamilano.it/spettacoli-stagione-2026-2027-teatro-alla-scala-milano",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "enhypen-in-concerto-milano",
+    "titolo": "Enhypen in concerto",
+    "categoria": "concerto",
+    "inizio": "2027-02-24T21:00",
+    "fine": "2027-02-24T23:00",
+    "luogo": "Unipol Dome – Santa Giulia (Arena Milano)",
+    "indirizzo": "Via Romualdo Bonfadini, 148 - Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della boyband K-pop Enhypen con il tour 'Blood Saga' all'Unipol Dome.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Milano febbraio 2027 facebook instagra»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/eventi/milano/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-zen-circus-milano",
+    "titolo": "The Zen Circus",
+    "categoria": "concerto",
+    "inizio": "2027-01-21",
+    "fine": "2027-01-24",
+    "luogo": "Santeria Toscana 31",
+    "indirizzo": "Via Santeria 31, 20121 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di The Zen Circus al Santeria Toscana 31, dal 21 al 24 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://vareseguida.com/biglietti-concerto-milano-2024",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "santi-francesi-torino",
+    "titolo": "Santi Francesi",
+    "categoria": "concerto",
+    "inizio": "2027-03-17T22:00",
+    "fine": null,
+    "luogo": "Hiroshima Mon Amour",
+    "indirizzo": "Via Bossoli, 83",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 17 marzo 2027 alle 22:00 si terrà un concerto di musica pop a Torino, intitolato *Santi Francesi*, presso la sala *Hiroshima Mon Amour*. L’evento è classificato come spettacolo musicale e si svolge in un locale situato in Via Bossoli, 83. Non sono forniti dettagli sugli artisti partecipanti o sul programma specifico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/eventi/to3a3d6e9abd/santi-francesi",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/hiroshima-mon-amour-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "verbal-jungle-torino",
+    "titolo": "Verbal Jungle",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T22:00",
+    "fine": null,
+    "luogo": "Hiroshima Mon Amour",
+    "indirizzo": "Via Bossoli, 83",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Verbal Jungle si esibisce in concerto all'Hiroshima Mon Amour di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/hiroshima-mon-amour-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "madman-roma",
+    "titolo": "Madman",
+    "categoria": "concerto",
+    "inizio": "2027-01-27",
+    "fine": null,
+    "luogo": "Atlantico, Roma",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del gruppo musicale Madman con un programma rock/alternativo.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 35
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Roma gennaio 2027 febbraio 2027 date»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/atlantico-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "carnevale-al-pincio-roma",
+    "titolo": "Carnevale al Pincio",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-02-07T14:00",
+    "fine": null,
+    "luogo": "Piazzale Flaminio",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa in costume dei pattinatori del Pincio con attività tradizionali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «festival feste Roma febbraio 2027 programma»",
+        "tipo": "aggregatore",
+        "url": "https://www.tourist-in-rom.com/it/carnevale-a-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "massimo-ranieri-torino",
+    "titolo": "Massimo Ranieri",
+    "categoria": "concerto",
+    "inizio": "2027-01-18T21:00",
+    "fine": null,
+    "luogo": "Teatro Alfieri",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Massimo Ranieri si esibisce in concerto al Teatro Alfieri di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.allmusicitalia.it/concerti/torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sottotono-torino",
+    "titolo": "Sottotono",
+    "categoria": "concerto",
+    "inizio": "2027-03-18T22:00",
+    "fine": null,
+    "luogo": "Hiroshima Mon Amour",
+    "indirizzo": "Via Bossoli, 83",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Sottotono si esibisce in concerto all'Hiroshima Mon Amour di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/hiroshima-mon-amour-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "24-grana-torino",
+    "titolo": "24 GRANA",
+    "categoria": "concerto",
+    "inizio": "2027-01-14T22:00",
+    "fine": null,
+    "luogo": "Hiroshima Mon Amour",
+    "indirizzo": "Via Bossoli, 83",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "24 GRANA si esibisce in concerto all'Hiroshima Mon Amour di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/hiroshima-mon-amour-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "latrelle-torino",
+    "titolo": "Latrelle",
+    "categoria": "concerto",
+    "inizio": "2027-03-04T22:00",
+    "fine": null,
+    "luogo": "Hiroshima Mon Amour",
+    "indirizzo": "Via Bossoli, 83",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Latrelle è un concerto di musica pop che si svolgerà giovedì 4 marzo 2027 alle ore 22:00 presso il locale Hiroshima Mon Amour in Via Bossoli 83, Torino. L'evento fa parte di un cartellone di cinque date previste per la stagione. I biglietti sono disponibili a partire da 29,90 euro.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/eventi/to670fa8c02a/latrelle",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/hiroshima-mon-amour-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cage-warriors-217-roma",
+    "titolo": "Cage Warriors 217",
+    "categoria": "concerto",
+    "inizio": "2027-02-27",
+    "fine": null,
+    "luogo": "Atlantico, Roma",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "L'evento Cage Warriors 217 si tiene a Roma presso la sala Atlantico in data 27 febbraio 2027 a partire dalle ore 17:00. Questa manifestazione rientra nella categoria sportiva all'interno del programma della sede ospitante. I tagliandi di ingresso per assistere all'appuntamento sono disponibili a partire da quarantasette euro e cinquanta centesimi.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 47.5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Roma gennaio 2027 febbraio 2027 date»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/eventi/tocc302de208/cage-warriors-217",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Roma gennaio 2027 febbraio 2027 date»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/atlantico-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rancore-torino",
+    "titolo": "Rancore",
+    "categoria": "concerto",
+    "inizio": "2027-03-11T22:00",
+    "fine": null,
+    "luogo": "Hiroshima Mon Amour",
+    "indirizzo": "Via Bossoli, 83",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo di Rancore si svolgerà in un locale dedicato alla musica pop, presentando un programma musicale che probabilmente combina canzoni recenti e tematiche contemporanee. Non sono specificati artisti o ospiti particolari, ma si tratta di un evento musicale di durata non definita, che si terrà in un ambiente dedicato a Hiroshima Mon Amour, in Via Bossoli a Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Hiroshima Mon Amour",
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/eventi/to4b675d07f5/rancore",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/hiroshima-mon-amour-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "afterhours-milano",
+    "titolo": "Afterhours",
+    "categoria": "concerto",
+    "inizio": "2027-02-24",
+    "fine": "2027-02-25",
+    "luogo": "Alcatraz",
+    "indirizzo": "Via S. Margherita 1, 20123 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Gli Afterhours suonano all'Alcatraz di Milano in due date consecutive per celebrare i quarant'anni dalla nascita del gruppo e i venticinque anni dell'album Quello che non c'è. Sul palco si esibisce Manuel Agnelli insieme ai membri storici Andrea Viti, Dario Ciffo, Giorgio Prette e al polistrumentista Giacomo Rossetti. L'appuntamento musicale ripercorre la storia della band attraverso i brani più importanti del celebre disco rock.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/eventi-milano/afterhours-milano-2027",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/concerti-milano-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "andrea-bowers-la-ragnatela-torino",
+    "titolo": "Andrea Bowers. La Ragnatela",
+    "categoria": "mostra",
+    "inizio": "2026-10-29",
+    "fine": "2027-03-28",
+    "luogo": "Fondazione Sandretto Re Rebaudengo",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "L'artista statunitense Andrea Bowers presenta una mostra che esplora i legami tra ecofemminismo e movimenti per il disarmo nucleare. Attraverso documenti d'archivio e nuove opere, l'esposizione ricostruisce le proteste femministe degli anni Ottanta. Il percorso include installazioni di nastri colorati, opere in cartone e neon ispirati al campo di Comiso. L'evento si tiene presso la Fondazione Sandretto Re Rebaudengo fino al 28 marzo 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Sandretto Re Rebaudengo",
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino weekend venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://torinodafare.it/evento/andrea-bowers-la-ragnatela",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «eventi Torino weekend venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://torinodafare.it/oggi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cigno-torino",
+    "titolo": "Cigno",
+    "categoria": "concerto",
+    "inizio": "2027-02-18T22:00",
+    "fine": null,
+    "luogo": "Hiroshima Mon Amour",
+    "indirizzo": "Via Bossoli, 83",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo di Cigno, classificato come musica pop, si terrà a Torino il 18 febbraio 2027 alle 22:00 presso Hiroshima Mon Amour. Non sono fornite informazioni aggiuntive su artisti o contenuti specifici, ma si tratta di un evento musicale con un prezzo accessibile.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/eventi/to777000da87/cigno",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.biglietti.com/luoghi/hiroshima-mon-amour-torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gabry-ponte-torino",
+    "titolo": "Gabry Ponte",
+    "categoria": "concerto",
+    "inizio": "2027-03-06T21:00",
+    "fine": null,
+    "luogo": "Inalpi Arena",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Gabry Ponte presenta *Circotron – The Dance Show*, uno spettacolo che combina le sue canzoni dance con esibizioni di artisti circensi. Lo show si svolge in palasport con una scenografia ispirata a stili fantasy e steampunk, eliminando la separazione tra palco e pubblico. L’evento include performance dal vivo e coreografie, offrendo un’esperienza immersiva. La serata si tiene il 6 marzo 2027 all’Inalpi Arena di Torino, come parte del tour che tocca diverse città italiane.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.allmusicitalia.it/tour/gabry-ponte-tour-2027-circotron-date-biglietti.html",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.allmusicitalia.it/concerti/torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "max-pezzali-torino",
+    "titolo": "Max Pezzali",
+    "categoria": "concerto",
+    "inizio": "2027-03-09T21:00",
+    "fine": null,
+    "luogo": "Inalpi Arena",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Max Pezzali si esibisce in concerto all'Inalpi Arena di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.allmusicitalia.it/concerti/torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "perturbazione-torino",
+    "titolo": "Perturbazione",
+    "categoria": "concerto",
+    "inizio": "2027-02-12T22:00",
+    "fine": null,
+    "luogo": "Off Topic",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Perturbazione si esibisce in concerto all'Off Topic di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.allmusicitalia.it/concerti/torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "enhypen-milano",
+    "titolo": "Enhypen",
+    "categoria": "concerto",
+    "inizio": "2027-02-24",
+    "fine": null,
+    "luogo": "Unipol Dome – Santa Giulia (Arena Milano)",
+    "indirizzo": "Via Santa Giulia 20, 20141 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Enhypen all'Arena di Milano, il 24 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.milanopocket.it/concerti-milano-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "u-d-o-milano",
+    "titolo": "U.D.O.",
+    "categoria": "concerto",
+    "inizio": "2027-02-01",
+    "fine": null,
+    "luogo": "Magazzini Generali",
+    "indirizzo": "Via Monte Napoleone 10, 20121 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di U.D.O. ai Magazzini Generali, il 1 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://vareseguida.com/biglietti-concerto-milano-2024",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tonino-carotone-torino",
+    "titolo": "Tonino Carotone",
+    "categoria": "concerto",
+    "inizio": "2027-02-14T22:00",
+    "fine": null,
+    "luogo": "LAMBìC",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Tonino Carotone torna al LAMBìC di Torino il 14 febbraio 2027 per un concerto di Gran Reserva Live. Il tour inizia il 21 novembre 2026 a Cagliari e prosegue fino a febbraio 2027. Il concerto al LAMBìC è una delle due date previste per Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.allmusicitalia.it/tour/tonino-carotone-tour-2026-2027-gran-reserva.html",
+        "consultata": "2027-01-01"
+      },
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.allmusicitalia.it/concerti/torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tonino-carotone-torino-15-02",
+    "titolo": "Tonino Carotone",
+    "categoria": "concerto",
+    "inizio": "2027-02-15T22:00",
+    "fine": null,
+    "luogo": "LAMBìC",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "LAMBìC, Torino, 15/02. Tonino Carotone si esibisce in concerto al LAMBìC di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.allmusicitalia.it/concerti/torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gli-ultimi-torino",
+    "titolo": "Gli Ultimi",
+    "categoria": "concerto",
+    "inizio": "2027-02-27",
+    "fine": null,
+    "luogo": "Blah Blah",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Gli Ultimi si esibiscono in concerto al Blah Blah di Torino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Torino gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://www.allmusicitalia.it/concerti/torino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "isaiah-rashad-milano",
+    "titolo": "Isaiah Rashad",
+    "categoria": "concerto",
+    "inizio": "2027-01-22",
+    "fine": null,
+    "luogo": "Fabrique",
+    "indirizzo": "Via San Marco 1, 20121 Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Isaiah Rashad al Fabrique, il 22 gennaio 2027. Fabrique, Milano: 22 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Milano gennaio 2027 febbraio 2027 da»",
+        "tipo": "aggregatore",
+        "url": "https://vareseguida.com/biglietti-concerto-milano-2024",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "baby-luna-park-torino",
+    "titolo": "Baby Luna Park",
+    "categoria": "bambini",
+    "inizio": "2026-12-29",
+    "fine": "2027-01-06",
+    "luogo": "GAM - Galleria Civica d’Arte Moderna e Contemporanea",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite guidate e laboratori durante le feste per bambini. GAM - Galleria Civica d’Arte Moderna e Contemporanea, Torino: dal 29 dicembre 2026 al 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Torino weekend venerdì 1 sabato 2 dome»",
+        "tipo": "aggregatore",
+        "url": "https://torinodafare.it/oggi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pfm-roma",
+    "titolo": "PFM",
+    "categoria": "concerto",
+    "inizio": "2027-02-06",
+    "fine": null,
+    "luogo": "Teatro Brancaccio",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto del gruppo musicale PFM con repertorio rock. Teatro Brancaccio, Roma: 6 febbraio 2027.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 32
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «concerti Roma gennaio 2027 febbraio 2027 date»",
+        "tipo": "aggregatore",
+        "url": "https://vareseguida.com/biglietti-per-i-migliori-concerti-di-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "enrico-brignano-speciale-capodanno-roma-01-01",
+    "titolo": "Enrico Brignano, «Speciale Capodanno»",
+    "categoria": "teatro",
+    "inizio": "2027-01-01T18:00",
+    "fine": null,
+    "luogo": "Palazzo dello Sport",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di Enrico Brignano per il Capodanno. Palazzo dello Sport, Roma: 1 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ricerca «eventi Roma weekend venerdì 1 sabato 2 domeni»",
+        "tipo": "aggregatore",
+        "url": "https://www.staseraeventi.it/guide/cosa-fare-a-roma-nel-weekend-1-2-e-3-gennaio-2027",
         "consultata": "2027-01-01"
       }
     ],
