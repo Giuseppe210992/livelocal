@@ -1188555,5 +1188555,731 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "blue-planet-economy-2026-fiumicino",
+    "titolo": "Blue Planet Economy 2026",
+    "categoria": "conferenza",
+    "inizio": "2027-10-21",
+    "fine": "2027-10-24",
+    "luogo": "Piazzale Molinari",
+    "indirizzo": "Fiumicino",
+    "cap": null,
+    "comune": "058120",
+    "frazione": null,
+    "lat": 41.88765,
+    "lon": 12.22823,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 21 al 24 ottobre Fiumicino ospita la sesta edizione del Blue Planet Economy Expoforum insieme a Fiumicino in Blu. Un evento chiave per le imprese del Lazio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fiera Roma",
+    "fonti": [
+      {
+        "nome": "Stampa Italiana",
+        "tipo": "stampa",
+        "url": "https://www.stampaitaliana.online/eventi/blue-planet-economy-expoforum-2026-fiumicino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lucca-comics-2026-lucca",
+    "titolo": "Lucca Comics 2026",
+    "categoria": "mostra",
+    "inizio": "2027-10-28",
+    "fine": "2027-11-01",
+    "luogo": "Centro Storico",
+    "indirizzo": "Lucca",
+    "cap": null,
+    "comune": "046017",
+    "frazione": null,
+    "lat": 43.86468,
+    "lon": 10.47352,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 28 ottobre al 1° novembre Lucca Comics & Games festeggia il suo Anniversario di Diamante. In arrivo mostre, anteprime internazionali e grandi autori.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Stampa Italiana",
+        "tipo": "stampa",
+        "url": "https://www.stampaitaliana.online/eventi/lucca-comics-2026-programma-60-anni",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "welfair-2026-roma",
+    "titolo": "Welfair 2026",
+    "categoria": "conferenza",
+    "inizio": "2027-10-14",
+    "fine": "2027-10-16",
+    "luogo": "Fiera Roma",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 14 al 16 ottobre Fiera Roma ospita la settima edizione di Welfair. Tra i temi chiave la dimensione europea della salute, le plenarie di settore e un ampio programma di screening gratuiti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fiera Roma",
+    "fonti": [
+      {
+        "nome": "Stampa Italiana",
+        "tipo": "stampa",
+        "url": "https://www.stampaitaliana.online/eventi/welfair-2026-fiera-sanita-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-a-lodi-lodi",
+    "titolo": "Concerto di Capodanno a Lodi",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:30",
+    "fine": "2027-01-01T18:30",
+    "luogo": "Aula Magna del Liceo Verri",
+    "indirizzo": "Lodi",
+    "cap": null,
+    "comune": "098031",
+    "frazione": null,
+    "lat": 45.31469,
+    "lon": 9.5037,
+    "coordinateApprossimate": true,
+    "descrizione": "Orchestra Infonote Ensemble diretta dal Maestro Serafino Tedesi. Ingresso gratuito fino all’esaurimento dei posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Liceo Verri di Lodi",
+    "fonti": [
+      {
+        "nome": "Il Giorno",
+        "tipo": "stampa",
+        "url": "https://www.ilgiorno.it/cosa-fare",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "divini-suoni-mercatini-dell-epifania-e-mostra-serdiana",
+    "titolo": "Divini Suoni - Mercatini dell'Epifania e mostra",
+    "categoria": "mercatino",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Piazza Grux’e Ferru",
+    "indirizzo": "Serdiana",
+    "cap": null,
+    "comune": "118051",
+    "frazione": null,
+    "lat": 39.39371,
+    "lon": 9.15189,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna enogastronomica e artigianale con mercatini dedicati alle produzioni locali e mostre come 'Arte e Natale', con il presepe di Bruno Melis. Previsti spettacoli e musica in piazza durante la giornata.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Memoria Storica e delle Tradizioni Locali",
+    "fonti": [
+      {
+        "nome": "L'Unione Sarda",
+        "tipo": "stampa",
+        "url": "https://www.unionesarda.it/news-sardegna/agenda/serdiana-il-6-gennaio-la-rassegna-divini-suoni-vyqhv1cx",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-villa-e-collezione-panza-capolavori-quasi-mai-esposti-varese-01-01",
+    "titolo": "A Villa e Collezione Panza capolavori quasi mai esposti",
+    "categoria": "mostra",
+    "inizio": "2027-01-01",
+    "fine": "2027-01-10",
+    "luogo": "Villa e Collezione Panza",
+    "indirizzo": "Varese",
+    "cap": null,
+    "comune": "012133",
+    "frazione": null,
+    "lat": 45.8243,
+    "lon": 8.81294,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 1° al 10 gennaio, la Villa e Collezione Panza ospita un viaggio nella meditazione cromatica di Josef Albers.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "la Prealpina",
+        "tipo": "stampa",
+        "url": "https://www.prealpina.it/sezioni/1150/agenda",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bologna-in-marcia-per-la-pace-bologna",
+    "titolo": "Bologna in marcia per la pace",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Bologna",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Marcia per la pace che si svolgerà a Bologna il 1° gennaio 2027, con la undicesima edizione del percorso. L'evento è aperto al pubblico e prevede la partecipazione di cittadini e gruppi di attivisti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "notizie.it Bologna",
+        "tipo": "stampa",
+        "url": "https://bologna.notizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-al-sociale-como",
+    "titolo": "Concerto di Capodanno al Sociale",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:00",
+    "fine": "2027-01-01T19:00",
+    "luogo": "Teatro Sociale",
+    "indirizzo": "Piazza Verdi 1",
+    "cap": null,
+    "comune": "013075",
+    "frazione": null,
+    "lat": 45.80459,
+    "lon": 9.08099,
+    "coordinateApprossimate": true,
+    "descrizione": "Il tradizionale appuntamento offerto dalla Famiglia Comasca.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Famiglia comasca",
+    "fonti": [
+      {
+        "nome": "La Provincia",
+        "tipo": "stampa",
+        "url": "https://www.laprovinciadicomo.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rad1-al-black-horse-cermenate",
+    "titolo": "Rad1 al Black Horse",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T22:30",
+    "fine": "2027-01-06T03:00",
+    "luogo": "Black Horse Pub",
+    "indirizzo": "Cermenate",
+    "cap": null,
+    "comune": "013064",
+    "frazione": null,
+    "lat": 45.70041,
+    "lon": 9.08211,
+    "coordinateApprossimate": true,
+    "descrizione": "Capodanno con la 'non cover band' a Cermenate. Black Horse Pub, Cermenate: dal 1 gennaio 2027 al 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "La Provincia",
+        "tipo": "stampa",
+        "url": "https://www.laprovinciadicomo.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-civico-di-norcia-gli-spettacoli-di-gennaio-e-la-stagione-norcia",
+    "titolo": "Teatro Civico di Norcia: gli spettacoli di gennaio e la stagione",
+    "categoria": "teatro",
+    "inizio": "2026-12-29",
+    "fine": "2027-01-04",
+    "luogo": "Teatro Civico di Norcia",
+    "indirizzo": "Norcia",
+    "cap": null,
+    "comune": "054035",
+    "frazione": null,
+    "lat": 42.78667,
+    "lon": 13.12244,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Teatro Civico di Norcia ospita la stagione natalizia con spettacoli di gennaio e un presepe vivente dal 29 dicembre al 4 gennaio. L'evento include rappresentazioni teatrali, concerti e attività per famiglie, offrendo un'atmosfera festiva e culturale nel cuore di Norcia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Civico di Norcia",
+    "fonti": [
+      {
+        "nome": "notizie.it Perugia",
+        "tipo": "stampa",
+        "url": "https://perugia.notizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-bari-2026-mercatini-luminarie-e-concerti-in-citta-bari",
+    "titolo": "Natale a Bari 2026: mercatini, luminarie e concerti in città",
+    "categoria": "mercatino",
+    "inizio": "2026-12-21",
+    "fine": "2027-01-06",
+    "luogo": "piazza Garibaldi",
+    "indirizzo": "Bari",
+    "cap": null,
+    "comune": "072006",
+    "frazione": null,
+    "lat": 41.10302,
+    "lon": 16.84576,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Natale a Bari 2026 ha un cartellone di oltre duecento eventi fino all'Epifania: villaggio in piazza Garibaldi, mercatini sulla via Venezia e il FlorPark.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "notizie.it Bari",
+        "tipo": "stampa",
+        "url": "https://bari.notizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-bari-safari-luminoso-a-parco-2-giugno-e-le-critiche-di-fdi-bari",
+    "titolo": "Natale a Bari, safari luminoso a Parco 2 Giugno e le critiche di FdI",
+    "categoria": "mostra",
+    "inizio": "2026-12-06",
+    "fine": "2027-01-06",
+    "luogo": "Parco 2 Giugno",
+    "indirizzo": "Bari",
+    "cap": null,
+    "comune": "072006",
+    "frazione": null,
+    "lat": 41.10302,
+    "lon": 16.84576,
+    "coordinateApprossimate": true,
+    "descrizione": "Un leone, una giraffa e altre sei sculture luminose ispirate all'origami animeranno il Parco 2 Giugno a Natale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "notizie.it Bari",
+        "tipo": "stampa",
+        "url": "https://bari.notizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "celebrazione-di-san-francesco-d-assisi-imola",
+    "titolo": "Celebrazione di San Francesco d'Assisi",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-10-04",
+    "fine": null,
+    "luogo": "Liceo Rambaldi - Valeriani - Alessandro da Imola",
+    "indirizzo": "Via Guicciardini 4",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione di San Francesco d'Assisi, patrono d'Italia, presso il Liceo Rambaldi - Valeriani - Alessandro da Imola.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Il Liceale",
+        "tipo": "stampa",
+        "url": "https://www.imolalicei.edu.it/pagine/calendario-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-imola",
+    "titolo": "Capodanno",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Liceo Rambaldi - Valeriani - Alessandro da Imola",
+    "indirizzo": "Via Guicciardini 4",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione di Capodanno presso il Liceo Rambaldi - Valeriani - Alessandro da Imola.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Il Liceale",
+        "tipo": "stampa",
+        "url": "https://www.imolalicei.edu.it/pagine/calendario-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "anniversario-della-liberazione-imola",
+    "titolo": "Anniversario della Liberazione",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-04-25",
+    "fine": null,
+    "luogo": "Liceo Rambaldi - Valeriani - Alessandro da Imola",
+    "indirizzo": "Via Guicciardini 4",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione dell'anniversario della Liberazione presso il Liceo Rambaldi - Valeriani - Alessandro da Imola.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Il Liceale",
+        "tipo": "stampa",
+        "url": "https://www.imolalicei.edu.it/pagine/calendario-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-del-lavoro-imola",
+    "titolo": "Festa del Lavoro",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-05-01",
+    "fine": null,
+    "luogo": "Liceo Rambaldi - Valeriani - Alessandro da Imola",
+    "indirizzo": "Via Guicciardini 4",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione della Festa del Lavoro presso il Liceo Rambaldi - Valeriani - Alessandro da Imola.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Il Liceale",
+        "tipo": "stampa",
+        "url": "https://www.imolalicei.edu.it/pagine/calendario-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-nazionale-della-repubblica-imola",
+    "titolo": "Festa Nazionale della Repubblica",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-06-02",
+    "fine": null,
+    "luogo": "Liceo Rambaldi - Valeriani - Alessandro da Imola",
+    "indirizzo": "Via Guicciardini 4",
+    "cap": null,
+    "comune": "037032",
+    "frazione": null,
+    "lat": 44.38779,
+    "lon": 11.7161,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione della Festa Nazionale della Repubblica presso il Liceo Rambaldi - Valeriani - Alessandro da Imola.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Il Liceale",
+        "tipo": "stampa",
+        "url": "https://www.imolalicei.edu.it/pagine/calendario-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "molise-christmas-tour-macchia-d-isernia",
+    "titolo": "Molise Christmas Tour",
+    "categoria": "concerto",
+    "inizio": "2026-12-19",
+    "fine": "2027-01-10",
+    "luogo": "Palestra delle scuole",
+    "indirizzo": "Macchia d'Isernia",
+    "cap": null,
+    "comune": "094025",
+    "frazione": null,
+    "lat": 41.5748,
+    "lon": 14.17106,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna musicale itinerante con undici appuntamenti, iniziata il 18 dicembre con un concerto privato e in programma fino al 10 gennaio. Le sedi sono distribuite tra Macchia d’Isernia, Sepino, Bojano, Longano e Campobasso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "notizie.it Campobasso",
+        "tipo": "stampa",
+        "url": "https://campobasso.notizie.it/molise-mostre-e-rassegne-tra-dicembre-e-gennaio-le-date",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "motori-in-vetrina-catanzaro",
+    "titolo": "Motori in vetrina",
+    "categoria": "mostra",
+    "inizio": "2026-12-16",
+    "fine": "2027-01-07",
+    "luogo": "Isola 22 (Centro storico)",
+    "indirizzo": "Catanzaro",
+    "cap": null,
+    "comune": "079023",
+    "frazione": null,
+    "lat": 38.89001,
+    "lon": 16.60246,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra diffusa tra modellini automobilistici e opere d’arte nelle vetrine commerciali dell’Isola 22. Esposizione di pezzi storici e creazioni artistiche in miniatura, con un percorso che unisce cultura e valorizzazione del commercio locale durante le festività.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Motori Senza Confini",
+    "fonti": [
+      {
+        "nome": "Catanzaro Channel",
+        "tipo": "stampa",
+        "url": "https://www.catanzarochannel.it/eventi/il-centro-storico-di-catanzaro-si-accende-con-motori-in-vetrina-mb6lcpvl",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cosa-vedere-a-natale-a-gavirate-torna-la-mostra-dei-presepi-al-chiostr-gavirate",
+    "titolo": "Cosa vedere a Natale a Gavirate: torna la mostra dei presepi al Chiostro di Voltorre",
+    "categoria": "mostra",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-10",
+    "luogo": "Lungolago di Gavirate",
+    "indirizzo": "Gavirate",
+    "cap": null,
+    "comune": "012072",
+    "frazione": null,
+    "lat": 45.84256,
+    "lon": 8.72525,
+    "coordinateApprossimate": true,
+    "descrizione": "A Gavirate torna la mostra dei presepi al Chiostro di Voltorre, offrendo un'esperienza di Natale unica. L'evento è organizzato dal Comune di Gavirate.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/cosa-fare-varese-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "da-piu-di-sessant-anni-raccontano-il-natale-i-presepiatt-tornano-al-ca-venegono-superiore",
+    "titolo": "Da più di sessant’anni raccontano il Natale: i Presepiatt tornano al castello di Venegono",
+    "categoria": "mostra",
+    "inizio": "2026-12-25",
+    "fine": "2027-01-24",
+    "luogo": "Castello dei Missionari Comboniani",
+    "indirizzo": "Venegono Superiore",
+    "cap": null,
+    "comune": "012137",
+    "frazione": null,
+    "lat": 45.75401,
+    "lon": 8.90288,
+    "coordinateApprossimate": true,
+    "descrizione": "I Presepiatt tornano al castello di Venegono, raccontando il Natale da più di sessant’anni. L'evento è organizzato dai Missionari Comboniani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Missionari Comboniani",
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/cosa-fare-varese-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "al-monastero-di-torba-prende-vita-l-albo-illustrato-natale-notte-di-me-gornate-olona",
+    "titolo": "Al Monastero di Torba prende vita l’albo illustrato “Natale, notte di meraviglia”",
+    "categoria": "mostra",
+    "inizio": "2026-09-27",
+    "fine": "2027-01-06",
+    "luogo": "Monastero di Torba",
+    "indirizzo": "Gornate Olona",
+    "cap": null,
+    "comune": "012080",
+    "frazione": null,
+    "lat": 45.73609,
+    "lon": 8.86191,
+    "coordinateApprossimate": true,
+    "descrizione": "Al Monastero di Torba prende vita l’albo illustrato “Natale, notte di meraviglia”. L'evento è organizzato dal Monastero di Torba.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Monastero di Torba",
+    "fonti": [
+      {
+        "nome": "VareseNews",
+        "tipo": "stampa",
+        "url": "https://www.varesenews.it/cosa-fare-weekend-varese-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
