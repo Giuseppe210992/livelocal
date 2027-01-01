@@ -9609,5 +9609,34 @@
     "stato": "pubblicato",
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "laboratori-per-bambini-baby-library-andrano",
+    "titolo": "Laboratori per bambini – Baby Library",
+    "tema": "altro",
+    "inizio": "2026-12-28T16:00",
+    "fine": "2027-01-04T18:00",
+    "luogo": "Baby Library, Castello di Andrano",
+    "indirizzo": "Andrano",
+    "comune": "075005",
+    "descrizione": "La Baby Library del Castello di Andrano ospita laboratori e attività pomeridiane dedicate ai bambini nell'ambito della rassegna natalizia. Le sessioni si svolgono dalle 16:00 alle 18:00 e si ripetono in diversi appuntamenti tra la fine di dicembre e l'inizio di gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Comune di Andrano",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comune_andrano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhfB8VWKJXt",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]

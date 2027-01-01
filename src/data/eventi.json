@@ -1160920,5 +1160920,734 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-pomeriggio-speciale-tra-cinema-sorprese-e-magia-casteldelci",
+    "titolo": "Un pomeriggio speciale tra cinema, sorprese e magia",
+    "categoria": "bambini",
+    "inizio": "2027-01-05T17:00",
+    "fine": null,
+    "luogo": "Sala Val Senatello",
+    "indirizzo": "Loc. Giardiniera",
+    "cap": null,
+    "comune": "099021",
+    "frazione": null,
+    "lat": 43.78254,
+    "lon": 12.14748,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film live action Il Re Leone in Sala Val Senatello, seguita dalla visita della Befana con doni per i bambini e da una lotteria organizzata dall'associazione altaterra.it. I biglietti della lotteria, da 2 euro, sono in vendita presso il supermercato Tiesse. L'ingresso alla proiezione è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Casteldelci",
+    "fonti": [
+      {
+        "nome": "@comunecasteldelci",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkmiQCDB8M",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tre-allegri-ragazzi-morti-la-seconda-rivoluzione-sessuale-bologna",
+    "titolo": "Tre Allegri Ragazzi Morti – La seconda rivoluzione sessuale",
+    "categoria": "concerto",
+    "inizio": "2027-03-14",
+    "fine": null,
+    "luogo": "Locomotiv Club",
+    "indirizzo": "Via Sebastiano Serlio 25/2",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.50732,
+    "lon": 11.352306,
+    "coordinateApprossimate": false,
+    "descrizione": "I Tre Allegri Ragazzi Morti festeggiano i 20 anni di La seconda rivoluzione sessuale con una terza data a Bologna, dopo il tutto esaurito delle prime due. Tour promosso da Latempestadischi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Locomotiv Club",
+    "fonti": [
+      {
+        "nome": "Locomotiv Club",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhP9iP2ovWt",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sonohra-cesena",
+    "titolo": "Sonohra",
+    "categoria": "concerto",
+    "inizio": "2027-01-23",
+    "fine": null,
+    "luogo": "Vidia Club",
+    "indirizzo": "Via San Vittore 1130",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.109592,
+    "lon": 12.200185,
+    "coordinateApprossimate": false,
+    "descrizione": "Concerto della band Sonohra in programma al Vidia Club di Cesena. Biglietti in prevendita su Ticketmaster, Ticketone e VivaTicket.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Vidia Club",
+    "fonti": [
+      {
+        "nome": "Vidia Club",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkUqpfMYry",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "40-years-of-the-watch-cesena",
+    "titolo": "40 Years of The Watch",
+    "categoria": "concerto",
+    "inizio": "2027-01-31",
+    "fine": null,
+    "luogo": "Vidia Club",
+    "indirizzo": "Via San Vittore 1130",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.109592,
+    "lon": 12.200185,
+    "coordinateApprossimate": false,
+    "descrizione": "Concerto della band 40 Years of The Watch al Vidia Club di Cesena. Biglietti in prevendita su Ticketmaster, Ticketone e VivaTicket.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Vidia Club",
+    "fonti": [
+      {
+        "nome": "Vidia Club",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkUqpfMYry",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lagwagon-cesena",
+    "titolo": "Lagwagon",
+    "categoria": "concerto",
+    "inizio": "2027-02-24",
+    "fine": null,
+    "luogo": "Vidia Club",
+    "indirizzo": "Via San Vittore 1130",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.109592,
+    "lon": 12.200185,
+    "coordinateApprossimate": false,
+    "descrizione": "Concerto della band Lagwagon al Vidia Club di Cesena. Prevendite su Ticketmaster, Ticketone e VivaTicket.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Vidia Club",
+    "fonti": [
+      {
+        "nome": "Vidia Club",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkUqpfMYry",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "brusco-cesena",
+    "titolo": "Brusco",
+    "categoria": "concerto",
+    "inizio": "2027-03-06",
+    "fine": null,
+    "luogo": "Vidia Club",
+    "indirizzo": "Via San Vittore 1130",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.109592,
+    "lon": 12.200185,
+    "coordinateApprossimate": false,
+    "descrizione": "Concerto della band Brusco al Vidia Club di Cesena. Biglietti in prevendita su Ticketmaster, Ticketone e VivaTicket.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Vidia Club",
+    "fonti": [
+      {
+        "nome": "Vidia Club",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkUqpfMYry",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ostia-records-glitterboy-lizard-mirka-berlino-bologna",
+    "titolo": "Ostia Records: Glitterboy, Lizard, Mirka Berlino",
+    "categoria": "concerto",
+    "inizio": "2027-01-21",
+    "fine": null,
+    "luogo": "Freakout Club",
+    "indirizzo": "Via Emilio Zago 7",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.504616,
+    "lon": 11.35312,
+    "coordinateApprossimate": false,
+    "descrizione": "Ostia Records presenta una serata con i Glitterboy, Lizard e Mirka Berlino.Prevendite e ingresso riservati ai soci AICS.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Freakout Club",
+    "fonti": [
+      {
+        "nome": "Freakout Club",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkqS04MY_O",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "galactica-nye-adrian-mills-aerea-e-vagabund-sotto-la-piramide-riccione",
+    "titolo": "Galactica NYE: Adrián Mills, AEREA e Vagabund sotto la Piramide",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Cocoricò",
+    "indirizzo": "Viale Chieti 44",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.987339,
+    "lon": 12.656906,
+    "coordinateApprossimate": false,
+    "descrizione": "Quarto e ultimo giorno del festival Galactica NYE. Adrián Mills, fondatore di 240 KM/H, guida la serata tra hard techno, hardcore, acid e trance. Seguono il live degli AEREA, dove le macchine di Al' dialogano con la voce di Caar tra emotional techno e hardgroove, e Vagabund, dj cresciuto sui dancefloor di Colonia, con hard house e UK garage.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Cocoricò",
+    "fonti": [
+      {
+        "nome": "Cocoricò",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlI6cDF29H",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sorteggio-passaporto-di-natale-epifania-albaredo-d-adige",
+    "titolo": "Sorteggio Passaporto di Natale – Epifania",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Arena nel Verde",
+    "indirizzo": "Albaredo d'Adige",
+    "cap": null,
+    "comune": "023002",
+    "frazione": null,
+    "lat": 45.29831,
+    "lon": 11.29157,
+    "coordinateApprossimate": true,
+    "descrizione": "Sorteggio di tre cesti regalo messi in palio dai commercianti locali, svolto durante i festeggiamenti dell'Epifania. L'iniziativa Passaporto di Natale coinvolge 27 attività di Albaredo d'Adige: per partecipare si raccoglie un adesivo in dieci negozi diversi e si consegna la scheda entro il 5 gennaio. Un selfie pubblicato sui social taggando il negozio vale come adesivo aggiuntivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Commercianti di Albaredo d'Adige",
+    "fonti": [
+      {
+        "nome": "@albaredoeventi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhh1VYLD--Z",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-mandragola-alba",
+    "titolo": "La Mandragola",
+    "categoria": "teatro",
+    "inizio": "2027-01-12T21:00",
+    "fine": null,
+    "luogo": "Teatro Sociale G. Busca",
+    "indirizzo": "Piazza Vittorio Veneto 3",
+    "cap": null,
+    "comune": "004003",
+    "frazione": null,
+    "lat": 44.68794,
+    "lon": 8.03089,
+    "coordinateApprossimate": true,
+    "descrizione": "Rilettura inedita del capolavoro di Machiavelli, ambientata in un grattacielo della City globale come satira tagliente del capitalismo contemporaneo. In scena Massimo Venturiello e Maurizio Micheli con Antonella Piccolo, per una commedia dal ritmo serrato in cui ogni relazione diventa una transazione. Messa in scena firmata da Micaela Miano e Guglielmo Ferro, con scene di Fabiana Di Marco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Quirino, Teatro Biondo Palermo, Officina Teatrale",
+    "fonti": [
+      {
+        "nome": "@citta_di_alba",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhmvkMMDHZ9",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "winnie-the-pooh-ora-abbiamo-sei-anni-alba",
+    "titolo": "Winnie-the-Pooh – Ora abbiamo sei anni",
+    "categoria": "teatro",
+    "inizio": "2027-01-10T16:30",
+    "fine": null,
+    "luogo": "Sala Marianna Torta Morolin, Teatro Sociale G. Busca",
+    "indirizzo": "Piazza Vittorio Veneto 3",
+    "cap": null,
+    "comune": "004003",
+    "frazione": null,
+    "lat": 44.68794,
+    "lon": 8.03089,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo per famiglie della rassegna Famiglie a Teatro, tratto dall'opera di Alan Alexander Milne. Un Christopher Robin pronto per la scuola teme di rinunciare a fare Niente nel Bosco dei Cento Acri, ma scoprirà che Winnie the Pooh lo aspetterà sempre. Intreccia teatro d'attore, ombre e marionette per raccontare il valore di fermarsi a custodire le proprie storie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione TRG, Drogheria Rebelot",
+    "fonti": [
+      {
+        "nome": "@citta_di_alba",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkV4thoHZV",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pasca-de-nadale-parata-musicale-con-maccabanda-e-bocheteatro-nuoro",
+    "titolo": "Pasca de Nadale - parata musicale con Maccabanda e Bocheteatro",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T16:30",
+    "fine": null,
+    "luogo": "Via Lamarmora e Corso Garibaldi",
+    "indirizzo": "Nuoro",
+    "cap": null,
+    "comune": "114027",
+    "frazione": null,
+    "lat": 40.33944,
+    "lon": 9.29952,
+    "coordinateApprossimate": true,
+    "descrizione": "Parata musicale organizzata da Maccabanda e Bocheteatro in vista dell'Epifania. La sfilata percorrerà via Lamarmora e corso Garibaldi con musiche, colori e spettacoli di strada. L'evento, riprogrammato dopo l'annullamento del 18 dicembre per maltempo, offre un pomeriggio di festa aperto a tutti i cittadini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Maccabanda e Bocheteatro",
+    "fonti": [
+      {
+        "nome": "@citta_di_nuoro",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhh_EKdGyos",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tombola-numeri-senza-eta-aspettando-l-epifania-al-cde-nuoro",
+    "titolo": "Tombola: numeri senza età! Aspettando l'Epifania al CDE",
+    "categoria": "bambini",
+    "inizio": "2027-01-05T09:30",
+    "fine": "2027-01-05T11:30",
+    "luogo": "CDE, Via Ferracciu",
+    "indirizzo": "Via Ferracciu",
+    "cap": null,
+    "comune": "114027",
+    "frazione": null,
+    "lat": 40.33944,
+    "lon": 9.29952,
+    "coordinateApprossimate": true,
+    "descrizione": "Mattinata di tombolata intergenerazionale aperta a bambini di tutte le età e accompagnati da adulti. Il gioco si svolge al Centro Documentazione Educativa del Comune di Nuoro, in vista della festa dell'Epifania. La partecipazione è gratuita ma richiede prenotazione obbligatoria entro il giorno prima.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "CDE - Centro Documentazione Educativa del Comune di Nuoro",
+    "fonti": [
+      {
+        "nome": "@citta_di_nuoro",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhh8Zb5mxAK",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tutto-de-andre-teo-manzo-e-fabrizio-pollio-mezzago",
+    "titolo": "Tutto De André – Teo Manzo e Fabrizio Pollio",
+    "categoria": "concerto",
+    "inizio": "2027-01-16T21:30",
+    "fine": null,
+    "luogo": "Bloom",
+    "indirizzo": "Via Curiel 39",
+    "cap": null,
+    "comune": "108031",
+    "frazione": null,
+    "lat": 45.62906,
+    "lon": 9.44476,
+    "coordinateApprossimate": true,
+    "descrizione": "Omaglio a Fabrizio De André a trent'anni dal suo ultimo disco 'Anime salve'. Teo Manzo e Fabrizio Pollio attraversano l'intera opera del cantautore genovese in un concerto essenziale con due voci e una chitarra, descritto come dolce e dissacrante. L'apertura dei locali è prevista alle 19:00.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Via Audio Eventi",
+    "fonti": [
+      {
+        "nome": "@bloom_mezzago",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhim0qJKQS7",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "a-night-with-the-ramones-paletta-ferdi-fabri-nando-mezzago",
+    "titolo": "A Night with the Ramones – Paletta, Ferdi, Fabri, Nando",
+    "categoria": "concerto",
+    "inizio": "2027-01-23T21:30",
+    "fine": null,
+    "luogo": "Bloom",
+    "indirizzo": "Via Curiel 39",
+    "cap": null,
+    "comune": "108031",
+    "frazione": null,
+    "lat": 45.62906,
+    "lon": 9.44476,
+    "coordinateApprossimate": true,
+    "descrizione": "Tributo ai Ramones in occasione del 50° anniversario del primo disco. Una superband formata da Paletta (Punkreas), Ferdi (The Bluebeaters), Fabri (The Crooks) e Nando (SenzaBenza) ripropone il repertorio nel live del CBGB. In apertura la band Transazione Negata, a seguire dj set di Andrea Cegna.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 5
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@bloom_mezzago",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhSZg5ytkCK",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bloom-thrift-mercatino-di-abbigliamento-e-oggettistica-usato-1-periodo-mezzago",
+    "titolo": "Bloom Thrift – Mercatino di abbigliamento e oggettistica usato (1° periodo)",
+    "categoria": "mercatino",
+    "inizio": "2027-02-11",
+    "fine": "2027-02-14",
+    "luogo": "Bloom",
+    "indirizzo": "Via Curiel 39",
+    "cap": null,
+    "comune": "108031",
+    "frazione": null,
+    "lat": 45.62906,
+    "lon": 9.44476,
+    "coordinateApprossimate": true,
+    "descrizione": "Primo periodo del mercatino Bloom Thrift 2027, un'iniziativa di raccolta e rivendita di abbigliamento e oggettistica usati organizzata con la cooperativa SCU. Si possono acquistare abiti, cappelli, accessori, scarpe, borse, costumi, CD e vinili. Esclusi libri, giochi, elettrodomestici e arredamento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Bloom",
+    "fonti": [
+      {
+        "nome": "@bloom_mezzago",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhf85_7inul",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bloom-thrift-mercatino-di-abbigliamento-e-oggettistica-usato-2-periodo-mezzago",
+    "titolo": "Bloom Thrift – Mercatino di abbigliamento e oggettistica usato (2° periodo)",
+    "categoria": "mercatino",
+    "inizio": "2027-02-18",
+    "fine": "2027-02-21",
+    "luogo": "Bloom",
+    "indirizzo": "Via Curiel 39",
+    "cap": null,
+    "comune": "108031",
+    "frazione": null,
+    "lat": 45.62906,
+    "lon": 9.44476,
+    "coordinateApprossimate": true,
+    "descrizione": "Secondo periodo del mercatino Bloom Thrift 2027, un'iniziativa di raccolta e rivendita di abbigliamento e oggettistica usati organizzata con la cooperativa SCU. In vendita abiti, cappelli, accessori, scarpe, borse, costumi, CD e vinili. Esclusi libri, giochi, elettrodomestici e arredamento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Bloom",
+    "fonti": [
+      {
+        "nome": "@bloom_mezzago",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhf85_7inul",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiorentina-lazio-serie-a-firenze",
+    "titolo": "Fiorentina-Lazio, Serie A",
+    "categoria": "sport",
+    "inizio": "2027-01-02T15:00",
+    "fine": null,
+    "luogo": "Stadio Franchi",
+    "indirizzo": "Firenze",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro di campionato di Serie A tra Fiorentina e Lazio allo stadio Franchi, con fischio d'inizio alle ore 15. Il Comune ha disposto divieti di sosta e transito in viale Fanti, viale Cialdini e viale dei Mille a partire da otto ore prima della partita, oltre a chiusura del mercato rionale Fanti e provvedimenti per la sosta di moto e mezzi autorizzati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cittadifirenzeufficiale",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhnttnyhUe3",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-arriva-al-castello-rivalta-di-torino",
+    "titolo": "La Befana arriva al Castello",
+    "categoria": "bambini",
+    "inizio": "2027-01-05T15:30",
+    "fine": null,
+    "luogo": "Giardino del Castello degli Orsini",
+    "indirizzo": "via Orsini 7",
+    "cap": null,
+    "comune": "001214",
+    "frazione": null,
+    "lat": 45.02245,
+    "lon": 7.52037,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di animazione itinerante con palloncini, trucca-bimbi, giocolieri e trampolieri, seguito da una merenda offerta dalla Famiglia Rivaltese. Alle 16:45 la Befana e i suoi elfi compiono una discesa acrobatica dalle mura del Castello degli Orsini. I bambini ricevono una calza in regalo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Famiglia Rivaltese, Party In Azione, EdiliziAcrobatica",
+    "fonti": [
+      {
+        "nome": "@cittadirivalta",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhk7K39CWXm",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "equilibrio-grosseto",
+    "titolo": "Equilibrio",
+    "categoria": "conferenza",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Mediateca",
+    "indirizzo": "Chiasso delle Monache 9/11",
+    "cap": null,
+    "comune": "053011",
+    "frazione": null,
+    "lat": 42.76725,
+    "lon": 11.09017,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del documentario Equilibrio di Federico Santini, che ha ricevuto il secondo premio nella sezione Agridoc di Clorofilla. Il regista sarà presente in sala insieme a Marika Francioli, protagonista del film, per una conversazione sul tema dell'impatto dell'agricoltura e dell'allevamento sull'ecosistema.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Clorofilla Film Festival",
+    "fonti": [
+      {
+        "nome": "@clorofillafilmfestival",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhTuzfSiGpk",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "operazione-salvacalza-battaglia-terme",
+    "titolo": "Operazione Salvacalza",
+    "categoria": "teatro",
+    "inizio": "2027-01-06T15:00",
+    "fine": null,
+    "luogo": "Salone Comunale",
+    "indirizzo": "Battaglia Terme",
+    "cap": null,
+    "comune": "028011",
+    "frazione": null,
+    "lat": 45.29484,
+    "lon": 11.77769,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per bambini e famiglie a cura di Terracrea Teatro, con storie, burattini, musica e fantasia. A seguire, consegna delle calzette ai più piccoli. L'appuntamento fa parte delle celebrazioni per l'Epifania organizzate dal Comune di Battaglia Terme.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Terracrea Teatro",
+    "fonti": [
+      {
+        "nome": "@comune_battaglia_terme",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlCm6UAMxK",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "falo-sull-acqua-battaglia-terme",
+    "titolo": "Falò sull'Acqua",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T17:00",
+    "fine": null,
+    "luogo": "Zona Cavana",
+    "indirizzo": "Battaglia Terme",
+    "cap": null,
+    "comune": "028011",
+    "frazione": null,
+    "lat": 45.29484,
+    "lon": 11.77769,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale falò sull'acqua a cura del Circolo Remiero El Bisato e della Compagnia Arcieri Carraresi, parte delle celebrazioni per l'Epifania. Di fronte al Presepe sull'Acqua, il Gruppo Barkar offre cioccolata calda e vin brulè ai presenti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Remiero El Bisato e Compagnia Arcieri Carraresi",
+    "fonti": [
+      {
+        "nome": "@comune_battaglia_terme",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlCm6UAMxK",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
