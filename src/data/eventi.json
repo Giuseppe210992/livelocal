@@ -1179694,5 +1179694,1953 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rares-15-febbraio-napoli",
+    "titolo": "Rares 15 febbraio",
+    "categoria": "concerto",
+    "inizio": "2027-02-15T21:00",
+    "fine": "2027-02-15T23:45",
+    "luogo": "Duel Club Napoli",
+    "indirizzo": "Via Dei Mille, 16",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto live di Rares a Napoli, presentato da Ubik Produzioni. La data fa parte del tour dell'artista e si chiude poco dopo la mezzanotte.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": "Ubik Produzioni",
+    "fonti": [
+      {
+        "nome": "Duel Club Pozzuoli",
+        "tipo": "organizzatore",
+        "url": "https://duelclub.it/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dopoletre-2026-afternight-palermo",
+    "titolo": "Dopoletre 2026 - Afternight",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "I Candelai",
+    "indirizzo": "via dei Candelai",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa di capodanno per celebrare l'inizio del nuovo anno. La serata si svolge nella pista di via dei Candelai e prevede balli e musica fino all'alba.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Balarm, eventi a Palermo",
+        "tipo": "stampa",
+        "url": "https://www.balarm.it/tutti-gli-eventi-a-palermo-e-provincia-di-oggi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "harlem-gospel-choir-milano",
+    "titolo": "Harlem Gospel Choir",
+    "categoria": "concerto",
+    "inizio": "2027-01-01",
+    "fine": "2027-01-02",
+    "luogo": "Blue Note Milano",
+    "indirizzo": "Via Pietro Borsieri, 37",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di concerti gospel organizzata dal club Blue Note Milano. L'evento si svolge su due date consecutive a inizio gennaio, con una programmazione dedicata al repertorio corale afroamericano e alle esibizioni dal vivo tipiche del locale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Blue Note Milano",
+    "fonti": [
+      {
+        "nome": "Blue Note Milano",
+        "tipo": "organizzatore",
+        "url": "https://bluenotemilano.com/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "renzo-rubino-gran-piano-bar-rubino-milano",
+    "titolo": "Renzo Rubino – Gran Piano Bar Rubino",
+    "categoria": "concerto",
+    "inizio": "2027-01-08",
+    "fine": null,
+    "luogo": "Blue Note Milano",
+    "indirizzo": "Via Pietro Borsieri, 37",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto solista di Renzo Rubino al pianoforte. L'appuntamento si inserisce nella programmazione serale del club, offrendo un'esperienza musicale intima incentrata sulla performance dell'artista e sulla qualità acustica del locale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Blue Note Milano",
+    "fonti": [
+      {
+        "nome": "Blue Note Milano",
+        "tipo": "organizzatore",
+        "url": "https://bluenotemilano.com/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "funk-off-milano",
+    "titolo": "Funk Off",
+    "categoria": "concerto",
+    "inizio": "2027-01-09",
+    "fine": null,
+    "luogo": "Blue Note Milano",
+    "indirizzo": "Via Pietro Borsieri, 37",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Esibizione musicale dal vivo dedicata alla musica funk. Il concerto si terrà durante la serata di sabato presso il club, nel contesto della regolare stagione di live jazz e ritmi moderni del locale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Blue Note Milano",
+    "fonti": [
+      {
+        "nome": "Blue Note Milano",
+        "tipo": "organizzatore",
+        "url": "https://bluenotemilano.com/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bungaro-milano",
+    "titolo": "Bungaro",
+    "categoria": "concerto",
+    "inizio": "2027-01-10",
+    "fine": null,
+    "luogo": "Blue Note Milano",
+    "indirizzo": "Via Pietro Borsieri, 37",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Bungaro, artista italiano noto per il suo repertorio pop e rock. L'evento si svolge nella giornata di domenica presso il jazz club di Via Pietro Borsieri, parte della serie di appuntamenti live programmati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Blue Note Milano",
+    "fonti": [
+      {
+        "nome": "Blue Note Milano",
+        "tipo": "organizzatore",
+        "url": "https://bluenotemilano.com/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "celebrate-cuba-milano-12-01",
+    "titolo": "Celebrate Cuba!",
+    "categoria": "concerto",
+    "inizio": "2027-01-12",
+    "fine": null,
+    "luogo": "Blue Note Milano",
+    "indirizzo": "Via Pietro Borsieri, 37",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento musicale dedicato alla musica cubana e alla sua tradizione ritmica. La serata si tiene di martedì, proponendo un omaggio alle sonorità dell'isola caraibica all'interno della programmazione del club.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Blue Note Milano",
+    "fonti": [
+      {
+        "nome": "Blue Note Milano",
+        "tipo": "organizzatore",
+        "url": "https://bluenotemilano.com/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-filo-di-trucco-un-filo-di-tacco-omaggio-a-ornella-vanoni-milano",
+    "titolo": "Un Filo di Trucco, un Filo di Tacco – Omaggio a Ornella Vanoni",
+    "categoria": "concerto",
+    "inizio": "2027-01-13",
+    "fine": null,
+    "luogo": "Blue Note Milano",
+    "indirizzo": "Via Pietro Borsieri, 37",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spetticolo musicale che rende omaggio alla carriera di Ornella Vanoni. Il concerto si terrà mercoledì sera e proporrà le canzoni più celebri dell'artista, interpretate nel contesto dell'offerta live del locale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Blue Note Milano",
+    "fonti": [
+      {
+        "nome": "Blue Note Milano",
+        "tipo": "organizzatore",
+        "url": "https://bluenotemilano.com/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "leslie-sackey-friends-milano",
+    "titolo": "Leslie Sackey & Friends",
+    "categoria": "concerto",
+    "inizio": "2027-01-14T20:00",
+    "fine": "2027-01-14T22:00",
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto soul con Leslie Sackey, voce di spicco della scena soul italiana. L'evento celebra le radici emotive del genere. Ingresso gratuito con prenotazione obbligatoria.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/concerti/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "piero-dread-reggae-explosion-milano",
+    "titolo": "Piero Dread Reggae Explosion",
+    "categoria": "concerto",
+    "inizio": "2027-01-15T20:00",
+    "fine": "2027-01-15T22:30",
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di reggae, R&B e new roots a cura di Piero Comite, in arte PieroDread. Due show nella stessa serata, rispettivamente alle 20:00 e alle 22:30. Ingresso gratuito solo con prenotazione.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/concerti/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-visconti-milano",
+    "titolo": "I Visconti",
+    "categoria": "concerto",
+    "inizio": "2027-01-16T20:00",
+    "fine": "2027-01-16T22:30",
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Ritorno sul palco della band di funk I Visconti, nata al Nidaba Theatre. La serata è dedicata al groove e all'energia soul. Sono previste due repliche nella stessa data, alle 20:00 e alle 22:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/concerti/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "special-event-31-years-of-live-music-the-goosebumps-brothers-milano",
+    "titolo": "Special Event – 31 Years of Live Music The Goosebumps Brothers",
+    "categoria": "concerto",
+    "inizio": "2027-01-17T18:00",
+    "fine": null,
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione del 31° anniversario della musica dal vivo al Nidaba Theatre. L'evento speciale si tiene la domenica e coinvolge la comunità musicale che ha frequentato la location negli ultimi trentuno anni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/concerti/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "chiara-pavone-the-muster-collective-milano",
+    "titolo": "Chiara Pavone & The Muster Collective",
+    "categoria": "concerto",
+    "inizio": "2027-01-22T20:00",
+    "fine": "2027-01-22T22:30",
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Soul Groove Night con la voce di Chiara Pavone e il progetto The Muster Collective. L'evento unisce eleganza soul e groove contemporaneo in una speciale esperienza live. Due repliche previste.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/concerti/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "amanda-tosoni-e-la-banda-milano",
+    "titolo": "Amanda Tosoni e La Banda",
+    "categoria": "concerto",
+    "inizio": "2027-01-23T20:00",
+    "fine": "2027-01-23T22:30",
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di blues e soul autentico guidata da Amanda Tosoni e il suo progetto La Banda. La performance si concentra sulla potente voce dell'artista e su un sound ruvido. Due repliche previste.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/concerti/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alteria-rock-journey-milano",
+    "titolo": "Alteria Rock Journey",
+    "categoria": "concerto",
+    "inizio": "2027-01-28T20:00",
+    "fine": "2027-01-28T22:00",
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo acustico di rock a cura di Alteria, che ripercorre la storia del genere tra parole e chitarre. L'artista porta sul palco la grinta del rock in un format intimo. Due repliche previste.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/concerti/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "jane-jeresa-band-milano",
+    "titolo": "Jane Jeresa Band",
+    "categoria": "concerto",
+    "inizio": "2027-01-29T20:00",
+    "fine": "2027-01-29T22:30",
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto soul con la voce esplosiva di Jane Jeresa. L'artista è accompagnata da una band straordinaria per una serata dedicata al genere. Due repliche previste nella stessa data.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/concerti/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "golden-vultures-swiss-blues-rock-explosion-milano",
+    "titolo": "Golden Vultures – Swiss Blues Rock Explosion",
+    "categoria": "concerto",
+    "inizio": "2027-01-30T20:00",
+    "fine": "2027-01-30T22:30",
+    "luogo": "Nidaba Theatre",
+    "indirizzo": "Via Emilio Gola 12",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Arriva dalla Svizzera il supergruppo dei Golden Vultures, con un sound di blues rock ruvido ed energetico. L'evento propone chitarre potenti e groove tipici del rock contemporaneo. Due repliche previste.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Nidaba Theatre",
+    "fonti": [
+      {
+        "nome": "Nidaba Theatre Milano",
+        "tipo": "organizzatore",
+        "url": "https://nidaba.it/concerti/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bailao-xl-edition-original-do-brasil-segrate",
+    "titolo": "Bailão XL Edition | Original Do Brasil",
+    "categoria": "concerto",
+    "inizio": "2027-01-15T23:00",
+    "fine": null,
+    "luogo": "Magnolia",
+    "indirizzo": "Via Circonvallazione Idroscalo, 41",
+    "cap": null,
+    "comune": "015205",
+    "frazione": null,
+    "lat": 45.48391,
+    "lon": 9.28548,
+    "coordinateApprossimate": true,
+    "descrizione": "Primo party a Milano interamente dedicato al funk brasiliano. In console dj specializzati in funk carioca, mandelão e suoni dell'underground brasiliano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Magnolia",
+    "fonti": [
+      {
+        "nome": "Circolo Magnolia Segrate",
+        "tipo": "organizzatore",
+        "url": "https://www.circolomagnolia.it/evento/bailao-xl-edition-original-do-brasil",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gaznevada-una-notte-come-le-altre-segrate",
+    "titolo": "Gaznevada | “Una Notte Come Le Altre”",
+    "categoria": "concerto",
+    "inizio": "2027-01-15T20:00",
+    "fine": null,
+    "luogo": "Magnolia",
+    "indirizzo": "Via Circonvallazione Idroscalo, 41",
+    "cap": null,
+    "comune": "015205",
+    "frazione": null,
+    "lat": 45.48391,
+    "lon": 9.28548,
+    "coordinateApprossimate": true,
+    "descrizione": "I Gaznevada tornano a suonare dal vivo. La serata unisce la storia della new wave italiana con l'energia del dancefloor.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Magnolia",
+    "fonti": [
+      {
+        "nome": "Circolo Magnolia Segrate",
+        "tipo": "organizzatore",
+        "url": "https://www.circolomagnolia.it/evento/gaznevada-una-notte-come-le-altre",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "wow-la-festa-indie-calcutta-s-edition-segrate",
+    "titolo": "WOW! La festa indie | Calcutta's Edition",
+    "categoria": "concerto",
+    "inizio": "2027-01-16T23:00",
+    "fine": null,
+    "luogo": "Magnolia",
+    "indirizzo": "Via Circonvallazione Idroscalo, 41",
+    "cap": null,
+    "comune": "015205",
+    "frazione": null,
+    "lat": 45.48391,
+    "lon": 9.28548,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa indie dedicata alla musica di Calcutta. La serata include gadget, corner glitter, beer pong e una cartomante.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Magnolia",
+    "fonti": [
+      {
+        "nome": "Circolo Magnolia Segrate",
+        "tipo": "organizzatore",
+        "url": "https://www.circolomagnolia.it/evento/wow-la-festa-indie-calcuttas-edition-2",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "6occia-swag-emozioni-live-segrate",
+    "titolo": "6occia: Swag + Emozioni = Live",
+    "categoria": "concerto",
+    "inizio": "2027-01-20T20:00",
+    "fine": null,
+    "luogo": "Magnolia",
+    "indirizzo": "Via Circonvallazione Idroscalo, 41",
+    "cap": null,
+    "comune": "015205",
+    "frazione": null,
+    "lat": 45.48391,
+    "lon": 9.28548,
+    "coordinateApprossimate": true,
+    "descrizione": "Il rapper 6occia presenta dal vivo il suo swag cantautorato. È il suo primo headline show a Milano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Magnolia",
+    "fonti": [
+      {
+        "nome": "Circolo Magnolia Segrate",
+        "tipo": "organizzatore",
+        "url": "https://www.circolomagnolia.it/evento/6occia-swag-emozioni-live",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "this-is-dnb-magnolia-pres-mefjus-segrate",
+    "titolo": "This is DnB & Magnolia pres: Mefjus",
+    "categoria": "concerto",
+    "inizio": "2027-01-22T23:00",
+    "fine": null,
+    "luogo": "Magnolia",
+    "indirizzo": "Via Circonvallazione Idroscalo, 41",
+    "cap": null,
+    "comune": "015205",
+    "frazione": null,
+    "lat": 45.48391,
+    "lon": 9.28548,
+    "coordinateApprossimate": true,
+    "descrizione": "Club night di drum and bass con il producer austriaco Mefjus. L'evento è focalizzato sul genere neurofunk.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Magnolia",
+    "fonti": [
+      {
+        "nome": "Circolo Magnolia Segrate",
+        "tipo": "organizzatore",
+        "url": "https://www.circolomagnolia.it/evento/this-is-dnb-magnolia-pres-mefjus",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dalla-maxi-cassata-alla-pastorale-di-nardu-quattro-giorni-di-festa-a-s-santa-elisabetta",
+    "titolo": "Dalla maxi cassata alla Pastorale di Nardu: quattro giorni di festa a Santa Elisabetta",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-03",
+    "fine": "2027-01-06",
+    "luogo": "Piazza San Carlo",
+    "indirizzo": "Santa Elisabetta",
+    "cap": null,
+    "comune": "084037",
+    "frazione": null,
+    "lat": 37.43945,
+    "lon": 13.54867,
+    "coordinateApprossimate": true,
+    "descrizione": "Quattro giorni di festa a Santa Elisabetta. Il programma include la maxi cassata e la Pastorale di Nardu. L'evento si svolge in Piazza San Carlo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-nativita-raccontata-in-lingua-siciliana-il-film-occhi-novi-arriva-a-favara",
+    "titolo": "La Natività raccontata in lingua siciliana: il film “Occhi Novi” arriva a Favara",
+    "categoria": "mostra",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Castello Chiaramontano",
+    "indirizzo": "Favara",
+    "cap": null,
+    "comune": "084017",
+    "frazione": null,
+    "lat": 37.31751,
+    "lon": 13.67237,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film “Occhi Novi”, che racconta la Natività in lingua siciliana. La visione è prevista per il 3 gennaio al Castello Chiaramontano di Favara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-favara-tra-presepe-vivente-mercatini-e-nevicate-artificiali-i-favara",
+    "titolo": "Natale a Favara tra presepe vivente, mercatini e nevicate artificiali: il programma",
+    "categoria": "mercatino",
+    "inizio": "2026-12-19",
+    "fine": "2027-01-06",
+    "luogo": "Favara",
+    "indirizzo": "Favara",
+    "cap": null,
+    "comune": "084017",
+    "frazione": null,
+    "lat": 37.31751,
+    "lon": 13.67237,
+    "coordinateApprossimate": true,
+    "descrizione": "Programma natalizio a Favara che include presepe vivente, mercatini e nevicate artificiali. Gli eventi si svolgono dal 19 dicembre al 6 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "al-via-c-e-ancora-una-volta-il-cinema-otto-film-a-ingresso-libero-agrigento",
+    "titolo": "Al via \"C'è (ancora una volta) il Cinema!\": otto film a ingresso libero",
+    "categoria": "mostra",
+    "inizio": "2026-11-14",
+    "fine": "2027-01-30",
+    "luogo": "salone parrocchiale \"Mons. Luigi Abella\"",
+    "indirizzo": "Agrigento",
+    "cap": null,
+    "comune": "084001",
+    "frazione": null,
+    "lat": 37.32237,
+    "lon": 13.56559,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna cinematografica \"C'è (ancora una volta) il Cinema!\" con otto film a ingresso gratuito. Si tiene al salone parrocchiale Mons. Luigi Abella fino a fine gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quando-l-arte-diventa-solidarieta-a-racalmuto-la-mostra-di-piero-e-nad-racalmuto",
+    "titolo": "Quando l'arte diventa solidarietà: a Racalmuto la mostra di Piero e Nadia Baiamonte",
+    "categoria": "mostra",
+    "inizio": "2026-12-20",
+    "fine": "2027-01-10",
+    "luogo": "Art Studio",
+    "indirizzo": "Racalmuto",
+    "cap": null,
+    "comune": "084029",
+    "frazione": null,
+    "lat": 37.40308,
+    "lon": 13.75077,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di Piero e Nadia Baiamonte a Racalmuto, dedicata all'arte e alla solidarietà. L'esposizione si tiene presso l'Art Studio fino a gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-citta-dai-mercatini-nell-ex-carcere-ai-concerti-gospel-tutti-agrigento",
+    "titolo": "Natale in città, dai mercatini nell'ex carcere ai concerti gospel: tutti gli appuntamenti fino all'Epifania",
+    "categoria": "mercatino",
+    "inizio": "2026-12-18",
+    "fine": "2027-01-06",
+    "luogo": "ex carcere",
+    "indirizzo": "Agrigento",
+    "cap": null,
+    "comune": "084001",
+    "frazione": null,
+    "lat": 37.32237,
+    "lon": 13.56559,
+    "coordinateApprossimate": true,
+    "descrizione": "Programma natalizio ad Agrigento che include mercatini nell'ex carcere e concerti gospel. Gli appuntamenti proseguono fino all'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-musica-e-cinema-ecco-i-15-appuntamenti-della-nuova-stagione-al-agrigento",
+    "titolo": "Teatro, musica e cinema: ecco i 15 appuntamenti della nuova stagione al Circolo Empedocleo",
+    "categoria": "teatro",
+    "inizio": "2026-11-27",
+    "fine": "2027-04-23",
+    "luogo": "Circolo Empedocleo",
+    "indirizzo": "Agrigento",
+    "cap": null,
+    "comune": "084001",
+    "frazione": null,
+    "lat": 37.32237,
+    "lon": 13.56559,
+    "coordinateApprossimate": true,
+    "descrizione": "Nuova stagione del Circolo Empedocleo con 15 appuntamenti tra teatro, musica e cinema. La rassegna si estende fino ad aprile.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-mondo-del-grinch-e-la-pista-di-pattinaggio-sul-ghiaccio-torna-il-ch-raffadali",
+    "titolo": "Il mondo del Grinch e la pista di pattinaggio sul ghiaccio: torna il Christmas Village a Raffadali",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-06",
+    "luogo": "Villaggio della Gioventù",
+    "indirizzo": "Raffadali",
+    "cap": null,
+    "comune": "084030",
+    "frazione": null,
+    "lat": 37.40217,
+    "lon": 13.52954,
+    "coordinateApprossimate": true,
+    "descrizione": "Torna il Christmas Village a Raffadali con il mondo del Grinch e una pista di pattinaggio sul ghiaccio. L'evento si svolge al Villaggio della Gioventù fino all'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "museo-mete-alfonso-siracusa-orlando-espone-le-sue-teste-di-moro-tra-ba-agrigento",
+    "titolo": "Museo MeTe, Alfonso Siracusa Orlando espone le sue teste di Moro tra basilico, alieni e dischi volanti",
+    "categoria": "mostra",
+    "inizio": "2026-10-10",
+    "fine": "2027-01-07",
+    "luogo": "MeTe - Museo della Memoria e del Territorio",
+    "indirizzo": "Agrigento",
+    "cap": null,
+    "comune": "084001",
+    "frazione": null,
+    "lat": 37.32237,
+    "lon": 13.56559,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di Alfonso Siracusa Orlando presso il Museo MeTe. L'esposizione presenta teste di Moro affiancate da immagini di basilico, alieni e dischi volanti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fuggiti-dalla-russia-perche-contrari-alla-guerra-quattro-artisti-in-es-sambuca-di-sicilia",
+    "titolo": "Fuggiti dalla Russia perché contrari alla guerra, quattro artisti in esilio espongono a Sambuca di Sicilia",
+    "categoria": "mostra",
+    "inizio": "2026-11-14",
+    "fine": "2027-01-06",
+    "luogo": "Complesso monimentale di San Sebastiano",
+    "indirizzo": "Sambuca di Sicilia",
+    "cap": null,
+    "comune": "084034",
+    "frazione": null,
+    "lat": 37.6555,
+    "lon": 13.11387,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra di quattro artisti russi in esilio che si sono opposti alla guerra. L'esposizione si tiene al Complesso monumentale di San Sebastiano a Sambuca di Sicilia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dal-jazz-alla-musica-elettronica-passando-per-la-stand-up-comedy-serat-agrigento",
+    "titolo": "Dal jazz alla musica elettronica passando per la stand-up comedy: serate natalizie da Pani cà Musica",
+    "categoria": "concerto",
+    "inizio": "2026-12-23",
+    "fine": "2027-01-04",
+    "luogo": "Pani cà musica",
+    "indirizzo": "Agrigento",
+    "cap": null,
+    "comune": "084001",
+    "frazione": null,
+    "lat": 37.32237,
+    "lon": 13.56559,
+    "coordinateApprossimate": true,
+    "descrizione": "Serate natalizie al Pani cà Musica con musica jazz, elettronica e stand-up comedy. Gli eventi si svolgono fino a inizio gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lo-spirito-del-natale-entra-nel-convento-di-favara-appuntamenti-con-fe-favara",
+    "titolo": "Lo spirito del Natale entra nel convento di Favara: appuntamenti con fede, tradizioni e solidarietà",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-19",
+    "fine": "2027-01-06",
+    "luogo": "convento di Favara",
+    "indirizzo": "Favara",
+    "cap": null,
+    "comune": "084017",
+    "frazione": null,
+    "lat": 37.31751,
+    "lon": 13.67237,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamenti di fede, tradizioni e solidarietà nel convento di Favara. Le attività si svolgono fino all'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agrigento: agrigentonotizie.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.agrigentonotizie.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-meraviglie-del-marta-taranto",
+    "titolo": "Le meraviglie del MarTa",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Via Cavour",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alle collezioni e alle mostre del MarTa, il museo di arte moderna, contemporanea e multimediale di Taranto. L'evento si svolge in Via Cavour e consente di scoprire le meraviglie dell'arte contemporanea.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Bari: baritoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.baritoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "picasso-lo-sguardo-rivoluzionario-a-bari-la-grande-mostra-dedicata-a-p-bari",
+    "titolo": "“Picasso. Lo sguardo rivoluzionario”, a Bari la grande mostra dedicata a Pablo Picasso",
+    "categoria": "mostra",
+    "inizio": "2026-10-10",
+    "fine": "2027-03-07",
+    "luogo": "Salone San Nicola Camera di Commercio, Industria, Artigianato e Agricoltura di Bari",
+    "indirizzo": "Bari",
+    "cap": null,
+    "comune": "072006",
+    "frazione": null,
+    "lat": 41.10302,
+    "lon": 16.84576,
+    "coordinateApprossimate": true,
+    "descrizione": "Grande mostra dedicata a Pablo Picasso, che esplora il suo sguardo rivoluzionario sull'arte. L'esposizione si tiene presso il Salone San Nicola della Camera di Commercio di Bari, offrendo una raccolta di opere significative del maestro spagnolo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Bari: baritoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.baritoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "letizia-battaglia-in-mostra-a-bari-gli-scatti-della-celebre-fotoreport-bari",
+    "titolo": "Letizia Battaglia in mostra a Bari: gli scatti della celebre fotoreporter a Palazzo Starita",
+    "categoria": "mostra",
+    "inizio": "2026-12-05",
+    "fine": "2027-03-29",
+    "luogo": "Palazzo Starita",
+    "indirizzo": "Bari",
+    "cap": null,
+    "comune": "072006",
+    "frazione": null,
+    "lat": 41.10302,
+    "lon": 16.84576,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra fotografica dedicata a Letizia Battaglia, celebre fotoreporter, ospitata a Palazzo Starita a Bari. L'esposizione presenta gli scatti che hanno segnato la storia del giornalismo e dell'arte visiva italiana.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Bari: baritoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.baritoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-del-coro-vicariale-brindisi",
+    "titolo": "Concerto del Coro Vicariale",
+    "categoria": "concerto",
+    "inizio": "2027-01-04",
+    "fine": null,
+    "luogo": "Chiesa San Giovanni Bosco",
+    "indirizzo": "Brindisi",
+    "cap": null,
+    "comune": "074001",
+    "frazione": null,
+    "lat": 40.60623,
+    "lon": 17.89876,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto per la festa dell'Epifania a cura del Coro Vicariale. L'evento è gratuito.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Brindisi: brindisireport.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.brindisireport.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sogno-fortunato-premio-negato-salvo-ficarra-carolina-rosi-e-il-lato-os-ferrara",
+    "titolo": "Sogno fortunato, premio negato: Salvo Ficarra, Carolina Rosi e il lato oscuro del gioco in 'Non ti pago'",
+    "categoria": "teatro",
+    "inizio": "2027-01-09",
+    "fine": "2027-01-10",
+    "luogo": "Ferrara",
+    "indirizzo": "Ferrara",
+    "cap": null,
+    "comune": "038008",
+    "frazione": null,
+    "lat": 44.82286,
+    "lon": 11.64921,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale a due atti interpretato da Salvo Ficarra e Carolina Rosi. La pièce è dedicata al tema del gioco e alle sue implicazioni negative.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ferrara: ferraratoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.ferraratoday.it/eventi/dal/2027-01-04/al/2027-01-10",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "va-in-scena-il-segreto-di-aisha-un-abbraccio-in-note-alle-donne-vittim-ferrara",
+    "titolo": "Va in scena 'Il segreto di Aisha', un abbraccio in note alle donne vittime di abusi",
+    "categoria": "concerto",
+    "inizio": "2027-01-16",
+    "fine": null,
+    "luogo": "Sala Estense",
+    "indirizzo": "Ferrara",
+    "cap": null,
+    "comune": "038008",
+    "frazione": null,
+    "lat": 44.82286,
+    "lon": 11.64921,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale dal titolo Il segreto di Aisha. L'iniziativa è un progetto a scopo sociale rivolto alle donne vittime di abusi, con ingresso gratuito.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Ferrara: ferraratoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.ferraratoday.it/eventi/tipo/concerti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tempo-e-pace-la-galleria-alberoni-apre-il-nuovo-anno-con-visite-guidat-piacenza",
+    "titolo": "Tempo e pace: la Galleria Alberoni apre il nuovo anno con visite guidate, musica e letture",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Galleria Alberoni",
+    "indirizzo": "Piacenza",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "La Galleria Alberoni accoglie il 2027 con un programma che combina visite guidate, eventi musicali e letture pubbliche. L'iniziativa è pensata per offrire una riflessione sul concetto di pace attraverso diverse forme espressive e culturali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Piacenza: ilpiacenza.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.ilpiacenza.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-codice-landiano-torna-visibile-al-pubblico-a-xnl-una-mostra-dedicat-piacenza",
+    "titolo": "Il Codice Landiano torna visibile al pubblico: a Xnl una mostra dedicata a Dante",
+    "categoria": "mostra",
+    "inizio": "2026-12-18",
+    "fine": "2027-04-18",
+    "luogo": "Palazzo Xnl",
+    "indirizzo": "Piacenza",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "Una mostra che rende visibile al pubblico il Codice Landiano, un manoscritto storico. L'evento si tiene a Palazzo Xnl e celebra la figura di Dante con un'esposizione dedicata al documento letterario.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Piacenza: ilpiacenza.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.ilpiacenza.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "armando-spadini-protagonista-alla-ricci-oddi-in-mostra-la-pittura-mode-piacenza",
+    "titolo": "Armando Spadini protagonista alla Ricci Oddi: in mostra la pittura moderna del Novecento",
+    "categoria": "mostra",
+    "inizio": "2026-11-22",
+    "fine": "2027-02-28",
+    "luogo": "Galleria Ricci Oddi",
+    "indirizzo": "Piacenza",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "Una mostra dedicata ad Armando Spadini e alla pittura moderna del Novecento presso la Galleria Ricci Oddi. L'esposizione presenta le opere dell'artista in un contesto che celebra la storia dell'arte moderna.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Piacenza: ilpiacenza.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.ilpiacenza.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "medicina-di-genere-alla-cooperativa-infrangibile-quattro-incontri-per-piacenza",
+    "titolo": "Medicina di genere, alla Cooperativa Infrangibile quattro incontri per parlare di salute e prevenzione",
+    "categoria": "conferenza",
+    "inizio": "2026-11-14",
+    "fine": "2027-02-27",
+    "luogo": "Cooperativa Infrangibile",
+    "indirizzo": "Piacenza",
+    "cap": null,
+    "comune": "033032",
+    "frazione": null,
+    "lat": 45.04154,
+    "lon": 9.71813,
+    "coordinateApprossimate": true,
+    "descrizione": "Quattro incontri dedicati alla medicina di genere, salute e prevenzione organizzati dalla Cooperativa Infrangibile. L'evento mira a sensibilizzare su temi di salute specifici e offre un'opportunità di dialogo e apprendimento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Piacenza: ilpiacenza.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.ilpiacenza.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-centro-storico-luminarie-trenino-e-concerti-gratuiti-modena",
+    "titolo": "Natale in centro storico: luminarie, trenino e concerti gratuiti",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-20",
+    "fine": "2027-02-21",
+    "luogo": "centro storico",
+    "indirizzo": "Modena",
+    "cap": null,
+    "comune": "036023",
+    "frazione": null,
+    "lat": 44.64398,
+    "lon": 10.9152,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di eventi natalizi nel centro storico cittadino, che include luminarie, un trenino speciale e una serie di concerti gratuiti. L'iniziativa dura fino a febbraio per accompagnare la chiusura delle festività.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Modena: modenatoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.modenatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-a-carpi-invasioni-lunari-in-piazza-martiri-con-radio-bruno-carpi",
+    "titolo": "Capodanno a Carpi: \"Invasioni lunari\" in piazza Martiri con Radio Bruno",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Piazza Martiri",
+    "indirizzo": "Carpi",
+    "cap": null,
+    "comune": "036005",
+    "frazione": null,
+    "lat": 44.8017,
+    "lon": 10.89251,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione dell'arrivo del nuovo anno a Carpi con l'evento Invasioni lunari, in collaborazione con Radio Bruno. Le attività si svolgono in Piazza Martiri e coinvolgono i Musei di Palazzo dei Pio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Modena: modenatoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.modenatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "collections-collections-connessioni-tra-arte-scienza-e-storia-modena",
+    "titolo": "Collections, Collections: connessioni tra arte, scienza e storia",
+    "categoria": "mostra",
+    "inizio": "2026-12-11",
+    "fine": "2027-06-13",
+    "luogo": "AGO Modena Fabbriche Culturali",
+    "indirizzo": "Modena",
+    "cap": null,
+    "comune": "036023",
+    "frazione": null,
+    "lat": 44.64398,
+    "lon": 10.9152,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che esplora le infinite connessioni tra arte, scienza e storia. L'evento si tiene presso le Fabbriche Culturali di AGO Modena, offrendo un percorso trasversale sui temi trattati.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Modena: modenatoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.modenatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "modena-racconta-quattro-serate-gratis-al-cinema-raffaello-modena",
+    "titolo": "Modena Racconta: quattro serate gratis al Cinema Raffaello",
+    "categoria": "mostra",
+    "inizio": "2026-11-12",
+    "fine": "2027-01-14",
+    "luogo": "Cinema Raffaello",
+    "indirizzo": "Modena",
+    "cap": null,
+    "comune": "036023",
+    "frazione": null,
+    "lat": 44.64398,
+    "lon": 10.9152,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezioni e dibattiti che attraversano i temi dello sport, del fumetto e dei motori. L'iniziativa prevede quattro serate a ingresso gratuito presso il Cinema Raffaello.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Modena: modenatoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.modenatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "piccoli-teatri-di-carta-con-fernanda-pessolano-modena",
+    "titolo": "Piccoli teatri di carta con Fernanda Pessolano",
+    "categoria": "mostra",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-09",
+    "luogo": "Biblioteca Delfini",
+    "indirizzo": "Modena",
+    "cap": null,
+    "comune": "036023",
+    "frazione": null,
+    "lat": 44.64398,
+    "lon": 10.9152,
+    "coordinateApprossimate": true,
+    "descrizione": "Progetto che include teatro in miniatura, mostre e laboratori nelle biblioteche di Modena. Con la partecipazione di Fernanda Pessolano, l'iniziativa è gratuita e rivolta a un pubblico ampio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Modena: modenatoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.modenatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "galappennino-gala-di-pattinaggio-a-fanano-fanano",
+    "titolo": "Galappennino: gala di pattinaggio a Fanano",
+    "categoria": "sport",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Palaghiaccio di Fanano",
+    "indirizzo": "Fanano",
+    "cap": null,
+    "comune": "036011",
+    "frazione": null,
+    "lat": 44.18865,
+    "lon": 10.78238,
+    "coordinateApprossimate": true,
+    "descrizione": "Gala di pattinaggio che riunisce campioni e musica dal vivo. L'evento si terrà al Palaghiaccio di Fanano, offrendo uno spettacolo che mixa performance sportive e intrattenimento musicale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Modena: modenatoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.modenatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "arnaldo-pomodoro-un-racconto-fotografico-della-sua-arte-soliera",
+    "titolo": "Arnaldo Pomodoro: un racconto fotografico della sua arte",
+    "categoria": "mostra",
+    "inizio": "2026-10-10",
+    "fine": "2027-01-10",
+    "luogo": "Castello Campori",
+    "indirizzo": "Soliera",
+    "cap": null,
+    "comune": "036044",
+    "frazione": null,
+    "lat": 44.74759,
+    "lon": 10.94163,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra fotografica dedicata all'opera di Arnaldo Pomodoro, che racconta il suo percorso artistico. L'evento è ospitato al Castello Campori di Soliera a ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Modena: modenatoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.modenatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "palazzo-della-ragione-e-la-padova-medievale-visita-guidata-padova",
+    "titolo": "Palazzo della Ragione e la Padova medievale: visita guidata",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Palazzo della Ragione",
+    "indirizzo": "Padova",
+    "cap": null,
+    "comune": "028060",
+    "frazione": null,
+    "lat": 45.40341,
+    "lon": 11.88312,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata che esplorerà affreschi, mercanti e antichi tribunali a Padova. L'appuntamento è per il 3 gennaio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Padova: padovaoggi.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.padovaoggi.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-padova-2026-tutti-gli-eventi-in-citta-padova",
+    "titolo": "Natale a Padova 2026, tutti gli eventi in città",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-18",
+    "fine": "2027-01-06",
+    "luogo": "Padova",
+    "indirizzo": "Padova",
+    "cap": null,
+    "comune": "028060",
+    "frazione": null,
+    "lat": 45.40341,
+    "lon": 11.88312,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna degli eventi natalizi in città che si protrarrà fino all'Epifania. Comprende varie manifestazioni sparse a Padova.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Padova: padovaoggi.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.padovaoggi.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-ad-albignasego-gli-eventi-e-gli-spettacoli-in-programma-albignasego",
+    "titolo": "Natale ad Albignasego, gli eventi e gli spettacoli in programma",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-27",
+    "fine": "2027-01-06",
+    "luogo": "Albignasego",
+    "indirizzo": "Albignasego",
+    "cap": null,
+    "comune": "028003",
+    "frazione": null,
+    "lat": 45.34661,
+    "lon": 11.86808,
+    "coordinateApprossimate": true,
+    "descrizione": "Programma di eventi e spettacoli natalizi nel comune di Albignasego. La rassegna copre il periodo indicato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Padova: padovaoggi.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.padovaoggi.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "piove-brilla-di-luce-gli-eventi-di-natale-a-piove-di-sacco-piove-di-sacco",
+    "titolo": "\"Piove brilla di luce\", gli eventi di Natale a Piove di Sacco",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-06",
+    "luogo": "Piove di Sacco",
+    "indirizzo": "Piove di Sacco",
+    "cap": null,
+    "comune": "028065",
+    "frazione": null,
+    "lat": 45.29906,
+    "lon": 12.0523,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazioni e luminarie natalizie a Piove di Sacco. La rassegna è intitolata \"Piove brilla di luce\".",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Padova: padovaoggi.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.padovaoggi.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "citta-del-natale-a-este-este",
+    "titolo": "Città del Natale a Este",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-06",
+    "luogo": "Este",
+    "indirizzo": "Este",
+    "cap": null,
+    "comune": "028037",
+    "frazione": null,
+    "lat": 45.21954,
+    "lon": 11.65932,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna natalizia a Este che include mercatini, concerti, spettacoli e pista di pattinaggio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Padova: padovaoggi.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.padovaoggi.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-presepe-racconto-di-una-tradizione-padova",
+    "titolo": "Il presepe - Racconto di una tradizione",
+    "categoria": "mostra",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-16",
+    "luogo": "Scuderie di Palazzo Moroni",
+    "indirizzo": "Padova",
+    "cap": null,
+    "comune": "028060",
+    "frazione": null,
+    "lat": 45.40341,
+    "lon": 11.88312,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna della nona edizione sul tema del presepe. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Padova: padovaoggi.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.padovaoggi.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sounds-stories-parma",
+    "titolo": "Sounds & Stories",
+    "categoria": "concerto",
+    "inizio": "2026-10-13",
+    "fine": "2027-03-20",
+    "luogo": "Associazione Jazz'on Parma Orchestra",
+    "indirizzo": "Parma",
+    "cap": null,
+    "comune": "034027",
+    "frazione": null,
+    "lat": 44.79369,
+    "lon": 10.32759,
+    "coordinateApprossimate": true,
+    "descrizione": "Seconda edizione di Sounds & Stories, evento musicale che vede protagonisti l'Associazione Jazz'on Parma Orchestra. L'iniziativa è aperta al pubblico con ingresso gratuito e propone una programmazione dedicata alla musica jazz e alle sue storie.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Jazz'on Parma Orchestra",
+    "fonti": [
+      {
+        "nome": "Parma: parmatoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.parmatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "new-year-s-brunch-parma",
+    "titolo": "New year's brunch",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "BB il pozzo e la macina",
+    "indirizzo": "Parma",
+    "cap": null,
+    "comune": "034027",
+    "frazione": null,
+    "lat": 44.79369,
+    "lon": 10.32759,
+    "coordinateApprossimate": true,
+    "descrizione": "Brunch di inizio anno con l'invito a 'inizare l'anno con gusto'. L'evento si tiene presso il BB il pozzo e la macina e propone una selezione di piatti per celebrare il nuovo anno in un'atmosfera conviviale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Parma: parmatoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.parmatoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
