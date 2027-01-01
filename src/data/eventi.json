@@ -1182414,5 +1182414,798 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dov-e-la-fiesta-lavis",
+    "titolo": "Dov'è la Fiesta?",
+    "categoria": "mostra",
+    "inizio": "2027-01-01T20:30",
+    "fine": null,
+    "luogo": "Auditorium Comunale Lavis",
+    "indirizzo": "Via Filzi, 21",
+    "cap": null,
+    "comune": "022103",
+    "frazione": null,
+    "lat": 46.15066,
+    "lon": 11.10343,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film comico 'Dov'è la Fiesta?' del 2026, diretto da Niccolò Gentili. La pellicola ha una durata di 102 minuti. L'appuntamento è in programma per la serata di venerdì 1 gennaio con inizio alle ore 20:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Trento: trentotoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.trentotoday.it/eventi/cinema",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "escursione-fotografica-nella-foresta-del-cansiglio-treviso",
+    "titolo": "Escursione fotografica nella foresta del Cansiglio",
+    "categoria": "bambini",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Foresta del Cansiglio",
+    "indirizzo": "Treviso",
+    "cap": null,
+    "comune": "026086",
+    "frazione": null,
+    "lat": 45.66365,
+    "lon": 12.22761,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata e attività fotografica all'interno della foresta del Cansiglio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Treviso: trevisotoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.trevisotoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-del-gioco-in-scatola-treviso",
+    "titolo": "La Befana del gioco in scatola",
+    "categoria": "bambini",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Sala Damiano Chiesa",
+    "indirizzo": "Treviso",
+    "cap": null,
+    "comune": "026086",
+    "frazione": null,
+    "lat": 45.66365,
+    "lon": 12.22761,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa dedicata ai giochi in scatola legata alla tradizione della Befana, con ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Treviso: trevisotoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.trevisotoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "barbara-francescato-trio-presentazione-disco-love-your-soul-treviso",
+    "titolo": "Barbara Francescato Trio - Presentazione disco \"Love your soul\"",
+    "categoria": "concerto",
+    "inizio": "2027-01-07",
+    "fine": null,
+    "luogo": "Teatro Auditorium “Jean Antiga”",
+    "indirizzo": "Treviso",
+    "cap": null,
+    "comune": "026086",
+    "frazione": null,
+    "lat": 45.66365,
+    "lon": 12.22761,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Barbara Francescato e il suo trio per presentare il disco \"Love your soul\". Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Treviso: trevisotoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.trevisotoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-personale-di-valentina-azzini-udine",
+    "titolo": "Mostra personale di Valentina Azzini",
+    "categoria": "mostra",
+    "inizio": "2026-11-06",
+    "fine": "2027-01-29",
+    "luogo": "Agenzia Generali piazza Duomo",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione dedicata all'opera di Valentina Azzini, inaugurata a Udine. La mostra permette di visionare i lavori dell'artista in un contesto urbano accessibile al pubblico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Udine: udinetoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.udinetoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pippi-calzelunghe-a-udine-la-mostra-sull-icona-della-liberta-e-dell-au-udine",
+    "titolo": "Pippi Calzelunghe, a Udine la mostra sull'icona della libertà e dell'autonomia dei bambini",
+    "categoria": "mostra",
+    "inizio": "2026-11-07",
+    "fine": "2027-01-10",
+    "luogo": "Ex chiesa di San Francesco",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione dedicata al celebre personaggio dei bambini, che ne esplora i valori di libertà e autonomia. L'iniziativa si svolge presso un edificio storico convertito a spazio espositivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Udine: udinetoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.udinetoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "con-natale-d-a-mare-lignano-torna-a-vestirsi-per-le-feste-ecco-il-prog-lignano-sabbiadoro",
+    "titolo": "Con \"Natale d'A...mare\" Lignano torna a vestirsi per le feste: ecco il programma",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-06",
+    "luogo": "Varie",
+    "indirizzo": "Lignano Sabbiadoro",
+    "cap": null,
+    "comune": "030049",
+    "frazione": null,
+    "lat": 45.67228,
+    "lon": 13.10286,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna natalizia a Lignano Sabbiadoro che include una serie di iniziative per decorare la località in vista delle feste. Il programma prevede varie attività dedicate alla stagione festiva.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Udine: udinetoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.udinetoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-giudizio-finale-la-tela-di-giambattista-tiepolo-esposta-in-castello-udine",
+    "titolo": "Il Giudizio finale: la tela di Giambattista Tiepolo esposta in castello",
+    "categoria": "mostra",
+    "inizio": "2026-10-10",
+    "fine": "2027-01-17",
+    "luogo": "Galleria d'Arte Antica - Sala Aldo Rizzi",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione della celebre opera di Giambattista Tiepolo raffigurante il Giudizio finale. L'evento permette al pubblico di ammirare l'opera all'interno delle gallerie di arte antica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Udine: udinetoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.udinetoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-natale-arriva-a-citta-fiera-tanti-eventi-gratuiti-laboratori-e-lo-s-udine",
+    "titolo": "Il Natale arriva a Città Fiera: tanti eventi gratuiti, laboratori e lo spettacolo teatrale con Anà-Thema",
+    "categoria": "teatro",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-23",
+    "luogo": "Centro commerciale Città Fiera",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di iniziative natalizie che include laboratori e uno spettacolo teatrale a cura della compagnia Anà-Thema. L'evento è rivolto al pubblico generale e offre attività gratuite.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Anà-Thema",
+    "fonti": [
+      {
+        "nome": "Udine: udinetoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.udinetoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "al-museo-etnografico-la-mostra-la-memoria-degli-archivi-luoghi-genti-s-udine",
+    "titolo": "Al Museo Etnografico la mostra \"La memoria degli archivi. Luoghi, genti, storie da raccontare\"",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-03-28",
+    "luogo": "Museo Etnografico del Friuli - Palazzo Giacomelli",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Mosta dedicata alla memoria degli archivi che esplora i luoghi, le genti e le storie del territorio. L'evento offre uno sguardo sulla documentazione storica e culturale conservata nella sede del museo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Udine: udinetoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.udinetoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "new-york-superstars-a-casa-cavazzini-basquiat-haring-e-warhol-in-mostr-udine",
+    "titolo": "\"New York Superstars\" a Casa Cavazzini: Basquiat, Haring e Warhol in mostra",
+    "categoria": "mostra",
+    "inizio": "2026-12-16",
+    "fine": "2027-05-02",
+    "luogo": "Casa Cavazzini",
+    "indirizzo": "Udine",
+    "cap": null,
+    "comune": "030129",
+    "frazione": null,
+    "lat": 46.0644,
+    "lon": 13.24535,
+    "coordinateApprossimate": true,
+    "descrizione": "Esposizione di opere di tre artisti simbolo della scena artistica newyorkese: Basquiat, Haring e Warhol. La mostra permette di esplorare il loro contributo all'arte contemporanea in un unico contesto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Udine: udinetoday.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.udinetoday.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gran-capodanno-2027-al-lago-di-garda-in-villa-cariola-torri-del-benaco",
+    "titolo": "Gran Capodanno 2027 al Lago di Garda in Villa Cariola",
+    "categoria": "concerto",
+    "inizio": "2026-12-31",
+    "fine": "2027-01-01",
+    "luogo": "Villa Cariola",
+    "indirizzo": "Torri del Benaco",
+    "cap": null,
+    "comune": "023086",
+    "frazione": null,
+    "lat": 45.61884,
+    "lon": 10.68069,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento che segna il passaggio di anno presso la Villa Cariola.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-peschiera-del-garda-2026-peschiera-del-garda",
+    "titolo": "Natale a Peschiera del Garda 2026",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-20",
+    "fine": "2027-01-06",
+    "luogo": "Piazza Ferdinando di Savoia",
+    "indirizzo": "Peschiera del Garda",
+    "cap": null,
+    "comune": "023059",
+    "frazione": null,
+    "lat": 45.43832,
+    "lon": 10.67434,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa natalizia situata in Piazza Ferdinando di Savoia. L'evento si svolge in un arco temporale che va dalla fine di novembre ai primi di gennaio, con accesso gratuito per il pubblico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-bardolino-mercatini-e-pista-di-pattinaggio-sul-lago-di-garda-bardolino",
+    "titolo": "Natale a Bardolino: mercatini e pista di pattinaggio sul Lago di Garda",
+    "categoria": "mercatino",
+    "inizio": "2026-11-21",
+    "fine": "2027-01-06",
+    "luogo": "Lungolago Riva Cornicello",
+    "indirizzo": "Bardolino",
+    "cap": null,
+    "comune": "023006",
+    "frazione": null,
+    "lat": 45.53899,
+    "lon": 10.69617,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento che riunisce mercatini natalizi e una pista di pattinaggio situati sul Lungolago Riva Cornicello. L'occasione è pensata per offrire intrattenimento lungo le rive del Lago di Garda. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "valeggio-s-illumina-il-natale-tra-cultura-spettacoli-ed-eventi-valeggio-sul-mincio",
+    "titolo": "Valeggio s'illumina: il Natale tra cultura, spettacoli ed eventi",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-22",
+    "fine": "2027-01-06",
+    "luogo": "Centro storico",
+    "indirizzo": "Valeggio sul Mincio",
+    "cap": null,
+    "comune": "023089",
+    "frazione": null,
+    "lat": 45.35379,
+    "lon": 10.74172,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna di eventi natalizi a Valeggio sul Mincio che include illuminazioni, spettacoli e momenti di cultura. L'iniziativa è aperta a tutti e si articola tra la fine di novembre e l'Epifania. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-natale-soave-banchetti-presepi-pista-di-pattinaggio-e-tradizioni-soave",
+    "titolo": "Un Natale Soave: banchetti, presepi, pista di pattinaggio e tradizioni",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-06",
+    "luogo": "Parco della Rimembranza",
+    "indirizzo": "Soave",
+    "cap": null,
+    "comune": "023081",
+    "frazione": null,
+    "lat": 45.43629,
+    "lon": 11.24199,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento in Parco della Rimembranza che combina installazioni di presepe, banchetti, pista di pattinaggio e celebrazione delle tradizioni locali. L'iniziativa è gratuita e si estende fino all'Epifania.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-rassegna-internazionale-presepi-dal-mondo-torna-a-verona-verona",
+    "titolo": "La rassegna internazionale \"Presepi dal Mondo\" torna a Verona",
+    "categoria": "mostra",
+    "inizio": "2026-11-19",
+    "fine": "2027-01-17",
+    "luogo": "Arena di Verona",
+    "indirizzo": "Verona",
+    "cap": null,
+    "comune": "023091",
+    "frazione": null,
+    "lat": 45.44863,
+    "lon": 11.00207,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna dedicata ai presepi internazionali ospitata nell'Arena di Verona. L'esposizione permette di ammirare installazioni provenienti da diverse parti del mondo. L'evento si protrae oltre la fine del mese di dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatini-di-natale-eventi-e-pista-di-pattinaggio-la-favola-di-san-bon-san-bonifacio",
+    "titolo": "Mercatini di Natale, eventi e pista di pattinaggio: “La Favola di San Bonifacio”",
+    "categoria": "mercatino",
+    "inizio": "2026-11-20",
+    "fine": "2027-01-10",
+    "luogo": "Piazza Costituzione",
+    "indirizzo": "San Bonifacio",
+    "cap": null,
+    "comune": "023069",
+    "frazione": null,
+    "lat": 45.39673,
+    "lon": 11.28675,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa in Piazza Costituzione che include mercatini natalizi e una pista di pattinaggio. L'evento è denominato \"La Favola di San Bonifacio\" e l'ingresso è gratuito. Si conclude a inizio gennaio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "villaggio-di-natale-flover-verona",
+    "titolo": "Villaggio di Natale Flover",
+    "categoria": "mercatino",
+    "inizio": "2026-11-06",
+    "fine": "2027-01-06",
+    "luogo": "Flover",
+    "indirizzo": "Verona",
+    "cap": null,
+    "comune": "023091",
+    "frazione": null,
+    "lat": 45.44863,
+    "lon": 11.00207,
+    "coordinateApprossimate": true,
+    "descrizione": "Villaggio di Natale situato all'interno del centro commerciale Flover. L'evento offre l'atmosfera natalizia con mercatini e attività per il pubblico. L'ingresso è gratuito e l'evento dura fino all'Epifania.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sentiero-dei-presepi-a-corso-di-grezzana-grezzana",
+    "titolo": "Sentiero dei presepi a Corso di Grezzana",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-31",
+    "luogo": "Corso di Grezzana",
+    "indirizzo": "Grezzana",
+    "cap": null,
+    "comune": "023038",
+    "frazione": null,
+    "lat": 45.54708,
+    "lon": 11.01756,
+    "coordinateApprossimate": true,
+    "descrizione": "Percorso a cielo aperto che illustra i presepi tradizionali lungo il corso di Grezzana. L'iniziativa è gratuita e invita alla scoperta dell'artigianato e della devozione natalizia fino a fine gennaio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-tra-gli-olivi-a-garda-garda",
+    "titolo": "Natale tra gli Olivi a Garda",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-27",
+    "fine": "2027-01-06",
+    "luogo": "Lungolago Regina Adelaide",
+    "indirizzo": "Garda",
+    "cap": null,
+    "comune": "023036",
+    "frazione": null,
+    "lat": 45.57654,
+    "lon": 10.68737,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio che si tiene sul lungolago del borgo di Garda, un ambiente noto per la presenza di olivi. L'iniziativa è gratuita e si sviluppa nel periodo che va dalla fine di novembre all'Epifania.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "photography-changes-everything-agli-scavi-scaligeri-la-mostra-dedicata-verona",
+    "titolo": "“Photography changes Everything”: agli Scavi Scaligeri la mostra dedicata a Mauro Fiorese e Sergio Maria Visciano",
+    "categoria": "mostra",
+    "inizio": "2026-11-21",
+    "fine": "2027-01-10",
+    "luogo": "Centro internazionale di fotografia Scavi scaligeri",
+    "indirizzo": "Verona",
+    "cap": null,
+    "comune": "023091",
+    "frazione": null,
+    "lat": 45.44863,
+    "lon": 11.00207,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra fotografica che raccoglie le opere di Mauro Fiorese e Sergio Maria Visciano. L'evento si tiene nello spazio espositivo degli Scavi Scaligeri a Verona. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Verona: veronasera.it, agenda eventi",
+        "tipo": "stampa",
+        "url": "https://www.veronasera.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "quasi-quasi-ci-rimento-gaeta",
+    "titolo": "Quasi quasi ci rimento",
+    "categoria": "teatro",
+    "inizio": "2027-03-30",
+    "fine": null,
+    "luogo": "Cinema Teatro Ariston",
+    "indirizzo": "Piazza della Libertà, 19",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di prosa della stagione 2026-2027 a Gaeta. L'evento si svolge presso il Cinema Teatro Ariston. I biglietti sono acquistabili tramite abbonamenti o in vendita singola.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 32
+    },
+    "prenotazione": null,
+    "organizzatore": "ATCL Lazio",
+    "fonti": [
+      {
+        "nome": "ATCL Lazio - Gaeta",
+        "tipo": "organizzatore",
+        "url": "https://www.atcllazio.it/stagione-teatrale-2026-2027/gaeta",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cafe-chantant-al-mediterraneo-napoli",
+    "titolo": "Café Chantant al Mediterraneo",
+    "categoria": "teatro",
+    "inizio": "2026-10-16",
+    "fine": "2027-01-17",
+    "luogo": "Teatro Mediterraneo",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Teatro Sannazaro riprende l'attività ospitando lo spettacolo Café Chantant – My World di Lara Sansone presso il Teatro Mediterraneo. La pièce, che rappresenta l'identità del teatro dopo l'incendio del febbraio 2026, propone un incontro di musica, recitazione e canto con il pubblico. Sul palco sono presenti anche Lucio Pierri, Massimo Peluso e Mario Aterrano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Sannazaro",
+    "fonti": [
+      {
+        "nome": "Il Roma",
+        "tipo": "stampa",
+        "url": "https://www.ilroma.net/evento/eventi/865682/cafe-chantant-al-mediterraneo-il-sannazaro-rinasce-dal-suo-show-simbolo.html",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
