@@ -9638,5 +9638,34 @@
     "stato": "pubblicato",
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-per-assistente-bagnanti-caorle",
+    "titolo": "Corso per assistente bagnanti",
+    "tema": "altro",
+    "inizio": "2027-01-19T18:00",
+    "fine": null,
+    "luogo": "Piscina comunale",
+    "indirizzo": "Porto Santa Margherita",
+    "comune": "027005",
+    "descrizione": "Percorso formativo professionalizzante finalizzato al rilascio del brevetto per la sorveglianza e la sicurezza dei bagnanti in mare, nelle acque interne e in piscina. Durante la prima giornata si svolgeranno le selezioni attitudinali per verificare le capacità natatorie dei partecipanti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Federazione Italiana Salvamento Acquatico",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comunedicaorle",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVeXD_EZpY",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
