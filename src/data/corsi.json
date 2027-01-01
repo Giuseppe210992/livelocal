@@ -10075,5 +10075,34 @@
     "stato": "pubblicato",
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ricamare-le-idee-milano",
+    "titolo": "Ricamare le idee",
+    "tema": "artigianato",
+    "inizio": "2027-02-06T16:00",
+    "fine": "2027-03-13T18:30",
+    "luogo": "Museo Bagatti Valsecchi",
+    "indirizzo": "Via Bagatti Valsecchi 1, 20123 Milano",
+    "comune": "015146",
+    "descrizione": "Un laboratorio che unisce arte, manualità e creatività. Dopo una visita guidata alla mostra Trama e Ordito, si tradurranno in ricamo disegni ispirati alle opere esposte, accompagnati da un buon calice di vino.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "cre.azioni_",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@museobagattivalsecchi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhDBAp0oiMj",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
