@@ -2452,9 +2452,9 @@
    "falliti": 0
   },
   "facebook:cittadiformia": {
-   "ultima": "2026-12-31",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "ultima": "2027-01-01",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
   },
   "facebook:cittaditerracinaofficialpage": {
@@ -2464,7 +2464,7 @@
    "falliti": 0
   },
   "facebook:proloco.telesia": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 1,
    "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0
@@ -2824,9 +2824,9 @@
    "falliti": 0
   },
   "facebook:ponzainforma": {
-   "ultima": "2026-12-16",
-   "eventi": 3,
-   "esito": "ok: 4 proposti, 3 superano il controllo",
+   "ultima": "2027-01-01",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "facebook:comuneamorosi": {
@@ -2842,13 +2842,13 @@
    "falliti": 0
   },
   "facebook:mamafeponza": {
-   "ultima": "2026-12-16",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "ultima": "2027-01-01",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
   },
   "facebook:comunesangiorgiolamolara": {
-   "ultima": "2026-12-16",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0
@@ -5060,6 +5060,12 @@
    "falliti": 0,
    "hash": "b8af4fc99cc4d46d",
    "letta": "2027-01-01"
+  },
+  "facebook:comunevitulano": {
+   "ultima": "2027-01-01",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0
   }
  }
 }
