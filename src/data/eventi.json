@@ -1195392,5 +1195392,104 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-libro-per-un-pensiero-gruppo-di-lettura-11-14-anni-pesaro-13-01",
+    "titolo": "Un libro per un pensiero / Gruppo di lettura 11-14 anni",
+    "categoria": "bambini",
+    "inizio": "2027-01-13",
+    "fine": null,
+    "luogo": "Biblioteca San Giovanni",
+    "indirizzo": "Pesaro",
+    "cap": null,
+    "comune": "041044",
+    "frazione": null,
+    "lat": 43.87297,
+    "lon": 12.85592,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro alla Biblioteca San Giovanni il 13 gennaio 2027. Biblioteca San Giovanni, Pesaro: 13 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pesaro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pesaro.pu.it/novita-in-comune/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-in-grotta-sotto-le-antiche-mura-bertinoro-06-01",
+    "titolo": "Presepe in grotta sotto le antiche mura",
+    "categoria": "mostra",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Sentiero \"Monte dei preti\"",
+    "indirizzo": "Via del Soccorso",
+    "cap": null,
+    "comune": "040003",
+    "frazione": null,
+    "lat": 44.15685,
+    "lon": 12.14525,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 6 dicembre al 6 gennaio 2027, il presepe in grotta è all'interno della neviera del seminario, Sentiero \"Monte dei preti\" (ingresso da Via del Soccorso). Inaugurazione domenica 6 dicembre.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Bertinoro",
+        "tipo": "ufficiale",
+        "url": "https://www.visitbertinoro.it/it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-libro-storia-di-due-amici-e-dei-dik-dik-bernareggio",
+    "titolo": "Presentazione del libro 'Storia di due amici e dei Dik Dik'",
+    "categoria": "conferenza",
+    "inizio": "2027-01-22T20:45",
+    "fine": "2027-01-22T22:30",
+    "luogo": "Biblioteca Civica",
+    "indirizzo": "Via Europa, 2, 20881 Bernareggio MB, Italia",
+    "cap": null,
+    "comune": "108007",
+    "frazione": null,
+    "lat": 45.64959,
+    "lon": 9.40276,
+    "coordinateApprossimate": true,
+    "descrizione": "La Biblioteca Civica di Bernareggio ospita la presentazione dell'autobiografia di Pietruccio Montalbetti, 'Storia di due amici e dei Dik Dik'. L'evento, parte della rassegna Tempo d'Autore, si svolgerà venerdì 22 gennaio alle 20:45. Il pubblico potrà ascoltare l'autore e scoprire la storia del gruppo musicale. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Civica",
+    "fonti": [
+      {
+        "nome": "Comune di Bernareggio",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bernareggio.mb.it/it/eventi/biblioteca-tempo-d-autore-con-pietruccio-montalbetti",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
