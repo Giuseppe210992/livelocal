@@ -1177569,5 +1177569,1600 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "iaia-forte-jesi",
+    "titolo": "Iaia Forte",
+    "categoria": "teatro",
+    "inizio": "2027-01-13T21:00",
+    "fine": null,
+    "luogo": "Teatro Pergolesi",
+    "indirizzo": "piazza della Repubblica, 9",
+    "cap": null,
+    "comune": "042021",
+    "frazione": null,
+    "lat": 43.51653,
+    "lon": 13.26131,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale della Stagione 2026-2027 del Teatro Pergolesi. La pièce è interpretata da Massimo Verdastro e Giovanni Onorato. L'evento fa parte della programmazione teatrale in corso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Pergolesi Spontini, Comune di Jesi, AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Jesi",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/jesi-2026-27",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "balletto-di-mosca-lo-schiaccianoci-senigallia",
+    "titolo": "Balletto di Mosca, Lo Schiaccianoci",
+    "categoria": "teatro",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Teatro La Fenice",
+    "indirizzo": "via Cesare Battisti 30",
+    "cap": null,
+    "comune": "042045",
+    "frazione": null,
+    "lat": 43.68177,
+    "lon": 13.20089,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza a cura del Balletto di Mosca. La messa in scena de Lo Schiaccianoci presenta la musica di Pëtr Il'ič Čajkovskij e le coreografie di Marius Petipa. È un appuntamento fuori abbonamento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Senigallia",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/senigallia-2026-27",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fondazione-aida-teatro-stabile-del-veneto-il-gruffalo-senigallia",
+    "titolo": "Fondazione Aida, Teatro Stabile del Veneto, Il Gruffalò",
+    "categoria": "bambini",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Teatro La Fenice",
+    "indirizzo": "via Cesare Battisti 30",
+    "cap": null,
+    "comune": "042045",
+    "frazione": null,
+    "lat": 43.68177,
+    "lon": 13.20089,
+    "coordinateApprossimate": true,
+    "descrizione": "Musical per famiglie a cura della Fondazione Aida e del Teatro Stabile del Veneto. Adattamento e regia di Manuel Renga. Si tratta di un appuntamento per il pubblico più giovane.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Aida, Teatro Stabile del Veneto",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Senigallia",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/senigallia-2026-27",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giorgio-pasotti-giacomo-giorgio-otello-senigallia",
+    "titolo": "Giorgio Pasotti, Giacomo Giorgio, Otello",
+    "categoria": "teatro",
+    "inizio": "2027-01-22",
+    "fine": null,
+    "luogo": "Teatro La Fenice",
+    "indirizzo": "via Cesare Battisti 30",
+    "cap": null,
+    "comune": "042045",
+    "frazione": null,
+    "lat": 43.68177,
+    "lon": 13.20089,
+    "coordinateApprossimate": true,
+    "descrizione": "L'opera vede in scena Giorgio Pasotti e Giacomo Giorgio, con drammaturgia di Dacia Maraini e regia di Giorgio Pasotti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Senigallia",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/senigallia-2026-27",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "viola-produzioni-va-dreamcatcher-raffaella-senigallia",
+    "titolo": "Viola Produzioni, Va, Dreamcatcher, Raffaella",
+    "categoria": "teatro",
+    "inizio": "2027-02-06",
+    "fine": "2027-02-07",
+    "luogo": "Teatro La Fenice",
+    "indirizzo": "via Cesare Battisti 30",
+    "cap": null,
+    "comune": "042045",
+    "frazione": null,
+    "lat": 43.68177,
+    "lon": 13.20089,
+    "coordinateApprossimate": true,
+    "descrizione": "Musical Raffaella, scritto e diretto da Luciano Cannito con progetto artistico di Valeria Arzenton. L'evento è presentato come anteprima nazionale e residenza di allestimento. Lo spettacolo si terrà il 6 febbraio e fuori abbonamento il 7.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Viola Produzioni, Va, Dreamcatcher",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Senigallia",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/senigallia-2026-27",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "simone-cristicchi-franciscus-senigallia",
+    "titolo": "Simone Cristicchi, Franciscus",
+    "categoria": "teatro",
+    "inizio": "2027-02-28",
+    "fine": null,
+    "luogo": "Teatro La Fenice",
+    "indirizzo": "via Cesare Battisti 30",
+    "cap": null,
+    "comune": "042045",
+    "frazione": null,
+    "lat": 43.68177,
+    "lon": 13.20089,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale Franciscus, il folle che parlava agli uccelli, di Simone Cristicchi scritto con Simona Orlando. Un appuntamento dedicato a un racconto storico e umano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Senigallia",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/senigallia-2026-27",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "paolo-conticini-mauro-casciari-tootsie-senigallia",
+    "titolo": "Paolo Conticini, Mauro Casciari, Tootsie",
+    "categoria": "teatro",
+    "inizio": "2027-03-13",
+    "fine": "2027-03-14",
+    "luogo": "Teatro La Fenice",
+    "indirizzo": "via Cesare Battisti 30",
+    "cap": null,
+    "comune": "042045",
+    "frazione": null,
+    "lat": 43.68177,
+    "lon": 13.20089,
+    "coordinateApprossimate": true,
+    "descrizione": "Musical Tootsie con Paolo Conticini e Mauro Casciari. Regia e adattamento di Massimo Romeo Piparo. La messa in scena è prevista per il 13 marzo, con replica fuori abbonamento il 14.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Senigallia",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/senigallia-2026-27",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "diamanda-galas-klang-senigallia",
+    "titolo": "Diamanda Galás, KLANG",
+    "categoria": "concerto",
+    "inizio": "2027-09-30",
+    "fine": null,
+    "luogo": "Teatro La Fenice",
+    "indirizzo": "via Cesare Battisti 30",
+    "cap": null,
+    "comune": "042045",
+    "frazione": null,
+    "lat": 43.68177,
+    "lon": 13.20089,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della cantante Diamanda Galás nell'ambito della rassegna Klang. L'evento è in esclusiva regionale e si terrà come appuntamento fuori abbonamento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "AMAT",
+    "fonti": [
+      {
+        "nome": "AMAT, stagione Senigallia",
+        "tipo": "organizzatore",
+        "url": "https://www.amatmarche.net/senigallia-2026-27",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "1-gennaio-2027-i-musei-di-genova-aperti-al-pubblico-genova",
+    "titolo": "1° gennaio 2027. I Musei di Genova aperti al pubblico",
+    "categoria": "mostra",
+    "inizio": "2027-01-01",
+    "fine": null,
+    "luogo": "Musei di Genova",
+    "indirizzo": "Genova",
+    "cap": null,
+    "comune": "010025",
+    "frazione": null,
+    "lat": 44.44135,
+    "lon": 8.89304,
+    "coordinateApprossimate": true,
+    "descrizione": "I Musei di Genova saranno aperti al pubblico il 1° gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Genoa",
+        "tipo": "ufficiale",
+        "url": "https://www.visitgenoa.it/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "6-gennaio-2027-i-musei-di-genova-aperti-per-l-epifania-genova",
+    "titolo": "6 gennaio 2027. I Musei di Genova aperti per l'Epifania",
+    "categoria": "mostra",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Musei di Genova",
+    "indirizzo": "Genova",
+    "cap": null,
+    "comune": "010025",
+    "frazione": null,
+    "lat": 44.44135,
+    "lon": 8.89304,
+    "coordinateApprossimate": true,
+    "descrizione": "I Musei di Genova saranno aperti al pubblico il 6 gennaio 2027 per l'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Genoa",
+        "tipo": "ufficiale",
+        "url": "https://www.visitgenoa.it/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "musei-di-genova-gli-orari-nelle-festivita-2026-2027-genova",
+    "titolo": "Musei di Genova. Gli orari nelle festività 2026-2027",
+    "categoria": "mostra",
+    "inizio": "2026-12-01",
+    "fine": "2027-01-07",
+    "luogo": "Musei di Genova",
+    "indirizzo": "Genova",
+    "cap": null,
+    "comune": "010025",
+    "frazione": null,
+    "lat": 44.44135,
+    "lon": 8.89304,
+    "coordinateApprossimate": true,
+    "descrizione": "I Musei di Genova saranno aperti con orari speciali durante le festività 2026-2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Genoa",
+        "tipo": "ufficiale",
+        "url": "https://www.visitgenoa.it/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "favoloso-natale-alla-biblioteca-de-amicis-genova",
+    "titolo": "Favoloso Natale alla Biblioteca De Amicis",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-01",
+    "fine": "2027-01-07",
+    "luogo": "Biblioteca De Amicis",
+    "indirizzo": "Genova",
+    "cap": null,
+    "comune": "010025",
+    "frazione": null,
+    "lat": 44.44135,
+    "lon": 8.89304,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento di Favoloso Natale alla Biblioteca De Amicis dal 1° dicembre 2026 al 7 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Genoa",
+        "tipo": "ufficiale",
+        "url": "https://www.visitgenoa.it/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "veglione-di-capodanno-sulla-pista-di-ghiaccio-chiavari",
+    "titolo": "Veglione di Capodanno sulla pista di ghiaccio",
+    "categoria": "sagra",
+    "inizio": "2026-12-31T10:00",
+    "fine": "2027-01-01T02:00",
+    "luogo": "Piazza Nostra Signora dell'Orto",
+    "indirizzo": "Chiavari",
+    "cap": null,
+    "comune": "010015",
+    "frazione": null,
+    "lat": 44.32919,
+    "lon": 9.3171,
+    "coordinateApprossimate": true,
+    "descrizione": "La pista Paradise on ice resta aperta dalle 10 del 31 dicembre alle 2 del 1° gennaio, con spumante e panettone per l'arrivo del 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-a-sestri-levante-sestri-levante",
+    "titolo": "Concerto di Capodanno a Sestri Levante",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:00",
+    "fine": null,
+    "luogo": "Convento dell'Annunziata",
+    "indirizzo": "Sestri Levante",
+    "cap": null,
+    "comune": "010059",
+    "frazione": null,
+    "lat": 44.28673,
+    "lon": 9.42877,
+    "coordinateApprossimate": true,
+    "descrizione": "La Società Filarmonica diretta dal maestro Francesco Gardella.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-a-rapallo-rapallo",
+    "titolo": "Concerto di Capodanno a Rapallo",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:00",
+    "fine": null,
+    "luogo": "Teatro delle Clarisse",
+    "indirizzo": "Rapallo",
+    "cap": null,
+    "comune": "010046",
+    "frazione": null,
+    "lat": 44.36802,
+    "lon": 9.21629,
+    "coordinateApprossimate": true,
+    "descrizione": "Orchestra Jean Sibelius diretta da Filippo Torre. Ingresso libero fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-degli-ambulanti-di-forte-dei-marmi-a-lavagna-lavagna",
+    "titolo": "Mercato degli Ambulanti di Forte dei Marmi a Lavagna",
+    "categoria": "mercatino",
+    "inizio": "2027-01-05T08:00",
+    "fine": "2027-01-05T19:00",
+    "luogo": "Corso Genova",
+    "indirizzo": "Lavagna",
+    "cap": null,
+    "comune": "010028",
+    "frazione": null,
+    "lat": 44.3061,
+    "lon": 9.375,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato itinerante con abbigliamento, pelletteria, cashmere e articoli per la casa, dalle 8 alle 19 con orario continuato.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "befana-a-santo-stefano-d-aveto-santo-stefano-d-aveto",
+    "titolo": "Befana a Santo Stefano d'Aveto",
+    "categoria": "sagra",
+    "inizio": "2027-01-06T11:45",
+    "fine": null,
+    "luogo": "Piazza del Castello",
+    "indirizzo": "Santo Stefano d'Aveto",
+    "cap": null,
+    "comune": "010056",
+    "frazione": null,
+    "lat": 44.52734,
+    "lon": 9.45868,
+    "coordinateApprossimate": true,
+    "descrizione": "La Befana arriva dal Prato della Cipolla, giro in paese e caramelle.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "confeugo-di-sestri-levante-rinviato-sestri-levante",
+    "titolo": "Confêugo di Sestri Levante (rinviato)",
+    "categoria": "sagra",
+    "inizio": "2027-01-09T15:30",
+    "fine": null,
+    "luogo": "Piazza della Stazione",
+    "indirizzo": "Sestri Levante",
+    "cap": null,
+    "comune": "010059",
+    "frazione": null,
+    "lat": 44.28673,
+    "lon": 9.42877,
+    "coordinateApprossimate": true,
+    "descrizione": "Rinviato dal 19 dicembre al 9 gennaio per il maltempo. Corteo dalla stazione a piazza Matteotti, falò e brindisi con il vin brulé degli Alpini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "open-day-della-scuola-dell-infanzia-san-giovanni-bosco-chiavari",
+    "titolo": "Open day della scuola dell’infanzia San Giovanni Bosco",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-10T16:00",
+    "fine": "2027-01-10T19:00",
+    "luogo": "Via Parma 171",
+    "indirizzo": "Chiavari",
+    "cap": null,
+    "comune": "010015",
+    "frazione": null,
+    "lat": 44.32919,
+    "lon": 9.3171,
+    "coordinateApprossimate": true,
+    "descrizione": "Scuola aperta dalle 16 alle 19. Alle 17 le insegnanti presentano la scuola alle famiglie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiera-di-sant-antonio-e-fiera-agricola-chiavari",
+    "titolo": "Fiera di Sant'Antonio e Fiera Agricola",
+    "categoria": "mercatino",
+    "inizio": "2027-01-16",
+    "fine": "2027-01-17",
+    "luogo": "Centro di Chiavari",
+    "indirizzo": "Chiavari",
+    "cap": null,
+    "comune": "010015",
+    "frazione": null,
+    "lat": 44.32919,
+    "lon": 9.3171,
+    "coordinateApprossimate": true,
+    "descrizione": "Oltre 510 banchi nelle strade del centro. Ingresso libero. Centro di Chiavari, Chiavari: dal 16 gennaio 2027 al 17 gennaio 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "chiavari-illumina-il-natale-2026-chiavari",
+    "titolo": "Chiavari illumina il Natale 2026",
+    "categoria": "mostra",
+    "inizio": "2026-12-04",
+    "fine": "2027-01-06",
+    "luogo": "Centro storico e quartieri",
+    "indirizzo": "Chiavari",
+    "cap": null,
+    "comune": "010015",
+    "frazione": null,
+    "lat": 44.32919,
+    "lon": 9.3171,
+    "coordinateApprossimate": true,
+    "descrizione": "Calendario di mostre, concerti, laboratori e Villaggio di Babbo Natale. Ingresso gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pista-di-pattinaggio-sul-ghiaccio-a-chiavari-chiavari",
+    "titolo": "Pista di pattinaggio sul ghiaccio a Chiavari",
+    "categoria": "sagra",
+    "inizio": "2026-12-05",
+    "fine": "2027-02-07",
+    "luogo": "Piazza Nostra Signora dell'Orto",
+    "indirizzo": "Chiavari",
+    "cap": null,
+    "comune": "010015",
+    "frazione": null,
+    "lat": 44.32919,
+    "lon": 9.3171,
+    "coordinateApprossimate": true,
+    "descrizione": "La pista si sposta nei giardini di fronte alla stazione. Feriali 16–20, festivi e prefestivi 10–20, con orari speciali durante le feste.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Chiavari News, eventi",
+        "tipo": "stampa",
+        "url": "https://chiavarinews.com/eventi-chiavari",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "posti-esauriti-dentro-la-pittura-otto-luoghi-che-hanno-cambiato-la-sto-torino",
+    "titolo": "POSTI ESAURITI Dentro la pittura. Otto luoghi che hanno cambiato la storia dell’arte",
+    "categoria": "conferenza",
+    "inizio": "2026-10-12",
+    "fine": "2027-02-01",
+    "luogo": "Museo Civico d’Arte Antica",
+    "indirizzo": "Piazza Castello",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Giovanni Carlo Federico Villa dedica otto incontri ad approfondire la pittura italiana tra Tre e Cinquecento.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Palazzo Madama Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzomadamatorino.it/it/mostre-eventi/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gli-orari-durante-le-festivita-natalizie-torino",
+    "titolo": "Gli orari durante le festività natalizie",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2026-12-17",
+    "fine": "2027-01-07",
+    "luogo": "Museo Civico d’Arte Antica",
+    "indirizzo": "Piazza Castello",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Le festività natalizie alla GAM, al MAO e a Palazzo Madama. Museo Civico d’Arte Antica, Torino: dal 17 dicembre 2026 al 7 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Palazzo Madama Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.palazzomadamatorino.it/it/mostre-eventi/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "notturna-musicale-in-valle-gesso-entracque-05-01",
+    "titolo": "Notturna musicale in Valle Gesso",
+    "categoria": "concerto",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Valle Gesso",
+    "indirizzo": "Entracque",
+    "cap": null,
+    "comune": "004084",
+    "frazione": null,
+    "lat": 44.18164,
+    "lon": 7.40298,
+    "coordinateApprossimate": true,
+    "descrizione": "Ciaspolate, racconti e musica occitana per l'inverno 2026/2027 con la Guida Parco Silvia Mattiauda. Un'esperienza notturna che combina escursione e intrattenimento musicale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Guida Parco Silvia Mattiauda",
+    "fonti": [
+      {
+        "nome": "Aree Protette Alpi Marittime",
+        "tipo": "ufficiale",
+        "url": "https://www.areeprotettealpimarittime.it/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apericiaspole-tramonto-experience-entracque-08-01",
+    "titolo": "Apericiaspole - Tramonto experience",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-08T16:00",
+    "fine": "2027-01-08T18:30",
+    "luogo": "Parcheggio S. Lucia",
+    "indirizzo": "Entracque",
+    "cap": null,
+    "comune": "004084",
+    "frazione": null,
+    "lat": 44.18164,
+    "lon": 7.40298,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata per ammirare il tramonto sulle Alpi Marittime accompagnati dalla Guida Parco Francesco Giraudo. Al rientro è previsto un aperitivo. L'attività è facile e adatta a tutti, con un dislivello di 150 metri e una lunghezza di 4,5 km.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 10
+    },
+    "prenotazione": null,
+    "organizzatore": "Bike House",
+    "fonti": [
+      {
+        "nome": "Aree Protette Alpi Marittime",
+        "tipo": "ufficiale",
+        "url": "https://www.areeprotettealpimarittime.it/agenda/4959/apericiaspole-tramonto-experience",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "rifugio-balur-nel-cuore-delle-marittime-roaschia",
+    "titolo": "Rifugio Balur - Nel cuore delle Marittime",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-10T08:30",
+    "fine": "2027-01-10T16:30",
+    "luogo": "Piazzale Circonvallazione",
+    "indirizzo": "Roaschia",
+    "cap": null,
+    "comune": "004183",
+    "frazione": null,
+    "lat": 44.2561,
+    "lon": 7.45715,
+    "coordinateApprossimate": true,
+    "descrizione": "Escursione dedicata agli escursionisti allenati alla scoperta del Vallone della Freida. Il percorso è immerso nel paesaggio montano invernale, con un dislivello di 970 metri e una lunghezza di 10 km. È consigliato il kit di autosoccorso in valanga.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "Bike House",
+    "fonti": [
+      {
+        "nome": "Aree Protette Alpi Marittime",
+        "tipo": "ufficiale",
+        "url": "https://www.areeprotettealpimarittime.it/agenda/4960/rifugio-balur-nel-cuore-delle-marittime",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "snow-academy-piccoli-esploratori-grandi-avventure-entracque",
+    "titolo": "Snow Academy - Piccoli esploratori, grandi avventure!",
+    "categoria": "bambini",
+    "inizio": "2027-01-14T14:30",
+    "fine": "2027-01-16T16:30",
+    "luogo": "Piazzale Mulino",
+    "indirizzo": "Entracque",
+    "cap": null,
+    "comune": "004084",
+    "frazione": null,
+    "lat": 44.18164,
+    "lon": 7.40298,
+    "coordinateApprossimate": true,
+    "descrizione": "Attività per bambini dai 6 ai 10 anni per avvicinarsi alla montagna invernale attraverso il gioco. Gli incontri riguardano l'uso delle ciaspole, la ricerca di tracce di animali e le regole di sicurezza sulla neve. Il costo comprende il noleggio delle ciaspole per due incontri consecutivi.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": "Francesco Giraudo",
+    "fonti": [
+      {
+        "nome": "Aree Protette Alpi Marittime",
+        "tipo": "ufficiale",
+        "url": "https://www.areeprotettealpimarittime.it/agenda/4967/snow-academy-piccoli-esploratori-grandi-avventure",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ballando-insieme-al-palagreen-arona",
+    "titolo": "Ballando insieme al Palagreen",
+    "categoria": "sport",
+    "inizio": "2027-01-03T15:00",
+    "fine": "2027-01-03T18:00",
+    "luogo": "Palagreen Arona",
+    "indirizzo": "Via Monte Zeda, 3, Arona",
+    "cap": null,
+    "comune": "003008",
+    "frazione": null,
+    "lat": 45.75987,
+    "lon": 8.54308,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento 'Ballando insieme al Palagreen' a cura dell'associazione Divertiamoci Con NaturalmenteLu. È un pomeriggio di musica e allegria. Si tiene domenica 3 gennaio 2027 dalle 15:00 alle 18:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Divertiamoci Con NaturalmenteLu",
+    "fonti": [
+      {
+        "nome": "Arona nel Web, appuntamenti",
+        "tipo": "stampa",
+        "url": "https://www.aronanelweb.it/appuntamenti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-fabbrichetta-dei-giochi-arona",
+    "titolo": "La Fabbrichetta dei Giochi",
+    "categoria": "bambini",
+    "inizio": "2027-01-07T21:00",
+    "fine": null,
+    "luogo": "La Fabbrichetta del Mario Campagnoli",
+    "indirizzo": "Via Mottarone, 31, Arona",
+    "cap": null,
+    "comune": "003008",
+    "frazione": null,
+    "lat": 45.75987,
+    "lon": 8.54308,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di giochi da tavola presso La Fabbrichetta di via Mottarone. L'evento si svolge giovedì 7 gennaio 2027 alle ore 21:00. La struttura si trova all'angolo di via Vespucci 10.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "La Fabbrichetta",
+    "fonti": [
+      {
+        "nome": "Arona nel Web, appuntamenti",
+        "tipo": "stampa",
+        "url": "https://www.aronanelweb.it/appuntamenti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-di-corsa-a-san-giovanni-valdarno-san-giovanni-valdarno",
+    "titolo": "Capodanno di Corsa a San Giovanni Valdarno",
+    "categoria": "sport",
+    "inizio": "2027-01-01T10:00",
+    "fine": "2027-01-01T13:00",
+    "luogo": "Piazza Cavour",
+    "indirizzo": "San Giovanni Valdarno",
+    "cap": null,
+    "comune": "051033",
+    "frazione": null,
+    "lat": 43.5578,
+    "lon": 11.52369,
+    "coordinateApprossimate": true,
+    "descrizione": "Cinquantesima edizione della tradizionale gara podistica del primo gennaio. Propone un percorso competitivo di 13,4 km per atleti tesserati e una passeggiata ludico-motoria di 5,3 km aperta a tutti. La giornata include il ritiro dei pettorali alle 8:00 in piazza della Libertà e le premiazioni alle 13:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Unione Nazionale Veterani dello Sport (Unvs) – sezione 'Ezio Bianchi'",
+    "fonti": [
+      {
+        "nome": "Visit Arezzo",
+        "tipo": "ufficiale",
+        "url": "https://www.visitarezzo.com/it/eventi-ad-arezzo/cinquantanni-di-capodanno-di-corsa-il-1-gennaio-2027-a-san-giovanni-valdarno",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ic-cesalpino-50-anni-in-musica-arezzo",
+    "titolo": "IC Cesalpino: 50 anni in musica",
+    "categoria": "concerto",
+    "inizio": "2027-01-18T10:30",
+    "fine": null,
+    "luogo": "Teatro Petrarca",
+    "indirizzo": "Arezzo",
+    "cap": null,
+    "comune": "051002",
+    "frazione": null,
+    "lat": 43.44506,
+    "lon": 11.90426,
+    "coordinateApprossimate": true,
+    "descrizione": "Celebrazione del cinquantesimo anniversario dell'indirizzo musicale dell'Istituto Comprensivo Statale 'Cesalpino', prima scuola media a indirizzo musicale in Toscana. La giornata prevede una matinée di coro e orchestra per le scuole, una tavola rotonda e un concerto con la partecipazione di ex allievi e studenti attuali. Il progetto coinvolge oltre mille studenti di 12 istituti comprensivi della provincia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Istituto Comprensivo Statale 'Cesalpino' con Fondazione Guido d'Arezzo",
+    "fonti": [
+      {
+        "nome": "Visit Arezzo",
+        "tipo": "ufficiale",
+        "url": "https://www.visitarezzo.com/it/eventi-ad-arezzo/cesalpino-50-anni-di-musica-con-la-fondazione-guido-darezzo",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-teatrale-2026-2027-arezzo",
+    "titolo": "Stagione teatrale 2026/2027",
+    "categoria": "teatro",
+    "inizio": "2026-11-17",
+    "fine": "2027-04-02",
+    "luogo": "Teatro Petrarca",
+    "indirizzo": "Arezzo",
+    "cap": null,
+    "comune": "051002",
+    "frazione": null,
+    "lat": 43.44506,
+    "lon": 11.90426,
+    "coordinateApprossimate": true,
+    "descrizione": "Cartellone teatrale promosso dal Comune di Arezzo e Fondazione Toscana Spettacolo, con trenta appuntamenti complessivi. Il programma include la Stagione OFF dedicata alla Gen Z e la Stagione di Teatro per Ragazzi con matinée per le scuole. I protagonisti includono attori di fama nazionale come Umberto Orsini, Laura Morante e Ambra Angiolini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Arezzo, Fondazione Guido d'Arezzo, Fondazione Toscana Spettacolo",
+    "fonti": [
+      {
+        "nome": "Visit Arezzo",
+        "tipo": "ufficiale",
+        "url": "https://www.visitarezzo.com/it/eventi-ad-arezzo/stagione-teatrale-2026-2027-teatro-petrarca-arezzo",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-banda-in-festa-il-giro-per-le-vie-del-paese-voghiera",
+    "titolo": "La Banda in Festa – Il giro per le vie del paese",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Voghiera",
+    "indirizzo": "Voghiera",
+    "cap": null,
+    "comune": "038023",
+    "frazione": null,
+    "lat": 44.76241,
+    "lon": 11.73801,
+    "coordinateApprossimate": true,
+    "descrizione": "Iniziativa prevista a Voghiera per il giorno dell'Epifania. Si tratta di una processione o sfilata musicale con la banda che percorrerà le vie del paese. L'evento è inserito nel calendario degli eventi in arrivo a Ferrara e provincia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "InFerrara, agenda",
+        "tipo": "ufficiale",
+        "url": "https://www.inferrara.it/it/agenda-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "play-mr-d-adamo-ferrara",
+    "titolo": "Play Mr. D'Adamo",
+    "categoria": "teatro",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Sala Estense",
+    "indirizzo": "Ferrara",
+    "cap": null,
+    "comune": "038008",
+    "frazione": null,
+    "lat": 44.82286,
+    "lon": 11.64921,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale in programma presso la Sala Estense di Ferrara.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "InFerrara, agenda",
+        "tipo": "ufficiale",
+        "url": "https://www.inferrara.it/it/agenda-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ferrara-musica-presenta-la-stagione-2026-2027-ferrara",
+    "titolo": "Ferrara Musica presenta la stagione 2026/2027",
+    "categoria": "concerto",
+    "inizio": "2026-09-13",
+    "fine": "2027-05-29",
+    "luogo": "Ferrara",
+    "indirizzo": "Ferrara",
+    "cap": null,
+    "comune": "038008",
+    "frazione": null,
+    "lat": 44.82286,
+    "lon": 11.64921,
+    "coordinateApprossimate": true,
+    "descrizione": "Stagione musicale della Ferrara Musica che spazia da settembre 2026 a maggio 2027. Il programma include concerti di grandi orchestre, maestri internazionali e nuovi talenti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ferrara Musica",
+    "fonti": [
+      {
+        "nome": "InFerrara, agenda",
+        "tipo": "ufficiale",
+        "url": "https://www.inferrara.it/it/agenda-eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-duse-cesena",
+    "titolo": "La Duse",
+    "categoria": "teatro",
+    "inizio": "2027-02-20T20:30",
+    "fine": null,
+    "luogo": "Teatro Bonci",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Coreografia di COB Compagnia Opus Ballet dedicata a Eleonora Duse, che esplora il suo impatto sulla scena italiana tra Otto e Novecento attraverso l'ascolto.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 17.44
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "ERT, Teatro Bonci di Cesena",
+        "tipo": "ufficiale",
+        "url": "https://cesena.emiliaromagnateatro.com/spettacolo/la-duse",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "autodifesa-di-caino-cesena",
+    "titolo": "Autodifesa di Caino",
+    "categoria": "teatro",
+    "inizio": "2027-02-23T20:30",
+    "fine": "2027-02-24T20:30",
+    "luogo": "Teatro Bonci",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Luca Zingaretti dirige e interpreta l'ultimo testo di Andrea Camilleri, in cui Caino si difende davanti a un pubblico giurato esplorando colpa e giustizia.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 17.44
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "ERT, Teatro Bonci di Cesena",
+        "tipo": "ufficiale",
+        "url": "https://cesena.emiliaromagnateatro.com/spettacolo/autodifesa-di-caino",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "official-band-paolo-conte-music-cesena",
+    "titolo": "Official Band Paolo Conte Music",
+    "categoria": "concerto",
+    "inizio": "2027-02-27T20:30",
+    "fine": null,
+    "luogo": "Teatro Bonci",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "L'ensemble formato dagli storici musicisti di Paolo Conte rilegge il suo repertorio con arrangiamenti di Massimo Pitzianti per una serata di musica.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 14.17
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "ERT, Teatro Bonci di Cesena",
+        "tipo": "ufficiale",
+        "url": "https://cesena.emiliaromagnateatro.com/spettacolo/official-band-paolo-conte-music",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "al-cavallino-bianco-cesena",
+    "titolo": "Al Cavallino bianco",
+    "categoria": "teatro",
+    "inizio": "2027-02-28T16:00",
+    "fine": null,
+    "luogo": "Teatro Bonci",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento a Cesena, Teatro Bonci: il programma completo è sulla pagina della fonte.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 17.44
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "ERT, Teatro Bonci di Cesena",
+        "tipo": "ufficiale",
+        "url": "https://cesena.emiliaromagnateatro.com/spettacolo/al-cavallino-bianco",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "prima-del-temporale-cesena",
+    "titolo": "Prima del Temporale",
+    "categoria": "teatro",
+    "inizio": "2027-03-04T20:30",
+    "fine": "2027-03-07T16:00",
+    "luogo": "Teatro Bonci",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Umberto Orsini e Massimo Popolizio propongono un autoritratto teatrale in cui l'attore attende in camerino per una replica di Strindberg, rivivendo la sua carriera.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 17.44
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "ERT, Teatro Bonci di Cesena",
+        "tipo": "ufficiale",
+        "url": "https://cesena.emiliaromagnateatro.com/spettacolo/prima-del-temporale",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-angelo-del-focolare-cesena",
+    "titolo": "L’angelo del focolare",
+    "categoria": "teatro",
+    "inizio": "2027-03-12T20:30",
+    "fine": "2027-03-13T20:30",
+    "luogo": "Teatro Bonci",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Emma Dante dirige una pièce che raffigura una donna uccisa dal marito ma costretta a riemergere ogni mattina per le faccende domestiche, in un ritratto grottesco.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 17.44
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "ERT, Teatro Bonci di Cesena",
+        "tipo": "ufficiale",
+        "url": "https://cesena.emiliaromagnateatro.com/spettacolo/langelo-del-focolare",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-bella-mai-addormentata-cesena",
+    "titolo": "La bella mai addormentata",
+    "categoria": "bambini",
+    "inizio": "2027-03-14T16:00",
+    "fine": null,
+    "luogo": "Teatro Bonci",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Teatro per ragazzi della compagnia Eco di fondo che reinterpreta la fiaba della Bella Addormentata, focalizzandosi sulla cura e la crescita senza incantesimi.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 9.81
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "ERT, Teatro Bonci di Cesena",
+        "tipo": "ufficiale",
+        "url": "https://cesena.emiliaromagnateatro.com/spettacolo/la-bella-mai-addormentata",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-berretto-a-sonagli-cesena",
+    "titolo": "Il berretto a sonagli",
+    "categoria": "teatro",
+    "inizio": "2027-03-18T20:30",
+    "fine": "2027-03-21T16:00",
+    "luogo": "Teatro Bonci",
+    "indirizzo": "Cesena",
+    "cap": null,
+    "comune": "040007",
+    "frazione": null,
+    "lat": 44.13054,
+    "lon": 12.23494,
+    "coordinateApprossimate": true,
+    "descrizione": "Silvio Orlando interpreta Ciampa nel Pirandello diretto da Andrea Baracco, un monologo sul conflitto tra verità, menzogna e reputazione nella società.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 17.44
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "ERT, Teatro Bonci di Cesena",
+        "tipo": "ufficiale",
+        "url": "https://cesena.emiliaromagnateatro.com/spettacolo/il-berretto-a-sonagli",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luminarie-natalizie-nel-borgo-di-brisighella-brisighella",
+    "titolo": "Luminarie natalizie nel borgo di Brisighella",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-27",
+    "fine": "2027-01-06",
+    "luogo": "Via degli Asini, piazza Carducci e centro storico",
+    "indirizzo": "Via degli Asini, piazza Carducci e centro storico",
+    "cap": null,
+    "comune": "039004",
+    "frazione": null,
+    "lat": 44.19441,
+    "lon": 11.741,
+    "coordinateApprossimate": true,
+    "descrizione": "Luminarie natalizie che illuminano il borgo di Brisighella. La decorazione copre le principali aree del centro storico, tra cui Via degli Asini e Piazza Carducci, offrendo un'atmosfera festosa per tutto il periodo natalizio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Vita Romagna, eventi culturali",
+        "tipo": "stampa",
+        "url": "https://vitaromagna.it/eventi/cerca",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serenata-di-capodanno-a-pettorano-sul-gizio-pettorano-sul-gizio",
+    "titolo": "Serenata di Capodanno a Pettorano sul Gizio",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-01T00:30",
+    "fine": null,
+    "luogo": "Piazza davanti al Castello Cantelmo",
+    "indirizzo": "Pettorano sul Gizio",
+    "cap": null,
+    "comune": "066071",
+    "frazione": null,
+    "lat": 41.9674,
+    "lon": 13.94692,
+    "coordinateApprossimate": true,
+    "descrizione": "Serenata canterina notturna che si snoda per le strade del borgo, partendo dalla piazza del castello. L'evento è organizzato dall'associazione Pietro De Stephanis e la Pro Loco. L'accesso è libero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Pietro De Stephanis e Pro Loco",
+    "fonti": [
+      {
+        "nome": "Slowdrive Abruzzo",
+        "tipo": "stampa",
+        "url": "https://www.slowdriveabruzzo.it/eventi/serenata-di-capodanno-a-pettorano-sul-gizio",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-capodanno-a-sant-omero-sant-omero",
+    "titolo": "Concerto di Capodanno a Sant'Omero",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:00",
+    "fine": null,
+    "luogo": "Natale in Piazza",
+    "indirizzo": "Sant'Omero",
+    "cap": null,
+    "comune": "067039",
+    "frazione": null,
+    "lat": 42.78894,
+    "lon": 13.82211,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto della cantante Silvia Mezzanotte, ex voce dei Matia Bazar, per salutare l'anno nuovo. L'evento fa parte del cartellone del Natale in Piazza e l'ingresso è libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco e Comune di Sant'Omero",
+    "fonti": [
+      {
+        "nome": "Slowdrive Abruzzo",
+        "tipo": "stampa",
+        "url": "https://www.slowdriveabruzzo.it/eventi/concerto-di-capodanno-sant-omero-silvia-mezzanotte",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tombola-umana-a-san-salvo-san-salvo",
+    "titolo": "Tombola Umana a San Salvo",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T20:00",
+    "fine": null,
+    "luogo": "Palestra di via Verdi",
+    "indirizzo": "San Salvo",
+    "cap": null,
+    "comune": "069083",
+    "frazione": null,
+    "lat": 42.04663,
+    "lon": 14.75242,
+    "coordinateApprossimate": true,
+    "descrizione": "Settima edizione della Tombola Umana 'Aspettando la Befana'. I partecipanti diventano i protagonisti del gioco. Sono in palio premi delle attività locali e giocattoli donati. Organizzata dalla Pro Loco San Salvo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco San Salvo",
+    "fonti": [
+      {
+        "nome": "Slowdrive Abruzzo",
+        "tipo": "stampa",
+        "url": "https://www.slowdriveabruzzo.it/eventi/tombola-umana-san-salvo",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
