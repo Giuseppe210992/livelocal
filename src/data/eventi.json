@@ -1176874,5 +1176874,700 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-a-cairo-cairo-montenotte",
+    "titolo": "Natale a Cairo",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T15:00",
+    "fine": "2027-01-05T18:00",
+    "luogo": "Piazza della Vittoria",
+    "indirizzo": "Piazza della Vittoria, 29, 17014 Cairo Montenotte SV",
+    "cap": null,
+    "comune": "009015",
+    "frazione": null,
+    "lat": 44.40035,
+    "lon": 8.31208,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Comune di Cairo Montenotte propone una giornata aperta in Piazza della Vittoria. Il programma prevede un incontro con le caprette e l'asina bianca della Fattoria del Bosco alle ore 15:00. Alle 16:00 si terrà uno spettacolo dell'elfo giocoliere con magie a cura della compagnia Lunaridens. L'evento è gratuito e rivolto a tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Cairo Montenotte",
+    "fonti": [
+      {
+        "nome": "Comune di Cairo Montenotte",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cairomontenotte.sv.it/it/eventi/natale-a-cairo",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "71-anni-di-noi-da-paese-a-citta-cairo-montenotte",
+    "titolo": "71 anni di noi - Da Paese a Città",
+    "categoria": "concerto",
+    "inizio": "2027-01-07T21:00",
+    "fine": null,
+    "luogo": "Cinema Teatro Osvaldo Chebello",
+    "indirizzo": "Piazza della Vittoria, 29, 17014 Cairo Montenotte SV",
+    "cap": null,
+    "comune": "009015",
+    "frazione": null,
+    "lat": 44.40035,
+    "lon": 8.31208,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto in occasione del 71° anniversario del conferimento del titolo di Città a Cairo Montenotte. Sul palco si esibiranno Wilma Goich, Michele, Franco Fasano e Mauro Vero. La serata è condotta da Marco Dottore e vede la partecipazione di gruppi di danza e musicali locali. L'ingresso è gratuito.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cairo Montenotte",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cairomontenotte.sv.it/it/eventi/71-anni-di-noi-da-paese-a-citta",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-colori-del-tempo-camaiore",
+    "titolo": "I colori del Tempo",
+    "categoria": "mostra",
+    "inizio": "2026-12-22",
+    "fine": "2027-01-10",
+    "luogo": "Galleria Europa",
+    "indirizzo": "Camaiore",
+    "cap": null,
+    "comune": "046005",
+    "frazione": null,
+    "lat": 43.92801,
+    "lon": 10.32101,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dell'associazione culturale Promo-Terr a Lido di Camaiore. Visitabile ogni giorno dalle 16:00 alle 19:00. Rivolta a cittadini e appassionati d'arte, l'evento promuove la fruizione artistica senza costi di partecipazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Promo-Terr",
+    "fonti": [
+      {
+        "nome": "Comune di Camaiore",
+        "tipo": "ufficiale",
+        "url": "https://comune.camaiore.lu.it/vivere-il-comune/eventi/luminose_irruzioni",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "in-occasione-della-prima-domenica-del-mese-l-ingresso-al-museo-sara-gr-camaiore",
+    "titolo": "In occasione della prima domenica del mese l'ingresso al Museo sarà gratuito per tutti!",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-03T10:30",
+    "fine": "2027-01-03T12:00",
+    "luogo": "Civico Museo Archeologico",
+    "indirizzo": "Piazza Francigena, 55041 Camaiore (LU)",
+    "cap": null,
+    "comune": "046005",
+    "frazione": null,
+    "lat": 43.92801,
+    "lon": 10.32101,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata di apertura con ingresso gratuito al Museo Civico Archeologico di Camaiore. Alle ore 10:30 si terrà una visita guidata nelle sale del museo accompagnata dall'educatrice Mariela. La visita ha un costo di 2 euro e richiede la prenotazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Civico Museo Archeologico",
+    "fonti": [
+      {
+        "nome": "Comune di Camaiore",
+        "tipo": "ufficiale",
+        "url": "https://comune.camaiore.lu.it/vivere-il-comune/eventi/in-occasione-della-prima-domenica-del-mese-lingresso-al-museo-sara-gratuito-per-tutti",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cineforum-2026-2027-disclosure-day-castellanza",
+    "titolo": "Cineforum 2026-2027: Disclosure Day",
+    "categoria": "concerto",
+    "inizio": "2027-01-11T21:00",
+    "fine": null,
+    "luogo": "Cinema Teatro Dante",
+    "indirizzo": "Castellanza",
+    "cap": null,
+    "comune": "012042",
+    "frazione": null,
+    "lat": 45.611,
+    "lon": 8.89867,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film \"Disclosure Day\" di Steven Spielberg con Emily Blunt, Josh O'Connor e Colin Firth. L'evento fa parte della rassegna cinematografica organizzata dall'Associazione Amici del Teatro e dello sport. Ogni proiezione è corredata da una scheda di recensione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Amici del Teatro e dello sport",
+    "fonti": [
+      {
+        "nome": "Comune di Castellanza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.castellanza.va.it/vivere-il-comune/eventi/dettaglio-evento/Cineforum-2026-2027-Disclosure-day",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presepe-vivente-2027-cerveteri",
+    "titolo": "Presepe vivente 2027",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-03T17:00",
+    "fine": "2027-01-06T20:00",
+    "luogo": "Parco della Legnara",
+    "indirizzo": "Cerveteri",
+    "cap": null,
+    "comune": "058029",
+    "frazione": null,
+    "lat": 42.00891,
+    "lon": 12.09477,
+    "coordinateApprossimate": true,
+    "descrizione": "Rappresentazione della Natività con oltre cento figuranti in abiti di scena. Il percorso immersivo include botteghe artigiane, mercanti e lavoranti, con musiche e giochi di luce. Gli ingressi sono aperti ogni giorno dalle 17:00 alle 20:00, con un servizio navetta gratuito per i visitatori. Il 6 gennaio l'arrivo dei Re Magi sarà preceduto dalla benedizione del Vescovo nella Chiesa di Santa Maria Maggiore.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Parrocchia Santa Maria Maggiore",
+    "fonti": [
+      {
+        "nome": "Comune di Cerveteri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cerveteri.rm.it/vivere-il-comune/eventi/presepe-vivente-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-pertini-mai-sazio-concorso-superelle-cinisello-balsamo",
+    "titolo": "Il Pertini Mai Sazio - concorso Superelle",
+    "categoria": "mostra",
+    "inizio": "2027-01-31T19:00",
+    "fine": null,
+    "luogo": "Il Pertini . piano 1 . area ragazzi",
+    "indirizzo": "Cinisello Balsamo",
+    "cap": null,
+    "comune": "015077",
+    "frazione": null,
+    "lat": 45.55739,
+    "lon": 9.21809,
+    "coordinateApprossimate": true,
+    "descrizione": "Concorso a tema 'Superelle' organizzato nell'area ragazzi della biblioteca Il Pertini. L'iniziativa fa parte della rassegna 'Il Pertini Mai Sazio'.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cinisello Balsamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cinisello-balsamo.mi.it/spip.php?article40683",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercato-della-terra-cinisello-balsamo-13-03",
+    "titolo": "Mercato della terra",
+    "categoria": "mercatino",
+    "inizio": "2027-03-13T08:30",
+    "fine": null,
+    "luogo": "piazza Ramelli",
+    "indirizzo": "Cinisello Balsamo",
+    "cap": null,
+    "comune": "015077",
+    "frazione": null,
+    "lat": 45.55739,
+    "lon": 9.21809,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato dedicato alla vendita di prodotti della terra. L'appuntamento si svolge ogni sabato in piazza Ramelli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cinisello Balsamo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cinisello-balsamo.mi.it/spip.php?article40683",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "verso-roma-andrea-pozzo-e-l-arte-della-meraviglia-cuneo",
+    "titolo": "Verso Roma. Andrea Pozzo e l’arte della Meraviglia",
+    "categoria": "conferenza",
+    "inizio": "2027-01-08T17:30",
+    "fine": null,
+    "luogo": "Complesso monumentale di San Francesco e Museo Civico",
+    "indirizzo": "Via Santa Maria 10",
+    "cap": null,
+    "comune": "004078",
+    "frazione": null,
+    "lat": 44.41638,
+    "lon": 7.55293,
+    "coordinateApprossimate": true,
+    "descrizione": "Conferenza storico-artistica a cura di Enrico Perotto nel contesto della mostra Il Secolo del Barocco. Si approfondisce il percorso di Andrea Pozzo e le sue intuizioni prospettiche.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione CRC",
+    "fonti": [
+      {
+        "nome": "Comune di Cuneo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/il-secolo-del-barocco-i-venerdi-dellarte-gennaio",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "commissione-ii-del-municipio-v-genova-11-01",
+    "titolo": "Commissione II del Municipio V",
+    "categoria": "conferenza",
+    "inizio": "2027-01-11T16:00",
+    "fine": "2027-01-11T19:00",
+    "luogo": "Sala Consiliare di via Costantino Reta",
+    "indirizzo": "Via Costantino Reta 3, 16162",
+    "cap": null,
+    "comune": "010025",
+    "frazione": null,
+    "lat": 44.44135,
+    "lon": 8.89304,
+    "coordinateApprossimate": true,
+    "descrizione": "Seduta in procedura ordinaria della Commissione II del Municipio V. L'ordine del giorno prevede comunicazioni del Presidente e un approfondimento sui progetti di realizzazione di data center nel territorio della Valpolcevera, con riferimento all'insediamento a Fegino. L'evento è aperto a tutti i cittadini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Commissione 2 del Municipio 5",
+    "fonti": [
+      {
+        "nome": "Comune di Genova",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.genova.it/vivere-il-comune/eventi/sedute-del-municipio-5-valpolcevera/commissione-ii-del-municipio-v-0",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "leggimi-piano-cantami-in-rima-meda-28-01",
+    "titolo": "Leggimi piano, cantami in rima",
+    "categoria": "bambini",
+    "inizio": "2027-01-28T10:15",
+    "fine": null,
+    "luogo": "Medateca",
+    "indirizzo": "Medateca",
+    "cap": null,
+    "comune": "108030",
+    "frazione": null,
+    "lat": 45.66425,
+    "lon": 9.15764,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro di lettura e filastrocche per mamme con bambini da 0 a 12 mesi nell'ambito del progetto \"Nati per Leggere\". Il tema dell'incontro è \"Tumpa cucù\". L'evento si svolge al piano uno della Medateca, presso la Sala Ragazzi, ed è gratuito con prenotazione obbligatoria a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca civica - Medateca",
+    "fonti": [
+      {
+        "nome": "Comune di Meda",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.meda.mb.it/vivere-il-comune/eventi/dettaglio-evento/Leggimi-piano-cantami-in-rima-00024",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "leggimi-piano-cantami-in-rima-meda-30-01",
+    "titolo": "Leggimi piano, cantami in rima",
+    "categoria": "bambini",
+    "inizio": "2027-01-30T10:15",
+    "fine": null,
+    "luogo": "Medateca",
+    "indirizzo": "Medateca",
+    "cap": null,
+    "comune": "108030",
+    "frazione": null,
+    "lat": 45.66425,
+    "lon": 9.15764,
+    "coordinateApprossimate": true,
+    "descrizione": "Medateca, Meda, 30/01. Incontro di lettura e filastrocche per mamme con bambini da 0 a 12 mesi nell'ambito del progetto \"Nati per Leggere\". Il tema dell'incontro è \"Tumpa cucù\". L'evento si svolge al piano uno della Medateca, presso la Sala Ragazzi, ed è gratuito con prenotazione obbligatoria a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca civica - Medateca",
+    "fonti": [
+      {
+        "nome": "Comune di Meda",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.meda.mb.it/vivere-il-comune/eventi/dettaglio-evento/Leggimi-piano-cantami-in-rima-00025",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "missione-calma-lettura-in-biblioteca-melzo",
+    "titolo": "Missione calma: lettura in biblioteca",
+    "categoria": "bambini",
+    "inizio": "2027-02-06",
+    "fine": null,
+    "luogo": "Biblioteca Vittorio Sereni",
+    "indirizzo": "Melzo",
+    "cap": null,
+    "comune": "015142",
+    "frazione": null,
+    "lat": 45.4983,
+    "lon": 9.42537,
+    "coordinateApprossimate": true,
+    "descrizione": "Lettura pubblica, laboratorio e strategie per far tornare il sereno, a cura di Rosalba Zarba. L'attività è rivolta a un pubblico giovane e utilizza la lettura come strumento per la calma e il benessere.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Vittorio Sereni",
+    "fonti": [
+      {
+        "nome": "Comune di Melzo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.melzo.mi.it/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "stagione-teatrale-a-taste-of-jazz-omaggio-a-horace-silver-molinella",
+    "titolo": "Stagione teatrale: A Taste of Jazz. Omaggio a Horace Silver",
+    "categoria": "concerto",
+    "inizio": "2027-04-01T21:00",
+    "fine": "2027-04-01T23:00",
+    "luogo": "Cinema Teatro Massarenti",
+    "indirizzo": "Corso Giuseppe Mazzini, 85, Molinella",
+    "cap": null,
+    "comune": "037039",
+    "frazione": null,
+    "lat": 44.60847,
+    "lon": 11.68591,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dell'Istituto di musica A. Banchieri nella Stagione teatrale a Molinella. 'A Taste of Jazz', omaggio a Horace Silver per il 100° anniversario della sua nascita, con formazione jazzistica.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "Istituto di musica A. Banchieri",
+    "fonti": [
+      {
+        "nome": "Comune di Molinella",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.molinella.bo.it/it/eventi/stagione-teatrale-anche-secondo-me-ho-ragione-io-2518695-2518699-2518700-2518702-2518703-2518705-2518708-2518713",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-2027-in-musica-montecatini-terme",
+    "titolo": "Capodanno 2027 in musica",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T11:00",
+    "fine": "2027-01-01T12:00",
+    "luogo": "Stabilimento Terme Tettuccio",
+    "indirizzo": "Piazza Domenico Giusti, 51016 Montecatini-Terme PT",
+    "cap": null,
+    "comune": "047011",
+    "frazione": null,
+    "lat": 43.89834,
+    "lon": 10.78144,
+    "coordinateApprossimate": true,
+    "descrizione": "Il programma spazia dalle musiche di Verdi, Beethoven, Čajkovskij, Gastaldon e Lehar. L'accesso è libero fino a esaurimento posti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Montecatini-Terme",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.montecatini-terme.pt.it/it/eventi/capodanno-2027-in-musica",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "presentazione-del-romanzo-il-pianoforte-dell-oregon-montecatini-terme",
+    "titolo": "Presentazione del romanzo \"Il pianoforte dell'Oregon\"",
+    "categoria": "conferenza",
+    "inizio": "2027-01-02T11:00",
+    "fine": "2027-01-02T12:00",
+    "luogo": "Sala del Consiglio",
+    "indirizzo": "Viale Verdi, 46, 51016 Montecatini Terme PT",
+    "cap": null,
+    "comune": "047011",
+    "frazione": null,
+    "lat": 43.89834,
+    "lon": 10.78144,
+    "coordinateApprossimate": true,
+    "descrizione": "Presentazione del romanzo di Paolo Ricci e Cinzia Silvestri, che racconta il mistero legato all'Hotel Oregon e le vite dei suoi personaggi. La presentazione sarà condotta insieme al giornalista Mauro Lubrani. L'ingresso è libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Angeli",
+    "fonti": [
+      {
+        "nome": "Comune di Montecatini-Terme",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.montecatini-terme.pt.it/it/eventi/presentazione-del-romanzo-il-pianoforte-dell-oregon",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-nostra-bandiera-il-valore-di-un-simbolo-montecatini-terme",
+    "titolo": "La nostra Bandiera, il valore di un simbolo",
+    "categoria": "conferenza",
+    "inizio": "2027-01-07T10:00",
+    "fine": "2027-01-07T12:00",
+    "luogo": "Sala Consiliare del Palazzo Municipale",
+    "indirizzo": "Viale Verdi, 46, 51016 Montecatini Terme PT",
+    "cap": null,
+    "comune": "047011",
+    "frazione": null,
+    "lat": 43.89834,
+    "lon": 10.78144,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento in occasione del 230° anniversario della nascita della bandiera italiana. Promuove valori di appartenenza e impegno civico con la partecipazione delle istituzioni, scuole e associazioni. L'accesso è aperto a tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Rotary Club Pistoia-Montecatini Terme \"Marino Marini\"",
+    "fonti": [
+      {
+        "nome": "Comune di Montecatini-Terme",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.montecatini-terme.pt.it/it/eventi/la-nostra-bandiera-il-valore-di-un-simbolo",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-a-rivalta-rivalta-di-torino",
+    "titolo": "La Befana a Rivalta",
+    "categoria": "bambini",
+    "inizio": "2027-01-05T15:30",
+    "fine": "2027-01-05T18:30",
+    "luogo": "Castello",
+    "indirizzo": "Rivalta di Torino",
+    "cap": null,
+    "comune": "001214",
+    "frazione": null,
+    "lat": 45.02245,
+    "lon": 7.52037,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo a tema con una discesa acrobatica dalle mura del Castello. Il programma include momenti di divertimento e la distribuzione di merenda a tutti i presenti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Rivalta di Torino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.rivalta.to.it/vivere-comune/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "arriva-la-befana-ed-2027-san-benedetto-po",
+    "titolo": "Arriva la Befana - ed. 2027",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T17:30",
+    "fine": "2027-01-06T20:00",
+    "luogo": "Area Feste di Mirasole",
+    "indirizzo": "Frazione Mirasole",
+    "cap": null,
+    "comune": "020055",
+    "frazione": null,
+    "lat": 45.0344,
+    "lon": 10.93,
+    "coordinateApprossimate": true,
+    "descrizione": "Falò tradizionale dell'Epifania a cura del Comitato di Mirasole, con il patrocinio del Comune. L'evento include un punto ristoro con cotechino, chisulin, ceci, vin brulè e tè caldo. Aperto a tutti i cittadini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comitato di Mirasole",
+    "fonti": [
+      {
+        "nome": "Comune di San Benedetto Po",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.san-benedetto-po.mn.it/it/eventi/arriva-la-befana-ed-2027",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "chiamati-due-volte-la-testimonianza-dei-martiri-d-algeria-san-benedetto-po",
+    "titolo": "Chiamati due volte: la testimonianza dei martiri d'Algeria",
+    "categoria": "mostra",
+    "inizio": "2027-02-06T09:30",
+    "fine": "2027-02-07T17:30",
+    "luogo": "Museo Civico Polironiano",
+    "indirizzo": "P.za Teofilo Folengo, 22",
+    "cap": null,
+    "comune": "020055",
+    "frazione": null,
+    "lat": 45.0344,
+    "lon": 10.93,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata ai martiri d'Algeria, allestita a San Benedetto Po presso il Museo Civico Polironiano. L'evento include un incontro conclusivo con dialogo tra l'imam Kamel Layachi e il vescovo Marco Busca, seguito da un buffet multietnico. A cura di diversi curatori e promossa da Fondazione Oasis.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Oasis, Libreria Editrice Vaticana",
+    "fonti": [
+      {
+        "nome": "Comune di San Benedetto Po",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.san-benedetto-po.mn.it/it/eventi/chiamati-due-volte-la-testimonianza-dei-martiri-d-algeria",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-teatrale-con-i-commedianti-settala",
+    "titolo": "Spettacolo teatrale con “I Commedianti”",
+    "categoria": "teatro",
+    "inizio": "2027-02-06T20:30",
+    "fine": null,
+    "luogo": "Auditorium di via Verdi",
+    "indirizzo": "Settala",
+    "cap": null,
+    "comune": "015210",
+    "frazione": null,
+    "lat": 45.4541,
+    "lon": 9.38921,
+    "coordinateApprossimate": true,
+    "descrizione": "La Compagnia teatrale I Commedianti, in collaborazione con il Comune di Settala, presenta la commedia 'La Fortuna con l'Effe maiuscola' di E. De Filippo e A. Curcio. Lo spettacolo si terrà sabato 6 febbraio alle ore 20:30. La prevendita dei biglietti è aperta dal 4 febbraio.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 8
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia teatrale I Commedianti",
+    "fonti": [
+      {
+        "nome": "Comune di Settala",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.settala.mi.it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
