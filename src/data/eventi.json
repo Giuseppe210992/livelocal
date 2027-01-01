@@ -1194763,5 +1194763,434 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-fauna-alpina-negli-scatti-di-ivan-sartore-aosta",
+    "titolo": "La fauna alpina negli scatti di Ivan Sartore",
+    "categoria": "mostra",
+    "inizio": "2026-12-28",
+    "fine": "2027-01-03",
+    "luogo": "Galleria d’arte San Grato",
+    "indirizzo": "Aosta",
+    "cap": null,
+    "comune": "007003",
+    "frazione": null,
+    "lat": 45.74949,
+    "lon": 7.30128,
+    "coordinateApprossimate": true,
+    "descrizione": "La Galleria d’arte San Grato ospita una mostra fotografica di Ivan Sartore, naturalista valdostano scomparso nel 2023. Le immagini ritraggono la fauna alpina e il ricavato delle offerte sarà destinato alla lotta al neuroblastoma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "aostasera.it",
+        "tipo": "stampa",
+        "url": "https://aostasera.it/cosa-fare-ad-aosta",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giornata-aperta-monza",
+    "titolo": "Giornata aperta",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-01",
+    "fine": "2027-01-30",
+    "luogo": "Musei civici Casa degli Umiliati",
+    "indirizzo": "Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Eventi e appuntamenti durante le feste e il mese di gennaio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-monza",
+    "titolo": "Mostra",
+    "categoria": "mostra",
+    "inizio": "2026-12-09",
+    "fine": "2027-01-15",
+    "luogo": "Collegio Guastalla",
+    "indirizzo": "Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra del presepe del XVIII secolo del Collegio Guastalla, che celebra la nascita di Gesù attraverso arte e cultura.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festival-monza",
+    "titolo": "Festival",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-11-23",
+    "fine": "2027-01-06",
+    "luogo": "Centro della Solidarietà",
+    "indirizzo": "Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Festival che include varie iniziative culturali e di solidarietà durante il periodo natalizio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-teatrale-monza",
+    "titolo": "Spettacolo teatrale",
+    "categoria": "teatro",
+    "inizio": "2026-10-23",
+    "fine": "2027-04-11",
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "Monza",
+    "cap": null,
+    "comune": "108033",
+    "frazione": null,
+    "lat": 45.58542,
+    "lon": 9.27581,
+    "coordinateApprossimate": true,
+    "descrizione": "Stagione teatrale con spettacoli in abbonamento. Teatro Manzoni, Monza: dal 23 ottobre 2026 al 11 aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Monza",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.monza.it/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "roma-gospel-festival-2026-roma-01-01",
+    "titolo": "Roma Gospel Festival 2026",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T18:00",
+    "fine": null,
+    "luogo": "Sala Sinopoli",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Vincent Tharpe & Kenosis esprimono la forza del gospel soul americano attraverso toni robusti, ritmi trascinanti e un suono capace di rinnovare la tradizione. Il progetto nasce dall’intuizione di Vincent Tharpe, tra gli artisti più promettenti della scena gospel statunitense.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "nicola-piovani-viaggi-di-ulisse-roma",
+    "titolo": "Nicola Piovani - Viaggi di Ulisse",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T18:00",
+    "fine": null,
+    "luogo": "Sala Sinopoli",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Natale Auditorium 2026/2027 presenta \"Viaggi di Ulisse\" di Nicola Piovani, un concerto di musica contemporanea che si svolge nella Sala Sinopoli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi-archivio",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "luca-barbarossa-pepita-live-club-roma-04-01",
+    "titolo": "Luca Barbarossa - Pepita Live Club",
+    "categoria": "teatro",
+    "inizio": "2027-01-04T20:00",
+    "fine": null,
+    "luogo": "Teatro Studio Borgna",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Luca Barbarossa presenta \"Pepita Live Club\", un concerto basato sul suo nuovo album \"Pepita e la rivoluzione\", con undici tracce registrate completamente in analogico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi-archivio",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "parata-di-pifferi-e-zampogne-roma",
+    "titolo": "Parata di pifferi e zampogne",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T17:00",
+    "fine": null,
+    "luogo": "Cavea",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Natale sotto l’Albero – Eventi gratuiti in cavea presenta una parata di pifferi e zampogne, un evento tradizionale che si svolge nella Cavea.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi-archivio",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tombola-roma-05-01",
+    "titolo": "Tombolà",
+    "categoria": "teatro",
+    "inizio": "2027-01-05T20:00",
+    "fine": null,
+    "luogo": "Sala Petrassi",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "OPS! Rassegna di Circo contemporaneo 2026/2027 presenta \"Tombolà\", un evento di circo contemporaneo che si svolge nella Sala Petrassi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi-archivio",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-chiarastella-2027-roma",
+    "titolo": "La ChiaraStella 2027",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T18:00",
+    "fine": null,
+    "luogo": "Sala Sinopoli",
+    "indirizzo": "Viale Pietro de Coubertin, 30",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Natale Auditorium 2026/2027 presenta La ChiaraStella 2027, un evento di musica tradizionale che si svolge nella Sala Sinopoli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Auditorium Parco della Musica",
+        "tipo": "ufficiale",
+        "url": "https://www.auditorium.com/it/eventi-archivio",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "t-immagini-stagione-teatrale-2026-2027-sic-transit-gloria-mundi-la-pap-calenzano",
+    "titolo": "T'IMMAGINI - Stagione teatrale 2026/2027: SIC TRANSIT GLORIA MUNDI - La Papessa",
+    "categoria": "teatro",
+    "inizio": "2027-04-03T21:15",
+    "fine": "2027-04-03T23:00",
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "Via Pietro Mascagni, 18, 50041 Calenzano FI, Italia",
+    "cap": null,
+    "comune": "048005",
+    "frazione": null,
+    "lat": 43.90118,
+    "lon": 11.19418,
+    "coordinateApprossimate": true,
+    "descrizione": "Monologo teatrale che affronta il tema del maschilismo nella Chiesa cattolica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Calenzano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calenzano.fi.it/it/eventi/t-immagini-stagione-teatrale-2026-2027-727211",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "t-immagini-stagione-teatrale-2026-2027-modigliani-calenzano",
+    "titolo": "T'IMMAGINI - Stagione teatrale 2026/2027: MODIGLIANI",
+    "categoria": "teatro",
+    "inizio": "2027-04-17T21:15",
+    "fine": "2027-04-17T23:00",
+    "luogo": "Teatro Manzoni",
+    "indirizzo": "Via Pietro Mascagni, 18, 50041 Calenzano FI, Italia",
+    "cap": null,
+    "comune": "048005",
+    "frazione": null,
+    "lat": 43.90118,
+    "lon": 11.19418,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale sulla vita e le passioni di Amedeo Modigliani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Calenzano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.calenzano.fi.it/it/eventi/t-immagini-stagione-teatrale-2026-2027-727212",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]

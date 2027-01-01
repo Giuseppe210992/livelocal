@@ -11,10 +11,10 @@
   },
   "https://www.comune.piacenza.it/it/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 10,
-   "esito": "ok: 11 proposti, 10 superano il controllo",
+   "eventi": 2,
+   "esito": "ok: 3 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "b87f0120753490fb",
+   "hash": "ca60775a7e502cbe",
    "letta": "2027-01-01"
   },
   "https://visitpiacenza.it/events/natale-a-piacenza/": {
@@ -34,7 +34,7 @@
   "https://www.culturabologna.it/agenda": {
    "ultima": "2027-01-01",
    "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "88634be183545371",
    "letta": "2027-01-01"
@@ -42,18 +42,18 @@
   "https://www.comune.pianodisorrento.na.it/": {
    "ultima": "2027-01-01",
    "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "1a9e9522e3d112c3",
    "letta": "2027-01-01"
   },
   "https://teatrostabile.umbria.it/calendario": {
    "ultima": "2027-01-01",
-   "eventi": 14,
-   "esito": "invariata",
+   "eventi": 13,
+   "esito": "ok: 17 proposti, 13 superano il controllo",
    "falliti": 0,
-   "hash": "d242180602af7de3",
-   "letta": "2026-12-31"
+   "hash": "5e0a3b44d39286ca",
+   "letta": "2027-01-01"
   },
   "https://cultura.gov.it/evento": {
    "ultima": "2026-12-22",
@@ -103,10 +103,10 @@
   },
   "https://www.comune.monza.it/it/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 9,
-   "esito": "ok: 14 proposti, 9 superano il controllo",
+   "eventi": 4,
+   "esito": "ok: 24 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "6778cb07886f52bb",
+   "hash": "3de06facadefcbb2",
    "letta": "2027-01-01"
   },
   "https://www.teatrodiroma.net/spettacoli": {
@@ -118,7 +118,7 @@
   "https://teatripiacenza.it/calendario/": {
    "ultima": "2027-01-01",
    "eventi": 10,
-   "esito": "ok: 12 proposti, 10 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "5e79925b5fea15e9",
    "letta": "2027-01-01"
@@ -153,10 +153,10 @@
   },
   "https://www.cuneocultura.it/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "eventi": 3,
+   "esito": "ok: 15 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "6376f576d389a6e4",
+   "hash": "369aeadcd3b82b57",
    "letta": "2027-01-01"
   },
   "https://www.in-lombardia.it/evento": {
@@ -167,10 +167,10 @@
   },
   "https://www.comune.montecchio-maggiore.vi.it/it/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 2,
-   "esito": "ok: 6 proposti, 2 superano il controllo",
+   "eventi": 3,
+   "esito": "ok: 12 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "4469efffdd79ae8d",
+   "hash": "8991425b6fdd1ab5",
    "letta": "2027-01-01"
   },
   "https://www.fierasanmartinochieri.it/programma": {
@@ -184,15 +184,15 @@
   "https://romajazzfestival.it/programma": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "c583bc8028aae43d",
-   "letta": "2026-12-30"
+   "hash": "e089d6fd9e76344b",
+   "letta": "2027-01-01"
   },
   "https://www.comune.noviligure.al.it/it/eventi": {
    "ultima": "2027-01-01",
    "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "2caa863b807beb2d",
    "letta": "2027-01-01"
@@ -205,16 +205,16 @@
   },
   "https://teatromanzoniroma.it/programma": {
    "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "invariata",
+   "eventi": 8,
+   "esito": "ok: 8 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "2c8b803714b7068c",
-   "letta": "2026-12-30"
+   "hash": "6c678c883554e70d",
+   "letta": "2027-01-01"
   },
   "https://www.teatropetrolini.it/spettacoli": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "ok: 17 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "9223736ebbc08139",
    "letta": "2027-01-01"
@@ -222,7 +222,7 @@
   "https://www.fondazionepetruzzelli.it/category/eventi": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "ok: 5 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "3238b0548b2969ab",
    "letta": "2027-01-01"
@@ -230,7 +230,7 @@
   "https://www.comune.giussano.mb.it/it/eventi": {
    "ultima": "2027-01-01",
    "eventi": 8,
-   "esito": "ok: 12 proposti, 8 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "25ae62da0743608e",
    "letta": "2027-01-01"
@@ -238,10 +238,10 @@
   "https://romaeuropa.net/programma": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 15 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "8bd6e8226070e7b8",
-   "letta": "2026-12-29"
+   "hash": "a1f5bb667b9e33ad",
+   "letta": "2027-01-01"
   },
   "https://comune.arcore.mb.it/vivere-il-comune/evento": {
    "ultima": "2026-12-22",
@@ -252,18 +252,18 @@
   "https://www.teatrolafenice.it/en/whats-on": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "a9f727dd9009c726",
-   "letta": "2026-12-29"
+   "hash": "c0f9f78efca7935c",
+   "letta": "2027-01-01"
   },
   "https://comune.gorgonzola.mi.it/vivere-il-comune/evento": {
    "ultima": "2027-01-01",
-   "eventi": 1,
-   "esito": "invariata",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "1e17cb95650ac21e",
-   "letta": "2026-12-31"
+   "hash": "5225b51060defc40",
+   "letta": "2027-01-01"
   },
   "https://comune.limbiate.mb.it/vivere-il-comune/evento": {
    "ultima": "2026-12-22",
@@ -273,24 +273,24 @@
   },
   "https://www.auditorium.com/it/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "eventi": 13,
+   "esito": "ok: 13 proposti, 13 superano il controllo",
    "falliti": 0,
-   "hash": "531cf292cbffe1ad",
+   "hash": "f6dbcf8d2a700c60",
    "letta": "2027-01-01"
   },
   "https://www.comune.chiavari.ge.it/it/events": {
    "ultima": "2027-01-01",
-   "eventi": 1,
-   "esito": "invariata",
+   "eventi": 0,
+   "esito": "ok: 17 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "dc445bdcc34c10c5",
-   "letta": "2026-12-31"
+   "hash": "3a1b6a2eba356a7d",
+   "letta": "2027-01-01"
   },
   "https://novara.circololettori.it/eventi": {
    "ultima": "2027-01-01",
    "eventi": 12,
-   "esito": "ok: 12 proposti, 12 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "e9334cf02f32ca17",
    "letta": "2027-01-01"
@@ -306,7 +306,7 @@
   "https://www.comune.martinengo.bg.it/it/eventi": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "b401550c322feefb",
    "letta": "2027-01-01"
@@ -320,10 +320,10 @@
   "https://comune.cesate.mi.it/vivere-il-comune/evento": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "9f0aee77be03dd4b",
-   "letta": "2026-12-31"
+   "hash": "b0431b8eb963d987",
+   "letta": "2027-01-01"
   },
   "https://www.auditoriumalbignasego.it/eventi": {
    "ultima": "2027-01-01",
@@ -336,7 +336,7 @@
   "https://www.liricocagliari.it/evento": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "0eec23fcb29abdc7",
    "letta": "2027-01-01"
@@ -372,7 +372,7 @@
   "https://www.comune.castenaso.bo.it/it-it/vivere-il-comune/eventi": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "ok: 4 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "182560d00e667f5c",
    "letta": "2027-01-01"
@@ -385,10 +385,10 @@
   },
   "https://www.comune.ancona.it/it/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 8,
-   "esito": "ok: 10 proposti, 8 superano il controllo",
+   "eventi": 5,
+   "esito": "ok: 8 proposti, 5 superano il controllo",
    "falliti": 0,
-   "hash": "52c6b8b367af100f",
+   "hash": "a556469d02ad979c",
    "letta": "2027-01-01"
   },
   "https://eventi.sondrioevalmalenco.it/evento": {
@@ -406,9 +406,9 @@
   "https://www.comune.cento.fe.it/it/eventi": {
    "ultima": "2027-01-01",
    "eventi": 8,
-   "esito": "ok: 9 proposti, 8 superano il controllo",
+   "esito": "ok: 8 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "d5c03bd124a97457",
+   "hash": "d9b11a3a468a17b6",
    "letta": "2027-01-01"
   },
   "https://www.prolococolleferro.it/eventi": {
@@ -421,11 +421,11 @@
   },
   "https://www.teatrosociale.it/spettacoli": {
    "ultima": "2027-01-01",
-   "eventi": 1,
-   "esito": "invariata",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "add61a9f9dd91c7e",
-   "letta": "2026-12-30"
+   "hash": "98f5e4c98a71470a",
+   "letta": "2027-01-01"
   },
   "https://turismo.comune.terni.it/eventi": {
    "ultima": "2027-01-01",
@@ -437,10 +437,10 @@
   },
   "https://www.comune.melzo.mi.it/it/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "eventi": 11,
+   "esito": "ok: 12 proposti, 11 superano il controllo",
    "falliti": 0,
-   "hash": "722de8b48cf92b29",
+   "hash": "805c818c7ce70173",
    "letta": "2027-01-01"
   },
   "https://www.turismofvg.it/it/mare/eventi": {
@@ -451,11 +451,11 @@
   },
   "https://www.goldoniteatro.it/spettacoli": {
    "ultima": "2027-01-01",
-   "eventi": 4,
-   "esito": "invariata",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "0b840534594b91ad",
-   "letta": "2026-12-31"
+   "hash": "16c0aef819ca3834",
+   "letta": "2027-01-01"
   },
   "https://visitcittasantangelo.it/evento": {
    "ultima": "2027-01-01",
@@ -473,18 +473,18 @@
   },
   "https://www.bruneck.com/it/scoprire/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 4,
-   "esito": "ok: 5 proposti, 4 superano il controllo",
+   "eventi": 1,
+   "esito": "ok: 5 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "5b9687f1e72461d9",
+   "hash": "72253e7a52b248d1",
    "letta": "2027-01-01"
   },
   "https://www.visitpistoia.eu/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
+   "eventi": 6,
+   "esito": "ok: 9 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "611d9f4386f6c86d",
+   "hash": "28c7a163893df0f1",
    "letta": "2027-01-01"
   },
   "https://www.comune.badiapolesine.ro.it/eventi": {
@@ -496,7 +496,7 @@
   "https://www.comune.albino.bg.it/it/eventi": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "d49f86b6ca413479",
    "letta": "2027-01-01"
@@ -504,10 +504,10 @@
   "https://www.comune.asola.mn.it/vivere-il-comune/eventi": {
    "ultima": "2027-01-01",
    "eventi": 2,
-   "esito": "invariata",
+   "esito": "ok: 3 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "5a964b6834d56347",
-   "letta": "2026-12-31"
+   "hash": "9b47aef7deb14639",
+   "letta": "2027-01-01"
   },
   "https://www.comune.cosenza.it/it/eventi": {
    "ultima": "2026-12-22",
@@ -518,7 +518,7 @@
   "https://www.comune.erba.co.it/it/eventi": {
    "ultima": "2027-01-01",
    "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "b3955624d5d4d8ef",
    "letta": "2027-01-01"
@@ -526,17 +526,17 @@
   "https://www.comune.gerenzano.va.it/it/eventi": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "5d55fb6540718fe7",
    "letta": "2027-01-01"
   },
   "https://www.comune.calenzano.fi.it/it/events": {
    "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 13 proposti, 0 superano il controllo",
+   "eventi": 2,
+   "esito": "ok: 15 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "0633f195ea30e7f2",
+   "hash": "257e26a48b00ad8b",
    "letta": "2027-01-01"
   },
   "https://www.comune.morrovalle.mc.it/vivere-il-comune/eventi": {
@@ -550,7 +550,7 @@
   "https://www.comune.marsala.tp.it/it/events": {
    "ultima": "2027-01-01",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "ddcc9bb1c9362e55",
    "letta": "2027-01-01"
@@ -558,23 +558,23 @@
   "https://www.comune.pesaro.pu.it/novita-in-comune/eventi": {
    "ultima": "2027-01-01",
    "eventi": 9,
-   "esito": "ok: 17 proposti, 9 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "80564bfabdc39295",
    "letta": "2027-01-01"
   },
   "https://www.comune.cassanodadda.mi.it/it/eventi": {
    "ultima": "2027-01-01",
-   "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "eventi": 0,
+   "esito": "ok: 2 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "0eccb18b9c4d9811",
+   "hash": "3e164dec824a81e7",
    "letta": "2027-01-01"
   },
   "https://saisonculturellevda.it/spettacoli": {
    "ultima": "2027-01-01",
    "eventi": 2,
-   "esito": "ok: 4 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "fa714b012872be88",
    "letta": "2027-01-01"
@@ -2262,7 +2262,7 @@
    "letta": "2027-01-01"
   },
   "https://www.balcanicaucaso.org/categoria-pagina/eventi/": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 4,
    "esito": "invariata",
    "falliti": 0,
@@ -2270,12 +2270,12 @@
    "letta": "2026-12-30"
   },
   "https://www.2duerighe.com/eventi": {
-   "ultima": "2026-12-31",
-   "eventi": 0,
-   "esito": "invariata",
+   "ultima": "2027-01-01",
+   "eventi": 1,
+   "esito": "ok: 4 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "59c745ae407fd77e",
-   "letta": "2026-12-30"
+   "hash": "3acbd477c2af29ba",
+   "letta": "2027-01-01"
   },
   "https://www.quotidiano.net/eventi": {
    "ultima": "2027-01-01",
@@ -2298,12 +2298,12 @@
    "falliti": 3
   },
   "https://aostasera.it/cosa-fare-ad-aosta/": {
-   "ultima": "2026-12-31",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "ultima": "2027-01-01",
+   "eventi": 3,
+   "esito": "ok: 5 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "f2814b06c108a17d",
-   "letta": "2026-12-31"
+   "hash": "63396e5883a393a2",
+   "letta": "2027-01-01"
   },
   "https://reggiadicaserta.cultura.gov.it/iniziative/": {
    "ultima": "2027-01-01",
@@ -2728,12 +2728,12 @@
    "letta": "2027-01-01"
   },
   "https://gds.it/speciali/viaggi/2026/12/12/turismo-presentato-il-cartellone-degli-eventi-di-fine-anno-in-sardegna-a16e990e-7f16-406a-a31a-6e816900b3f8/": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "0f850607179b3afe",
-   "letta": "2026-12-31"
+   "hash": "5ab43034205afbae",
+   "letta": "2027-01-01"
   },
   "https://banglita.news/it/articolo/876/agenda-araba-di-dicembre-marcel-khalife-a-milano-nidhal-chamekh-al-mudec-e-la-festa-della-lingua-araba": {
    "ultima": "2027-01-01",
@@ -2750,7 +2750,7 @@
    "letta": "2027-01-01"
   },
   "https://streamingworldtv.it/category/_newspack_events/": {
-   "ultima": "2026-12-31",
+   "ultima": "2027-01-01",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
