@@ -9580,5 +9580,34 @@
     "stato": "pubblicato",
     "inserito": "2026-12-31",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fuori-programma-il-musical-gorgonzola",
+    "titolo": "Fuori programma: il musical",
+    "tema": "musica",
+    "inizio": "2026-12-28",
+    "fine": "2027-01-10",
+    "luogo": "Casa delle Arti e della Musica",
+    "indirizzo": "Piazza Giovanni XXIII, 6/B",
+    "comune": "015108",
+    "descrizione": "Laboratorio gratuito sui temi del musical, parte della serie 'Fuori programma' de La Gente del Mago. Due appuntamenti a Gorgonzola, ingresso libero.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "La Gente del Mago",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Gorgonzola",
+        "tipo": "aggregatore",
+        "url": "https://www.facebook.com/lagentedelmago/posts/fuori-programma-il-musical-ecco-i-temi-dei-nostri-laboratori-due-appuntamenti-gr/1565163798994002",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
