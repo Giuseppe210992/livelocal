@@ -1165393,5 +1165393,933 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-secolo-del-barocco-visite-guidate-a-gennaio-cuneo-22-01",
+    "titolo": "\"Il Secolo Del Barocco\" Visite guidate a gennaio",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-22T15:30",
+    "fine": "2027-01-22T18:00",
+    "luogo": "Complesso Monumentale di San Francesco",
+    "indirizzo": "Via Santa Maria 10",
+    "cap": null,
+    "comune": "004078",
+    "frazione": null,
+    "lat": 44.41638,
+    "lon": 7.55293,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata esclusiva con i curatori Maurizia Ciccioni e Alessandro Cosma per scoprire le storie delle opere in mostra.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione CRC",
+    "fonti": [
+      {
+        "nome": "Comune di Cuneo",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cuneo.it/vivere-il-comune/eventi/il-secolo-del-barocco-visite-guidate-a-gennaio",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-archivio-storico-firenze-l-invenzione-della-periferia-visita-gu-firenze",
+    "titolo": "Mostra Archivio Storico “Firenze, l’invenzione della periferia” - Visita guidata",
+    "categoria": "mostra",
+    "inizio": "2027-01-16T15:30",
+    "fine": "2027-01-16T17:00",
+    "luogo": "Palazzo Bastogi",
+    "indirizzo": "Via dell'Oriuolo, 33",
+    "cap": null,
+    "comune": "048017",
+    "frazione": null,
+    "lat": 43.78013,
+    "lon": 11.24501,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita guidata alla mostra \"Firenze, l'invenzione della periferia\" all'Archivio Storico, che esplora il quartiere industriale di Rifredi e Novoli.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Firenze",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.firenze.it/istruzione/istruzione/istruzione/istruzione/istruzione/istruzione/istruzione/istruzione/vivere-il-comune/eventi/evento-culturale/mostra-archivio-storico-firenze-linvenzione-della-0",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "sfilata-degli-equipaggi-e-cerimonia-di-apertura-del-raduno-aerostatico-mondovi",
+    "titolo": "Sfilata degli equipaggi e cerimonia di apertura del Raduno Aerostatico",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-03T16:30",
+    "fine": "2027-01-03T17:30",
+    "luogo": "Centro storico di Mondovì Breo",
+    "indirizzo": "Piazza Maggiore",
+    "cap": null,
+    "comune": "004130",
+    "frazione": null,
+    "lat": 44.40881,
+    "lon": 7.8133,
+    "coordinateApprossimate": true,
+    "descrizione": "Sfilata di oltre 30 equipaggi mongolfiere attraverso Via Beccaria, Piazza Roma, Piazza Cesare Battisti, Piazza San Pietro, Via S. Agostino, Piazzetta Moizo e Via Piandellavalle. Arrivo in Piazza Maggiore per la cerimonia di apertura della 37ª edizione del Raduno Aerostatico Internazionale dell'Epifania.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mondovì",
+    "fonti": [
+      {
+        "nome": "Comune di Mondovì",
+        "tipo": "ufficiale",
+        "url": "https://comune.mondovi.cn.it/eventi/3708677/37-raduno-aerostatico-internazionale-epifania",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "raduno-aerostatico-decolli-voli-vincolati-e-nightglow-mondovi",
+    "titolo": "Raduno Aerostatico: decolli, voli vincolati e Nightglow",
+    "categoria": "sport",
+    "inizio": "2027-01-04T08:30",
+    "fine": null,
+    "luogo": "Corso Milano",
+    "indirizzo": "Corso Milano",
+    "cap": null,
+    "comune": "004130",
+    "frazione": null,
+    "lat": 44.40881,
+    "lon": 7.8133,
+    "coordinateApprossimate": true,
+    "descrizione": "Dei delle mongolfiere al mattino e al pomeriggio nell'area di Corso Milano, con oltre 30 mongolfiere in volo. Voli vincolati per bambini dalle 10 alle 12 e Nightglow serale alle 18:30. Sono previste mongolfiere dalle forme speciali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mondovì",
+    "fonti": [
+      {
+        "nome": "Comune di Mondovì",
+        "tipo": "ufficiale",
+        "url": "https://comune.mondovi.cn.it/eventi/3708677/37-raduno-aerostatico-internazionale-epifania",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "raduno-aerostatico-decolli-e-voli-vincolati-mondovi",
+    "titolo": "Raduno Aerostatico: decolli e voli vincolati",
+    "categoria": "sport",
+    "inizio": "2027-01-05T08:30",
+    "fine": null,
+    "luogo": "Corso Milano",
+    "indirizzo": "Corso Milano",
+    "cap": null,
+    "comune": "004130",
+    "frazione": null,
+    "lat": 44.40881,
+    "lon": 7.8133,
+    "coordinateApprossimate": true,
+    "descrizione": "Dei e voli vincolati per bambini al mattino e al pomeriggio nell'area di Corso Milano. Le mongolfiere giungono all'area di decollo tra le 8:30 e le 9:00 per il gonfiaggio e il volo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mondovì",
+    "fonti": [
+      {
+        "nome": "Comune di Mondovì",
+        "tipo": "ufficiale",
+        "url": "https://comune.mondovi.cn.it/eventi/3708677/37-raduno-aerostatico-internazionale-epifania",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "raduno-aerostatico-decolli-conclusivi-mondovi",
+    "titolo": "Raduno Aerostatico: decolli conclusivi",
+    "categoria": "sport",
+    "inizio": "2027-01-06T08:30",
+    "fine": null,
+    "luogo": "Corso Milano",
+    "indirizzo": "Corso Milano",
+    "cap": null,
+    "comune": "004130",
+    "frazione": null,
+    "lat": 44.40881,
+    "lon": 7.8133,
+    "coordinateApprossimate": true,
+    "descrizione": "Giornata conclusiva del Raduno con decolli delle mongolfiere al mattino nell'area di Corso Milano. Le mongolfiere giungono all'area di decollo tra le 8:30 e le 9:00 per il gonfiaggio e il volo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Mondovì",
+    "fonti": [
+      {
+        "nome": "Comune di Mondovì",
+        "tipo": "ufficiale",
+        "url": "https://comune.mondovi.cn.it/eventi/3708677/37-raduno-aerostatico-internazionale-epifania",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "storie-per-piccolissime-orecchie-2026-2027-paderno-dugnano-10-04",
+    "titolo": "Storie per piccolissime orecchie 2026-2027",
+    "categoria": "bambini",
+    "inizio": "2027-04-10T10:00",
+    "fine": "2027-04-10T11:00",
+    "luogo": "Tilane",
+    "indirizzo": "Piazza della Divina Commedia 3/5",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontri di lettura ad alta voce per bambini tra 1 e 2 anni, per proporre il piacere dell’ascolto e scoprire insieme il mondo delle storie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Tilane",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Storie-per-piccolissime-orecchie-2026-2027-00006",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "storie-per-piccole-orecchie-2026-2027-paderno-dugnano-16-04",
+    "titolo": "Storie per piccole orecchie 2026-2027",
+    "categoria": "bambini",
+    "inizio": "2027-04-16T17:30",
+    "fine": "2027-04-16T18:30",
+    "luogo": "Tilane",
+    "indirizzo": "Piazza della Divina Commedia 3/5",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontri di lettura ad alta voce per bambini tra 3 e 5 anni, per proporre il piacere dell’ascolto e scoprire insieme il mondo delle storie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Tilane",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Storie-per-piccole-orecchie-2026-2027-00007",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-concerti-in-clinica-san-carlo-paderno-dugnano-18-04",
+    "titolo": "I Concerti in Clinica San Carlo",
+    "categoria": "concerto",
+    "inizio": "2027-04-18T17:30",
+    "fine": "2027-04-18T19:30",
+    "luogo": "Clinica Polispecialistica San Carlo",
+    "indirizzo": "Via Ospedale 21",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Rassegna pianistica dedicata alla grande musica classica, con interpreti e programmi che valorizzano le opere dei più celebri compositori.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Emilio Bernardelli",
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/I-Concerti-in-Clinica-San-Carlo-00005",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-stagione-teatrale-2026-2027-paderno-dugnano-19-04",
+    "titolo": "La stagione teatrale 2026/2027",
+    "categoria": "teatro",
+    "inizio": "2027-04-19T20:45",
+    "fine": "2027-04-19T22:45",
+    "luogo": "Cineteca Milano Metropolis",
+    "indirizzo": "via Oslavia, 8 Paderno Dugnano",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale 'Nome di battaglia Lia' di Renato Sarti, con Marta M. Marangoni, Rossana Mola, Renato Sarti e Carlo Boccadoro, produzione Teatro della Cooperativa.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 13
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/La-stagione-teatrale-2026-2027-00007",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "intervallo-2027-la-musica-romantica-paderno-dugnano-20-04",
+    "titolo": "Intervallo 2027 // La musica romantica",
+    "categoria": "concerto",
+    "inizio": "2027-04-20T20:30",
+    "fine": "2027-04-20T22:30",
+    "luogo": "Tilane",
+    "indirizzo": "Piazza della Divina Commedia 3/5",
+    "cap": null,
+    "comune": "015166",
+    "frazione": null,
+    "lat": 45.57202,
+    "lon": 9.16644,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica romantica con capolavori di Brahms, Mendelssohn, Beethoven, Schubert, Brahms, Wagner e Strauss, diretto da Francesco Metrangolo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Paderno Dugnano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.paderno-dugnano.mi.it/vivere-il-comune/eventi/dettaglio-evento/Intervallo-2027----La-musica-romantica-00004",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "salavatore-basile-presenta-il-camaleonte-alla-libreria-novarcadia-di-r-roma",
+    "titolo": "Salavatore Basile presenta \"Il camaleonte\" alla Libreria Novarcadia di Roma",
+    "categoria": "conferenza",
+    "inizio": "2027-01-15T18:00",
+    "fine": null,
+    "luogo": "Libreria Novarcadia",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Salavatore Basile presenterà il suo libro \"Il camaleonte\" alla Libreria Novarcadia di Roma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Feltrinelli Editore",
+    "fonti": [
+      {
+        "nome": "Feltrinelli Editore",
+        "tipo": "organizzatore",
+        "url": "https://www.feltrinellieditore.it/appuntamenti/2026/10/01/salavatore-basile-presenta-il-camaleonte-alla-libreria-novarcadia-di-roma",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "apertura-gratuita-del-museo-della-collegiata-di-santa-maria-assunta-figline-e-incisa-valdarno",
+    "titolo": "Apertura gratuita del museo della Collegiata di Santa Maria Assunta",
+    "categoria": "mostra",
+    "inizio": "2027-01-02T10:00",
+    "fine": "2027-01-02T12:30",
+    "luogo": "Collegiata di Santa Maria",
+    "indirizzo": "Piazza Marsilio Ficino",
+    "cap": null,
+    "comune": "048052",
+    "frazione": null,
+    "lat": 43.62427,
+    "lon": 11.43479,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Museo d'arte Sacra della Collegiata di Santa Maria Assunta è aperto al pubblico in orario 10-12:30 e 15-17:30. Il museo custodisce un patrimonio artistico di grande pregio.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Collegiata Santa Maria Assunta",
+    "fonti": [
+      {
+        "nome": "Comune di Figline e Incisa Valdarno",
+        "tipo": "ufficiale",
+        "url": "https://www.comunefiv.it/vivere-il-comune/eventi/apertura-gratuita-del-museo-della-collegiata-di-santa-maria-assunta-2",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "recitar-doppiando-figline-e-incisa-valdarno",
+    "titolo": "Recitar doppiando",
+    "categoria": "teatro",
+    "inizio": "2027-01-02T17:00",
+    "fine": null,
+    "luogo": "Teatro Comunale Garibaldi",
+    "indirizzo": "Piazza Serristori, 11, 50063 Figline Valdarno FI",
+    "cap": null,
+    "comune": "048052",
+    "frazione": null,
+    "lat": 43.62427,
+    "lon": 11.43479,
+    "coordinateApprossimate": true,
+    "descrizione": "Saggio di fine seminario di recitazione e doppiaggio diretto e condotto da Corrado Tedeschi ed Eleonora Spinelli. Evento al Ridotto del Teatro comunale Garibaldi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Culturale Aldo Parmigiani",
+    "fonti": [
+      {
+        "nome": "Comune di Figline e Incisa Valdarno",
+        "tipo": "ufficiale",
+        "url": "https://www.comunefiv.it/vivere-il-comune/eventi/recitar-doppiando",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lumina-emozioni-omaggio-a-lucio-battisti-latina",
+    "titolo": "Lumina – Emozioni Omaggio a Lucio Battisti",
+    "categoria": "concerto",
+    "inizio": "2027-02-14T21:00",
+    "fine": null,
+    "luogo": "Teatro Danunzio",
+    "indirizzo": "Viale Umberto I, 41/43",
+    "cap": null,
+    "comune": "059011",
+    "frazione": null,
+    "lat": 41.46631,
+    "lon": 12.87793,
+    "coordinateApprossimate": true,
+    "descrizione": "Omaggio musicale a Lucio Battisti, proposto nella sezione Incontri Speciali della stagione teatrale di Latina.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 31
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Teatro Gabriele D'Annunzio",
+        "tipo": "ufficiale",
+        "url": "https://www.teatrodannunziolatina.it/programmazione",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "trame-di-carta-giochi-di-luce-gorizia",
+    "titolo": "Trame di carta, giochi di luce",
+    "categoria": "bambini",
+    "inizio": "2027-01-04T15:00",
+    "fine": null,
+    "luogo": "Borgo Castello 13",
+    "indirizzo": "Borgo Castello 13",
+    "cap": null,
+    "comune": "031007",
+    "frazione": null,
+    "lat": 45.94416,
+    "lon": 13.59889,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per bambini dagli 8 anni in su, dove le pagine di vecchi libri diventano tessere di un mosaico per un vasetto portacandela.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Musei Provinciali di Gorizia",
+    "fonti": [
+      {
+        "nome": "Scopri Gorizia",
+        "tipo": "ufficiale",
+        "url": "https://www.scopri.gorizia.it/eventi/laboratori-creativi-tra-moda-arte-e-riciclo",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-in-vallagarina-rovereto-31-12",
+    "titolo": "Capodanno in Vallagarina",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-31T10:00",
+    "fine": "2027-01-01T02:00",
+    "luogo": "Urban City",
+    "indirizzo": "Rovereto",
+    "cap": null,
+    "comune": "022161",
+    "frazione": null,
+    "lat": 45.86489,
+    "lon": 11.04545,
+    "coordinateApprossimate": true,
+    "descrizione": "La pista di pattinaggio prolunga la sua apertura per salutare l'anno nuovo con un paio di pattini ai piedi!",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/capodanno-vallagarina",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "capodanno-dei-bambini-magico-camillo-rovereto",
+    "titolo": "Capodanno dei bambini: Magico Camillo",
+    "categoria": "bambini",
+    "inizio": "2027-01-01T18:00",
+    "fine": "2027-01-01T19:30",
+    "luogo": "Piazza Malfatti",
+    "indirizzo": "Rovereto",
+    "cap": null,
+    "comune": "022161",
+    "frazione": null,
+    "lat": 45.86489,
+    "lon": 11.04545,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di magia e merenda dolce per bambini e bambine. Piazza Malfatti, Rovereto: 1 gennaio 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/capodanno-vallagarina",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "trail-della-lepre-bianca-vallarsa",
+    "titolo": "Trail della Lepre Bianca",
+    "categoria": "sport",
+    "inizio": "2027-01-06T10:00",
+    "fine": "2027-01-06T14:00",
+    "luogo": "Ristoro Magna e Bevi, Pian delle Fugazze",
+    "indirizzo": "Vallarsa",
+    "cap": null,
+    "comune": "022210",
+    "frazione": null,
+    "lat": 45.78259,
+    "lon": 11.11921,
+    "coordinateApprossimate": true,
+    "descrizione": "Una corsa tra le più caratteristiche e suggestive per il paesaggio in ambiente solitamente innevato alle pendici delle Piccole Dolomiti.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/trail-della-lepre-bianca",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-la-befana-in-vallagarina-rovereto",
+    "titolo": "Aspettando la Befana in Vallagarina",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-03T15:00",
+    "fine": "2027-01-03T16:30",
+    "luogo": "Casa di Babbo Natale, Mercatini di Natale",
+    "indirizzo": "Rovereto",
+    "cap": null,
+    "comune": "022161",
+    "frazione": null,
+    "lat": 45.86489,
+    "lon": 11.04545,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratorio per creare e decorare una calza in legno personalizzata.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/aspettando-la-befana",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-la-befana-in-vallagarina-nogaredo",
+    "titolo": "Aspettando la Befana in Vallagarina",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T18:00",
+    "fine": "2027-01-05T19:30",
+    "luogo": "Parco del Teatro di Noarna",
+    "indirizzo": "Nogaredo",
+    "cap": null,
+    "comune": "022127",
+    "frazione": null,
+    "lat": 45.90753,
+    "lon": 11.01747,
+    "coordinateApprossimate": true,
+    "descrizione": "La Befana incontra grandi e piccini sul piazzale tra la Chiesa e la Scuola Primaria per la consegna delle calze.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/aspettando-la-befana",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-la-befana-in-vallagarina-besenello",
+    "titolo": "Aspettando la Befana in Vallagarina",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T14:30",
+    "fine": "2027-01-06T16:00",
+    "luogo": "Piazzale della Chiesa di Besenello",
+    "indirizzo": "Besenello",
+    "cap": null,
+    "comune": "022013",
+    "frazione": null,
+    "lat": 45.9547,
+    "lon": 11.1398,
+    "coordinateApprossimate": true,
+    "descrizione": "Piazzale della Chiesa di Besenello, Besenello, 06/01. La Befana incontra grandi e piccini sul piazzale tra la Chiesa e la Scuola Primaria per la consegna delle calze.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Rovereto e Vallagarina",
+        "tipo": "ufficiale",
+        "url": "https://www.visitrovereto.it/vivi/eventi/aspettando-la-befana",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festival-dell-oriente-brescia",
+    "titolo": "Festival dell’Oriente",
+    "categoria": "concerto",
+    "inizio": "2027-02-13T10:00",
+    "fine": "2027-02-14T20:00",
+    "luogo": "Brixia Forum",
+    "indirizzo": "Via Caprera, 5, Brescia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento dedicato al mondo orientale, alle sue tradizioni e alla sua cultura. Spettacoli, dimostrazioni, workshop, momenti folkloristici e bazar tradizionali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitbrescia.it/eventi/festival-oriente-brescia",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visite-alla-limonaia-del-castel-limone-sul-garda",
+    "titolo": "Visite alla Limonaia del Castel",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-06",
+    "luogo": "Limonaia del Castèl",
+    "indirizzo": "Via Orti,9, Limone sul Garda",
+    "cap": null,
+    "comune": "017089",
+    "frazione": null,
+    "lat": 45.82031,
+    "lon": 10.79439,
+    "coordinateApprossimate": true,
+    "descrizione": "Immersione nel fascino delle antiche limonaie del Lago di Garda, scoperta dei metodi di coltivazione d’un tempo, circondati dal profumo degli agrumi.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 2
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitbrescia.it/eventi/visite-limonaia-del-castel-limone",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiaccolate-dei-maestri-di-sci-ponte-di-legno",
+    "titolo": "Fiaccolate dei maestri di sci",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-28",
+    "fine": "2027-01-04",
+    "luogo": "Comprensorio Pontedilegno-Tonale",
+    "indirizzo": "Varie location, Ponte di Legno - Passo del Tonale",
+    "cap": null,
+    "comune": "017148",
+    "frazione": null,
+    "lat": 46.2784,
+    "lon": 10.52432,
+    "coordinateApprossimate": true,
+    "descrizione": "Le fiaccolate dei maestri di sci tornano a illuminare il Comprensorio Pontedilegno-Tonale. Spettacolo di luci, musica e emozioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitbrescia.it/eventi/fiaccolate-maestri-sci-pontedilegno-tonale",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "maniva-di-luna-bagolino",
+    "titolo": "Maniva di Luna",
+    "categoria": "sport",
+    "inizio": "2027-01-23T14:00",
+    "fine": null,
+    "luogo": "Chalet Maniva (partenza e arrivo)",
+    "indirizzo": "Passo Maniva, Località Maniva 6, Bagolino",
+    "cap": null,
+    "comune": "017010",
+    "frazione": null,
+    "lat": 45.8555,
+    "lon": 10.45396,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata serale tra i paesaggi innevati della Valle Trompia. Esperienza suggestiva sotto le stelle, tra natura vestita d’inverno, relax e sapori tipici del territorio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitbrescia.it/eventi/maniva-di-luna",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "1000-miglia-brescia",
+    "titolo": "1000 Miglia",
+    "categoria": "sport",
+    "inizio": "2027-05-24",
+    "fine": "2027-05-29",
+    "luogo": "Centro storico di Brescia",
+    "indirizzo": "Brescia",
+    "cap": null,
+    "comune": "017029",
+    "frazione": null,
+    "lat": 45.53256,
+    "lon": 10.22562,
+    "coordinateApprossimate": true,
+    "descrizione": "Cento anni dopo la prima corsa del 1927, a Brescia torna la 1000 Miglia, la storica gara di auto d’epoca che richiama appassionati da tutte le nazioni.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Visit Brescia",
+        "tipo": "ufficiale",
+        "url": "https://www.visitbrescia.it/eventi/mille-miglia-brescia",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-castello-delle-favole-a-maenza-un-villaggio-di-natale-che-incanta-a-maenza",
+    "titolo": "Il Castello delle Favole: a Maenza un villaggio di Natale che incanta adulti e bambini",
+    "categoria": "bambini",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Castello Baronale",
+    "indirizzo": "Maenza",
+    "cap": null,
+    "comune": "059013",
+    "frazione": null,
+    "lat": 41.54279,
+    "lon": 13.18307,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Castello delle Favole: a Maenza un villaggio di Natale che incanta adulti e bambini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "LatinaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.latinatoday.it/eventi/tipo/manifestazioni",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
