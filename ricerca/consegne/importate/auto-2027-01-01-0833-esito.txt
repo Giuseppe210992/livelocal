@@ -1,0 +1,87 @@
+Consegna auto-2027-01-01-0833.txt: 86 eventi letti, 55 validi, 31 scartati.
+  ok   2027-01-03 organ Concerto di Cece Barretta
+  ok   2027-01-02 organ Apertura straordinaria Palazzo Ducale
+  ok   2027-01-01 organ Atmosfera Blu - Concerto di Capodanno
+  ok   2027-01-02 organ GTO × AVIS concerto di solidarietà
+  ok   2027-01-03 organ Concerto Coro CTG Belluno
+  ok   2027-01-03 organ 1336. Dalla selva alla luce. Dante, la Commedia e il Codice 
+  ok   2027-01-03 organ Musica dal vivo a Ca' Piadera
+  ok   2027-01-04 organ Black & Blues
+  ok   2027-01-03 organ Universo Musica
+  ok   2027-01-03 organ Live Music
+  ok   2027-01-05 organ Arriva la Befana a San Michele
+  ok   2027-01-05 organ Concerto per l'Epifania
+  ok   2027-01-06 organ Concerto del Coro Montecastello
+  ok   2027-01-09 organ Gaeta Explosion
+  ok   2027-01-09 organ Non si scherza con la sicurezza
+  ok   2027-01-09 organ Note di una lunga amicizia • Il Concerto in Sala Verde
+  ok   2027-01-10 organ Note dal mondo
+  ok   2027-01-03 aggre Budrio Welcome
+  ok   2026-12-04 aggre Musica a Natale
+  ok   2027-01-03 aggre Concerto All I want for Christmas
+  ok   2027-01-07 aggre Concerto tributo Il Clan dei Nomadi
+  ok   2027-01-06 aggre Concerto d'Epifania
+  ok   2027-01-03 aggre Evento nel quartiere Sant'Angelo
+  ok   2027-01-06 aggre Epifania a Villorba
+  ok   2027-01-17 aggre Fucarazzi, Tammorre & Castagne
+  ok   2027-01-03 aggre Teatro Dialettale Bolognese - Mo Quanti Busì
+  ok   2027-01-09 aggre Capodanno in pista a Monselice
+  ok   2027-01-09 aggre 2 Ore della Befana
+  ok   2027-01-03 aggre Grande pomeriggio di festa con animazione e musica
+  ok   2027-01-02 aggre Winter Edition Santa Marinella
+  ok   2027-01-01 aggre Preshow di Beppe
+  ok   2027-01-04 aggre Cena show con karaoke dal cellulare
+  ok   2027-01-04 aggre Serata musicale in piazza
+  ok   2027-01-22 aggre LA MEMORIA CORTA - Storia di emigrazione
+  ok   2027-01-03 aggre Cinema Sferico a Torremaggiore
+  ok   2027-01-16 aggre Stage di danza Emozione Danza
+  ok   2027-01-04 aggre Laboratorio di chiusura delle festività natalizie
+  ok   2026-12-26 aggre Aperture straordinarie alla Castiglia
+  ok   2026-10-23 aggre Mostra alla Castiglia
+  ok   2027-01-03 aggre Sacra Natività Vivente a Cancello Scalo
+  ok   2026-12-08 aggre Il giro del mondo in 1.300 presepi
+  ok   2027-01-21 aggre Vite possibili
+  ok   2027-01-01 aggre Valzer di Vienna e grande opera
+  ok   2027-01-06 aggre Aspettando il 2027: magia e golosità
+  ok   2027-01-02 aggre Concerto di Natale con UmbriaEnsemble
+  ok   2027-01-01 aggre Concerto di Varsavia
+  ok   2027-01-08 aggre Incontri di Palomar
+  ok   2027-01-08 aggre 55^ Mostra Mercato del Radicchio Rosso di Treviso IGP
+  ok   2027-01-23 aggre Evento benefico ĐOKr a favore del Centro
+  ok   2027-01-03 aggre Colle Chocolate - Festa del cioccolato
+  ok   2027-01-02 aggre Cena e serata latina
+  ok   2026-09-20 aggre Visita a Villa La Colombaia
+  ok   2027-01-08 aggre Mostra Mercato
+  ok   2027-01-16 aggre Concerto di Salmi e cantici medievali
+  ok   2027-01-27 aggre Giornata della Memoria
+  KO   Concerto di Capodanno 2027 → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto di Capodanno 2027 con Laura Esposito e Giacomo Leone» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto di Capodanno → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto di Capodanno – Gran Gala degli Artisti Locali» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto di Capodanno → doppione di un evento già presente (stesso titolo e data)
+  KO   Festa in casa Muppet → doppione di «Pomeriggio al Cinema Mississippi – Festa in casa Muppet» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto di Capodanno → doppione di un evento già presente (stesso titolo e data)
+  KO   Brunch di Capodanno → doppione di «Brunch di Capodanno – Procida 2027» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   That's Napoli Live Show → doppione di «That's Napoli Live Show: concerto del coro in piazza Municipio» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Presepe Vivente → doppione di un evento già presente (stesso titolo e data)
+  KO   Sp i a z z a t i... Back in plaza! → la fine è prima dell'inizio
+  KO   Concerto dell'Epifania → doppione di un evento già presente (stesso titolo e data)
+  KO   Concerto per l'Epifania → doppione dentro lo stesso file
+  KO   Arriva la Befana → doppione di un evento già presente (stesso titolo e data)
+  KO   La Befana vien sul ghiaccio → doppione di un evento già presente (stesso titolo e data); doppione di «La Befana vien sul ghiaccio» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Festa della Befana a Cento → doppione di un evento già presente (stesso titolo e data); doppione di «Festa della Befana a Cento» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto corale dell'Epifania → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto Corale dell'Epifania» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Note di una lunga amicizia → doppione di «Concerto Note di una lunga amicizia» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Nella bottega di Mastro Geppetto → doppione di un evento già presente (stesso titolo e data); doppione di «Nella bottega di Mastro Geppetto» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto Augurale di Buon anno → doppione di «Concerto augurale di Buon Anno 2027» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Winnie-the-Pooh – Ora abbiamo sei anni → doppione di un evento già presente (stesso titolo e data); doppione di «Winnie-the-Pooh – Ora abbiamo sei anni» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   La Mandragola → doppione di un evento già presente (stesso titolo e data); doppione di «La Mandragola» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto dell'Epifania → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto per l'Epifania» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Gran Concerto di Capodanno → doppione di un evento già presente (stesso titolo e data)
+  KO   Concerto di Capodanno → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto di Capodanno della Filarmonica G. Verdi» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Mostra in piazza → luogo troppo generico per una città
+  KO   Concerto di capodanno → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto di Capodanno – Gran Gala degli Artisti Locali» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto di capodanno → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto di Capodanno – Gran Gala degli Artisti Locali» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Torremaggiore si prepara a vivere la magia di Capodanno → troppo lontano
+  KO   Concerto di Capodanno → doppione di un evento già presente (stesso titolo e data); doppione di «Concerto di Capodanno a Nerviano» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Concerto di Natale → luogo troppo generico per una città; doppione di un evento già presente (stesso titolo e data)
+  KO   Befana & Burattini “Fagiolino contro i maligni” → doppione di un evento già presente (stesso titolo e data); doppione di «Befana & Burattini: Fagiolino contro i maligni» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Lo Schiaccianoci e Angel Mice → luogo troppo generico per una città
