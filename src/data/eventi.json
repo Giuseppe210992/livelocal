@@ -1195192,5 +1195192,205 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "trekking-all-isola-d-elba-piombino",
+    "titolo": "Trekking all'isola d'Elba",
+    "categoria": "visita-guidata",
+    "inizio": "2027-03-26T08:00",
+    "fine": "2027-03-29T14:00",
+    "luogo": "Porto di Piombino",
+    "indirizzo": "Via della Ferriera, 37",
+    "cap": null,
+    "comune": "049012",
+    "frazione": null,
+    "lat": 42.97527,
+    "lon": 10.60394,
+    "coordinateApprossimate": true,
+    "descrizione": "Trekking sull'isola d'Elba con base a Marciana Marina. Percorsi tra borghi, terrazzamenti, boschi e scogliere, fino alla vetta del Monte Capanne.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 680
+    },
+    "prenotazione": null,
+    "organizzatore": "Passamontagna Viaggi - Tour Operator",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Piombino",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2027-trekking-isola-delba-marzo-partenza-piombino-li",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "trekking-all-isola-d-elba-piombino-07-10",
+    "titolo": "Trekking all'isola d'Elba",
+    "categoria": "visita-guidata",
+    "inizio": "2027-10-07T08:00",
+    "fine": "2027-10-10T14:00",
+    "luogo": "Porto di Piombino",
+    "indirizzo": "Via della Ferriera, 37",
+    "cap": null,
+    "comune": "049012",
+    "frazione": null,
+    "lat": 42.97527,
+    "lon": 10.60394,
+    "coordinateApprossimate": true,
+    "descrizione": "Porto di Piombino, Piombino, 07/10. Trekking sull'isola d'Elba con base a Marciana Marina. Percorsi tra borghi, terrazzamenti, boschi e scogliere, fino alla vetta del Monte Capanne.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 680
+    },
+    "prenotazione": null,
+    "organizzatore": "Passamontagna Viaggi - Tour Operator",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Piombino",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2027-trekking-isola-delba-ottobre-partenza-piombino-li",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "videomapping-di-capodanno-lugo",
+    "titolo": "Videomapping di Capodanno",
+    "categoria": "mostra",
+    "inizio": "2026-12-31T23:30",
+    "fine": "2027-01-01T00:30",
+    "luogo": "Teatro Rossini",
+    "indirizzo": "Piazzale Camillo Benso conte di Cavour, 20 - 48022 Lugo (RA) - Italia",
+    "cap": null,
+    "comune": "039012",
+    "frazione": null,
+    "lat": 44.4775,
+    "lon": 11.90674,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo di videomapping trasformerà la facciata del Teatro Rossini in un racconto di luci, immagini e musica, a cura di Luca Agnani Studio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Lugo",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lugo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-videomapping-di-capodanno-lugo-ra",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "inaugurazione-centro-sportivo-angelino-angelini-lugo",
+    "titolo": "Inaugurazione Centro sportivo Angelino Angelini",
+    "categoria": "cerimonia",
+    "inizio": "2027-01-09T11:00",
+    "fine": "2027-01-09T13:00",
+    "luogo": "Centro sportivo Angelino Angelini",
+    "indirizzo": "Viale Europa - 48022 Lugo (RA) - Italia",
+    "cap": null,
+    "comune": "039012",
+    "frazione": null,
+    "lat": 44.4775,
+    "lon": 11.90674,
+    "coordinateApprossimate": true,
+    "descrizione": "L'inaugurazione del nuovo centro sportivo, con taglio del nastro e open day delle sale sportive.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Lugo",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lugo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-inaugurazione-centro-sportivo-angelino-angelini-lugo-ra",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "un-film-in-compagnia-amiche-mai-lugo",
+    "titolo": "Un film in compagnia Amiche Mai",
+    "categoria": "mostra",
+    "inizio": "2027-01-27T15:30",
+    "fine": "2027-01-27T17:30",
+    "luogo": "Centro sociale Il Timone",
+    "indirizzo": "Via don Domenico Lumagni - 48022 Lugo (RA) - Italia",
+    "cap": null,
+    "comune": "039012",
+    "frazione": null,
+    "lat": 44.4775,
+    "lon": 11.90674,
+    "coordinateApprossimate": true,
+    "descrizione": "Una proiezione di film in compagnia, organizzata da Pro Loco Marina di Ravenna.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco Marina di Ravenna",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lugo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-un-film-in-compagnia-amiche-mai-lugo-ra",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "randomr-fabriano-bohemia-fabriano",
+    "titolo": "Randomr - Fabriano - Bohémia",
+    "categoria": "concerto",
+    "inizio": "2027-01-16T23:00",
+    "fine": "2027-01-17T04:00",
+    "luogo": "Bohémia Music",
+    "indirizzo": "Via Lamberto Corsi, 19a",
+    "cap": null,
+    "comune": "042017",
+    "frazione": null,
+    "lat": 43.33179,
+    "lon": 12.9065,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa a caso con musica e premi per i migliori vestiti a caso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Random, una festa a caso e Bohémia Music",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Fabriano",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-randomr-fabriano-bohemia-an",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]

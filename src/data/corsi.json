@@ -11095,5 +11095,34 @@
     "stato": "pubblicato",
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lettura-delle-etichette-lugo",
+    "titolo": "Lettura delle etichette",
+    "tema": "scrittura",
+    "inizio": "2027-01-21T15:30",
+    "fine": null,
+    "luogo": "Centro sociale Il Timone",
+    "indirizzo": "Via don Domenico Lumagni - 48022 Lugo (RA) - Italia",
+    "comune": "039012",
+    "descrizione": "Un corso per imparare a leggere e interpretare le etichette degli alimenti in modo semplice e pratico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Pro Loco Marina di Ravenna",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Lugo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-lettura-delle-etichette-lugo-ra",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
