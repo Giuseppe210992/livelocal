@@ -1169260,5 +1169260,1226 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "esclusiva-visita-guidata-del-kurhaus-merano-meran-04-01",
+    "titolo": "Esclusiva visita guidata del Kurhaus",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-04T11:00",
+    "fine": "2027-01-04T12:00",
+    "luogo": "Corso Libertà 45",
+    "indirizzo": "Merano/Meran",
+    "cap": null,
+    "comune": "021051",
+    "frazione": null,
+    "lat": 46.670502,
+    "lon": 11.1629,
+    "coordinateApprossimate": false,
+    "descrizione": "«Esclusiva visita guidata del Kurhaus»: visita a Merano (BZ), lunedì 4 gennaio 2027, dalle 11:00 alle 12:00. Dove: Corso Libertà 45. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://tourism.opendatahub.com/v1/Event/30EACA6227C84897A3BD2052D8D3F9E0",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-campestre-dei-vigili-del-fuoco-nova-ponente-deutschnofen-24-07",
+    "titolo": "Festa campestre dei Vigili del Fuoco",
+    "categoria": "sagra",
+    "inizio": "2027-07-24T19:30",
+    "fine": null,
+    "luogo": "Piazza festa campestre",
+    "indirizzo": "Nova Ponente/Deutschnofen",
+    "cap": null,
+    "comune": "021059",
+    "frazione": null,
+    "lat": 46.412498,
+    "lon": 11.4339,
+    "coordinateApprossimate": false,
+    "descrizione": "«Festa campestre dei Vigili del Fuoco»: festa a Nova Ponente (BZ), sabato 24 luglio 2027, ore 19:30. Dove: Piazza festa campestre. Si ripete in un'altra data. L'appuntamento è nel calendario turistico provinciale dell'Alto Adige.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Open Data Hub Alto Adige (CC0)",
+        "tipo": "ufficiale",
+        "url": "https://www.eggental.com/events",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-capodanno-dei-bambini-lanciano",
+    "titolo": "\"Il Capodanno dei bambini\"",
+    "categoria": "bambini",
+    "inizio": "2027-01-02T16:30",
+    "fine": "2027-01-02T20:30",
+    "luogo": "Corso Bandiera",
+    "indirizzo": "Lanciano",
+    "cap": null,
+    "comune": "069046",
+    "frazione": null,
+    "lat": 42.22906,
+    "lon": 14.393458,
+    "coordinateApprossimate": false,
+    "descrizione": "«\"Il Capodanno dei bambini\"»: appuntamento per bambini e famiglie a Lanciano (CH), sabato 2 gennaio 2027, dalle 16:30 alle 20:30. Dove: Corso Bandiera. L'appuntamento è nel calendario pubblicato dal Comune di Lanciano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Lanciano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.lanciano.ch.it/Vivere-il-comune/Eventi/Il-Capodanno-dei-bambini",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-del-nuovo-anno-ville-di-fiemme",
+    "titolo": "Concerto del Nuovo Anno",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T17:00",
+    "fine": "2027-01-06T18:30",
+    "luogo": "Via San Tommaso",
+    "indirizzo": "Ville di Fiemme",
+    "cap": null,
+    "comune": "022254",
+    "frazione": null,
+    "lat": 46.299761,
+    "lon": 11.449921,
+    "coordinateApprossimate": false,
+    "descrizione": "«Concerto del Nuovo Anno»: concerto a Ville di Fiemme (TN), mercoledì 6 gennaio 2027, dalle 17:00 alle 18:30. Dove: Via San Tommaso. L'appuntamento è nel calendario pubblicato dal Comune di Ville di Fiemme.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Ville di Fiemme",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.villedifiemme.tn.it/Vivere-il-Comune/Eventi/Concerto-del-Nuovo-Anno",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-con-la-proloco-san-terenzo-lerici-03-01",
+    "titolo": "Natale con la Proloco San Terenzo",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "San Terenzo",
+    "indirizzo": "Lerici",
+    "cap": null,
+    "comune": "011016",
+    "frazione": null,
+    "lat": 44.079,
+    "lon": 9.92535,
+    "coordinateApprossimate": true,
+    "descrizione": "«Natale con la Proloco San Terenzo»: festa della tradizione a Lerici (SP), domenica 3 gennaio 2027. Dove: San Terenzo. Organizza: Pro Loco San Terenzo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco San Terenzo",
+    "fonti": [
+      {
+        "nome": "Lerici Coast (sito turistico ufficiale del Comune di Lerici)",
+        "tipo": "ufficiale",
+        "url": "https://lericicoast.it/evento/appuntamenti-natalizi-con-la-proloco-san-terenzo/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ufo-rock-band-marino-03-01",
+    "titolo": "Ufo rock band",
+    "categoria": "concerto",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Geronimo’s Restaurant",
+    "indirizzo": "Via Appia Nuova vecchia sede, 57",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.7608,
+    "lon": 12.62358,
+    "coordinateApprossimate": true,
+    "descrizione": "«Ufo rock band»: concerto a Marino (RM), domenica 3 gennaio 2027. Dove: Geronimo’s Restaurant, Via Appia Nuova vecchia sede, 57.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Geronimo's Pub",
+        "tipo": "organizzatore",
+        "url": "https://geronimoslive.com/evento/ufo-rock-band-5/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "young-lust-marino",
+    "titolo": "Young Lust",
+    "categoria": "concerto",
+    "inizio": "2027-01-04",
+    "fine": null,
+    "luogo": "Geronimo’s Restaurant",
+    "indirizzo": "Via Appia Nuova vecchia sede, 57",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.7608,
+    "lon": 12.62358,
+    "coordinateApprossimate": true,
+    "descrizione": "«Young Lust»: concerto a Marino (RM), lunedì 4 gennaio 2027. Dove: Geronimo’s Restaurant, Via Appia Nuova vecchia sede, 57.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Geronimo's Pub",
+        "tipo": "organizzatore",
+        "url": "https://geronimoslive.com/evento/young-lust-5/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "billy-eros-band-marino",
+    "titolo": "Billy Eros band",
+    "categoria": "concerto",
+    "inizio": "2027-01-05",
+    "fine": null,
+    "luogo": "Geronimo’s Restaurant",
+    "indirizzo": "Via Appia Nuova vecchia sede, 57",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.7608,
+    "lon": 12.62358,
+    "coordinateApprossimate": true,
+    "descrizione": "«Billy Eros band»: concerto a Marino (RM), martedì 5 gennaio 2027. Dove: Geronimo’s Restaurant, Via Appia Nuova vecchia sede, 57.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Geronimo's Pub",
+        "tipo": "organizzatore",
+        "url": "https://geronimoslive.com/evento/billy-eros-band-3/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "psychotici-marino",
+    "titolo": "Psychotici",
+    "categoria": "concerto",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Geronimo’s Restaurant",
+    "indirizzo": "Via Appia Nuova vecchia sede, 57",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.7608,
+    "lon": 12.62358,
+    "coordinateApprossimate": true,
+    "descrizione": "«Psychotici»: concerto a Marino (RM), mercoledì 6 gennaio 2027. Dove: Geronimo’s Restaurant, Via Appia Nuova vecchia sede, 57.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Geronimo's Pub",
+        "tipo": "organizzatore",
+        "url": "https://geronimoslive.com/evento/psychotici-6/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "backfire-marino",
+    "titolo": "BACKFIRE",
+    "categoria": "concerto",
+    "inizio": "2027-01-07",
+    "fine": null,
+    "luogo": "Geronimo’s Restaurant",
+    "indirizzo": "Via Appia Nuova vecchia sede, 57",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.7608,
+    "lon": 12.62358,
+    "coordinateApprossimate": true,
+    "descrizione": "«BACKFIRE»: concerto a Marino (RM), giovedì 7 gennaio 2027. Dove: Geronimo’s Restaurant, Via Appia Nuova vecchia sede, 57.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Geronimo's Pub",
+        "tipo": "organizzatore",
+        "url": "https://geronimoslive.com/evento/backfire-2/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "high-voltage-marino",
+    "titolo": "High Voltage",
+    "categoria": "concerto",
+    "inizio": "2027-01-08",
+    "fine": null,
+    "luogo": "Geronimo’s Restaurant",
+    "indirizzo": "Via Appia Nuova vecchia sede, 57",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.7608,
+    "lon": 12.62358,
+    "coordinateApprossimate": true,
+    "descrizione": "«High Voltage»: concerto a Marino (RM), venerdì 8 gennaio 2027. Dove: Geronimo’s Restaurant, Via Appia Nuova vecchia sede, 57.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Geronimo's Pub",
+        "tipo": "organizzatore",
+        "url": "https://geronimoslive.com/evento/high-voltage-5/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "statale-66-marino",
+    "titolo": "STATALE 66",
+    "categoria": "concerto",
+    "inizio": "2027-01-09",
+    "fine": null,
+    "luogo": "Geronimo’s Restaurant",
+    "indirizzo": "Via Appia Nuova vecchia sede, 57",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.7608,
+    "lon": 12.62358,
+    "coordinateApprossimate": true,
+    "descrizione": "«STATALE 66»: concerto a Marino (RM), sabato 9 gennaio 2027. Dove: Geronimo’s Restaurant, Via Appia Nuova vecchia sede, 57.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Geronimo's Pub",
+        "tipo": "organizzatore",
+        "url": "https://geronimoslive.com/evento/statale-66/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "laura-a-meta-marino",
+    "titolo": "Laura a metà",
+    "categoria": "concerto",
+    "inizio": "2027-01-10",
+    "fine": null,
+    "luogo": "Geronimo’s Restaurant",
+    "indirizzo": "Via Appia Nuova vecchia sede, 57",
+    "cap": null,
+    "comune": "058057",
+    "frazione": null,
+    "lat": 41.7608,
+    "lon": 12.62358,
+    "coordinateApprossimate": true,
+    "descrizione": "«Laura a metà»: concerto a Marino (RM), domenica 10 gennaio 2027. Dove: Geronimo’s Restaurant, Via Appia Nuova vecchia sede, 57.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Geronimo's Pub",
+        "tipo": "organizzatore",
+        "url": "https://geronimoslive.com/evento/laura-a-meta-2/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-vie-della-legalita-tante-strade-per-un-solo-valore-palermo",
+    "titolo": "Le Vie della Legalità – Tante strade per un solo valore",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T18:00",
+    "fine": "2027-01-05T20:00",
+    "luogo": "Teatro Politeama Garibaldi",
+    "indirizzo": "Piazza Ruggiero Settimo",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "«Le Vie della Legalità – Tante strade per un solo valore»: concerto a Palermo (PA), martedì 5 gennaio 2027, dalle 18:00 alle 20:00. Dove: Teatro Politeama Garibaldi, Piazza Ruggiero Settimo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "younipa.it",
+        "tipo": "aggregatore",
+        "url": "https://www.younipa.it/event/le-vie-della-legalita-tante-strade-per-un-solo-valore/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "music-quiz-night-all-ostello-bello-palermo-palermo",
+    "titolo": "Music Quiz Night all’Ostello Bello Palermo",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T20:30",
+    "fine": "2027-01-06T23:30",
+    "luogo": "Ostello Bello Palermo",
+    "indirizzo": "Via Galileo Ferraris 3",
+    "cap": null,
+    "comune": "082053",
+    "frazione": null,
+    "lat": 38.13008,
+    "lon": 13.33116,
+    "coordinateApprossimate": true,
+    "descrizione": "«Music Quiz Night all’Ostello Bello Palermo»: concerto a Palermo (PA), mercoledì 6 gennaio 2027, dalle 20:30 alle 23:30. Dove: Ostello Bello Palermo, Via Galileo Ferraris 3.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "younipa.it",
+        "tipo": "aggregatore",
+        "url": "https://www.younipa.it/event/music-quiz-night-allostello-bello-palermo/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "replica-del-film-nella-gioia-e-nel-dolore-di-ferzan-ozpetek-legnano",
+    "titolo": "Replica del film “Nella gioia e nel dolore” di Ferzan Ozpetek",
+    "categoria": "conferenza",
+    "inizio": "2027-01-01T15:00",
+    "fine": null,
+    "luogo": "Sala Ratti",
+    "indirizzo": "Corso Magenta",
+    "cap": null,
+    "comune": "015118",
+    "frazione": null,
+    "lat": 45.59371,
+    "lon": 8.90777,
+    "coordinateApprossimate": true,
+    "descrizione": "«Replica del film “Nella gioia e nel dolore” di Ferzan Ozpetek»: incontro a Legnano (MI), venerdì 1° gennaio 2027, ore 15:00. Dove: Sala Ratti, Corso Magenta.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "EventiDiZona",
+        "tipo": "aggregatore",
+        "url": "https://www.eventidizona.it/evento/replica-del-film-nella-gioia-e-nel-dolore-di-ferza-2027-legnano/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "marcia-per-la-pace-fagnano-olona",
+    "titolo": "Marcia per la Pace",
+    "categoria": "sport",
+    "inizio": "2027-01-01T17:30",
+    "fine": null,
+    "luogo": "PalaMarino",
+    "indirizzo": "Fagnano Olona",
+    "cap": null,
+    "comune": "012067",
+    "frazione": null,
+    "lat": 45.66643,
+    "lon": 8.86524,
+    "coordinateApprossimate": true,
+    "descrizione": "«Marcia per la Pace»: appuntamento sportivo o all'aperto a Fagnano Olona (VA), venerdì 1° gennaio 2027, ore 17:30. Dove: PalaMarino. Organizza: Comune di Fagnano Olona – Assessorato alla Cultura, Liceo Musicale V. Bellini di Tradate, .",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Fagnano Olona – Assessorato alla Cultura, Liceo Musicale V. Bellini di Tradate,",
+    "fonti": [
+      {
+        "nome": "EventiDiZona",
+        "tipo": "aggregatore",
+        "url": "https://www.eventidizona.it/evento/marcia-per-la-pace-2027-fagnano-olona/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "santa-messa-solenne-per-la-pace-legnano",
+    "titolo": "Santa Messa solenne per la Pace",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-01T18:00",
+    "fine": null,
+    "luogo": "Basilica di San Magno",
+    "indirizzo": "Piazza San Magno",
+    "cap": null,
+    "comune": "015118",
+    "frazione": null,
+    "lat": 45.59371,
+    "lon": 8.90777,
+    "coordinateApprossimate": true,
+    "descrizione": "«Santa Messa solenne per la Pace»: festa della tradizione a Legnano (MI), venerdì 1° gennaio 2027, ore 18:00. Dove: Basilica di San Magno, Piazza San Magno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "EventiDiZona",
+        "tipo": "aggregatore",
+        "url": "https://www.eventidizona.it/evento/santa-messa-solenne-per-la-pace-2027-legnano/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "campaccio-2027-corsa-campestre-internazionale-san-giorgio-su-legnano",
+    "titolo": "Campaccio 2027 – Corsa campestre internazionale",
+    "categoria": "sport",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "San Giorgio su Legnano",
+    "indirizzo": "San Giorgio su Legnano",
+    "cap": null,
+    "comune": "015194",
+    "frazione": null,
+    "lat": 45.57075,
+    "lon": 8.90903,
+    "coordinateApprossimate": true,
+    "descrizione": "«Campaccio 2027 – Corsa campestre internazionale»: appuntamento sportivo o all'aperto a San Giorgio su Legnano (MI), mercoledì 6 gennaio 2027. Dove: San Giorgio su Legnano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "EventiDiZona",
+        "tipo": "aggregatore",
+        "url": "https://www.eventidizona.it/evento/campaccio-2027-corsa-campestre-internazionale-san-giorgio-su-legnano/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "open-day-asili-nido-aldo-moro-e-madre-teresa-di-calcutta-legnano",
+    "titolo": "Open day asili nido Aldo Moro e Madre Teresa di Calcutta",
+    "categoria": "bambini",
+    "inizio": "2027-01-16T10:00",
+    "fine": "2027-01-16T13:00",
+    "luogo": "Asili nido Aldo Moro e Madre Teresa di Calcutta",
+    "indirizzo": "via Nazario Sauro 20",
+    "cap": null,
+    "comune": "015118",
+    "frazione": null,
+    "lat": 45.59371,
+    "lon": 8.90777,
+    "coordinateApprossimate": true,
+    "descrizione": "«Open day asili nido Aldo Moro e Madre Teresa di Calcutta»: appuntamento per bambini e famiglie a Legnano (MI), sabato 16 gennaio 2027, dalle 10:00 alle 13:00. Dove: Asili nido Aldo Moro e Madre Teresa di Calcutta, via Nazario Sauro 20. Organizza: Circolo Socio Culturale Hobbisti, con il patrocinio del Comune di San Giorgio su Legnano.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Circolo Socio Culturale Hobbisti, con il patrocinio del Comune di San Giorgio su Legnano",
+    "fonti": [
+      {
+        "nome": "EventiDiZona",
+        "tipo": "aggregatore",
+        "url": "https://www.eventidizona.it/evento/open-day-asili-nido-aldo-moro-e-madre-teresa-di-ca-2027-legnano/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiera-dell-artigianato-di-sant-orso-ad-aosta-valle-d-aosta-donnas",
+    "titolo": "Fiera dell’artigianato di Sant’Orso ad Aosta, Valle d’Aosta",
+    "categoria": "mercatino",
+    "inizio": "2027-01-17",
+    "fine": null,
+    "luogo": "borgo medievale",
+    "indirizzo": "Donnas",
+    "cap": null,
+    "comune": "007023",
+    "frazione": null,
+    "lat": 45.58414,
+    "lon": 7.74873,
+    "coordinateApprossimate": true,
+    "descrizione": "«Fiera dell’artigianato di Sant’Orso ad Aosta, Valle d’Aosta»: mercatino o fiera a Donnas (AO), domenica 17 gennaio 2027. Dove: borgo medievale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agenda Sabauda",
+        "tipo": "stampa",
+        "url": "https://agendasabauda.eu/it/valle-d-aosta/fiera-di-santorso-di-donnas/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "torino-si-racconta-a-palazzo-madama-una-visita-guidata-su-il-corpo-del-torino",
+    "titolo": "Torino si racconta a Palazzo Madama: una visita guidata su «Il corpo della città»",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-22",
+    "fine": null,
+    "luogo": "Palazzo Madama",
+    "indirizzo": "Piazza Castello",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "«Torino si racconta a Palazzo Madama: una visita guidata su «Il corpo della città»»: visita a Torino (TO), venerdì 22 gennaio 2027. Dove: Palazzo Madama, Piazza Castello.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Agenda Sabauda",
+        "tipo": "stampa",
+        "url": "https://agendasabauda.eu/it/piemonte/torino/visita-guidata-a-palazzo-madama/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "buongiorno-ministro-con-enzo-iacchetti-e-carlotta-proietti-aradeo",
+    "titolo": "Buongiorno, Ministro! con Enzo Iacchetti e Carlotta Proietti",
+    "categoria": "teatro",
+    "inizio": "2027-03-11T18:00",
+    "fine": null,
+    "luogo": "Teatro Comunale Domenico Modugno, Via San Benedetto 1, Aradeo",
+    "indirizzo": "Via San Benedetto 1",
+    "cap": null,
+    "comune": "075006",
+    "frazione": null,
+    "lat": 40.13253,
+    "lon": 18.13287,
+    "coordinateApprossimate": true,
+    "descrizione": "«Buongiorno, Ministro! con Enzo Iacchetti e Carlotta Proietti»: spettacolo a Aradeo (LE), giovedì 11 marzo 2027, ore 18:00. Dove: Teatro Comunale Domenico Modugno, Via San Benedetto 1, Aradeo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "ozanews.it",
+        "tipo": "aggregatore",
+        "url": "https://ozanews.it/event/buongiorno-ministro-enzo-iacchetti-e-carlotta-proietti/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "anteprima-san-marco-festival-orchestra-filarmonica-della-sardegna-alghero",
+    "titolo": "Anteprima San Marco Festival – Orchestra Filarmonica della Sardegna",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T17:00",
+    "fine": "2027-01-01T18:30",
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Anteprima San Marco Festival – Orchestra Filarmonica della Sardegna»: concerto a Alghero (SS), venerdì 1° gennaio 2027, dalle 17:00 alle 18:30. Dove: Anfiteatro Ivan Graziani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/anteprima-san-marco-festival-orchestra-filarmonica-della-sardegna/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "anteprima-san-marco-festival-prezioso-dj-alghero",
+    "titolo": "Anteprima San Marco Festival – Prezioso DJ",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T21:00",
+    "fine": "2027-01-01T23:00",
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Anteprima San Marco Festival – Prezioso DJ»: concerto a Alghero (SS), venerdì 1° gennaio 2027, dalle 21:00 alle 23:00. Dove: Anfiteatro Ivan Graziani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/anteprima-san-marco-festival-prezioso-dj/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "anteprima-san-marco-festival-noise-dj-zoo-105-alghero",
+    "titolo": "Anteprima San Marco Festival – Noise DJ Zoo 105",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T21:00",
+    "fine": "2027-01-02T23:00",
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Anteprima San Marco Festival – Noise DJ Zoo 105»: concerto a Alghero (SS), sabato 2 gennaio 2027, dalle 21:00 alle 23:00. Dove: Anfiteatro Ivan Graziani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/anteprima-san-marco-festival-noise-dj-zoo-105/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "anteprima-san-marco-festival-pino-e-gli-anticorpi-alghero",
+    "titolo": "Anteprima San Marco Festival – Pino e gli Anticorpi",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T18:00",
+    "fine": "2027-01-03T20:00",
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Anteprima San Marco Festival – Pino e gli Anticorpi»: concerto a Alghero (SS), domenica 3 gennaio 2027, dalle 18:00 alle 20:00. Dove: Anfiteatro Ivan Graziani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/anteprima-san-marco-festival-pino-e-gli-anticorpi/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "franca-masu-presenta-meravilla-concert-per-la-pau-alghero",
+    "titolo": "Franca Masu presenta “MERAVILLA” | Concert per la Pau",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T19:00",
+    "fine": "2027-01-03T20:30",
+    "luogo": "Cattedrale Santa Maria",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Franca Masu presenta “MERAVILLA” | Concert per la Pau»: concerto a Alghero (SS), domenica 3 gennaio 2027, dalle 19:00 alle 20:30. Dove: Cattedrale Santa Maria.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/franca-masu-presenta-meravilla-concert-per-la-pau/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "folk-roll-teatri-di-prima-necessita-spettacoli-teatrali-per-adulti-alghero",
+    "titolo": "“Folk&Roll”–Teatri di Prima Necessità | Spettacoli teatrali per adulti",
+    "categoria": "teatro",
+    "inizio": "2027-01-03T20:30",
+    "fine": "2027-01-03T22:00",
+    "luogo": "Teatro Civico Gavì Ballero",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«“Folk&Roll”–Teatri di Prima Necessità | Spettacoli teatrali per adulti»: spettacolo a Alghero (SS), domenica 3 gennaio 2027, dalle 20:30 alle 22:00. Dove: Teatro Civico Gavì Ballero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/folkroll-teatri-di-prima-necessita-spettacoli-teatrali-per-adulti/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "anteprima-san-marco-festival-queen-in-rock-alghero",
+    "titolo": "Anteprima San Marco Festival – Queen in rock",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T22:00",
+    "fine": "2027-01-03T23:30",
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Anteprima San Marco Festival – Queen in rock»: concerto a Alghero (SS), domenica 3 gennaio 2027, dalle 22:00 alle 23:30. Dove: Anfiteatro Ivan Graziani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/anteprima-san-marco-festival-queen-in-rock/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "anteprima-san-marco-festival-benito-urgu-alghero",
+    "titolo": "Anteprima San Marco Festival – Benito Urgu",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T18:00",
+    "fine": "2027-01-05T20:00",
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Anteprima San Marco Festival – Benito Urgu»: concerto a Alghero (SS), martedì 5 gennaio 2027, dalle 18:00 alle 20:00. Dove: Anfiteatro Ivan Graziani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/anteprima-san-marco-festival-benito-urgu/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "anteprima-san-marco-festival-anistema-litfiba-tribute-band-alghero",
+    "titolo": "Anteprima San Marco Festival – Anistema Litfiba tribute band",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T22:00",
+    "fine": "2027-01-05T23:30",
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Anteprima San Marco Festival – Anistema Litfiba tribute band»: concerto a Alghero (SS), martedì 5 gennaio 2027, dalle 22:00 alle 23:30. Dove: Anfiteatro Ivan Graziani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/anteprima-san-marco-festival-anistema-litfiba-tribute-band/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cap-d-any-de-l-alguer-2026-2027-luci-e-note-alghero",
+    "titolo": "Cap d’Any De l’Alguer 2026-2027 | Luci e Note",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T20:30",
+    "fine": null,
+    "luogo": "Piazza Ginnasio",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Cap d’Any De l’Alguer 2026-2027 | Luci e Note»: concerto a Alghero (SS), sabato 9 gennaio 2027, ore 20:30. Dove: Piazza Ginnasio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/cap-dany-de-lalguer-2026-2027-luci-e-note/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alguer-summer-festival-moda-alghero",
+    "titolo": "Alguer Summer Festival | Modà",
+    "categoria": "concerto",
+    "inizio": "2027-07-31",
+    "fine": null,
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Alguer Summer Festival | Modà»: concerto a Alghero (SS), sabato 31 luglio 2027. Dove: Anfiteatro Ivan Graziani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/alguer-summer-festival-moda/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "alguer-summer-festival-tony-pitony-alghero",
+    "titolo": "Alguer Summer Festival | TONY PITONY",
+    "categoria": "concerto",
+    "inizio": "2027-08-09T21:00",
+    "fine": "2027-08-09T23:00",
+    "luogo": "Anfiteatro Ivan Graziani",
+    "indirizzo": "Alghero",
+    "cap": null,
+    "comune": "112001",
+    "frazione": null,
+    "lat": 40.59978,
+    "lon": 8.29886,
+    "coordinateApprossimate": true,
+    "descrizione": "«Alguer Summer Festival | TONY PITONY»: concerto a Alghero (SS), lunedì 9 agosto 2027, dalle 21:00 alle 23:00. Dove: Anfiteatro Ivan Graziani.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Alghero Turismo - calendario eventi",
+        "tipo": "ufficiale",
+        "url": "https://algheroturismo.eu/event/alguer-summer-festival-tony-pitony/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "va-va-va-van-beethoven-lamezia-terme",
+    "titolo": "Va, Va, Va, Van Beethoven",
+    "categoria": "concerto",
+    "inizio": "2027-03-03T10:30",
+    "fine": "2027-03-03T12:00",
+    "luogo": "Teatro Grandinetti Comunale",
+    "indirizzo": "Via Colonello Cassoli, 45",
+    "cap": null,
+    "comune": "079160",
+    "frazione": null,
+    "lat": 38.97312,
+    "lon": 16.318028,
+    "coordinateApprossimate": false,
+    "descrizione": "«Va, Va, Va, Van Beethoven»: concerto a Lamezia Terme (CZ), mercoledì 3 marzo 2027, dalle 10:30 alle 12:00. Dove: Teatro Grandinetti Comunale, Via Colonello Cassoli, 45.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "AMA Calabria",
+        "tipo": "organizzatore",
+        "url": "https://www.amaeventi.org/evento/va-va-va-van-beethoven/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "duo-elders-sittig-lamezia-terme",
+    "titolo": "Duo Elders – Sittig",
+    "categoria": "concerto",
+    "inizio": "2027-03-19T18:00",
+    "fine": "2027-03-19T19:30",
+    "luogo": "Foyer del Teatro Grandinetti Comunale",
+    "indirizzo": "Via Colonello Cassoli, 45",
+    "cap": null,
+    "comune": "079160",
+    "frazione": null,
+    "lat": 38.97312,
+    "lon": 16.318028,
+    "coordinateApprossimate": false,
+    "descrizione": "«Duo Elders – Sittig»: concerto a Lamezia Terme (CZ), venerdì 19 marzo 2027, dalle 18:00 alle 19:30. Dove: Foyer del Teatro Grandinetti Comunale, Via Colonello Cassoli, 45.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "AMA Calabria",
+        "tipo": "organizzatore",
+        "url": "https://www.amaeventi.org/evento/duo-elders-sittig/",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
