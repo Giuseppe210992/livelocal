@@ -9870,5 +9870,65 @@
     "stato": "pubblicato",
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-avanzato-di-potatura-dell-olivo-reggello",
+    "titolo": "Corso avanzato di potatura dell’olivo",
+    "tema": "natura",
+    "inizio": "2027-02-04",
+    "fine": "2027-02-05",
+    "luogo": "Ristorante Giusti & Torricelli",
+    "indirizzo": "Cancelli",
+    "comune": "048035",
+    "descrizione": "Corso avanzato di potatura dell’olivo e gestione a vaso policonico tenuto dalla Scuola Potatura Olivo Giorgio Pannelli. Il percorso è valido per l'iter di potatore certificato.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 175
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Scuola Potatura Olivo Giorgio Pannelli",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comunereggello",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlBC2AiPBz",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-base-di-potatura-dell-olivo-reggello",
+    "titolo": "Corso base di potatura dell’olivo",
+    "tema": "natura",
+    "inizio": "2027-02-06",
+    "fine": "2027-02-07",
+    "luogo": "Biblioteca Comunale di Reggello",
+    "indirizzo": "Reggello",
+    "comune": "048035",
+    "descrizione": "Corso base di potatura dell’olivo con lezioni di teoria e pratica da terra. Il sabato si terrà presso la Biblioteca Comunale, mentre la domenica il ritrovo è previsto presso il Ristorante Giusti & Torricelli a Cancelli.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 155
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Scuola Potatura Olivo Giorgio Pannelli",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comunereggello",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlBC2AiPBz",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]

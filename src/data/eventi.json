@@ -1170481,5 +1170481,929 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-teatrale-c-era-una-volta-un-pezzo-di-legno-anzi-due-reggello",
+    "titolo": "Visita teatrale C'era una volta un pezzo di legno... anzi due!",
+    "categoria": "teatro",
+    "inizio": "2027-01-03T16:00",
+    "fine": null,
+    "luogo": "Museo d'arte sacra Masaccio",
+    "indirizzo": "Reggello",
+    "cap": null,
+    "comune": "048035",
+    "frazione": null,
+    "lat": 43.69653,
+    "lon": 11.52042,
+    "coordinateApprossimate": true,
+    "descrizione": "Visita teatrale che mette in relazione i personaggi di Collodi con quelli del Trittico di Masaccio. È consigliata la prenotazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunereggello",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhh0YILiNyU",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-dei-maestri-gabriele-cerofolini-e-andrea-sernesi-reggello",
+    "titolo": "Concerto dei maestri Gabriele Cerofolini e Andrea Sernesi",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T21:15",
+    "fine": null,
+    "luogo": "Chiesa di Santa Maria Regina",
+    "indirizzo": "Matassino",
+    "cap": null,
+    "comune": "048035",
+    "frazione": null,
+    "lat": 43.69653,
+    "lon": 11.52042,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di musica classica eseguito dai maestri Gabriele Cerofolini e Andrea Sernesi.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunereggello",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhh0YILiNyU",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-teatrale-c-era-una-volta-un-pezzo-di-legno-anzi-due-reggello-10-01",
+    "titolo": "Visita teatrale C'era una volta un pezzo di legno... anzi due!",
+    "categoria": "teatro",
+    "inizio": "2027-01-10T16:00",
+    "fine": null,
+    "luogo": "Museo d'arte sacra Masaccio",
+    "indirizzo": "Reggello",
+    "cap": null,
+    "comune": "048035",
+    "frazione": null,
+    "lat": 43.69653,
+    "lon": 11.52042,
+    "coordinateApprossimate": true,
+    "descrizione": "Replica della visita teatrale tra i personaggi di Collodi e quelli del Trittico di Masaccio. È consigliata la prenotazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunereggello",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhh0YILiNyU",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-buon-anno-san-martino-buon-albergo",
+    "titolo": "Concerto di Buon Anno",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T20:45",
+    "fine": null,
+    "luogo": "Chiesa di San Martino Vescovo",
+    "indirizzo": "Piazza del Popolo",
+    "cap": null,
+    "comune": "023073",
+    "frazione": null,
+    "lat": 45.42006,
+    "lon": 11.09863,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata lirico-sinfonica con l'Ensemble Strumentale C.E.A. San Martino e il Coro Lirico San Filippo Neri, diretti dal maestro Pietro Salvaggio. Il programma prevede un viaggio attraverso capolavori di Vivaldi, Verdi, Rossini e Puccini per celebrare l'inizio del nuovo anno.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Martino Buon Albergo",
+    "fonti": [
+      {
+        "nome": "@comunesanmartinobuonalbergo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DguLLp_FVqC",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-storica-di-san-martino-san-martino-buon-albergo",
+    "titolo": "La Befana storica di San Martino",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T10:30",
+    "fine": null,
+    "luogo": "Piazza del Popolo",
+    "indirizzo": "Piazza del Popolo",
+    "cap": null,
+    "comune": "023073",
+    "frazione": null,
+    "lat": 45.42006,
+    "lon": 11.09863,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento speciale per celebrare l'Epifania che unisce la tradizione alla passione per le auto storiche. L'evento è pensato per grandi e piccoli, offrendo un'occasione per concludere in allegria le festività natalizie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunesanmartinobuonalbergo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkdhZqnkrm",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "incontro-informativo-bando-contributi-2026-san-miniato",
+    "titolo": "Incontro informativo bando contributi 2026",
+    "categoria": "conferenza",
+    "inizio": "2027-01-16T10:00",
+    "fine": null,
+    "luogo": "Palazzo Comunale",
+    "indirizzo": "San Miniato",
+    "cap": null,
+    "comune": "050032",
+    "frazione": null,
+    "lat": 43.66776,
+    "lon": 10.84132,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro rivolto alle associazioni interessate per illustrare il bando comunale a sostegno di progetti e attività nei settori sport, cultura e pari opportunità. L'evento fornisce dettagli sulle modalità di partecipazione e sulla modulistica necessaria per la presentazione delle domande.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Miniato",
+    "fonti": [
+      {
+        "nome": "@comunesanminiato",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhfm49miEM5",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "manifestazione-della-befana-san-romano-in-garfagnana",
+    "titolo": "Manifestazione della Befana",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T12:00",
+    "fine": null,
+    "luogo": "Capoluogo",
+    "indirizzo": "San Romano in Garfagnana",
+    "cap": null,
+    "comune": "046027",
+    "frazione": null,
+    "lat": 44.18716,
+    "lon": 10.34945,
+    "coordinateApprossimate": true,
+    "descrizione": "Manifestazione pubblica dedicata alla festività della Befana che si svolge nel capoluogo del comune. L'evento prevede una regolamentazione della viabilità locale per garantire la sicurezza dei partecipanti durante lo svolgimento delle attività.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunesanromano",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkhFeMEdaf",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giro-case-di-riposo-santa-croce-camerina",
+    "titolo": "Giro Case di Riposo",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T15:00",
+    "fine": "2027-01-02T18:00",
+    "luogo": "Case di riposo",
+    "indirizzo": "Santa Croce Camerina",
+    "cap": null,
+    "comune": "088010",
+    "frazione": null,
+    "lat": 36.82078,
+    "lon": 14.52138,
+    "coordinateApprossimate": true,
+    "descrizione": "Giro Case di Riposo con la musica del Risveglio Bandistico Kamarinense.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Risveglio Bandistico Kamarinense",
+    "fonti": [
+      {
+        "nome": "@comunesantacrocecamerina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlAX4yMSCZ",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cineforum-per-bambini-santa-croce-camerina",
+    "titolo": "Cineforum per Bambini",
+    "categoria": "bambini",
+    "inizio": "2027-01-04T17:00",
+    "fine": null,
+    "luogo": "Biblioteca Comunale G. Verga",
+    "indirizzo": "via Gozzi",
+    "cap": null,
+    "comune": "088010",
+    "frazione": null,
+    "lat": 36.82078,
+    "lon": 14.52138,
+    "coordinateApprossimate": true,
+    "descrizione": "Pomeriggio di cinema dedicato ai più piccoli, a cura della Consulta Giovanile - Santa Croce Camerina con l’intramontabile “Mamma ho (ri)perso l’aereo!”.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Consulta Giovanile - Santa Croce Camerina",
+    "fonti": [
+      {
+        "nome": "@comunesantacrocecamerina",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlAX4yMSCZ",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-note-di-luce-teolo",
+    "titolo": "Concerto «Note di luce»",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T18:00",
+    "fine": null,
+    "luogo": "Chiesa di Feriole",
+    "indirizzo": "Teolo",
+    "cap": null,
+    "comune": "028089",
+    "frazione": null,
+    "lat": 45.3564,
+    "lon": 11.70798,
+    "coordinateApprossimate": true,
+    "descrizione": "Canti di attesa, gioia e speranza con il coro e l'orchestra Kerygma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comuneteolo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhmwI3wjeo9",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "hero-park-supercoppa-women-frecciarossa-taranto",
+    "titolo": "Hero Park – Supercoppa Women Frecciarossa",
+    "categoria": "sport",
+    "inizio": "2027-01-09T16:30",
+    "fine": "2027-01-09T21:00",
+    "luogo": "Piazza Maria Immacolata",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento a Taranto, Piazza Maria Immacolata: il programma completo è sulla pagina della fonte.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlSQYXHXYD",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "hero-park-supercoppa-women-frecciarossa-taranto-10-01",
+    "titolo": "Hero Park – Supercoppa Women Frecciarossa",
+    "categoria": "sport",
+    "inizio": "2027-01-10T10:30",
+    "fine": "2027-01-10T14:30",
+    "luogo": "Piazza Maria Immacolata",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Seconda giornata del Fan Village ufficiale della Supercoppa Women Frecciarossa con foto, gadget, giochi e intrattenimento per famiglie e appassionati di calcio femminile.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlSQYXHXYD",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "grande-sfida-roma-vs-juventus-taranto",
+    "titolo": "Grande Sfida: Roma vs Juventus",
+    "categoria": "sport",
+    "inizio": "2027-01-10T15:00",
+    "fine": null,
+    "luogo": "Stadio Erasmo Iacovone",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Partita ufficiale della Supercoppa Women Frecciarossa tra Roma e Juventus. Evento sportivo di rilievo nazionale con ingresso a pagamento (biglietti disponibili su vivaticket).",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlSQYXHXYD",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "flame-in-flight-musica-e-danza-aerea-taranto",
+    "titolo": "Flame in Flight – Musica e Danza Aerea",
+    "categoria": "concerto",
+    "inizio": "2027-01-04T19:30",
+    "fine": null,
+    "luogo": "Piazza Maria Immacolata",
+    "indirizzo": "Taranto",
+    "cap": null,
+    "comune": "073027",
+    "frazione": null,
+    "lat": 40.46367,
+    "lon": 17.30076,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza aerea accompagnato da musica dal vivo (piano e violino). Evento suggestivo e artistico nel cuore della città, ideale per famiglie e appassionati di spettacolo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunetaranto",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhkk3N7vOdq",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pinocchio-torrebelvicino",
+    "titolo": "Pinocchio",
+    "categoria": "teatro",
+    "inizio": "2027-01-09T17:00",
+    "fine": null,
+    "luogo": "Cinema Arcobaleno",
+    "indirizzo": "Torrebelvicino",
+    "cap": null,
+    "comune": "024107",
+    "frazione": null,
+    "lat": 45.71754,
+    "lon": 11.29617,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale Pinocchio adatto dai 3 anni, con il Gruppo Panta Rei.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro delle Bestie",
+    "fonti": [
+      {
+        "nome": "@comunetorrebelvicino",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhPsIZlD7Iz",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "5-bike-tour-della-befana-bordighera",
+    "titolo": "5° Bike Tour della Befana",
+    "categoria": "sport",
+    "inizio": "2027-01-06T10:00",
+    "fine": null,
+    "luogo": "Rotonda Sant’Ampelio",
+    "indirizzo": "Bordighera",
+    "cap": null,
+    "comune": "008008",
+    "frazione": null,
+    "lat": 43.79438,
+    "lon": 7.67324,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento ciclistico che prevede due percorsi, uno in mountain bike via Montenero e uno su strada via Seborga. L'arrivo è previsto a Vallebona presso il tradizionale fuoco, dove saranno offerti birra e salsiccia ai partecipanti. È possibile noleggiare le biciclette per l'occasione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunevallebona",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkrhvEukQy",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "si-e-fatto-bambino-presepe-vivente-trepuzzi",
+    "titolo": "Si è fatto Bambino - Presepe Vivente",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-03",
+    "fine": "2027-01-04",
+    "luogo": "Masseria Vittorio",
+    "indirizzo": "Via del Mare, Trepuzzi",
+    "cap": null,
+    "comune": "075087",
+    "frazione": null,
+    "lat": 40.42397,
+    "lon": 18.07453,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento organizzato dalle tre parrocchie di Trepuzzi, con il sostegno del Comune, che ripropone il presepe vivente presso la Masseria Vittorio. Gli ultimi due appuntamenti si svolgeranno domenica 3 e lunedì 4 gennaio 2027. L'evento è aperto a tutti e si svolge in un contesto suggestivo vicino allo Stadio Comunale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Tre parrocchie di Trepuzzi",
+    "fonti": [
+      {
+        "nome": "@comunetrepuzzi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlR-3_jrTx",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "victoria-cavalli-sara-raffaella-carra-valenza",
+    "titolo": "Victoria Cavalli sarà Raffaella Carrà!",
+    "categoria": "teatro",
+    "inizio": "2027-02-12",
+    "fine": null,
+    "luogo": "Teatro Brancaccio",
+    "indirizzo": "Valenza",
+    "cap": null,
+    "comune": "006177",
+    "frazione": null,
+    "lat": 45.01881,
+    "lon": 8.62953,
+    "coordinateApprossimate": true,
+    "descrizione": "Victoria Cavalli, residente a Valenza, interpreta Raffaella Carrà nell'edizione italiana di Raffaella il Musical. Lo spettacolo si terrà al Teatro Brancaccio di Roma.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunevalenza",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhfQzuJK7D4",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "futura-umanita-il-movimento-delle-lavoratrici-e-dei-lavoratori-roma",
+    "titolo": "Futura Umanità. Il movimento delle lavoratrici e dei lavoratori",
+    "categoria": "mostra",
+    "inizio": "2027-01-01T16:00",
+    "fine": "2027-01-01T24:00",
+    "luogo": "Mattatoio Roma",
+    "indirizzo": "Padiglione 9A",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che racconta la storia del movimento operaio e sindacale attraverso fotografie, manifesti e documenti d’archivio, a cura di Adrian Tranquilli.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roma Capitale",
+    "fonti": [
+      {
+        "nome": "@cultureroma",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhnNgQFBGrT",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tomorrow-remember-yesterday-roma",
+    "titolo": "Tomorrow Remember Yesterday",
+    "categoria": "mostra",
+    "inizio": "2027-01-01T16:00",
+    "fine": "2027-01-01T24:00",
+    "luogo": "Mattatoio Roma",
+    "indirizzo": "Padiglione 9B",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che ripercorre trent’anni di ricerca artistica attraverso sculture, installazioni, video e opere grafiche.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roma Capitale",
+    "fonti": [
+      {
+        "nome": "@cultureroma",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhnNgQFBGrT",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "centomila-roma",
+    "titolo": "Centomila",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T19:00",
+    "fine": null,
+    "luogo": "Mattatoio Roma",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto che attraversa generi musicali, emozioni e temi diversi, con brani inediti e intermezzi narrativi.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roma Capitale",
+    "fonti": [
+      {
+        "nome": "@cultureroma",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhlBuUrB1q-",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "vivaldi-l-estate-in-inverno-concerti-per-violino-liuto-e-archi-roma",
+    "titolo": "Vivaldi, l’estate in inverno: Concerti per violino, liuto e archi",
+    "categoria": "concerto",
+    "inizio": "2027-01-01T16:30",
+    "fine": "2027-01-01T18:30",
+    "luogo": "Museo dell’Ara Pacis",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Due concerti di musica barocca con I Solisti dell’Augusteo. Museo dell’Ara Pacis, Roma: 1 gennaio 2027.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roma Capitale",
+    "fonti": [
+      {
+        "nome": "@cultureroma",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhkunt9h5iQ",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "boom-istruzioni-per-farsi-brillare-roma",
+    "titolo": "BOOM_ Istruzioni per farsi brillare",
+    "categoria": "teatro",
+    "inizio": "2027-01-01T19:00",
+    "fine": null,
+    "luogo": "Teatro Biblioteca Quarticciolo",
+    "indirizzo": "Roma",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale di e con Gioia Salvatori, con musica e teatro, per cominciare il nuovo anno con una festa abbondante e tutta sbagliata.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Roma Capitale",
+    "fonti": [
+      {
+        "nome": "@cultureroma",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhknwP5BU7F",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-veneziana-e-corteo-acqueo-venezia",
+    "titolo": "Festa Veneziana e corteo acqueo",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-24",
+    "fine": null,
+    "luogo": "Canal Grande",
+    "indirizzo": "Venezia",
+    "cap": null,
+    "comune": "027042",
+    "frazione": null,
+    "lat": 45.46695,
+    "lon": 12.34601,
+    "coordinateApprossimate": true,
+    "descrizione": "Tradizionale sfilata in maschera lungo il Canal Grande, con barche decorate e partecipanti in costume d’epoca. L’evento celebra la cultura veneziana e attira migliaia di spettatori lungo le rive del canale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comunevenezia",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhAWBEIx-Jh",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ingresso-gratuito-ercolano",
+    "titolo": "Ingresso gratuito",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2027-01-03",
+    "fine": null,
+    "luogo": "Parco Archeologico di Ercolano",
+    "indirizzo": "Ercolano",
+    "cap": null,
+    "comune": "063064",
+    "frazione": null,
+    "lat": 40.81953,
+    "lon": 14.38011,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 3 gennaio l'ingresso al Parco Archeologico di Ercolano sarà gratuito grazie all'iniziativa del mic_italia nei museitaliani #domenicalmuseo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@ercolanoscavi",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhnI6CAANUU",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-storia-di-san-francesco-leonforte",
+    "titolo": "La storia di San Francesco",
+    "categoria": "teatro",
+    "inizio": "2027-01-06T19:00",
+    "fine": null,
+    "luogo": "Auditorium G. Verga",
+    "indirizzo": "Leonforte",
+    "cap": null,
+    "comune": "086011",
+    "frazione": null,
+    "lat": 37.64453,
+    "lon": 14.36581,
+    "coordinateApprossimate": true,
+    "descrizione": "La storia di San Francesco raccontata e cantata dai ragazzi della Scuola Media Dante Alighieri di Leonforte. In scena le classi IIF, IIL, IIIB e IIIC, insieme ai loro insegnanti. Frati, suore, cavalieri e perfino un lupo: vi aspettano tutti per chiudere le feste con la musica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@eventiquattro",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhnXui9M2zN",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "cantannu-a-lu-bambinu-leonforte",
+    "titolo": "Cantannu a lu Bambinu",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T19:30",
+    "fine": null,
+    "luogo": "Auditorium G. Verga",
+    "indirizzo": "Leonforte",
+    "cap": null,
+    "comune": "086011",
+    "frazione": null,
+    "lat": 37.64453,
+    "lon": 14.36581,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto natalizio di musica etnofolk con zampogne, tamburelli, friscalettu e le voci della tradizione siciliana. A cura del gruppo i Cabbunari di Saponara, una serata di musica popolare che profuma di presepe, di festa e di casa.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@eventiquattro",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNaGD-huqo",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "eco-di-donne-leonforte",
+    "titolo": "Eco di donne",
+    "categoria": "mostra",
+    "inizio": "2026-12-18",
+    "fine": "2027-01-10",
+    "luogo": "I.I.S. Medi-Vaccalluzzo",
+    "indirizzo": "Leonforte",
+    "cap": null,
+    "comune": "086011",
+    "frazione": null,
+    "lat": 37.64453,
+    "lon": 14.36581,
+    "coordinateApprossimate": true,
+    "descrizione": "Trenta figure femminili di epoche e ambiti diversi, dalla scienza alla politica, dall’arte al giornalismo, per un percorso in cui la memoria diventa conoscenza e riflessione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@eventiquattro",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dg2jtv7jdM7",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
