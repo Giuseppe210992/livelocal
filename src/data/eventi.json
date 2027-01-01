@@ -1183504,5 +1183504,104 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-mercato-di-forte-dei-marmi-schio-schio",
+    "titolo": "Il Mercato di Forte dei Marmi - Schio",
+    "categoria": "mercatino",
+    "inizio": "2027-01-10T09:00",
+    "fine": "2027-01-10T19:00",
+    "luogo": "Piazza Alessandro Rossi",
+    "indirizzo": "Piazza Rossi, Via Btg. Val Leogra, Via Cap. Sella",
+    "cap": null,
+    "comune": "024100",
+    "frazione": null,
+    "lat": 45.7264,
+    "lon": 11.34909,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercato tematico che porta lo stile della Versilia a Schio. Offre una selezione di abbigliamento in cashmere, pelletteria artigianale, accessori e biancheria per la casa. L'iniziativa trasforma le piazze del centro urbano in un luogo di incontro e shopping.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "FADE Entertainment",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Schio",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-il-mercato-di-forte-dei-marmi-schio-vi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "in-barx-we-trust-csa-arcadia-schio",
+    "titolo": "In Barx We Trust - Csa Arcadia",
+    "categoria": "concerto",
+    "inizio": "2027-01-23T20:00",
+    "fine": "2027-01-23T22:00",
+    "luogo": "CSA Arcadia",
+    "indirizzo": "Via Lago di Tovel, 18",
+    "cap": null,
+    "comune": "024100",
+    "frazione": null,
+    "lat": 45.7264,
+    "lon": 11.34909,
+    "coordinateApprossimate": true,
+    "descrizione": "Appuntamento dal vivo ospitato dal circolo CSA Arcadia a Schio. La serata è intitolata \"In Barx We Trust\" e propone una serata di musica dal vivo in un contesto indipendente.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Schio",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/veneto/vicenza/schio",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "saronno-banff-mountain-film-festival-2027-saronno",
+    "titolo": "SARONNO - BANFF Mountain Film Festival 2027",
+    "categoria": "mostra",
+    "inizio": "2027-02-17T20:00",
+    "fine": "2027-02-17T22:00",
+    "luogo": "Cinema Silvio Pellico",
+    "indirizzo": "Via Silvio Pellico, 9 - 21047 Saronno (VA)",
+    "cap": null,
+    "comune": "012119",
+    "frazione": null,
+    "lat": 45.62707,
+    "lon": 9.03614,
+    "coordinateApprossimate": true,
+    "descrizione": "L'evento è la 15a edizione del Banff Centre Mountain Film Festival, parte di un tour che si terrà dal 15 febbraio al 17 marzo. Il programma è composto da nuovi film selezionati appositamente per la proiezione in sala. I biglietti sono acquistabili solo online o presso i punti vendita autorizzati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "BANFF Mountain Film Festival World Tour ITALY",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Saronno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-saronno-banff-mountain-film-festival-va",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]

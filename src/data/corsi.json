@@ -10133,5 +10133,35 @@
     "stato": "pubblicato",
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "yoga-e-mantra-biella",
+    "titolo": "Yoga E Mantra",
+    "tema": "benessere",
+    "inizio": "2026-10-06T18:00",
+    "fine": "2027-07-06T19:00",
+    "luogo": "Yoga in Wonderland",
+    "indirizzo": "Via della Repubblica, 54 - 13900 Biella (BI)",
+    "comune": "096004",
+    "descrizione": "Corso di Hatha Yoga dedicato agli archetipi della mitologia indiana, che utilizza Asana, Mudra e Mantra cantati dal vivo. La pratica ha una dimensione rituale ma è aperta a tutti. È prevista una quota associativa e la prenotazione è obbligatoria.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Associazione Culturale Yoga in Wonderland",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Biella",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-yoga-e-mantra-biella-bi",
+        "consultata": "2027-01-01"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-01",
+    "inseritoDa": "consegna"
   }
 ]
