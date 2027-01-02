@@ -11242,5 +11242,64 @@
     "stato": "pubblicato",
     "inserito": "2027-01-02",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "attenti-al-lupo-laboratorio-teatrale-per-bambini-pianoro",
+    "titolo": "Attenti al Lupo – Laboratorio teatrale per bambini",
+    "tema": "teatro",
+    "inizio": "2027-01-16",
+    "fine": "2027-02-14",
+    "luogo": "Museo di Arti e Mestieri di Pianoro",
+    "indirizzo": "Via della Resistenza 201 - Pianoro BO",
+    "comune": "037047",
+    "descrizione": "A gennaio e febbraio 2027 il Museo di Arti e Mestieri di Pianoro ospita 'Attenti al Lupo', un laboratorio teatrale a cura di Serena Scagliarini dedicato ai bambini dai 5 ai 9 anni. Il percorso si articola in 8 incontri creativi pensati per stimolare la creatività e l'espressività dei partecipanti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Serena Scagliarini",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Pianoro",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.pianoro.bo.it/it-it/vivere-il-comune/eventi/attenti-al-lupo-laboratorio-teatrale-per-bambini-133458-1-fe3f9c6c4ba91ae9ba7f81338cf3870a",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-make-up-terno-d-isola",
+    "titolo": "Corso di Make-Up",
+    "tema": "altro",
+    "inizio": "2027-01-23",
+    "fine": "2027-02-27",
+    "luogo": "Biblioteca Comunale",
+    "indirizzo": "Terno d'Isola",
+    "comune": "016213",
+    "descrizione": "La biblioteca di Terno d'Isola organizza un corso di Make Up in sei incontri il sabato dalle ore 09.30 alle ore 11.30 presso l'aula corsi della biblioteca. Le partecipanti dovranno portare uno specchio e la propria trousse di trucchi. Numero minimo di 5 partecipanti e massimo di 10.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 25
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Biblioteca Comunale",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Comune di Terno d'Isola",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.ternodisola.bg.it/vivere-il-comune/eventi/corso-di-make",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
