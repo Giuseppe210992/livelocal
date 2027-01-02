@@ -9087,12 +9087,12 @@
     "slug": "a-mano-libera-laboratorio-di-disegno-dai-6-ai-13-anni-ascoli-piceno",
     "titolo": "A mano libera Laboratorio di disegno dai 6 ai 13 anni",
     "tema": "pittura",
-    "inizio": "2026-10-03",
-    "fine": "2027-06-19",
-    "luogo": "Picenworld Museum",
+    "inizio": "2027-01-02T20:00",
+    "fine": "2027-06-19T22:00",
+    "luogo": "Pimu Picenworld Museum",
     "indirizzo": "Corso Vittorio Emanuele, 46",
     "comune": "044007",
-    "descrizione": "Il laboratorio \"A mano libera\" si svolge ogni sabato sera dal 3 ottobre 2026 al 19 giugno 2027 presso il Picenworld Museum. Ogni sessione dura dalle 20:00 alle 22:30 e offre un percorso creativo che spazia dal disegno anatomico al manga, al character design e alla prospettiva. È aperto a bambini dai 6 ai 13 anni e permette di esplorare diverse tecniche di illustrazione.",
+    "descrizione": "Un percorso creativo dedicato a bambini e ragazzi dai 6 ai 13 anni, che esplora diverse tecniche artistiche. Il programma spazia dal disegno anatomico e geometrico al character design e allo stile manga, trasformando il museo in un atelier attivo.",
     "prezzo": {
       "tipo": "non-indicato"
     },
@@ -9105,11 +9105,11 @@
         "nome": "cheventi.it: Ascoli Piceno",
         "tipo": "aggregatore",
         "url": "https://www.cheventi.it/eventi/2026-a-mano-libera-laboratorio-di-disegno-dai-6-ai-13-anni-ascoli-piceno-ap",
-        "consultata": "2026-12-31"
+        "consultata": "2027-01-02"
       }
     ],
     "stato": "pubblicato",
-    "inserito": "2026-12-31",
+    "inserito": "2027-01-02",
     "inseritoDa": "consegna"
   },
   {
@@ -11382,6 +11382,35 @@
         "nome": "@comune_di_dolo",
         "tipo": "organizzatore",
         "url": "https://www.instagram.com/p/DhfnD5HhYcK",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-organetto-di-gruppo-ed-individuale-ascoli-piceno",
+    "titolo": "CORSO ORGANETTO - di gruppo ed individuale",
+    "tema": "altro",
+    "inizio": "2027-01-04T19:30",
+    "fine": null,
+    "luogo": "Ascoli Piceno",
+    "indirizzo": "Ascoli Piceno",
+    "comune": "044007",
+    "descrizione": "Corso dedicato all'apprendimento dell'organetto, disponibile sia in modalità di gruppo che individuale. L'attività è aperta a chiunque desideri avvicinarsi allo strumento o perfezionare la propria tecnica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Ascoli Piceno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/ascoli-piceno",
         "consultata": "2027-01-02"
       }
     ],

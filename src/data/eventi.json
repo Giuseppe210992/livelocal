@@ -1207532,5 +1207532,668 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-02",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "indie-power-alle-casette-di-natale-pordenone",
+    "titolo": "Indie Power alle Casette di Natale",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T19:00",
+    "fine": "2027-01-02T21:00",
+    "luogo": "Piazza XX Settembre",
+    "indirizzo": "Piazzale Venti Settembre, 11b",
+    "cap": null,
+    "comune": "093033",
+    "frazione": null,
+    "lat": 45.9539,
+    "lon": 12.65719,
+    "coordinateApprossimate": true,
+    "descrizione": "Una serata dedicata alla musica indie con i brani più amati da cantare insieme. L'evento si svolge nell'ambito delle Casette di Natale, che offrono anche proposte enogastronomiche.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Le Casette di Natale di Pordenone e Comune di Pordenone",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Pordenone",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-indie-power-alle-casette-di-natale-di-pordenone-02-gen",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-legnanesi-intelligenza-artigianale-gallarate",
+    "titolo": "I Legnanesi Intelligenza Artigianale",
+    "categoria": "teatro",
+    "inizio": "2027-02-26T20:00",
+    "fine": "2027-02-26T22:00",
+    "luogo": "Teatro Condominio Vittorio Gassman",
+    "indirizzo": "Gallarate",
+    "cap": null,
+    "comune": "012070",
+    "frazione": null,
+    "lat": 45.66305,
+    "lon": 8.7929,
+    "coordinateApprossimate": true,
+    "descrizione": "Nuovo spettacolo della compagnia teatrale I Legnanesi. La rappresentazione porta in scena la tipica comicità dialettale lombarda con il consueto stile ironico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Gallarate",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/varese/gallarate",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "swinging-for-django-rovigo",
+    "titolo": "Swinging for Django",
+    "categoria": "concerto",
+    "inizio": "2027-01-17T18:00",
+    "fine": "2027-01-17T20:00",
+    "luogo": "Teatro Sociale",
+    "indirizzo": "Piazza Giuseppe Garibaldi, 45100 Rovigo",
+    "cap": null,
+    "comune": "029041",
+    "frazione": null,
+    "lat": 45.06959,
+    "lon": 11.79521,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto raccontato dedicato alla vita e alla musica di Django Reinhardt, pioniere del jazz europeo. Tre musicisti ripercorrono la biografia dell'artista attraverso brani celebri come Minor Swing e Nuages, esplorando lo stile Gipsy Jazz nato dopo l'incidente che segnò la carriera del chitarrista. L'evento include la presentazione del nuovo album della band con composizioni originali e classici della tradizione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "la ziviani",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rovigo",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-swinging-for-django-teatro-sociale-di-rovigo-ro",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "silky-stone-live-rho",
+    "titolo": "Silky Stone live",
+    "categoria": "concerto",
+    "inizio": "2027-01-07T21:30",
+    "fine": "2027-01-07T23:30",
+    "luogo": "Rock'n'Roll Club",
+    "indirizzo": "Via Magenta, 77",
+    "cap": null,
+    "comune": "015182",
+    "frazione": null,
+    "lat": 45.53106,
+    "lon": 9.04942,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto tributo dedicato alle sonorità Nu Metal e Alternative Rock degli anni 2000. La band ripropone brani di artisti come Linkin Park, Korn, System Of A Down e Rage Against The Machine.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Black Dog Booking & Management, Rocknroll Club Rho, Silky Stone",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rho",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2027-silky-stone-nu-metal-alternative-tribute-live-rocknroll-club-rho-mi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "the-jam-show-rho",
+    "titolo": "The Jam Show",
+    "categoria": "concerto",
+    "inizio": "2027-01-07T20:45",
+    "fine": "2027-01-07T22:45",
+    "luogo": "Rock'n'roll Club",
+    "indirizzo": "Rho",
+    "cap": null,
+    "comune": "015182",
+    "frazione": null,
+    "lat": 45.53106,
+    "lon": 9.04942,
+    "coordinateApprossimate": true,
+    "descrizione": "Inaugurazione dell'anno 2027 con una jam session aperta presso il Rock'n'roll Club. L'evento è dedicato agli appassionati di musica dal vivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rho",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/rho",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "giudybrutto-live-rho",
+    "titolo": "Giudybrutto live",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T21:30",
+    "fine": "2027-01-08T23:30",
+    "luogo": "Rock'n'Roll Club",
+    "indirizzo": "Rho",
+    "cap": null,
+    "comune": "015182",
+    "frazione": null,
+    "lat": 45.53106,
+    "lon": 9.04942,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata di musica dal vivo con cover di Classic Rock e Heavy Metal. L'evento si tiene presso il Rock'n'Roll Club di Rho.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rho",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/rho",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "suburbia-jellygoat-deepside-live-rho",
+    "titolo": "Suburbia Jellygoat Deepside Live",
+    "categoria": "concerto",
+    "inizio": "2027-01-15T21:30",
+    "fine": "2027-01-15T23:30",
+    "luogo": "Rock'n'roll Club",
+    "indirizzo": "Rho",
+    "cap": null,
+    "comune": "015182",
+    "frazione": null,
+    "lat": 45.53106,
+    "lon": 9.04942,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto live con la partecipazione di Suburbia, Jellygoat e Deepside. La serata è ospitata dal Rock'n'roll Club di Rho.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rho",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/rho",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "danger-line-e-backbone-live-rho",
+    "titolo": "Danger Line e Backbone live",
+    "categoria": "concerto",
+    "inizio": "2027-01-16T21:30",
+    "fine": "2027-01-16T23:30",
+    "luogo": "Rock'n'Roll Club",
+    "indirizzo": "Rho",
+    "cap": null,
+    "comune": "015182",
+    "frazione": null,
+    "lat": 45.53106,
+    "lon": 9.04942,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata tributo con le band Danger Line, dedicata agli Avenged Sevenfold, e Backbone, dedicata ai Gojira. L'evento si tiene al Rock'n'Roll Club.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rho",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/rho",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "strana-officina-countdown-to-extinction-live-rho",
+    "titolo": "Strana Officina Countdown To Extinction live",
+    "categoria": "concerto",
+    "inizio": "2027-01-22T21:15",
+    "fine": "2027-01-22T23:15",
+    "luogo": "Rock'n'Roll Club",
+    "indirizzo": "Rho",
+    "cap": null,
+    "comune": "015182",
+    "frazione": null,
+    "lat": 45.53106,
+    "lon": 9.04942,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto live con la partecipazione della band Strana Officina e ospiti. L'evento si svolge presso il Rock'n'Roll Club di Rho.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rho",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/lombardia/milano/rho",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "danze-dal-mondo-ascoli-piceno-14-01",
+    "titolo": "Danze Dal Mondo",
+    "categoria": "teatro",
+    "inizio": "2027-01-14T18:30",
+    "fine": "2027-01-15T00:00",
+    "luogo": "Ascoli Piceno",
+    "indirizzo": "Ascoli Piceno",
+    "cap": null,
+    "comune": "044007",
+    "frazione": null,
+    "lat": 42.85123,
+    "lon": 13.56875,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo dedicato alle tradizioni coreutiche internazionali. L'evento porta in scena diverse espressioni artistiche legate alla danza provenienti da varie parti del mondo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Ascoli Piceno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/ascoli-piceno",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pink-sonic-echoes-of-pink-floyd-ascoli-piceno",
+    "titolo": "Pink Sonic Echoes Of Pink Floyd",
+    "categoria": "concerto",
+    "inizio": "2027-01-21T21:00",
+    "fine": "2027-01-21T23:00",
+    "luogo": "Ascoli Piceno",
+    "indirizzo": "Ascoli Piceno",
+    "cap": null,
+    "comune": "044007",
+    "frazione": null,
+    "lat": 42.85123,
+    "lon": 13.56875,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto tributo dedicato alla musica dei Pink Floyd. La band ripropone i brani storici del gruppo britannico in una serata dedicata ai fan del rock progressivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Ascoli Piceno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/ascoli-piceno",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tango-buenos-aires-ascoli-piceno",
+    "titolo": "Tango Buenos Aires",
+    "categoria": "teatro",
+    "inizio": "2027-02-02T20:30",
+    "fine": "2027-02-02T22:30",
+    "luogo": "Teatro Ventidio Basso",
+    "indirizzo": "Ascoli Piceno",
+    "cap": null,
+    "comune": "044007",
+    "frazione": null,
+    "lat": 42.85123,
+    "lon": 13.56875,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di danza dedicato al tango argentino, portato in scena dalla Marcos Ayala Tango Company. Una performance che celebra la passione e la tecnica di questo ballo tradizionale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Marcos Ayala Tango Company",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Ascoli Piceno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/regioni/marche/ascoli-piceno/ascoli-piceno",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "candlelight-queen-abba-collegno-09-01",
+    "titolo": "Candlelight Queen & ABBA",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T19:00",
+    "fine": "2027-01-09T20:00",
+    "luogo": "Lavanderia a Vapore",
+    "indirizzo": "Corso Pastrengo",
+    "cap": null,
+    "comune": "001090",
+    "frazione": null,
+    "lat": 45.09137,
+    "lon": 7.59026,
+    "coordinateApprossimate": true,
+    "descrizione": "Un concerto a lume di candela dedicato ai successi dei Queen e degli ABBA si terrà nella suggestiva cornice dello spazio eventi. Gli spettatori potranno ascoltare dal vivo le canzoni più famose in un'atmosfera intima.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fever",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Collegno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2027-candlelight-queen-abba-collegno-to-2",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "willie-peyote-flowers-festival-collegno",
+    "titolo": "Willie Peyote – Flowers Festival",
+    "categoria": "concerto",
+    "inizio": "2027-07-06T19:00",
+    "fine": "2027-07-06T21:00",
+    "luogo": "Flowers Festival",
+    "indirizzo": "Viale Nelson Mandela",
+    "cap": null,
+    "comune": "001090",
+    "frazione": null,
+    "lat": 45.09137,
+    "lon": 7.59026,
+    "coordinateApprossimate": true,
+    "descrizione": "L'artista Willie Peyote si esibirà dal vivo in concerto sul palco del Flowers Festival, allestito all'interno del parco. L'evento musicale promette una serata ricca di canzoni ed emozioni per tutti i partecipanti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Flowers Festival e Hiroshima Mon Amour",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Collegno",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-willie-peyote-flowers-festival-collegno-to",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fiera-del-disco-di-torino-i-30-31-gennaio-settimo-torinese",
+    "titolo": "Fiera del Disco di Torino I 30 – 31 Gennaio",
+    "categoria": "mercatino",
+    "inizio": "2027-01-30T10:00",
+    "fine": "2027-01-31T20:00",
+    "luogo": "Centro Commerciale Settimo Cielo",
+    "indirizzo": "Via Ruggero Leoncavallo, 10156 Settimo Torinese (TO)",
+    "cap": null,
+    "comune": "001265",
+    "frazione": null,
+    "lat": 45.14577,
+    "lon": 7.77311,
+    "coordinateApprossimate": true,
+    "descrizione": "La 6° Fiera del Disco a Torino, con ingresso gratuito, offre una full immersion nel mondo della musica. Espositori provenienti da tutta Italia vendono e acquistano dischi, CD e vinili di vari generi musicali.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Ernyaldisko",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Settimo Torinese",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2027-fiera-del-disco-di-torino-i-30-31-gennaio-settimo-torinese-to",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tra-liga-e-realta-terzo-tempo-vercelli-vercelli",
+    "titolo": "Tra Liga e Realtà TERZO TEMPO Vercelli",
+    "categoria": "concerto",
+    "inizio": "2027-01-08T22:30",
+    "fine": "2027-01-09T00:30",
+    "luogo": "Terzo Tempo Disco Restaurant",
+    "indirizzo": "Corso Torino",
+    "cap": null,
+    "comune": "002158",
+    "frazione": null,
+    "lat": 45.31988,
+    "lon": 8.41124,
+    "coordinateApprossimate": true,
+    "descrizione": "Un tributo dal vivo per tutti gli amanti della musica di Luciano Ligabue. Una delle band tributo più note d'Italia propone una serata all'insegna del rock, accompagnata da drink, birra e specialità gastronomiche.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Tra Liga e Realtà - Tributo a Ligabue",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Vercelli",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-tra-liga-e-realta-terzo-tempo-vercelli-vc",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "serata-dei-single-a-cologno-monzese-by-celestino-cologno-monzese",
+    "titolo": "Serata dei Single a Cologno Monzese by Celestino !",
+    "categoria": "sagra",
+    "inizio": "2027-01-17T20:15",
+    "fine": null,
+    "luogo": "Fashioncafe Negrinelli",
+    "indirizzo": "Viale Europa",
+    "cap": null,
+    "comune": "015081",
+    "frazione": null,
+    "lat": 45.53333,
+    "lon": 9.28025,
+    "coordinateApprossimate": true,
+    "descrizione": "Un incontro per single accompagnato da una cena con menù a scelta tra carne o pizza. I partecipanti riceveranno un numero identificativo per facilitare lo scambio di messaggi cartacei tramite un servizio di posta interna, il tutto con un sottofondo musicale.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 31
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Cologno Monzese",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-serata-dei-single-a-cologno-monzese-by-celestino-mi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "family-ciaspolata-della-befana-al-terminillo-rieti-05-01",
+    "titolo": "Family, Ciaspolata della Befana al Terminillo",
+    "categoria": "bambini",
+    "inizio": "2027-01-05T10:00",
+    "fine": "2027-01-05T13:00",
+    "luogo": "Piazza Pian De Valli",
+    "indirizzo": "Via dei Villini",
+    "cap": null,
+    "comune": "057059",
+    "frazione": null,
+    "lat": 42.40556,
+    "lon": 12.85055,
+    "coordinateApprossimate": true,
+    "descrizione": "Una escursione per famiglie e bambini sui sentieri innevati del Terminillo per scovare le tracce degli animali. Il percorso è seguito da un laboratorio manuale per colorare la calza della Befana e una caccia alle caramelle.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Terminillo Trekking 360",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rieti",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-family-ciaspolata-della-befana-al-terminillo-rieti-ri",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "family-ciaspolata-della-befana-al-terminillo-rieti-06-01",
+    "titolo": "Family, Ciaspolata della Befana al Terminillo",
+    "categoria": "bambini",
+    "inizio": "2027-01-06T10:00",
+    "fine": "2027-01-06T13:00",
+    "luogo": "Piazza Pian De Valli",
+    "indirizzo": "Via dei Villini",
+    "cap": null,
+    "comune": "057059",
+    "frazione": null,
+    "lat": 42.40556,
+    "lon": 12.85055,
+    "coordinateApprossimate": true,
+    "descrizione": "Piazza Pian De Valli, Rieti, 06/01. Una escursione per famiglie e bambini sui sentieri innevati del Terminillo per scovare le tracce degli animali. Il percorso è seguito da un laboratorio manuale per colorare la calza della Befana e una caccia alle caramelle.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 20
+    },
+    "prenotazione": null,
+    "organizzatore": "Terminillo Trekking 360",
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rieti",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-family-ciaspolata-della-befana-al-terminillo-rieti-ri",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "terminillo-giornata-piccozza-e-ramponi-con-guida-alpina-rieti-03-01",
+    "titolo": "Terminillo – Giornata piccozza e ramponi con Guida Alpina",
+    "categoria": "sport",
+    "inizio": "2027-01-03T08:30",
+    "fine": "2027-01-03T14:30",
+    "luogo": "Piazza Pian De Valli",
+    "indirizzo": "Via dei Villini",
+    "cap": null,
+    "comune": "057059",
+    "frazione": null,
+    "lat": 42.40556,
+    "lon": 12.85055,
+    "coordinateApprossimate": true,
+    "descrizione": "Una giornata per imparare l'utilizzo di piccozza e ramponi e la progressione in cordata su neve e ghiaccio. L'attività pratica sul campo è guidata da un professionista e comprende nozioni su manovre di sicurezza e sistemi di autosoccorso.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Rieti",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-terminillo-giornata-piccozza-e-ramponi-con-guida-alpina-rieti-ri",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
