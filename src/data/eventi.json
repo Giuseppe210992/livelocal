@@ -1198567,5 +1198567,335 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-02",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-musica-concerto-di-natale-al-granarone-cerveteri",
+    "titolo": "Natale in Musica - Concerto di Natale al Granarone",
+    "categoria": "concerto",
+    "inizio": "2027-01-02T21:00",
+    "fine": null,
+    "luogo": "Granarone",
+    "indirizzo": "Cerveteri",
+    "cap": null,
+    "comune": "058029",
+    "frazione": null,
+    "lat": 42.00891,
+    "lon": 12.09477,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto di Natale con giovani voci del territorio, dedicato alla magia del Natale. A cura di Antonella Maria Asoli.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cervetericitta",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhmv3vVCdWv",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "colori-da-sentire-spettacolo-di-musica-danza-e-arte-al-granarone-cerveteri",
+    "titolo": "Colori da Sentire - Spettacolo di musica, danza e arte al Granarone",
+    "categoria": "teatro",
+    "inizio": "2027-01-03T17:00",
+    "fine": null,
+    "luogo": "Granarone",
+    "indirizzo": "Cerveteri",
+    "cap": null,
+    "comune": "058029",
+    "frazione": null,
+    "lat": 42.00891,
+    "lon": 12.09477,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo sensoriale con grandi melodie, danza e artisti. Con Dario De Angelis, Mirko Mangiapelo, Gabriele Masi, Federico Trombetti, Giulia Infussi, Valeria Masi e Lorena Pepe.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cervetericitta",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhmv3vVCdWv",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-scienza-nascosta-nei-giochi-napoli",
+    "titolo": "La scienza nascosta nei giochi",
+    "categoria": "mostra",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Città della Scienza",
+    "indirizzo": "Napoli",
+    "cap": null,
+    "comune": "063049",
+    "frazione": null,
+    "lat": 40.85665,
+    "lon": 14.23963,
+    "coordinateApprossimate": true,
+    "descrizione": "Un evento speciale per osservare il mondo del gioco da una prospettiva diversa e scoprire i principi scientifici che si celano dietro oggetti e meccanismi familiari.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cittadellascienza",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhh2LsZJBQN",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-natale-tra-luci-e-colori-fiorano-modenese",
+    "titolo": "Mostra \"Natale tra luci e colori\"",
+    "categoria": "mostra",
+    "inizio": "2027-01-06T16:00",
+    "fine": "2027-01-06T19:00",
+    "luogo": "Casa delle Arti Villa Guastalla",
+    "indirizzo": "via S. Caterina 2",
+    "cap": null,
+    "comune": "036013",
+    "frazione": null,
+    "lat": 44.53061,
+    "lon": 10.82623,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra \"Natale tra luci e colori\". Casa delle Arti Villa Guastalla, Fiorano Modenese: 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cittadifioranomodenese",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhppUBLku6Z",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "film-dune-parte-3-fiorano-modenese",
+    "titolo": "Film: Dune - Parte 3",
+    "categoria": "mostra",
+    "inizio": "2027-01-03T20:00",
+    "fine": "2027-01-03T22:00",
+    "luogo": "Museo del Presepe Etnico",
+    "indirizzo": "via Statale 24, Spezzano",
+    "cap": null,
+    "comune": "036013",
+    "frazione": null,
+    "lat": 44.53061,
+    "lon": 10.82623,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film Dune - Parte 3. Museo del Presepe Etnico, Fiorano Modenese: 3 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cittadifioranomodenese",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhfj4Snmdk_",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "film-dio-ride-fiorano-modenese",
+    "titolo": "Film: Dio Ride",
+    "categoria": "mostra",
+    "inizio": "2027-01-10T16:30",
+    "fine": "2027-01-10T18:30",
+    "luogo": "Museo del Presepe Etnico",
+    "indirizzo": "via Statale 24, Spezzano",
+    "cap": null,
+    "comune": "036013",
+    "frazione": null,
+    "lat": 44.53061,
+    "lon": 10.82623,
+    "coordinateApprossimate": true,
+    "descrizione": "Proiezione del film Dio Ride. Museo del Presepe Etnico, Fiorano Modenese: 10 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cittadifioranomodenese",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhfj4Snmdk_",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "riccione-per-la-prima-volta-citta-di-tappa-del-tirreno-adriatico-riccione",
+    "titolo": "Riccione per la prima volta città di tappa del Tirreno Adriatico",
+    "categoria": "sport",
+    "inizio": "2027-03-12",
+    "fine": null,
+    "luogo": "Perla verde",
+    "indirizzo": "Riccione",
+    "cap": null,
+    "comune": "099013",
+    "frazione": null,
+    "lat": 43.99693,
+    "lon": 12.64605,
+    "coordinateApprossimate": true,
+    "descrizione": "La partenza della quinta tappa della 62ª edizione della Tirreno-Adriatico Crédit Agricol è prevista per venerdì 12 marzo, con partenza dalla Perla verde a Riccione e arrivo a Piandimeleto nelle Marche. La gara vedrà al via corridori come Jonas Vingegaard, Isaac Del Toro e Filippo Ganna.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@cittadiriccione",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhNnapNpd34",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "notte-di-luce-concerto-dell-epifania-bertonico",
+    "titolo": "Notte di Luce: Concerto dell'Epifania",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T21:00",
+    "fine": null,
+    "luogo": "Chiesa di San Clemente",
+    "indirizzo": "Bertonico",
+    "cap": null,
+    "comune": "098002",
+    "frazione": null,
+    "lat": 45.24547,
+    "lon": 9.67168,
+    "coordinateApprossimate": true,
+    "descrizione": "Il 6 gennaio 2027 alle 21:00 la Filarmonica Castiglionese, diretta da Davide Pedrazzini, si esibisce nella chiesa di San Clemente a Bertonico, organizzata dall'Amministrazione comunale in collaborazione con la Parrocchia. L'evento è aperto a tutti e invita famiglie, amici e vicini a vivere una serata di musica, sogno, luce e meraviglia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Amministrazione comunale",
+    "fonti": [
+      {
+        "nome": "@comune_bertonico",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkENJnAYdx",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "canti-di-natale-cortemilia",
+    "titolo": "Canti di Natale",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T20:30",
+    "fine": null,
+    "luogo": "Chiesa Parrocchiale di San Pantaleo",
+    "indirizzo": "Cortemilia",
+    "cap": null,
+    "comune": "004073",
+    "frazione": null,
+    "lat": 44.5797,
+    "lon": 8.18976,
+    "coordinateApprossimate": true,
+    "descrizione": "Il Coro Diocesano di Alba – Ensemble Juvenes Voces si esibirà con canti natalizi. All'organo M. Giacomo Barbero, diretto da Marco Viberti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@comune_cortemilia",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkhUj8iG7V",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-fotografica-daniele-zagani-argenta",
+    "titolo": "Mostra fotografica Daniele Zagani",
+    "categoria": "mostra",
+    "inizio": "2026-12-05",
+    "fine": "2027-01-24",
+    "luogo": "Mercato centro culturale",
+    "indirizzo": "Argenta",
+    "cap": null,
+    "comune": "038001",
+    "frazione": null,
+    "lat": 44.62222,
+    "lon": 11.88894,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata al fotografo Daniele Zagani, con fotografie dall'archivio privato di Ilaria Zagani. A cura di Cine Foto Club Immagini e Club Alpino Italiano sezione Argenta Bruno Soldati.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Argenta",
+    "fonti": [
+      {
+        "nome": "@comune_di_argenta",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dge1VvMkWwR",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
