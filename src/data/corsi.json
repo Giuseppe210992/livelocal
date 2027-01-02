@@ -11124,5 +11124,34 @@
     "stato": "pubblicato",
     "inserito": "2027-01-01",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corso-di-teatro-per-adulti-terni",
+    "titolo": "corso di teatro per adulti",
+    "tema": "teatro",
+    "inizio": "2027-01-15T18:30",
+    "fine": null,
+    "luogo": "Marmore Sala Montesi",
+    "indirizzo": "Via Montesi 62",
+    "comune": "055032",
+    "descrizione": "Corso di teatro per adulti organizzato da Pro Loco Marmore. Inizio alle 18:30.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Pro Loco Marmore",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "cheventi.it: Terni",
+        "tipo": "aggregatore",
+        "url": "https://www.cheventi.it/eventi/2026-corso-di-teatro-per-adulti-terni-tr",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
