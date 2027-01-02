@@ -11183,5 +11183,64 @@
     "stato": "pubblicato",
     "inserito": "2027-01-02",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "workshop-e-attivita-al-antico-forno-padova",
+    "titolo": "Workshop e attività al 'Antico Forno'",
+    "tema": "altro",
+    "inizio": "2027-01-15T18:00",
+    "fine": null,
+    "luogo": "Antico Forno",
+    "indirizzo": "Via dei Colli 120",
+    "comune": "028060",
+    "descrizione": "Workshop con quota di partecipazione di 18 euro (5 euro di acconto online). L'evento si svolge presso un antico forno a Padova e include spettacoli, incontri e socialità.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 18
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": null,
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Social del 2027-01-15 (2)",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhppUb2hc5n",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "lezione-di-prova-di-scuola-di-recitazione-e-scrittura-cassola",
+    "titolo": "Lezione di prova di Scuola di recitazione e scrittura",
+    "tema": "scrittura",
+    "inizio": "2027-01-14T20:00",
+    "fine": null,
+    "luogo": "San Zeno di Cassola",
+    "indirizzo": "Cassola",
+    "comune": "024026",
+    "descrizione": "Prima lezione di un corso di recitazione e scrittura, dove i partecipanti realizzeranno un progetto audio originale come primo lavoro personale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Rabbit Hole | Scuola di recitazione e scrittura",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "Ricerca web: Cassola",
+        "tipo": "aggregatore",
+        "url": "https://instagram.com/p/DgXvfVrFDdN",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
