@@ -1,0 +1,21 @@
+Consegna auto-2027-01-02-0117.txt: 20 eventi letti, 11 validi, 9 scartati.
+  ok   2027-10-03 organ Opening Party
+  ok   2027-01-04 organ Dalla voce al cuore
+  ok   2027-01-05 organ Dalla voce al cuore
+  ok   2027-01-09 organ L'eredità dello zio canonico
+  ok   2027-01-02 organ Bentornati al Sud
+  ok   2027-01-03 organ Bentornati al Sud
+  ok   2027-01-06 organ Pierino e il Lupo
+  ok   2027-01-13 organ Visita guidata all’Archivio Museo della Stampa
+  ok   2027-01-11 organ Ne parliamo
+  ok   2027-01-06 organ Festa della Befana (spettacolo e distribuzione)
+  ok   2026-12-22 organ Mostra NEGOTIVM. Roma e il mercato del mondo
+  KO   Bentornati al Sud → doppione dentro lo stesso file
+  KO   LA PIMPA. IL MUSICAL A POIS → doppione di un evento già presente (stesso titolo e data); doppione di «La PIMPA – Il Musical a Pois» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   NON DIPENDE DA ME → doppione di un evento già presente (stesso titolo e data); doppione di «Non dipende da me» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Flauto magico, arpa d’or: musica da camera con Agorà! → doppione di «Flauto magico, arpa d'or: la musica da camera incontra Agorà» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Mostra fotografica "I gesti della cura" → già finito
+  KO   Mostra fotografica "I gesti della cura" → già finito
+  KO   Mostra fotografica "I gesti della cura" → doppione di «I gesti della cura» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Mostra fotografica "I gesti della cura" → doppione di «I gesti della cura» (stesso comune, giorno e luogo, titolo molto simile)
+  KO   Cineforum: Zootropolis → già finito

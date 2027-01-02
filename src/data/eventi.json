@@ -1195953,5 +1195953,368 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-02",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "opening-party-parma",
+    "titolo": "Opening Party",
+    "categoria": "sagra",
+    "inizio": "2027-10-03T21:00",
+    "fine": "2027-10-04T04:00",
+    "luogo": "Astrolabio",
+    "indirizzo": "Strada Antonio Zarotto, 86, 43123 Parma PR",
+    "cap": null,
+    "comune": "034027",
+    "frazione": null,
+    "lat": 44.792567,
+    "lon": 10.342976,
+    "coordinateApprossimate": false,
+    "descrizione": "Opening Party con un nuovo look e più atmosfera. Ingresso riservato a over 20. Dress code: elegant.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Astrolabio",
+    "fonti": [
+      {
+        "nome": "Astrolabio",
+        "tipo": "organizzatore",
+        "url": "https://astrolabio.club/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dalla-voce-al-cuore-modica",
+    "titolo": "Dalla voce al cuore",
+    "categoria": "concerto",
+    "inizio": "2027-01-04T21:00",
+    "fine": null,
+    "luogo": "Teatro Garibaldi",
+    "indirizzo": "Modica",
+    "cap": null,
+    "comune": "088006",
+    "frazione": null,
+    "lat": 36.85399,
+    "lon": 14.82285,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo musicale dedicato alle canzoni di Lucio Dalla, ideato e diretto da Massimo Zanotti. Sul palco anche Antonio Modica e il Coro Mariele Ventre di Ragusa, diretto da Giovanna Guastella. L'evento è accompagnato da un'iniziativa benefica a favore dell'associazione CBL-C Onlus.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Massimo Zanotti",
+    "fonti": [
+      {
+        "nome": "@teatrogaribaldimodica",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhgF3aSmS3r",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dalla-voce-al-cuore-modica-05-01",
+    "titolo": "Dalla voce al cuore",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T21:00",
+    "fine": null,
+    "luogo": "Teatro Garibaldi",
+    "indirizzo": "Modica",
+    "cap": null,
+    "comune": "088006",
+    "frazione": null,
+    "lat": 36.85399,
+    "lon": 14.82285,
+    "coordinateApprossimate": true,
+    "descrizione": "Seconda serata dello spettacolo musicale dedicato alle canzoni di Lucio Dalla, ideato e diretto da Massimo Zanotti. Sul palco anche Antonio Modica e il Coro Mariele Ventre di Ragusa, diretto da Giovanna Guastella. L'evento è accompagnato da un'iniziativa benefica a favore dell'associazione CBL-C Onlus.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Massimo Zanotti",
+    "fonti": [
+      {
+        "nome": "@teatrogaribaldimodica",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhgF3aSmS3r",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-eredita-dello-zio-canonico-modica",
+    "titolo": "L'eredità dello zio canonico",
+    "categoria": "teatro",
+    "inizio": "2027-01-09T20:30",
+    "fine": null,
+    "luogo": "Teatro Garibaldi",
+    "indirizzo": "Modica",
+    "cap": null,
+    "comune": "088006",
+    "frazione": null,
+    "lat": 36.85399,
+    "lon": 14.82285,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia brillante scritta da Antonino Russo Giusti e diretta da Nele Pluchino, interpretata dalla compagnia teatrale CGS S. Quasimodo. La trama ruota attorno a una famiglia che deve spartire l'eredità di uno zio prete, tra equivoci e situazioni paradossali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Compagnia teatrale CGS S. Quasimodo",
+    "fonti": [
+      {
+        "nome": "@teatrogaribaldimodica",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhVcSE6wtFD",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bentornati-al-sud-casatenovo",
+    "titolo": "Bentornati al Sud",
+    "categoria": "teatro",
+    "inizio": "2027-01-02T21:00",
+    "fine": "2027-01-02T23:00",
+    "luogo": "Auditorium di Casatenovo",
+    "indirizzo": "Casatenovo",
+    "cap": null,
+    "comune": "097016",
+    "frazione": null,
+    "lat": 45.6822,
+    "lon": 9.32319,
+    "coordinateApprossimate": true,
+    "descrizione": "La commedia con Claudio Bisio e Alessandro Siani prosegue all'auditorium di Casatenovo. L'evento è aperto al pubblico e si svolge in due sessioni, una alle 16:00 e una alle 21:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@auditoriumcasatenovo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhqAq01IWMJ",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "bentornati-al-sud-casatenovo-03-01",
+    "titolo": "Bentornati al Sud",
+    "categoria": "teatro",
+    "inizio": "2027-01-03T16:00",
+    "fine": "2027-01-03T18:00",
+    "luogo": "Auditorium di Casatenovo",
+    "indirizzo": "Casatenovo",
+    "cap": null,
+    "comune": "097016",
+    "frazione": null,
+    "lat": 45.6822,
+    "lon": 9.32319,
+    "coordinateApprossimate": true,
+    "descrizione": "Auditorium di Casatenovo, Casatenovo, 03/01. La commedia con Claudio Bisio e Alessandro Siani prosegue all'auditorium di Casatenovo. L'evento è aperto al pubblico e si svolge in due sessioni, una alle 16:00 e una alle 21:00.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@auditoriumcasatenovo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhqAq01IWMJ",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pierino-e-il-lupo-montalto-di-castro",
+    "titolo": "Pierino e il Lupo",
+    "categoria": "teatro",
+    "inizio": "2027-01-06T18:00",
+    "fine": null,
+    "luogo": "Teatro Lea Padovani",
+    "indirizzo": "Montalto di Castro",
+    "cap": null,
+    "comune": "056035",
+    "frazione": null,
+    "lat": 42.38022,
+    "lon": 11.58006,
+    "coordinateApprossimate": true,
+    "descrizione": "Lo spettacolo accompagna grandi e piccini in una dimensione immersiva, capace di stimolare fantasia, attenzione e partecipazione collettiva.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@atcl_lazio",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/Dhkfqz_JlSj",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "visita-guidata-all-archivio-museo-della-stampa-genova-13-01",
+    "titolo": "Visita guidata all’Archivio Museo della Stampa",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-13T17:00",
+    "fine": "2027-01-13T19:00",
+    "luogo": "Archivio Museo della Stampa",
+    "indirizzo": "Genova",
+    "cap": null,
+    "comune": "010025",
+    "frazione": null,
+    "lat": 44.44135,
+    "lon": 8.89304,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento organizzato dalla Biblioteca Berio che propone una visita guidata all’Archivio Museo della Stampa. I partecipanti potranno scoprire torchi antichi, caratteri mobili e strumenti storici legati all’arte tipografica e alla produzione del libro. L’incontro è aperto a tutti gli interessati e si svolge in biblioteca.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Berio",
+    "fonti": [
+      {
+        "nome": "@biblioteca_berio",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkR9lwH9OT",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ne-parliamo-bologna",
+    "titolo": "Ne parliamo",
+    "categoria": "conferenza",
+    "inizio": "2027-01-11T18:00",
+    "fine": null,
+    "luogo": "Piazza Coperta",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Lunedì 11 gennaio alle 18, in Piazza Coperta a Bologna, si terrà un incontro in cui Marco Baliani, Bruno Tognolini, Laura Budriesi e altri autori discuteranno del racconto teatrale sui morti dell'8 agosto, organizzato in collaborazione con Associazione Vittime Due Agosto, teatrinodeifondi e Libreria Trame maldininico.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione Vittime Due Agosto",
+    "fonti": [
+      {
+        "nome": "@bibliotecasalaborsa",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkHTMxgWEG",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-della-befana-spettacolo-e-distribuzione-castel-maggiore",
+    "titolo": "Festa della Befana (spettacolo e distribuzione)",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T15:30",
+    "fine": "2027-01-06T17:00",
+    "luogo": "Centro Pertini",
+    "indirizzo": "Castel Maggiore",
+    "cap": null,
+    "comune": "037019",
+    "frazione": null,
+    "lat": 44.57173,
+    "lon": 11.3534,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo di pupazzi e marionette per l'arrivo della Befana, con distribuzione di calze e dolcetti ai bambini.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione",
+    "fonti": [
+      {
+        "nome": "@castel_maggiore_cultura",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhkmkoagS4Y",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-negotivm-roma-e-il-mercato-del-mondo-roma",
+    "titolo": "Mostra NEGOTIVM. Roma e il mercato del mondo",
+    "categoria": "mostra",
+    "inizio": "2026-12-22",
+    "fine": "2027-04-04",
+    "luogo": "Castel Sant’Angelo",
+    "indirizzo": "Piazza del Campidoglio",
+    "cap": null,
+    "comune": "058091",
+    "frazione": null,
+    "lat": 41.88539,
+    "lon": 12.46072,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che esplora la rete commerciale romana con Roma al centro, con opere esposte a Castel Sant’Angelo, Museo delle Civiltà e Parco archeologico di Ostia antica.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "@castelsantangelo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/reel/DhQqlg8Bk4a",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
