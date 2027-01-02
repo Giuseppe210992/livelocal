@@ -1197343,5 +1197343,864 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-02",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spazio-gaming-in-biblioteca-si-gioca-volpiano",
+    "titolo": "Spazio Gaming: in Biblioteca si gioca!",
+    "categoria": "sagra",
+    "inizio": "2027-01-22T18:00",
+    "fine": "2027-01-22T20:00",
+    "luogo": "Biblioteca civica Piero Angela",
+    "indirizzo": "via Sottoripa 1",
+    "cap": null,
+    "comune": "001314",
+    "frazione": null,
+    "lat": 45.19461,
+    "lon": 7.78359,
+    "coordinateApprossimate": true,
+    "descrizione": "Serata dedicata ai giochi da tavolo rivolta a partecipanti dai 16 anni in su. L'evento offre due ore di divertimento e sfide tra giocatori presso la Biblioteca civica Piero Angela, con l'obiettivo di promuovere il gioco di società in un ambiente informale e sociale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Volpiano",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.volpiano.to.it/it-it/vivere-il-comune/eventi/spazio-gaming-in-biblioteca-si-gioca-134529-1-2197236ab84c894b00d54e50a74ff6f2",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "spettacolo-di-clownerie-circo-sterza-vobarno",
+    "titolo": "Spettacolo di clownerie Circo Sterza",
+    "categoria": "teatro",
+    "inizio": "2027-01-16",
+    "fine": "2027-01-17",
+    "luogo": "Teatro Comunale di Vobarno",
+    "indirizzo": "Vobarno",
+    "cap": null,
+    "comune": "017204",
+    "frazione": null,
+    "lat": 45.67114,
+    "lon": 10.50097,
+    "coordinateApprossimate": true,
+    "descrizione": "Annuale appuntamento con il Teatro Viaggiante Sterza presso il Teatro Comunale di Vobarno.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Vobarno",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.vobarno.bs.it/pagina133703_eventi.html",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "gravidanza-e-dintorni-terza-edizione-bellinzago-novarese",
+    "titolo": "Gravidanza e Dintorni - terza edizione",
+    "categoria": "conferenza",
+    "inizio": "2027-01-21T17:00",
+    "fine": "2027-05-27T19:00",
+    "luogo": "Centro per le Famiglie",
+    "indirizzo": "Bellinzago Novarese",
+    "cap": null,
+    "comune": "003016",
+    "frazione": null,
+    "lat": 45.55385,
+    "lon": 8.64236,
+    "coordinateApprossimate": true,
+    "descrizione": "Per il terzo anno consecutivo, il Centro per le Famiglie organizza il percorso di accompagnamento all'attesa \"Gravidanza e Dintorni\", a cura dell'ostetrica IBCLC Francesca Bovio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Centro per le Famiglie",
+    "fonti": [
+      {
+        "nome": "Comune di Bellinzago Novarese",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bellinzago.no.it/it-it/vivere-il-comune/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "melodie-di-luce-baricella",
+    "titolo": "Melodie di luce",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-01-09",
+    "luogo": "Galleria Magnanini",
+    "indirizzo": "via Europa n. 3",
+    "cap": null,
+    "comune": "037003",
+    "frazione": null,
+    "lat": 44.66849,
+    "lon": 11.57136,
+    "coordinateApprossimate": true,
+    "descrizione": "La mostra \"Melodie di luce\" di Antonella Veronesi sarà inaugurata il 12 dicembre alle ore 10:30 presso la Galleria Magnanini, in via Europa n. 3. L'esposizione potrà essere visitata fino al 9 gennaio 2027, negli orari di apertura della biblioteca.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Baricella",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.baricella.bo.it/it-it/vivere-il-comune/eventi/melodie-di-luce-134136-1-9f90d7a924f9b82c02c9fa29414545b1",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "i-teatralmente-instabili-di-baricella-baricella",
+    "titolo": "I teatralmente instabili di Baricella",
+    "categoria": "concerto",
+    "inizio": "2027-04-17T21:00",
+    "fine": null,
+    "luogo": "Cinema Teatro Santa Maria",
+    "indirizzo": "Baricella",
+    "cap": null,
+    "comune": "037003",
+    "frazione": null,
+    "lat": 44.66849,
+    "lon": 11.57136,
+    "coordinateApprossimate": true,
+    "descrizione": "La compagnia I Teatralmente Instabili di Baricella presenta uno spettacolo di Beneficenza. Lo spettacolo è fuori programma e si terrà il 17 aprile 2027 alle ore 21:00 al Cinema Teatro Santa Maria di Baricella.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "I Teatralmente Instabili di Baricella",
+    "fonti": [
+      {
+        "nome": "Comune di Baricella",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.baricella.bo.it/it-it/vivere-il-comune/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-urlo-alessandro-bertin-san-giorgio-delle-pertiche",
+    "titolo": "L’Urlo – Alessandro Bertin",
+    "categoria": "teatro",
+    "inizio": "2027-02-12T21:00",
+    "fine": "2027-02-12T23:00",
+    "luogo": "Auditorium Quirino De Giorgio",
+    "indirizzo": "Via Roma 364 - 35010 San Giorgio delle Pertiche PD",
+    "cap": null,
+    "comune": "028075",
+    "frazione": null,
+    "lat": 45.53652,
+    "lon": 11.8923,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale dedicato alla violenza di genere, parte della rassegna teatrale 'La VITA va in SCENA'.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 12
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Giorgio delle Pertiche",
+    "fonti": [
+      {
+        "nome": "Comune di San Giorgio delle Pertiche",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sangiorgiodellepertiche.pd.it/vivere-il-comune/eventi/l-urlo-alessandro-bertin",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-elefante-scureggione-san-giorgio-delle-pertiche",
+    "titolo": "L’elefante scureggione",
+    "categoria": "teatro",
+    "inizio": "2027-02-07T17:00",
+    "fine": "2027-02-07T18:00",
+    "luogo": "Auditorium Quirino De Giorgio",
+    "indirizzo": "Via Roma 364 - 35010 San Giorgio delle Pertiche PD",
+    "cap": null,
+    "comune": "028075",
+    "frazione": null,
+    "lat": 45.53652,
+    "lon": 11.8923,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per bambini e famiglie, parte della rassegna 'Famiglie a teatro'.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Giorgio delle Pertiche",
+    "fonti": [
+      {
+        "nome": "Comune di San Giorgio delle Pertiche",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sangiorgiodellepertiche.pd.it/vivere-il-comune/eventi/l-elefante-scurreggione",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "storie-nell-armadio-san-giorgio-delle-pertiche",
+    "titolo": "Storie nell’armadio",
+    "categoria": "teatro",
+    "inizio": "2027-01-30T17:00",
+    "fine": "2027-01-30T18:00",
+    "luogo": "Atrio del Municipio",
+    "indirizzo": "Via della Canonica 4 35010 San Giorgio delle Pertiche (PD)",
+    "cap": null,
+    "comune": "028075",
+    "frazione": null,
+    "lat": 45.53652,
+    "lon": 11.8923,
+    "coordinateApprossimate": true,
+    "descrizione": "Atrio del Municipio, San Giorgio delle Pertiche, 30/01. Spettacolo teatrale per bambini e famiglie, parte della rassegna 'Famiglie a teatro'.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Giorgio delle Pertiche",
+    "fonti": [
+      {
+        "nome": "Comune di San Giorgio delle Pertiche",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sangiorgiodellepertiche.pd.it/vivere-il-comune/eventi/store-nell-armadio",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "fagiolino-pescatore-san-giorgio-delle-pertiche",
+    "titolo": "Fagiolino Pescatore",
+    "categoria": "teatro",
+    "inizio": "2027-01-24T17:00",
+    "fine": "2027-01-24T18:00",
+    "luogo": "Auditorium Quirino De Giorgio",
+    "indirizzo": "Via Roma 364 - 35010 San Giorgio delle Pertiche PD",
+    "cap": null,
+    "comune": "028075",
+    "frazione": null,
+    "lat": 45.53652,
+    "lon": 11.8923,
+    "coordinateApprossimate": true,
+    "descrizione": "Auditorium Quirino De Giorgio, San Giorgio delle Pertiche, 24/01. Spettacolo teatrale per bambini e famiglie, parte della rassegna 'Famiglie a teatro'.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Giorgio delle Pertiche",
+    "fonti": [
+      {
+        "nome": "Comune di San Giorgio delle Pertiche",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sangiorgiodellepertiche.pd.it/vivere-il-comune/eventi/fagiolino-pescatore",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "note-per-nadia-san-giorgio-delle-pertiche",
+    "titolo": "Note per Nadia",
+    "categoria": "concerto",
+    "inizio": "2027-01-09T20:45",
+    "fine": "2027-01-09T22:00",
+    "luogo": "Auditorium Quirino De Giorgio",
+    "indirizzo": "Via Roma 364 - 35010 San Giorgio delle Pertiche PD",
+    "cap": null,
+    "comune": "028075",
+    "frazione": null,
+    "lat": 45.53652,
+    "lon": 11.8923,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto dei corsi corali VOCELUCE dedicato a Nadia Antonello.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di San Giorgio delle Pertiche",
+    "fonti": [
+      {
+        "nome": "Comune di San Giorgio delle Pertiche",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.sangiorgiodellepertiche.pd.it/vivere-il-comune/eventi/note-per-nadia",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "iii-ed-cineforum-la-mia-vita-da-zucchina-anacapri",
+    "titolo": "III ed. Cineforum \"La mia vita da zucchina\"",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T17:00",
+    "fine": "2027-01-03T19:00",
+    "luogo": "Villa Rosa",
+    "indirizzo": "Viale Axel Munthe, 4",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "III edizione del Cineforum organizzato da Federico e Marcello Tassi. Proiezione del film \"La mia vita da zucchina\".",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/iii-ed-cineforum-la-mia-vita-da-zucchina",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "iii-ed-cineforum-joker-anacapri",
+    "titolo": "III ed. Cineforum \" Joker\"",
+    "categoria": "concerto",
+    "inizio": "2027-01-03T19:00",
+    "fine": "2027-01-03T21:00",
+    "luogo": "Villa Rosa",
+    "indirizzo": "Viale Axel Munthe, 4",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "III edizione del Cineforum organizzato da Federico e Marcello Tassi. Proiezione del film \" Joker\".",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/iii-ed-cineforum-joker",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "iii-ed-cineforum-film-arancia-meccanica-anacapri",
+    "titolo": "III ed. Cineforum film \"Arancia Meccanica\"",
+    "categoria": "concerto",
+    "inizio": "2027-01-04T17:00",
+    "fine": "2027-01-04T19:00",
+    "luogo": "Villa Rosa",
+    "indirizzo": "Viale Axel Munthe, 4",
+    "cap": null,
+    "comune": "063004",
+    "frazione": null,
+    "lat": 40.5498,
+    "lon": 14.2128,
+    "coordinateApprossimate": true,
+    "descrizione": "III edizione del Cineforum organizzato da Federico e Marcello Tassi. Proiezione del film \"Arancia Meccanica\".",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Anacapri",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.anacapri.na.it/it/eventi/iii-ed-cineforum-film-arancia-meccanica",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-mago-di-oz-bardolino",
+    "titolo": "Il mago di Oz",
+    "categoria": "teatro",
+    "inizio": "2027-01-16T16:00",
+    "fine": "2027-01-16T17:00",
+    "luogo": "Teatro Corallo",
+    "indirizzo": "Via Fosse, 13, Bardolino (VR)",
+    "cap": null,
+    "comune": "023006",
+    "frazione": null,
+    "lat": 45.53899,
+    "lon": 10.69617,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per bambini e famiglie ispirato al classico di L. Dorothy e i suoi amici intraprendono un viaggio magico alla ricerca di casa, affrontando temi come amicizia e fiducia. Biglietti a prezzi differenziati.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione AIDA ETS ICC",
+    "fonti": [
+      {
+        "nome": "Comune di Bardolino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.bardolino.vr.it/it/eventi/il-mago-di-oz",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "l-intelligenza-artificiale-entra-nelle-nostre-case-cermenate",
+    "titolo": "L'intelligenza artificiale entra nelle nostre case",
+    "categoria": "conferenza",
+    "inizio": "2027-01-16T15:30",
+    "fine": "2027-01-16T17:30",
+    "luogo": "Biblioteca Civica",
+    "indirizzo": "Via Scalabrini 153, Cermenate",
+    "cap": null,
+    "comune": "013064",
+    "frazione": null,
+    "lat": 45.70041,
+    "lon": 9.08211,
+    "coordinateApprossimate": true,
+    "descrizione": "Primo appuntamento del progetto 'Strategie in Comune - Patti digitali' dedicato all'intelligenza artificiale e al suo impatto sulle nostre vite quotidiane. L'evento è aperto a genitori, insegnanti, giovani, educatori e nonni. Ingresso gratuito, prenotazione consigliata.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione La Tenda APS, Comune di Cermenate, Quest - Benessere Digitale",
+    "fonti": [
+      {
+        "nome": "Comune di Cermenate",
+        "tipo": "ufficiale",
+        "url": "https://comune.cermenate.co.it/it/eventi/l-intelligenza-artificiale-entra-nelle-nostre-case",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-parole-per-comunicare-il-digitale-in-famiglia-cermenate",
+    "titolo": "Le parole per comunicare il digitale in famiglia",
+    "categoria": "conferenza",
+    "inizio": "2027-01-30T15:30",
+    "fine": "2027-01-30T17:31",
+    "luogo": "Biblioteca Civica",
+    "indirizzo": "Via Scalabrini 153, Cermenate",
+    "cap": null,
+    "comune": "013064",
+    "frazione": null,
+    "lat": 45.70041,
+    "lon": 9.08211,
+    "coordinateApprossimate": true,
+    "descrizione": "Secondo appuntamento del progetto 'Strategie in Comune - Patti digitali', incentrato sulla comunicazione digitale all'interno delle famiglie. L'evento è rivolto a genitori, nonni, giovani e insegnanti. Ingresso gratuito, prenotazione consigliata.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Associazione La Tenda APS, Comune di Cermenate, Quest - Benessere Digitale",
+    "fonti": [
+      {
+        "nome": "Comune di Cermenate",
+        "tipo": "ufficiale",
+        "url": "https://comune.cermenate.co.it/it/eventi/le-parole-per-comunicare-il-digitale-in-famiglia",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-della-befana-comitato-caselle-noventa-vicentina",
+    "titolo": "Festa della Befana - Comitato Caselle",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T18:00",
+    "fine": null,
+    "luogo": "Campo Sportivo di Caselle",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa della Befana organizzata dal Comitato Caselle. Brusemo la Vecia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comitato Caselle",
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festa-della-befana-gruppo-alpini-u-masotto-noventa-vicentina",
+    "titolo": "Festa della Befana: Gruppo Alpini U.Masotto",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T18:00",
+    "fine": null,
+    "luogo": "Baita degli Alpini di Noventa Vicentina",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Festa della Befana organizzata dal Gruppo Alpini U.Masotto. Baita degli Alpini di Noventa Vicentina, Noventa Vicentina: 6 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Gruppo Alpini U.Masotto",
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "qualcuno-di-troppo-noventa-vicentina",
+    "titolo": "Qualcuno di Troppo",
+    "categoria": "teatro",
+    "inizio": "2027-01-09T21:00",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale Qualcuno di Troppo. Teatro Modernissimo, Noventa Vicentina: 9 gennaio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "ville-da-leggere-noventa-vicentina",
+    "titolo": "Ville da Leggere",
+    "categoria": "conferenza",
+    "inizio": "2027-01-17T17:00",
+    "fine": null,
+    "luogo": "Villa Barbarigo Rezzonico",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Ville da leggere: Presentazione del libro \"Veneto capitale del Cinema\" di Gian Piero Brunetta.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "scaramuccia-noventa-vicentina",
+    "titolo": "Scaramuccia",
+    "categoria": "teatro",
+    "inizio": "2027-02-21T17:00",
+    "fine": null,
+    "luogo": "Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale Scaramuccia. Teatro Modernissimo, Noventa Vicentina: 21 febbraio 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "le-donne-nella-grande-guerra-il-coraggio-silenzioso-di-un-altra-storia-noventa-vicentina",
+    "titolo": "Le donne nella Grande Guerra - Il coraggio silenzioso di un'altra storia",
+    "categoria": "conferenza",
+    "inizio": "2027-02-26T20:45",
+    "fine": null,
+    "luogo": "Saletta del Teatro Modernissimo",
+    "indirizzo": "Noventa Vicentina",
+    "cap": null,
+    "comune": "024074",
+    "frazione": null,
+    "lat": 45.28526,
+    "lon": 11.5586,
+    "coordinateApprossimate": true,
+    "descrizione": "Conferenza Le donne nella Grande Guerra - Il coraggio silenzioso di un'altra storia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Noventa Vicentina",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.noventa-vicentina.vi.it/Eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "accendiamo-il-panevin-sul-sile-quarto-d-altino",
+    "titolo": "Accendiamo il Panevin sul Sile!",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T20:00",
+    "fine": "2027-01-05T23:00",
+    "luogo": "Piazza Vecchio Passo",
+    "indirizzo": "Quarto d'Altino",
+    "cap": null,
+    "comune": "027031",
+    "frazione": null,
+    "lat": 45.56082,
+    "lon": 12.40892,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento tradizionale con accensione del falò sul Sile, sfilata degli 'Elfi di Roncade', ballo delle 'Befane danzanti', spettacolo pirotecnico e fuochi d'artificio. La Befana consegnerà dolci ai bambini e ci sarà ristoro con bevande calde e pinza per tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Pro Loco di Quarto d'Altino in collaborazione con il Gruppo Simpatia di Musestre",
+    "fonti": [
+      {
+        "nome": "Comune di Quarto d'Altino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.quartodaltino.ve.it/vivere-il-comune/eventi/accendiamo-il-panevin-sul-sile-2",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "pan-e-vin-a-portegrandi-quarto-d-altino",
+    "titolo": "Pan e vin a Portegrandi",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-05T18:00",
+    "fine": "2027-01-05T20:30",
+    "luogo": "Via Cav. Veronese",
+    "indirizzo": "30020 Frazione Portegrandi, Quarto d'Altino (VE)",
+    "cap": null,
+    "comune": "027031",
+    "frazione": null,
+    "lat": 45.56082,
+    "lon": 12.40892,
+    "coordinateApprossimate": true,
+    "descrizione": "Accensione del Pan e vin con arrivo della Befana per i bambini e tanta pinza e vin brulè per tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comitato Cittadino di Portegrandi",
+    "fonti": [
+      {
+        "nome": "Comune di Quarto d'Altino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.quartodaltino.ve.it/vivere-il-comune/eventi/pan-e-vin-a-portegrandi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-veneto-legge-maratona-di-lettura-2026-quarto-d-altino",
+    "titolo": "Il Veneto legge – Maratona di lettura 2026",
+    "categoria": "conferenza",
+    "inizio": "2027-10-20T09:00",
+    "fine": "2027-11-15T18:00",
+    "luogo": "Piazza S. Michele",
+    "indirizzo": "1 - 30020 Quarto d'Altino (VE)",
+    "cap": null,
+    "comune": "027031",
+    "frazione": null,
+    "lat": 45.56082,
+    "lon": 12.40892,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra su Tina Merlin e la tragedia del Vajont, esposizione di varie edizioni del libro 'Pinocchio' e maratone di lettura nelle scuole e comunità.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": "Biblioteca Comunale",
+    "fonti": [
+      {
+        "nome": "Comune di Quarto d'Altino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.quartodaltino.ve.it/vivere-il-comune/eventi/il-veneto-legge-maratona-di-lettura-2026",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mostra-mercato-del-piccolo-antiquariato-e-del-vintage-soncino",
+    "titolo": "Mostra mercato del piccolo antiquariato e del vintage",
+    "categoria": "mercatino",
+    "inizio": "2027-01-17T09:00",
+    "fine": "2027-01-17T18:00",
+    "luogo": "Rocca Sforzesca",
+    "indirizzo": "Piazza Prof, Via Ferrari Enea, 26029 Soncino CR, Italia",
+    "cap": null,
+    "comune": "019097",
+    "frazione": null,
+    "lat": 45.4068,
+    "lon": 9.85242,
+    "coordinateApprossimate": true,
+    "descrizione": "La Mostra mercato del piccolo antiquariato e del vintage si terrà nel piazzale della Rocca sforzesca e della Filanda. Un'occasione per trovare oggetti unici e vintage.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Soncino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.soncino.cr.it/it/eventi/mostra-mercato-689137",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
