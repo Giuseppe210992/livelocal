@@ -11330,5 +11330,63 @@
     "stato": "pubblicato",
     "inserito": "2027-01-02",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "percorso-verso-la-genitorialita-incontri-con-psicologi-busca",
+    "titolo": "Percorso verso la genitorialità: incontri con psicologi",
+    "tema": "cultura",
+    "inizio": "2027-02-18T20:30",
+    "fine": "2027-04-01T20:30",
+    "luogo": "Spazio Incontri Porta Santa Maria",
+    "indirizzo": "Busca",
+    "comune": "004034",
+    "descrizione": "Quattro incontri serali dedicati a genitori in attesa, neo-genitori e chi sta valutando la genitorialità, per affrontare dubbi, stereotipi e cambiamenti emotivi legati alla crescita dei figli. Gli incontri si svolgeranno ogni due settimane, con focus su tematiche pratiche e riflessioni collettive.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "Consulta della Famiglia di Busca",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comune_di_busca",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhTEeNLpF7d",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "corsi-di-scacchi-a-villa-concina-dolo",
+    "titolo": "Corsi di scacchi a Villa Concina",
+    "tema": "sport",
+    "inizio": "2027-01-16T09:30",
+    "fine": "2027-03-13T11:00",
+    "luogo": "Villa Concina",
+    "indirizzo": "Villa Concina (Sala Peppino Impasta)",
+    "comune": "027012",
+    "descrizione": "Due corsi di scacchi organizzati dall'ASD L'Isola degli Scacchi, rivolti a principianti e giocatori esperti. Il corso base si svolge sabato dalle 11:15 alle 12:45, adatto a ragazzi dagli 8 anni e adulti, per imparare le regole e partecipare a tornei. Il corso avanzato, dalle 9:30 alle 11:00, è per chi ha già esperienza e vuole migliorare le strategie. Entrambi i corsi sono composti da 10 incontri settimanali. Il corso base è gratuito per under 16, mentre i maggiori di 16 pagano 40 euro.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "stagione": null,
+    "quando": null,
+    "organizzatore": "ASD L'Isola degli Scacchi",
+    "prenotazione": null,
+    "fonti": [
+      {
+        "nome": "@comune_di_dolo",
+        "tipo": "organizzatore",
+        "url": "https://www.instagram.com/p/DhfnD5HhYcK",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
