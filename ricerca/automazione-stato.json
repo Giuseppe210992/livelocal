@@ -610,9 +610,9 @@
    "letta": "2026-12-29"
   },
   "https://www.comune.caravaggio.bg.it/it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "b101e426d49377e9",
    "letta": "2027-01-01"
@@ -640,17 +640,17 @@
    "letta": "2027-01-02"
   },
   "https://www.comune.chieri.to.it/it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "69387b4151e9cb02",
    "letta": "2027-01-01"
   },
   "https://www.comune.macerata.it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "81cfc190c164b092",
    "letta": "2027-01-01"
@@ -662,20 +662,20 @@
    "falliti": 6
   },
   "https://www.comune.colognoalserio.bg.it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "51ecc05aec173bc9",
    "letta": "2027-01-01"
   },
   "https://www.comune.castellarano.re.it/it/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "607cdc28249922f1",
-   "letta": "2027-01-01"
+   "hash": "23a5036d7f7d099a",
+   "letta": "2027-01-02"
   },
   "https://www.laives-leifers.it/it/laives/info-servizi/eventi": {
    "ultima": "2026-12-23",
@@ -684,7 +684,7 @@
    "falliti": 6
   },
   "https://comune.olgiateolona.va.it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 2,
    "esito": "invariata",
    "falliti": 0,
@@ -698,15 +698,15 @@
    "falliti": 6
   },
   "https://www.sardegnaturismo.it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 12,
-   "esito": "ok: 12 proposti, 12 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "d70d39c5efd77197",
    "letta": "2027-01-01"
   },
   "https://carboniaturismo.it/it/events": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 2,
    "esito": "invariata",
    "falliti": 0,
@@ -714,12 +714,12 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.castellettosopraticino.no.it/it-it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 1,
    "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "868bb8fbe1ae5cc7",
-   "letta": "2027-01-01"
+   "hash": "71d6cf2a76da7143",
+   "letta": "2027-01-02"
   },
   "https://museotaranto.cultura.gov.it/it/eventi": {
    "ultima": "2026-12-26",
@@ -728,7 +728,7 @@
    "falliti": 5
   },
   "https://comune.cazzago.bs.it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -736,7 +736,7 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.forio.na.it/en-us/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -744,7 +744,7 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.maranello.mo.it/vivere-maranello/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -752,7 +752,7 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.martinafranca.ta.it/Vivere-il-comune/Eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -760,40 +760,41 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.ozzano.bo.it/it-it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 2,
-   "esito": "ok: 3 proposti, 2 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 4,
+   "esito": "ok: 4 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "2eb26cc0a79a5a97",
-   "letta": "2027-01-01"
+   "hash": "7864961829d9f195",
+   "letta": "2027-01-02"
   },
   "https://cultura.comune.salerno.it/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "errore: modello non raggiungibile o troppo occupato",
-   "falliti": 1,
-   "letta": "2027-01-01"
+   "ultima": "2027-01-02",
+   "eventi": 13,
+   "esito": "ok: 13 proposti, 13 superano il controllo",
+   "falliti": 0,
+   "hash": "d00ef4aa384accd6",
+   "letta": "2027-01-02"
   },
   "https://lamialiguria.it/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 11,
-   "esito": "ok: 12 proposti, 11 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 5,
+   "esito": "ok: 6 proposti, 5 superano il controllo",
    "falliti": 0,
-   "hash": "f79f80aa640306db",
-   "letta": "2027-01-01"
+   "hash": "1dcbea220549fcc0",
+   "letta": "2027-01-02"
   },
   "https://www.fondazionepierluigipalestrina.it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "760111e30260640a",
    "letta": "2027-01-01"
   },
   "https://comune.codogno.lo.it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "265045a2238b2c05",
    "letta": "2027-01-01"
@@ -805,12 +806,12 @@
    "falliti": 6
   },
   "https://www.fortedibard.it/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 7,
+   "esito": "ok: 7 proposti, 7 superano il controllo",
    "falliti": 0,
-   "hash": "0ff20b03ca30e472",
-   "letta": "2027-01-01"
+   "hash": "bead10d8486a67c6",
+   "letta": "2027-01-02"
   },
   "https://www.mudec.it/eventi": {
    "ultima": "2026-12-24",
@@ -819,31 +820,31 @@
    "falliti": 6
   },
   "https://www.lozac.it/programmazione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 3,
    "esito": "ok: 10 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "b4bd7807218962cd",
-   "letta": "2027-01-01"
+   "hash": "6bb8f9c28b1484d6",
+   "letta": "2027-01-02"
   },
   "https://www.eppan.com/it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 5,
    "esito": "ok: 5 proposti, 5 superano il controllo",
    "falliti": 0,
-   "hash": "77a236457a8e9042",
-   "letta": "2027-01-01"
+   "hash": "350065ccfacd35dc",
+   "letta": "2027-01-02"
   },
   "https://www.museicapitolini.org/it/calendario": {
-   "ultima": "2027-01-01",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 8,
+   "esito": "ok: 8 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "e5dea6379c058c6f",
-   "letta": "2027-01-01"
+   "hash": "a7ec959f29988525",
+   "letta": "2027-01-02"
   },
   "https://www.stresaturismo.it/it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -851,96 +852,94 @@
    "letta": "2026-12-31"
   },
   "https://www.comune.aldeno.tn.it/Vivere-il-comune/Eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "43950b248dd29d66",
    "letta": "2027-01-01"
   },
   "https://spazioduende.it/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "bf7e9de380ccde04",
-   "letta": "2027-01-01"
+   "hash": "a865bd186d439b2f",
+   "letta": "2027-01-02"
   },
   "https://www.arena.it/teatro-filarmonico-verona/spettacoli": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 11 proposti, 0 superano il controllo",
-   "falliti": 0,
-   "hash": "4584b17d216d19a2",
-   "letta": "2027-01-01"
+   "esito": "non letta: HTTP 404",
+   "falliti": 1
   },
   "https://www.comune.bellaria-igea-marina.rn.it/it/events": {
-   "ultima": "2027-01-01",
-   "eventi": 2,
-   "esito": "ok: 14 proposti, 2 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 4,
+   "esito": "ok: 12 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "f62c73d7b237ecec",
-   "letta": "2027-01-01"
+   "hash": "bc38f6d2829a5bdf",
+   "letta": "2027-01-02"
   },
   "https://www.comune.borgo-san-lorenzo.fi.it/it/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 3,
+   "esito": "ok: 3 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "18982e6dac02144d",
-   "letta": "2027-01-01"
+   "hash": "f0b42d43f59c16a9",
+   "letta": "2027-01-02"
   },
   "https://comune.canegrate.mi.it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "93b27574fc6aabad",
    "letta": "2027-01-01"
   },
   "https://www.comune.brescia.it/it/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "errore: modello non raggiungibile o troppo occupato",
-   "falliti": 1,
-   "letta": "2027-01-01"
+   "ultima": "2027-01-02",
+   "eventi": 5,
+   "esito": "ok: 10 proposti, 5 superano il controllo",
+   "falliti": 0,
+   "hash": "cc7763c9f3dd6bd7",
+   "letta": "2027-01-02"
   },
   "https://www.comune.castelfidardo.an.it/it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "18b92b2cd6c9b9ab",
    "letta": "2027-01-01"
   },
   "https://www.comune.como.it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 3,
-   "esito": "invariata",
-   "falliti": 0,
-   "hash": "5a33df45a11775f0",
-   "letta": "2026-12-30"
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "errore: modello non raggiungibile o troppo occupato",
+   "falliti": 1,
+   "letta": "2027-01-02"
   },
   "https://www.comune.concesio.bs.it/it/events": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "5714e9aa63b72f9e",
    "letta": "2027-01-01"
   },
   "https://www.comune.cortona.ar.it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "invariata",
+   "ultima": "2027-01-02",
+   "eventi": 6,
+   "esito": "ok: 13 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "e5ee4c8841d9d0b0",
-   "letta": "2026-12-31"
+   "hash": "076c29b4f7218b2e",
+   "letta": "2027-01-02"
   },
   "https://www.comune.cusano-milanino.mi.it/agenda": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 7,
-   "esito": "ok: 7 proposti, 7 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "277b4ce13b51824e",
    "letta": "2027-01-01"
@@ -964,55 +963,55 @@
    "falliti": 6
   },
   "https://www.comune.grezzana.vr.it/it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "6234183fa8e8a788",
    "letta": "2027-01-01"
   },
   "https://www.comune.osiosotto.bg.it/it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "b482e80c0897f2bd",
    "letta": "2027-01-01"
   },
   "https://www.comune.pistoia.it/it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 6,
    "esito": "ok: 7 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "42f1025c63ebac00",
-   "letta": "2027-01-01"
+   "hash": "8aecf7339bbd41d4",
+   "letta": "2027-01-02"
   },
   "https://www.grugliascooratorio.it/events": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 12,
-   "esito": "ok: 12 proposti, 12 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "5921bd45ad4e9898",
    "letta": "2027-01-01"
   },
   "https://comune.ravenna.it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 1 proposti, 0 superano il controllo",
+   "esito": "ok: 5 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "c6204f95c15783cf",
-   "letta": "2027-01-01"
+   "hash": "27777afad4719e53",
+   "letta": "2027-01-02"
   },
   "https://francavillafontana.comune.digital/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 14,
-   "esito": "ok: 14 proposti, 14 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 13,
+   "esito": "ok: 14 proposti, 13 superano il controllo",
    "falliti": 0,
-   "hash": "963681cac152fb50",
-   "letta": "2027-01-01"
+   "hash": "94e62fcab9f5885d",
+   "letta": "2027-01-02"
   },
   "https://www.madrenapoli.it/mostre": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -1020,19 +1019,20 @@
    "letta": "2026-12-30"
   },
   "https://lericicoast.it/evento": {
-   "ultima": "2027-01-01",
-   "eventi": 1,
-   "esito": "ok: 6 proposti, 1 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 2,
+   "esito": "ok: 16 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "7cd391c48a50b115",
-   "letta": "2027-01-01"
+   "hash": "1fa4641dac6e473f",
+   "letta": "2027-01-02"
   },
   "https://www.maxxi.art/en/events": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "errore: modello non raggiungibile o troppo occupato",
-   "falliti": 1,
-   "letta": "2027-01-01"
+   "esito": "ok: 31 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "a4f15aa0adca7f89",
+   "letta": "2027-01-02"
   },
   "https://miramare.cultura.gov.it/eventi": {
    "ultima": "2026-12-23",
@@ -1041,15 +1041,15 @@
    "falliti": 4
   },
   "https://locri.comune.digital/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 13,
-   "esito": "ok: 13 proposti, 13 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 11,
+   "esito": "ok: 13 proposti, 11 superano il controllo",
    "falliti": 0,
-   "hash": "dfd607a0f301758c",
-   "letta": "2027-01-01"
+   "hash": "0e2d4beb64910f5d",
+   "letta": "2027-01-02"
   },
   "https://www.nuovaorchestrascarlatti.it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -1057,7 +1057,7 @@
    "letta": "2026-12-30"
   },
   "https://www.teatrocasalmaggiore.it/it/calendario": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -1065,15 +1065,15 @@
    "letta": "2026-12-30"
   },
   "https://www.teatrodinapoli.it/stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 1,
-   "esito": "ok: 1 proposti, 1 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "d6740d3ce095272d",
    "letta": "2027-01-01"
   },
   "https://touristofficeapp.com/it/caorle/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -1081,28 +1081,27 @@
    "letta": "2026-12-30"
   },
   "https://www.visitmandello.it/en-us/vivi/appuntamenti": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 6 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "e683cd338b98de4c",
    "letta": "2027-01-01"
   },
   "https://www.visitmoladibari.it/evento": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 3,
    "esito": "ok: 3 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "cf54ab35664b51d7",
-   "letta": "2027-01-01"
+   "hash": "ea7c9f6c074cf954",
+   "letta": "2027-01-02"
   },
   "https://www.teatromagnetto.it/event": {
-   "ultima": "2027-01-01",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
-   "falliti": 0,
-   "hash": "fd811559cc98444b",
-   "letta": "2027-01-01"
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "errore: modello non raggiungibile o troppo occupato",
+   "falliti": 1,
+   "letta": "2027-01-02"
   },
   "https://barberinicorsini.org/evento": {
    "ultima": "2026-12-24",
@@ -1111,9 +1110,9 @@
    "falliti": 6
   },
   "https://cannetosabino.it/event": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "2c5924634858ce44",
    "letta": "2027-01-01"
@@ -1125,12 +1124,12 @@
    "falliti": 6
   },
   "https://www.alexala.it/it/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 6,
-   "esito": "ok: 13 proposti, 6 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 8,
+   "esito": "ok: 12 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "62e81e60ccc192e0",
-   "letta": "2027-01-01"
+   "hash": "df138643c6261a36",
+   "letta": "2027-01-02"
   },
   "https://www.cittametropolitanaroma.it/events": {
    "ultima": "2026-12-24",
@@ -1139,7 +1138,7 @@
    "falliti": 6
   },
   "https://www.canellieventi.it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -1147,9 +1146,9 @@
    "letta": "2026-12-30"
   },
   "https://www.comune.altavaltidone.pc.it/it/eventi": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "366a3aafb2a7c32b",
    "letta": "2027-01-01"
@@ -2286,16 +2285,20 @@
    "letta": "2027-01-01"
   },
   "https://vocedimantova.it/eventi/": {
-   "ultima": "2026-12-19",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "errore: modello: HTTP 413",
-   "falliti": 3
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "ee572e0c7b262e1b",
+   "letta": "2027-01-02"
   },
   "https://buildersinfintech.ai/events": {
-   "ultima": "2026-12-19",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "errore: modello: HTTP 413",
-   "falliti": 3
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "5a1f6e3e7a2af97a",
+   "letta": "2027-01-02"
   },
   "https://aostasera.it/cosa-fare-ad-aosta/": {
    "ultima": "2027-01-01",
@@ -2884,16 +2887,18 @@
    "falliti": 0
   },
   "https://comune.licata.ag.it/vivere-il-comune/eventi/": {
-   "ultima": "2026-12-19",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "non letta: fetch failed",
-   "falliti": 3
+   "falliti": 4
   },
   "https://www.visitvillaurbana.it/tipologia-evento/festivita/": {
-   "ultima": "2026-12-19",
-   "eventi": 0,
-   "esito": "errore: modello: HTTP 413",
-   "falliti": 3
+   "ultima": "2027-01-02",
+   "eventi": 2,
+   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "falliti": 0,
+   "hash": "7a944837cc2a1b66",
+   "letta": "2027-01-02"
   },
   "facebook:comuneacuto": {
    "ultima": "2026-12-19",
