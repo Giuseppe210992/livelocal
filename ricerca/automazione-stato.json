@@ -2199,20 +2199,20 @@
    "letta": "2027-01-01"
   },
   "https://www.milanotoday.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 13,
-   "esito": "ok: 14 proposti, 13 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 15,
+   "esito": "ok: 15 proposti, 15 superano il controllo",
    "falliti": 0,
-   "hash": "6673bc138d8490da",
-   "letta": "2027-01-01"
+   "hash": "e8e3a824196f9754",
+   "letta": "2027-01-02"
   },
   "https://www.napolitoday.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 1,
+   "esito": "ok: 10 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "d7563aa2596ed4ad",
-   "letta": "2027-01-01"
+   "hash": "180970e761b9be03",
+   "letta": "2027-01-02"
   },
   "https://indicatoreweb.it/category/eventi/": {
    "ultima": "2027-01-01",
@@ -2309,12 +2309,12 @@
    "letta": "2027-01-01"
   },
   "https://www.salernotoday.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 6,
-   "esito": "ok: 7 proposti, 6 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 8,
+   "esito": "ok: 11 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "5c80d69a338fbe46",
-   "letta": "2027-01-01"
+   "hash": "27e193543bb35fb8",
+   "letta": "2027-01-02"
   },
   "https://www.casertanews.it/eventi/": {
    "ultima": "2026-12-29",
@@ -2323,36 +2323,36 @@
    "falliti": 4
   },
   "https://www.romatoday.it/eventi/": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "ok: 18 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "8a4fc538ef99ca2c",
+   "letta": "2027-01-02"
+  },
+  "https://www.torinotoday.it/eventi/": {
+   "ultima": "2027-01-02",
+   "eventi": 14,
+   "esito": "ok: 15 proposti, 14 superano il controllo",
+   "falliti": 0,
+   "hash": "45b57e6ec4a7a07c",
+   "letta": "2027-01-02"
+  },
+  "https://www.bolognatoday.it/eventi/": {
+   "ultima": "2027-01-02",
+   "eventi": 12,
+   "esito": "ok: 14 proposti, 12 superano il controllo",
+   "falliti": 0,
+   "hash": "3e67645df78f5983",
+   "letta": "2027-01-02"
+  },
+  "https://www.firenzetoday.it/eventi/": {
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "7e32b0b41e3232bc",
-   "letta": "2027-01-01"
-  },
-  "https://www.torinotoday.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 17,
-   "esito": "ok: 18 proposti, 17 superano il controllo",
-   "falliti": 0,
-   "hash": "efca3b9241e9cb8b",
-   "letta": "2027-01-01"
-  },
-  "https://www.bolognatoday.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 21 proposti, 0 superano il controllo",
-   "falliti": 0,
-   "hash": "4d1134c3bd6f56f3",
-   "letta": "2027-01-01"
-  },
-  "https://www.firenzetoday.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 19,
-   "esito": "ok: 19 proposti, 19 superano il controllo",
-   "falliti": 0,
-   "hash": "e6d3fccd09a17ce6",
-   "letta": "2027-01-01"
+   "hash": "ce4ef9a2d96559e1",
+   "letta": "2027-01-02"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/natale-a-cassino-gli-eventi-da-non-perdere-fino-al-21-dicembre-108798-1-e950e9df8be1ae8639aaa66fee4d3c0a": {
    "ultima": "2026-12-06",
@@ -2361,7 +2361,7 @@
    "falliti": 0
   },
   "https://visitciociaria.com/eventi/natale-di-luce-in-abbazia-a-montecassino-dal-29-novembre-al-6-gennaio": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -2369,76 +2369,74 @@
    "letta": "2026-12-30"
   },
   "https://campania.piazzainfesta.it/en/telese-terme": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "ok: 2 proposti, 0 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "f1da7c3e5ec51e6e",
    "letta": "2027-01-01"
   },
   "https://tuttocassino.it/": {
-   "ultima": "2027-01-01",
-   "eventi": 2,
-   "esito": "ok: 2 proposti, 2 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 1,
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "e27eb3f43447f8ba",
-   "letta": "2027-01-01"
+   "hash": "b1638bb2db511d33",
+   "letta": "2027-01-02"
   },
   "https://festivalinitalia.it/festival/magico-natale-telese-terme": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 4,
-   "esito": "ok: 5 proposti, 4 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "393b96d5672ca9ea",
    "letta": "2027-01-01"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 4,
-   "esito": "invariata",
+   "ultima": "2027-01-02",
+   "eventi": 2,
+   "esito": "ok: 4 proposti, 2 superano il controllo",
    "falliti": 0,
-   "hash": "1de064c859f8fa73",
-   "letta": "2026-12-30"
+   "hash": "ab9b57613932de9d",
+   "letta": "2027-01-02"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/natale-di-luce-a-montecassino-l-abbazia-si-accende-di-magia-tra-luminarie-musica-e-tradizioni-133388-1-49b7640b944b17b0967637a8d953c43d": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 1,
-   "esito": "invariata",
+   "esito": "ok: 1 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "be8d860ac95e6f42",
-   "letta": "2026-12-30"
+   "hash": "a58c479bd690fa44",
+   "letta": "2027-01-02"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/il-natale-a-cassino-e-magia-il-29-novembre-l-accensione-delle-luminarie-e-dell-albero-133792-1-711d3d837bed39ce8f01fdedb09c3230": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "invariata",
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "47564411844667f8",
-   "letta": "2026-12-30"
+   "hash": "f5587f60228fbe64",
+   "letta": "2027-01-02"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/la-musica-abita-qui-a-cassino-tre-appuntamenti-imperdibili-tra-concerti-magia-del-natale-e-133718-1-946e76864e1dcc6368fd2d3f1bb7f181": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 1,
-   "esito": "invariata",
+   "esito": "ok: 3 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "5836d30dbd672f75",
-   "letta": "2026-12-30"
+   "hash": "6a66c7a7cd1e7717",
+   "letta": "2027-01-02"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/io-frate-francesco-a-cassino-un-viaggio-straordinario-tra-fede-storia-e-spiritualita-a-800-133724-1-d06f9f81e9a743fd8c03a59c43490fc7": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
-   "esito": "invariata",
-   "falliti": 0,
-   "hash": "8c6c1466d353d257",
-   "letta": "2026-12-30"
+   "esito": "errore: modello non raggiungibile o troppo occupato",
+   "falliti": 1,
+   "letta": "2027-01-02"
   },
   "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/l-arte-della-bella-scrittura-rivive-a-montecassino-tre-giorni-alla-scoperta-della-magia-della-133396-1-fb8e97d5c7061f968defe338c1b432f9": {
-   "ultima": "2027-01-01",
-   "eventi": 1,
-   "esito": "invariata",
-   "falliti": 0,
-   "hash": "9ae2bb55ba7b8fd1",
-   "letta": "2026-12-30"
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "errore: modello non raggiungibile o troppo occupato",
+   "falliti": 1,
+   "letta": "2027-01-02"
   },
   "facebook:comunedibenevento": {
    "ultima": "2026-12-23",
@@ -2981,31 +2979,31 @@
    "letta": "2026-12-30"
   },
   "https://www.civediamoincalabria.it/eventi/teatro-cilea-di-reggio-calabria-spettacoli-2027-mese-per-mese": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 14,
    "esito": "ok: 14 proposti, 14 superano il controllo",
    "falliti": 0,
-   "hash": "16f57bfb50993821",
-   "letta": "2027-01-01"
+   "hash": "f9f6ed4808d97a89",
+   "letta": "2027-01-02"
   },
   "https://www.civediamoincalabria.it/eventi/concerti-in-calabria-2027-il-calendario-mese-per-mese": {
-   "ultima": "2027-01-01",
-   "eventi": 1,
-   "esito": "ok: 16 proposti, 1 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "ok: 14 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "498dd36d2472327b",
-   "letta": "2027-01-01"
+   "hash": "33415bd442ab0c9f",
+   "letta": "2027-01-02"
   },
   "https://www.civediamoincalabria.it/it/eventi": {
-   "ultima": "2027-01-01",
-   "eventi": 10,
-   "esito": "ok: 10 proposti, 10 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 3,
+   "esito": "ok: 15 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "499fbf87a0ba02ae",
-   "letta": "2027-01-01"
+   "hash": "4cc3ff9bbb1517a8",
+   "letta": "2027-01-02"
   },
   "https://www.cineteatrodonbosco.com/teatro/sartoria-teatrale/": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -3013,23 +3011,22 @@
    "letta": "2026-12-31"
   },
   "https://www.ebas.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 12,
-   "esito": "ok: 12 proposti, 12 superano il controllo",
-   "falliti": 0,
-   "hash": "251e354158b2be62",
-   "letta": "2027-01-01"
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "errore: modello non raggiungibile o troppo occupato",
+   "falliti": 1,
+   "letta": "2027-01-02"
   },
   "https://events.materawelcome.it/home": {
-   "ultima": "2027-01-01",
-   "eventi": 6,
-   "esito": "ok: 9 proposti, 6 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 9,
+   "esito": "ok: 9 proposti, 9 superano il controllo",
    "falliti": 0,
-   "hash": "c18d41295f4461b0",
-   "letta": "2027-01-01"
+   "hash": "d44016ce0de9d705",
+   "letta": "2027-01-02"
   },
   "https://www.politeamacatanzaro.net/stagione-artistica-2026-2027/": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 4,
    "esito": "invariata",
    "falliti": 0,
@@ -3037,36 +3034,36 @@
    "letta": "2026-12-31"
   },
   "https://scopriformia.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 22 proposti, 0 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 7,
+   "esito": "ok: 7 proposti, 7 superano il controllo",
    "falliti": 0,
-   "hash": "6be434fcab987de7",
-   "letta": "2027-01-01"
+   "hash": "d6c062c98092b36f",
+   "letta": "2027-01-02"
   },
   "https://scopriminturno.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 14 proposti, 0 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 8,
+   "esito": "ok: 8 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "772e5783d1575be4",
-   "letta": "2027-01-01"
+   "hash": "62caf1cdc827dee2",
+   "letta": "2027-01-02"
   },
   "https://scopriterracina.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 3,
+   "esito": "ok: 4 proposti, 3 superano il controllo",
    "falliti": 0,
-   "hash": "6458df4c655638e8",
-   "letta": "2027-01-01"
+   "hash": "3310a99db8548c07",
+   "letta": "2027-01-02"
   },
   "https://scoprigaeta.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 19 proposti, 0 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 9,
+   "esito": "ok: 13 proposti, 9 superano il controllo",
    "falliti": 0,
-   "hash": "b926515f30a8852c",
-   "letta": "2027-01-01"
+   "hash": "f51250e4de5810c7",
+   "letta": "2027-01-02"
   },
   "https://ilrossetti.vivaticket.it/": {
    "ultima": "2027-01-01",
@@ -3075,31 +3072,31 @@
    "falliti": 3
   },
   "https://piemontedalvivo.it/cartellone/?season=Vercelli&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 5,
-   "esito": "ok: 5 proposti, 5 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 10,
+   "esito": "ok: 10 proposti, 10 superano il controllo",
    "falliti": 0,
-   "hash": "e120b1450c8d7d05",
-   "letta": "2027-01-01"
+   "hash": "c6113071aee0e37b",
+   "letta": "2027-01-02"
   },
   "https://www.teatroallevigne.com/spettacoli/stagione-2026-2027/tutti": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 15,
-   "esito": "ok: 15 proposti, 15 superano il controllo",
+   "esito": "invariata",
    "falliti": 0,
    "hash": "f0b09ae822f9ef66",
    "letta": "2027-01-01"
   },
   "https://piemontedalvivo.it/cartellone/?season=Nizza%20Monferrato&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 6,
-   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 1,
+   "esito": "ok: 13 proposti, 1 superano il controllo",
    "falliti": 0,
-   "hash": "fd833e88fa7853b9",
-   "letta": "2027-01-01"
+   "hash": "9b1642f3b999426d",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Asti&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 6,
    "esito": "invariata",
    "falliti": 0,
@@ -3107,30 +3104,31 @@
    "letta": "2026-12-31"
   },
   "https://scoprisperlonga.it/eventi/": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "errore: modello non raggiungibile o troppo occupato",
-   "falliti": 1,
-   "letta": "2027-01-01"
+   "ultima": "2027-01-02",
+   "eventi": 7,
+   "esito": "ok: 12 proposti, 7 superano il controllo",
+   "falliti": 0,
+   "hash": "343e3842a6f91f4c",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Canelli&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 5,
    "esito": "ok: 5 proposti, 5 superano il controllo",
    "falliti": 0,
-   "hash": "af9d272920825eed",
-   "letta": "2027-01-01"
+   "hash": "eacbc3e8680a159b",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Crescentino&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 6,
    "esito": "ok: 6 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "88d1b77a86cecb5a",
-   "letta": "2027-01-01"
+   "hash": "31050c21fc73e2e2",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Novara&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 11,
    "esito": "invariata",
    "falliti": 0,
@@ -3138,47 +3136,47 @@
    "letta": "2026-12-31"
   },
   "https://piemontedalvivo.it/cartellone/?season=Fontanetto%20Po&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 8,
-   "esito": "ok: 8 proposti, 8 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 6,
+   "esito": "ok: 8 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "f5d43e2c3332268a",
-   "letta": "2027-01-01"
+   "hash": "a88040c3fd3f4a25",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Oleggio&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 8,
    "esito": "ok: 8 proposti, 8 superano il controllo",
    "falliti": 0,
-   "hash": "edd46139c00337fc",
-   "letta": "2027-01-01"
+   "hash": "a117b33880ab35fe",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Villadossola&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 10,
-   "esito": "ok: 10 proposti, 10 superano il controllo",
-   "falliti": 0,
-   "hash": "98bf5d718026a893",
-   "letta": "2027-01-01"
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Ovada&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 7,
    "esito": "ok: 7 proposti, 7 superano il controllo",
    "falliti": 0,
-   "hash": "eaf51a8e160d4964",
-   "letta": "2027-01-01"
+   "hash": "8aa27507509a94cd",
+   "letta": "2027-01-02"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Ovada&type=stagione": {
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "8c986f116d9dfa52",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Alessandria&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 17,
-   "esito": "ok: 17 proposti, 17 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "28bb4788b0b4757e",
-   "letta": "2027-01-01"
+   "hash": "9c7f1beceee0b24c",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Casale%20Monferrato&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -3186,31 +3184,31 @@
    "letta": "2026-12-31"
   },
   "https://piemontedalvivo.it/cartellone/?season=Ceva&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 7,
-   "esito": "ok: 8 proposti, 7 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 11,
+   "esito": "ok: 11 proposti, 11 superano il controllo",
    "falliti": 0,
-   "hash": "6b4e1b77723bfe0e",
-   "letta": "2027-01-01"
+   "hash": "1c9a54c82d05f124",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Mondov%C3%AC&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 3,
-   "esito": "ok: 3 proposti, 3 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 11,
+   "esito": "ok: 11 proposti, 11 superano il controllo",
    "falliti": 0,
-   "hash": "c860c4433b3036f9",
-   "letta": "2027-01-01"
+   "hash": "273746178b82b86f",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Varallo&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 7,
+   "esito": "ok: 7 proposti, 7 superano il controllo",
    "falliti": 0,
-   "hash": "a16d55e4b87d75a3",
-   "letta": "2027-01-01"
+   "hash": "0f015144645ab7c6",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Novi%20Ligure&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -3218,23 +3216,23 @@
    "letta": "2026-12-31"
   },
   "https://piemontedalvivo.it/cartellone/?season=Saluzzo&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 7,
+   "esito": "ok: 7 proposti, 7 superano il controllo",
    "falliti": 0,
-   "hash": "e1d7886831e6e33f",
-   "letta": "2027-01-01"
+   "hash": "82b115beb415b4e2",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Cuneo&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 10,
-   "esito": "ok: 15 proposti, 10 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "ok: 3 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "3d3986bccd0029a4",
-   "letta": "2027-01-01"
+   "hash": "2640284964a13895",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Savigliano&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "invariata",
    "falliti": 0,
@@ -3242,39 +3240,39 @@
    "letta": "2026-12-31"
   },
   "https://piemontedalvivo.it/cartellone/?season=Valenza&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 0,
-   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
    "falliti": 0,
-   "hash": "13482672ae641f33",
-   "letta": "2027-01-01"
+   "hash": "f87b77c35aef9e85",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Carignano&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 2,
-   "esito": "ok: 4 proposti, 2 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 5,
+   "esito": "ok: 5 proposti, 5 superano il controllo",
    "falliti": 0,
-   "hash": "fa89b36ad7c800f0",
-   "letta": "2027-01-01"
+   "hash": "ab354567e69b44ef",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Avigliana&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 1,
-   "esito": "ok: 2 proposti, 1 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 4,
+   "esito": "ok: 5 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "e8c51778c01a3fc5",
-   "letta": "2027-01-01"
+   "hash": "8ce9c4ec3051eac5",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Chivasso%20&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 11,
-   "esito": "ok: 12 proposti, 11 superano il controllo",
+   "ultima": "2027-01-02",
+   "eventi": 6,
+   "esito": "ok: 9 proposti, 6 superano il controllo",
    "falliti": 0,
-   "hash": "d5ffd28523be1e26",
-   "letta": "2027-01-01"
+   "hash": "ebb52466155321a1",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Tortona&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 4,
    "esito": "invariata",
    "falliti": 0,
@@ -3282,36 +3280,36 @@
    "letta": "2026-12-31"
   },
   "https://piemontedalvivo.it/cartellone/?season=Pinerolo&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 17,
-   "esito": "ok: 17 proposti, 17 superano il controllo",
-   "falliti": 0,
-   "hash": "78ab43f481adf8b9",
-   "letta": "2027-01-01"
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Vi%C3%B9&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 4,
-   "esito": "ok: 4 proposti, 4 superano il controllo",
-   "falliti": 0,
-   "hash": "6aa619c430d78aec",
-   "letta": "2027-01-01"
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Vigone&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "cb71399861840937",
-   "letta": "2027-01-01"
+   "hash": "0b7cdd9effcc5ad2",
+   "letta": "2027-01-02"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Vi%C3%B9&type=stagione": {
+   "ultima": "2027-01-02",
+   "eventi": 0,
+   "esito": "ok: 0 proposti, 0 superano il controllo",
+   "falliti": 0,
+   "hash": "874c04736209f584",
+   "letta": "2027-01-02"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Vigone&type=stagione": {
+   "ultima": "2027-01-02",
+   "eventi": 8,
+   "esito": "ok: 11 proposti, 8 superano il controllo",
+   "falliti": 0,
+   "hash": "2c40599adac5ad93",
+   "letta": "2027-01-02"
   },
   "https://piemontedalvivo.it/cartellone/?season=Venaria&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
    "eventi": 4,
    "esito": "ok: 4 proposti, 4 superano il controllo",
    "falliti": 0,
-   "hash": "3115679525cf1525",
-   "letta": "2027-01-01"
+   "hash": "0ff5d963d28704f6",
+   "letta": "2027-01-02"
   },
   "https://www.pugliaculture.it/ricerca-eventi/?parola_chiave=&citta=&categoria=&dal_giorno=&al_giorno=&pagina_corrente=circuito": {
    "ultima": "2027-01-01",
@@ -3322,20 +3320,20 @@
    "letta": "2027-01-01"
   },
   "https://piemontedalvivo.it/cartellone/?season=Nichelino&type=stagione": {
-   "ultima": "2027-01-01",
+   "ultima": "2027-01-02",
+   "eventi": 6,
+   "esito": "ok: 6 proposti, 6 superano il controllo",
+   "falliti": 0,
+   "hash": "30f4ad0ca9e7db7f",
+   "letta": "2027-01-02"
+  },
+  "https://piemontedalvivo.it/cartellone/?season=Ciri%C3%A8&type=stagione": {
+   "ultima": "2027-01-02",
    "eventi": 0,
    "esito": "ok: 0 proposti, 0 superano il controllo",
    "falliti": 0,
-   "hash": "d5599bbecc468089",
-   "letta": "2027-01-01"
-  },
-  "https://piemontedalvivo.it/cartellone/?season=Ciri%C3%A8&type=stagione": {
-   "ultima": "2027-01-01",
-   "eventi": 14,
-   "esito": "ok: 14 proposti, 14 superano il controllo",
-   "falliti": 0,
-   "hash": "c25613f8a5d0d149",
-   "letta": "2027-01-01"
+   "hash": "3aeb47cf8731d1a3",
+   "letta": "2027-01-02"
   },
   "https://www.cedacsardegna.it/": {
    "ultima": "2027-01-01",

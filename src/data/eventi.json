@@ -1204455,5 +1204455,1062 @@
     "inizioPrecedente": null,
     "inserito": "2027-01-02",
     "inseritoDa": "consegna"
+  },
+  {
+    "slug": "portami-a-teatro-battipaglia",
+    "titolo": "Portami a teatro",
+    "categoria": "teatro",
+    "inizio": "2026-12-20",
+    "fine": "2027-04-18",
+    "luogo": "Teatro Bertoni",
+    "indirizzo": "Battipaglia",
+    "cap": null,
+    "comune": "065014",
+    "frazione": null,
+    "lat": 40.5943,
+    "lon": 14.95533,
+    "coordinateApprossimate": true,
+    "descrizione": "La quarta edizione di “Portami a teatro” si terrà al Teatro Bertoni di Battipaglia dal 20 dicembre 2026 al 18 aprile 2027.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SalernoToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.salernotoday.it/eventi/tipo/teatri",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "musica-gazzelle-torna-al-palasele-salerno",
+    "titolo": "Musica, Gazzelle torna al PalaSele",
+    "categoria": "concerto",
+    "inizio": "2027-04-25",
+    "fine": null,
+    "luogo": "PalaSele",
+    "indirizzo": "Salerno",
+    "cap": null,
+    "comune": "065116",
+    "frazione": null,
+    "lat": 40.67793,
+    "lon": 14.80995,
+    "coordinateApprossimate": true,
+    "descrizione": "Musica, Gazzelle torna al PalaSele il 25 aprile 2027. L'evento è gratuito e include musica.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "SalernoToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.salernotoday.it/eventi/tipo/concerti",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-al-museo-scienza-e-tecnologia-milano",
+    "titolo": "Natale al Museo Scienza e Tecnologia",
+    "categoria": "bambini",
+    "inizio": "2026-12-26",
+    "fine": "2027-01-06",
+    "luogo": "Museo Scienza e Tecnologia Leonardo da Vinci",
+    "indirizzo": "Milano",
+    "cap": null,
+    "comune": "015146",
+    "frazione": null,
+    "lat": 45.46841,
+    "lon": 9.17304,
+    "coordinateApprossimate": true,
+    "descrizione": "Laboratori scientifici, esperimenti e realtà virtuale per bambini e ragazzi. Evento interattivo che combina scienza e divertimento durante le vacanze natalizie.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "MilanoToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.milanotoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "caro-babbo-natale-mostra-di-giocattoli-vintage-torino",
+    "titolo": "Caro Babbo Natale: mostra di giocattoli vintage",
+    "categoria": "mostra",
+    "inizio": "2026-12-12",
+    "fine": "2027-02-26",
+    "luogo": "Fondazione Giubileo per la cultura",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra gratuita di giocattoli vintage degli anni '80 e '90, che ripercorre l'evoluzione dei giocattoli nel tempo. L'evento è rivolto a famiglie e appassionati di collezionismo.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "una-comunita-di-sguardi-mostra-fotografica-torino",
+    "titolo": "Una comunità di sguardi: mostra fotografica",
+    "categoria": "mostra",
+    "inizio": "2026-12-04",
+    "fine": "2027-01-06",
+    "luogo": "Casa Federazione italiana associazioni fotografiche (Lingotto)",
+    "indirizzo": "Torino",
+    "cap": null,
+    "comune": "001272",
+    "frazione": null,
+    "lat": 45.07184,
+    "lon": 7.67802,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra fotografica che celebra la fotografia come mezzo di espressione collettiva. L'evento è aperto a tutti e si svolge presso la sede della Federazione italiana associazioni fotografiche al Lingotto.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aperture-straordinarie-del-castello-cavour-di-santena-santena",
+    "titolo": "Aperture straordinarie del Castello Cavour di Santena",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2026-11-21",
+    "fine": "2027-03-20",
+    "luogo": "Castello Cavour",
+    "indirizzo": "Santena",
+    "cap": null,
+    "comune": "001257",
+    "frazione": null,
+    "lat": 44.94422,
+    "lon": 7.78273,
+    "coordinateApprossimate": true,
+    "descrizione": "Aperture straordinarie del Castello Cavour con visite notturne a lume di candela. L'evento è rivolto a turisti e appassionati di storia locale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "TorinoToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.torinotoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-befana-e-babbo-natale-nei-disegni-dei-bambini-bologna",
+    "titolo": "La Befana e Babbo Natale nei disegni dei bambini",
+    "categoria": "mostra",
+    "inizio": "2027-01-03",
+    "fine": "2027-01-04",
+    "luogo": "galleria del Centro Commerciale di Via Larga",
+    "indirizzo": "Via Larga",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra che raccoglie i disegni dei bambini dedicati alla Befana e a Babbo Natale. Un omaggio creativo e colorato alle tradizioni natalizie, aperta a tutti.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "BolognaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.bolognatoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-magia-delle-bolle-di-sapone-con-bubbles-revolution-bologna",
+    "titolo": "La magia delle bolle di sapone con Bubbles Revolution",
+    "categoria": "bambini",
+    "inizio": "2027-01-05",
+    "fine": "2027-01-06",
+    "luogo": "Teatro Celebrazioni",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo interattivo dedicato ai bambini, con dimostrazioni e attività legate alle bolle di sapone. Un evento divertente e coinvolgente per trascorrere una mattinata in famiglia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "BolognaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.bolognatoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "san-petronio-sotterranea-visite-guidate-ai-sottotetti-e-al-campanile-bologna",
+    "titolo": "San Petronio sotterranea: visite guidate ai sottotetti e al campanile",
+    "categoria": "visita-guidata",
+    "inizio": "2026-12-27",
+    "fine": "2027-01-03",
+    "luogo": "Basilica di San Petronio",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite guidate alle aree sotterranee e al campanile della Basilica di San Petronio, incluse le cripte e sale inedite. Un viaggio nella storia e nell'architettura della città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "BolognaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.bolognatoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "festivamente-mercatini-alberi-di-natale-pista-del-ghiaccio-presepi-bologna",
+    "titolo": "Festivamente: mercatini, alberi di Natale, pista del ghiaccio, presepi",
+    "categoria": "mercatino",
+    "inizio": "2026-11-28",
+    "fine": "2027-01-06",
+    "luogo": "piazza Maggiore, Palazzo d’Accursio, Salaborsa, piazza del Nettuno e piazza Verdi",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento natalizio che include mercatini, alberi di Natale illuminati, pista di ghiaccio e presepi. Un'atmosfera festosa e familiare per celebrare il periodo dell'Epifania.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "BolognaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.bolognatoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aperture-straordinarie-della-rocchetta-mattei-bologna",
+    "titolo": "Aperture straordinarie della Rocchetta Mattei",
+    "categoria": "apertura-straordinaria",
+    "inizio": "2026-12-26",
+    "fine": "2027-01-06",
+    "luogo": "Rocchetta Mattei",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Visite straordinarie alla Rocchetta Mattei e all'ala arabo-moresca, aperte in occasione delle festività natalizie. Un'occasione per scoprire un patrimonio storico e architettonico unico.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "BolognaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.bolognatoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "magnus-in-mostra-da-alan-ford-al-texone-bologna",
+    "titolo": "Magnus in mostra: da Alan Ford al Texone",
+    "categoria": "mostra",
+    "inizio": "2026-11-07",
+    "fine": "2027-01-10",
+    "luogo": "Palazzo Fava",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata alla band Magnus, che esplora la loro evoluzione musicale e artistica, con fotografie e materiali storici. Un viaggio nella storia del gruppo musicale.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "BolognaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.bolognatoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "barbie-protagonista-in-galleria-cavour-bologna",
+    "titolo": "Barbie protagonista in Galleria Cavour",
+    "categoria": "mostra",
+    "inizio": "2026-09-19",
+    "fine": "2027-01-10",
+    "luogo": "Galleria Cavour",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Mostra dedicata alle bambole Barbie da collezione, con oltre 200 pezzi esposti. Un evento ideale per appassionati di moda e cultura pop.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "BolognaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.bolognatoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "mercatino-di-natale-di-via-altabella-bologna",
+    "titolo": "Mercatino di Natale di via Altabella",
+    "categoria": "mercatino",
+    "inizio": "2026-11-20",
+    "fine": "2027-01-06",
+    "luogo": "via Altabella",
+    "indirizzo": "Bologna",
+    "cap": null,
+    "comune": "037006",
+    "frazione": null,
+    "lat": 44.49802,
+    "lon": 11.3333,
+    "coordinateApprossimate": true,
+    "descrizione": "Mercatino natalizio con prodotti artigianali, cibo tipico e decorazioni. Un'occasione per acquistare regali unici e godere dell'atmosfera festosa.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "BolognaToday – Eventi",
+        "tipo": "stampa",
+        "url": "https://www.bolognatoday.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-al-museo-historiale-di-cassino-ecco-tutte-le-date-di-chiusura-d-cassino",
+    "titolo": "Natale al Museo Historiale di Cassino: ecco tutte le date di chiusura durante le festività!",
+    "categoria": "mostra",
+    "inizio": "2026-12-24",
+    "fine": "2027-01-06",
+    "luogo": "Museo Historiale di Cassino",
+    "indirizzo": "Cassino",
+    "cap": null,
+    "comune": "060019",
+    "frazione": null,
+    "lat": 41.47893,
+    "lon": 13.83544,
+    "coordinateApprossimate": true,
+    "descrizione": "In occasione delle festività natalizie, il Museo Historiale di Cassino comunica alcune variazioni al calendario delle aperture. La struttura resterà chiusa nei giorni 24, 25 e 26 dicembre 2026 e nelle giornate del 1° e 6 gennaio 2027. Nelle restanti date il museo continuerà ad accogliere regolarmente i visitatori, offrendo l'opportunità di scoprire e approfondire la storia della città.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Comune di Cassino",
+        "tipo": "ufficiale",
+        "url": "https://www.comune.cassino.fr.it/it-it/vivere-il-comune/eventi/natale-al-museo-historiale-di-cassino-ecco-tutte-le-date-di-chiusura-durante-le-festivita-134607-1-02e1f1054131c4a2a1ffe3a5c9e2af14",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "teatro-primo-stagione-teatrale-contemporanea-villa-san-giovanni",
+    "titolo": "Teatro Primo – Stagione Teatrale Contemporanea",
+    "categoria": "teatro",
+    "inizio": "2027-01-05T21:00",
+    "fine": "2027-01-06T18:30",
+    "luogo": "Teatro Primo",
+    "indirizzo": "via delle Filande 29",
+    "cap": null,
+    "comune": "080096",
+    "frazione": null,
+    "lat": 38.22895,
+    "lon": 15.66719,
+    "coordinateApprossimate": true,
+    "descrizione": "Due spettacoli della stagione teatrale del Teatro Primo. Entrambi gli spettacoli fanno parte della 13ª stagione di drammaturgia contemporanea, diretta da Silvana Luppino e Christian Maria Parisi.",
+    "prezzo": {
+      "tipo": "euro",
+      "importo": 15
+    },
+    "prenotazione": null,
+    "organizzatore": "Teatro Primo",
+    "fonti": [
+      {
+        "nome": "Ci vediamo in Calabria – eventi",
+        "tipo": "aggregatore",
+        "url": "https://www.civediamoincalabria.it/eventi/stagione-teatrale-teatro-primo",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "aspettando-l-epifania-calanna",
+    "titolo": "Aspettando l’Epifania",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06T17:00",
+    "fine": null,
+    "luogo": "Oratorio",
+    "indirizzo": "località non specificata",
+    "cap": null,
+    "comune": "080016",
+    "frazione": null,
+    "lat": 38.1911,
+    "lon": 15.72447,
+    "coordinateApprossimate": true,
+    "descrizione": "Evento conclusivo del Natale a Calanna con attività per bambini e comunità locale in occasione dell'Epifania. Organizzato dal Comune e dalle associazioni locali.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Calanna e associazioni locali",
+    "fonti": [
+      {
+        "nome": "Ci vediamo in Calabria – eventi",
+        "tipo": "aggregatore",
+        "url": "https://www.civediamoincalabria.it/eventi/natale-a-calanna",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "xxiv-concerto-dell-epifania-per-la-solidarieta-matera",
+    "titolo": "XXIV Concerto dell'Epifania per la Solidarietà",
+    "categoria": "concerto",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Chiesa di San Francesco d'Assisi",
+    "indirizzo": "Matera",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto gratuito in occasione dell'Epifania, organizzato per raccogliere fondi a sostegno di iniziative solidali. Si svolge nella Chiesa di San Francesco d'Assisi e vede la partecipazione di artisti locali. Rivolto a chi ama la musica classica e la beneficenza.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Matera Welcome Events",
+        "tipo": "ufficiale",
+        "url": "https://events.materawelcome.it/home",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "incontro-con-la-befana-matera",
+    "titolo": "Incontro con la Befana",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-06",
+    "fine": null,
+    "luogo": "Chiesa di San Pietro Caveoso",
+    "indirizzo": "Matera",
+    "cap": null,
+    "comune": "077014",
+    "frazione": null,
+    "lat": 40.6699,
+    "lon": 16.57851,
+    "coordinateApprossimate": true,
+    "descrizione": "Incontro tradizionale legato alla figura della Befana, che si svolge nella Chiesa di San Pietro Caveoso. Include momenti di riflessione, preghiera e celebrazione della festività. Evento gratuito aperto a tutta la comunità.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Matera Welcome Events",
+        "tipo": "ufficiale",
+        "url": "https://events.materawelcome.it/home",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "natale-in-vetrina-formia",
+    "titolo": "Natale in Vetrina",
+    "categoria": "festa-religiosa",
+    "inizio": "2026-12-08",
+    "fine": "2027-01-06",
+    "luogo": "Vetrine dei negozi di Formia",
+    "indirizzo": "Formia",
+    "cap": null,
+    "comune": "059008",
+    "frazione": null,
+    "lat": 41.28458,
+    "lon": 13.6279,
+    "coordinateApprossimate": true,
+    "descrizione": "Dal 8 dicembre 2026 al 6 gennaio 2027 le vetrine dei negozi di Formia si vestono di festa nel concorso del Comune di Formia.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Comune di Formia",
+    "fonti": [
+      {
+        "nome": "Scopri Formia – calendario eventi",
+        "tipo": "aggregatore",
+        "url": "https://scopriformia.it/evento/natale-in-vetrina-a-formia-dall8-dicembre-al-6-gennaio",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "una-notte-di-magia-formia",
+    "titolo": "Una notte di magia",
+    "categoria": "festa-religiosa",
+    "inizio": "2027-01-04T18:00",
+    "fine": null,
+    "luogo": "Villa Comunale",
+    "indirizzo": "Formia",
+    "cap": null,
+    "comune": "059008",
+    "frazione": null,
+    "lat": 41.28458,
+    "lon": 13.6279,
+    "coordinateApprossimate": true,
+    "descrizione": "Artisti di strada a Formia lunedì 4 gennaio 2027 alle 18:00: «Una notte di magia» con Rocco Ramos in Villa Comunale, tra trampoli, musica, acrobazie e giochi di fuoco.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Scopri Formia – calendario eventi",
+        "tipo": "aggregatore",
+        "url": "https://scopriformia.it/evento/una-notte-di-magia-rocco-ramos-formia-4-gennaio-2027",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-dell-epifania-a-gaeta-gaeta",
+    "titolo": "Concerto dell’Epifania a Gaeta",
+    "categoria": "concerto",
+    "inizio": "2027-01-05T18:30",
+    "fine": null,
+    "luogo": "Cattedrale di Sant'Erasmo",
+    "indirizzo": "Cattedrale di Sant'Erasmo",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Martedì 5 gennaio 2027 alle 18:30, nella Cattedrale di Sant'Erasmo, il concerto dell'Epifania «Natum vidimus Dominum!».",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta – calendario eventi",
+        "tipo": "aggregatore",
+        "url": "https://scoprigaeta.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "il-promontorio-del-mito-e-della-luce-d-inverno-gaeta",
+    "titolo": "Il Promontorio del Mito e della Luce d’Inverno",
+    "categoria": "visita-guidata",
+    "inizio": "2027-01-06T10:30",
+    "fine": "2027-01-06T13:00",
+    "luogo": "Monte Orlando",
+    "indirizzo": "Monte Orlando",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Passeggiata a Monte Orlando, a Gaeta, mercoledì 6 gennaio 2027 dalle 10:30 alle 13:00: con una guida.",
+    "prezzo": {
+      "tipo": "gratuito"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta – calendario eventi",
+        "tipo": "aggregatore",
+        "url": "https://scoprigaeta.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "remixxo-a-gaeta-gaeta",
+    "titolo": "Remixxo a Gaeta",
+    "categoria": "concerto",
+    "inizio": "2027-01-06T19:15",
+    "fine": "2027-01-06T21:15",
+    "luogo": "Piazza XIX Maggio",
+    "indirizzo": "Piazza XIX Maggio",
+    "cap": null,
+    "comune": "059009",
+    "frazione": null,
+    "lat": 41.23488,
+    "lon": 13.54033,
+    "coordinateApprossimate": true,
+    "descrizione": "Remixxo – Dance anni '80 e '90: mercoledì 6 gennaio 2027 dalle 19:15 alle 21:15 in Piazza XIX Maggio.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Scopri Gaeta – calendario eventi",
+        "tipo": "aggregatore",
+        "url": "https://scoprigaeta.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "concerto-di-sarah-noemi-per-winter-music-live-sperlonga",
+    "titolo": "Concerto di Sarah & Noemi per Winter Music Live",
+    "categoria": "concerto",
+    "inizio": "2027-01-02",
+    "fine": null,
+    "luogo": "Auditorium ex Chiesa di S. Maria Assunta in Cielo",
+    "indirizzo": "centro storico, Sperlonga",
+    "cap": null,
+    "comune": "059030",
+    "frazione": null,
+    "lat": 41.26827,
+    "lon": 13.43973,
+    "coordinateApprossimate": true,
+    "descrizione": "Concerto delle cantanti Sarah e Noemi nell'ambito del festival Winter Music Live. L'evento si tiene nell'Auditorium ex Chiesa di S. Maria Assunta in Cielo, nel centro storico di Sperlonga.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Scopri Terracina – calendario eventi",
+        "tipo": "aggregatore",
+        "url": "https://scopriterracina.it/eventi",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "tutti-gli-uomini-che-non-sono-vercelli",
+    "titolo": "Tutti gli uomini che non sono",
+    "categoria": "teatro",
+    "inizio": "2027-10-24T21:00",
+    "fine": null,
+    "luogo": "Teatro Civico",
+    "indirizzo": "Vercelli",
+    "cap": null,
+    "comune": "002158",
+    "frazione": null,
+    "lat": 45.31988,
+    "lon": 8.41124,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale della stagione 2026-2027 al Teatro Civico di Vercelli.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Piemonte dal Vivo",
+    "fonti": [
+      {
+        "nome": "Piemonte dal Vivo – Vercelli",
+        "tipo": "ufficiale",
+        "url": "https://piemontedalvivo.it/cartellone/?season=Vercelli&type=stagione",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "avevamo-un-appuntamento-fontanetto-po",
+    "titolo": "Avevamo un appuntamento",
+    "categoria": "teatro",
+    "inizio": "2027-04-24T21:00",
+    "fine": null,
+    "luogo": "Teatro Auditorium Viotti",
+    "indirizzo": "Fontanetto Po",
+    "cap": null,
+    "comune": "002058",
+    "frazione": null,
+    "lat": 45.19974,
+    "lon": 8.18795,
+    "coordinateApprossimate": true,
+    "descrizione": "Commedia surreale che affronta il tema della morte con ironia e leggerezza. Due sconosciuti, Anna e Giacomo, si incontrano in un cimitero e, attraverso dialoghi brillanti e situazioni grottesche, esplorano la vita, la memoria e i rapporti familiari. Una storia che sfuma i confini tra vivi e morti, invitando il pubblico a riflettere su ciò che conta davvero.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Piemonte dal Vivo",
+    "fonti": [
+      {
+        "nome": "Piemonte dal Vivo – Fontanetto Po",
+        "tipo": "ufficiale",
+        "url": "https://piemontedalvivo.it/cartellone/?season=Fontanetto%20Po&type=stagione",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "miss-english-s-holiday-villadossola",
+    "titolo": "Miss English’s Holiday",
+    "categoria": "bambini",
+    "inizio": "2027-04-21T10:00",
+    "fine": null,
+    "luogo": "Teatro La Fabbrica",
+    "indirizzo": "Villadossola",
+    "cap": null,
+    "comune": "103075",
+    "frazione": null,
+    "lat": 46.0713,
+    "lon": 8.25861,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale dedicato alle classi I-IV della scuola primaria, che racconta le avventure di Miss English e Platypus, un ornitorinco curioso che continua le lezioni di inglese durante le vacanze estive. Attraverso teatro, burattini, musica e magia, lo spettacolo avvicina i bambini alla lingua inglese in modo divertente e interattivo.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": null,
+    "fonti": [
+      {
+        "nome": "Piemonte dal Vivo – Villadossola",
+        "tipo": "ufficiale",
+        "url": "https://piemontedalvivo.it/cartellone/?season=Villadossola&type=stagione",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-tempesta-saluzzo",
+    "titolo": "La Tempesta",
+    "categoria": "teatro",
+    "inizio": "2027-02-26T11:00",
+    "fine": null,
+    "luogo": "Teatro Magda Olivero",
+    "indirizzo": "Saluzzo",
+    "cap": null,
+    "comune": "004203",
+    "frazione": null,
+    "lat": 44.67016,
+    "lon": 7.49021,
+    "coordinateApprossimate": true,
+    "descrizione": "Una compagnia teatrale ha poco tempo per mettere in scena La Tempesta. Gli attori sono già lì, sospesi tra sé stessi e i personaggi che stanno per incarnare. Le prove iniziano, e l’isola di Shakespeare prende forma davanti agli occhi del pubblico: un luogo di esilio e di incanto, di potere e di ribellione. Prospero, duca spodestato e mago potente, vive confinato su un’isola insieme alla figlia Miranda. Tradito dal fratello Antonio e abbandonato al mare, ha fatto della sua solitudine uno spazio di dominio: governa gli spiriti come Ariel e tiene in catene Calibano, antico padrone di quell’isola.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Piemonte dal Vivo",
+    "fonti": [
+      {
+        "nome": "Piemonte dal Vivo – Saluzzo",
+        "tipo": "ufficiale",
+        "url": "https://piemontedalvivo.it/cartellone/?season=Saluzzo&type=stagione",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "dad-or-alive-nichelino",
+    "titolo": "Dad or Alive",
+    "categoria": "teatro",
+    "inizio": "2027-03-11T11:00",
+    "fine": null,
+    "luogo": "Teatro Superga",
+    "indirizzo": "Nichelino",
+    "cap": null,
+    "comune": "001164",
+    "frazione": null,
+    "lat": 44.98999,
+    "lon": 7.62392,
+    "coordinateApprossimate": true,
+    "descrizione": "Dad or Alive è una performance che intreccia parole, musica elettronica dal vivo e immagini per affrontare il conflitto tra il desiderio di diventare genitori e la paura di un futuro percepito come sempre più fragile. Il lavoro nasce da una ricerca sviluppata a partire da conversazioni, questionari, dati statistici, articoli e testimonianze raccolte attorno a un sentimento diffuso: l'incertezza di chi non sa se desidera avere figli oppure no. Ecoansia, precarietà economica, instabilità globale, senso di smarrimento e sfiducia nel domani si intrecciano alle aspettative personali, ai dubbi etici e al desiderio di trasmettere qualcosa di sé alle generazioni future.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Piemonte dal Vivo",
+    "fonti": [
+      {
+        "nome": "Piemonte dal Vivo – Nichelino",
+        "tipo": "ufficiale",
+        "url": "https://piemontedalvivo.it/cartellone/?season=Nichelino&type=stagione",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "la-bella-mai-addormentata-vigone",
+    "titolo": "La Bella Mai Addormentata",
+    "categoria": "teatro",
+    "inizio": "2026-11-22T16:00",
+    "fine": "2027-01-02T16:00",
+    "luogo": "Teatro Selve",
+    "indirizzo": "Vigone",
+    "cap": null,
+    "comune": "001299",
+    "frazione": null,
+    "lat": 44.83751,
+    "lon": 7.49624,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale per famiglie rivolto ai bambini dai 5 anni, ispirato alla fiaba di La Bella Addormentata. Attraverso una narrazione interattiva, le tre fate madrine affrontano le difficoltà di crescere una bambina, esplorando temi come l'accoglienza, la condivisione e la costruzione dei legami familiari. La scena si trasforma in ambienti diversi, come boschi e capanne, per coinvolgere il pubblico in un viaggio tra realtà e immaginazione.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Piemonte dal Vivo",
+    "fonti": [
+      {
+        "nome": "Piemonte dal Vivo – Vigone",
+        "tipo": "ufficiale",
+        "url": "https://piemontedalvivo.it/cartellone/?season=Vigone&type=stagione",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
+  },
+  {
+    "slug": "it-s-a-match-vigone",
+    "titolo": "it’s a match!",
+    "categoria": "teatro",
+    "inizio": "2027-03-16T10:00",
+    "fine": null,
+    "luogo": "Teatro Selve",
+    "indirizzo": "Vigone",
+    "cap": null,
+    "comune": "001299",
+    "frazione": null,
+    "lat": 44.83751,
+    "lon": 7.49624,
+    "coordinateApprossimate": true,
+    "descrizione": "Spettacolo teatrale rivolto a scuole, che esplora il tema della genitorialità attraverso una distopia in cui genitori e figli si scelgono tramite un social network. Il racconto indaga le aspettative, la perfezione e le difficoltà delle relazioni familiari, con un approccio partecipativo e riflessivo rivolto a preadolescenti.",
+    "prezzo": {
+      "tipo": "non-indicato"
+    },
+    "prenotazione": null,
+    "organizzatore": "Fondazione Piemonte dal Vivo",
+    "fonti": [
+      {
+        "nome": "Piemonte dal Vivo – Vigone",
+        "tipo": "ufficiale",
+        "url": "https://piemontedalvivo.it/cartellone/?season=Vigone&type=stagione",
+        "consultata": "2027-01-02"
+      }
+    ],
+    "stato": "pubblicato",
+    "inizioPrecedente": null,
+    "inserito": "2027-01-02",
+    "inseritoDa": "consegna"
   }
 ]
